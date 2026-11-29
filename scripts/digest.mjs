@@ -45,7 +45,17 @@ const BUCKETS = [
     /\bceo\b/, /\bcfo\b/, /\bcso\b/, /\bchief\b/, /\bappoints?\b/, /\bhires?\b/,
     /steps down/, /\bnames\b/, /\bresign/, /\bboard\b/, /\bcongress\b/,
     /\bmedicare\b/, /\bmedicaid\b/, /\btariff/, /\bpolicy\b/, /\bpricing\b/
-  ] }
+  ] },
+  // Last and lightest on purpose. GEN and Labiotech publish research and
+  // technique pieces that no other bucket describes, but a phase 2 readout
+  // that happens to say "model" is still a readout, so this only wins when
+  // nothing else matched much.
+  { id: 'science', weight: 0.8, label: 'Science & tools', patterns: [
+    /\breveal/, /\bmapp(?:ed|ing)\b/, /\bgenetics\b/, /\bgenomic/, /microscopy/,
+    /\bcell types?\b/, /\bassay\b/, /\bimaging\b/, /manufactur/, /\bspatial\b/,
+    /\bsequencing\b/, /\bin mice\b/, /\bbiomarker/, /\bstandardi[sz]/,
+    /\bworkflows?\b/, /\bantibody-producing\b/, /\belectron\b/, /\bcryo-?em\b/
+  ] },
 ];
 
 const COMPANIES = [
@@ -152,12 +162,22 @@ export function docFrequency(storiesWords) {
   return df;
 }
 
-const RARE_MAX_DF = 3;
+const RARE_SHARE = 0.08;
+const RARE_MIN_DF = 3;
 const RARE_SHARED_MIN = 2;
 
-export function sharedRareWords(a, b, df) {
+// Rarity is a share of the batch, not a fixed count. At four outlets a widely
+// covered name appeared in three headlines; at six it appears in five, and a
+// fixed cutoff of three then disqualified the very word that identified the
+// story — the Sanofi/Insmed buyout came out as three separate rows in the
+// deals table, each with the same $41B on it.
+export function rareCutoff(batchSize) {
+  return Math.max(RARE_MIN_DF, Math.ceil(batchSize * RARE_SHARE));
+}
+
+export function sharedRareWords(a, b, df, cutoff = RARE_MIN_DF) {
   const other = new Set(b);
-  return a.filter(w => other.has(w) && (df.get(w) || 0) <= RARE_MAX_DF);
+  return a.filter(w => other.has(w) && (df.get(w) || 0) <= cutoff);
 }
 
 export function classify(text) {
@@ -234,6 +254,7 @@ function bucketsAgree(a, b) {
 
 export function cluster(prepared) {
   const df = docFrequency(prepared.map(p => p.words));
+  const cutoff = rareCutoff(prepared.length);
   const items = [...prepared].sort((a, b) => new Date(b.pubDate || 0) - new Date(a.pubDate || 0));
 
   const kept = [];
@@ -244,7 +265,7 @@ export function cluster(prepared) {
     let twin = null;
     let twinStrength = 0;
     for (const k of kept) {
-      const rare = bucketsAgree(k, item) ? sharedRareWords(k.words, item.words, df).length : 0;
+      const rare = bucketsAgree(k, item) ? sharedRareWords(k.words, item.words, df, cutoff).length : 0;
       const ratioMatch = sameStory(k.words, item.words, 0.5);
       if (!ratioMatch && rare < RARE_SHARED_MIN) continue;
       const strength = rare + (ratioMatch ? RARE_SHARED_MIN : 0);

@@ -45,7 +45,12 @@ const LABELLED = [
   ['Moderna names new chief financial officer', 'people'],
   ['Longtime Genmab CEO steps down', 'people'],
   ['Congress revives drug pricing bill ahead of recess', 'people'],
-  ['Medicare negotiation list adds 15 more medicines', 'people']
+  ['Medicare negotiation list adds 15 more medicines', 'people'],
+  ['Poxvirus Machinery Mapped with Electron Microscopy Shows Paired Engines', 'science'],
+  ['BCR-MERFISH Reveals Spatial Organization of Antibody-Producing Cells', 'science'],
+  ['CGT Manufacturing Success in Asia Requires Standardization and Flexibility', 'science'],
+  ['Kymera eczema pill meets goals in mid-stage trial', 'readout'],
+  ['Phase 2 data for the AI-designed molecule read out this morning', 'readout']
 ];
 
 test('labelled headlines land in the right bucket at least 85% of the time', () => {
@@ -224,7 +229,9 @@ const clusterOf = fragment => realClusters.find(c =>
   c.title.includes(fragment) || (c.merged || []).some(m => m.title.includes(fragment)));
 
 test('every headline ends up in exactly one cluster', () => {
-  const total = realClusters.reduce((n, c) => n + c.outlets.length, 0);
+  // Counted by headlines absorbed, not outlets: one outlet running the same
+  // story twice merges without adding to the outlet list.
+  const total = realClusters.reduce((n, c) => n + 1 + c.merged.length, 0);
   assert.equal(total, REAL_BATCH.length,
     `${total} placed out of ${REAL_BATCH.length}`);
 });
@@ -247,6 +254,68 @@ test('merges none of the hand-labelled different pairs', () => {
   });
   assert.equal(wrong.length, 0,
     'wrongly merged: ' + wrong.map(([a, b]) => `${a} + ${b}`).join('; '));
+});
+
+console.log('cluster — wide batch (six outlets)');
+
+/* The same day pulled from six outlets instead of four: 77 headlines, where
+   a widely covered story's own name appears in five of them. The fixed
+   rarity cutoff disqualified exactly that word, and the Sanofi/Insmed buyout
+   published as three separate rows in the deals table. */
+const WIDE_BATCH = JSON.parse(readFileSync(new URL('./fixtures/wide-batch.json', import.meta.url), 'utf8'));
+
+const WIDE_SAME = [
+  ['Sanofi inks massive $41B Insmed buyout', 'Sanofi to buy Insmed for $41B'],
+  ['With Planned $41B Insmed Acquisition', 'Sanofi, with $41B Insmed buy'],
+  ['38-year history behind Insmed', 'Sanofi to buy Insmed for $41B'],
+  ['head to Hansoh in $3.3B', 'Bayer goes to Hansoh'],
+  ['first FDA-approved drug, from BridgeBio', 'FDA approves BridgeBio'],
+  ['wins second FDA nod', 'oral SERD'],
+  ['Kymera eczema pill', 'Kymera Therapeutics reports mid-stage eczema']
+];
+
+const WIDE_DIFFERENT = [
+  ['head to Hansoh in $3.3B', 'Bayer pulls blockbuster drug'],
+  ['Sanofi to buy Insmed for $41B', 'FDA approves BridgeBio'],
+  ['Kymera eczema pill', 'wins second FDA nod'],
+  ['FDA approves BridgeBio', 'oral SERD']
+];
+
+const wideClusters = cluster(
+  WIDE_BATCH.map(h => ({ ...h, link: `https://x/${encodeURIComponent(h.title)}` })).map(prepare)
+);
+
+const wideClusterOf = fragment => wideClusters.find(c =>
+  c.title.includes(fragment) || (c.merged || []).some(m => m.title.includes(fragment)));
+
+test('every wide-batch headline ends up in exactly one cluster', () => {
+  const total = wideClusters.reduce((n, c) => n + 1 + c.merged.length, 0);
+  assert.equal(total, WIDE_BATCH.length, `${total} placed out of ${WIDE_BATCH.length}`);
+});
+
+test('a story five outlets ran is still one story', () => {
+  const found = WIDE_SAME.filter(([a, b]) => {
+    const ca = wideClusterOf(a), cb = wideClusterOf(b);
+    return ca && cb && ca === cb;
+  });
+  const recall = found.length / WIDE_SAME.length;
+  console.log(`       recall ${found.length}/${WIDE_SAME.length} (${recall.toFixed(2)})`);
+  assert.ok(recall >= 0.7,
+    'missed: ' + WIDE_SAME.filter(p => !found.includes(p)).map(p => p[0]).join('; '));
+});
+
+test('the wider pull merges none of the labelled different pairs', () => {
+  const wrong = WIDE_DIFFERENT.filter(([a, b]) => {
+    const ca = wideClusterOf(a), cb = wideClusterOf(b);
+    return ca && cb && ca === cb;
+  });
+  assert.equal(wrong.length, 0, 'wrongly merged: ' + wrong.map(([a, b]) => `${a} + ${b}`).join('; '));
+});
+
+test('one deal publishes one row, whatever the headline count', () => {
+  const digest = buildDigest({ sources: { all: { name: 'All', items: WIDE_BATCH.map(h => ({ ...h, description: h.summary, link: `https://x/${encodeURIComponent(h.title)}` })) } } }, []);
+  const insmed = digest.deals.filter(d => /Insmed/i.test(d.title));
+  assert.ok(insmed.length <= 1, `${insmed.length} rows for one deal: ` + insmed.map(d => d.raw).join(', '));
 });
 
 console.log('buildDigest');

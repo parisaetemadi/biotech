@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T04:23:47.280Z",
+  "generatedAt": "2026-11-29T04:26:30.596Z",
   "date": "2026-11-29",
   "counts": {
     "headlines": 77,
-    "stories": 68,
+    "stories": 66,
     "sources": 6,
     "multiOutlet": 8
   },
@@ -12,12 +12,6 @@
     "to": "2026-11-27T16:00:54.000Z"
   },
   "buckets": [
-    {
-      "id": "other",
-      "label": "Everything else",
-      "count": 17,
-      "share": 25
-    },
     {
       "id": "readout",
       "label": "Trial data",
@@ -31,22 +25,34 @@
       "share": 21
     },
     {
+      "id": "other",
+      "label": "Everything else",
+      "count": 11,
+      "share": 17
+    },
+    {
       "id": "deal",
       "label": "Deals & M&A",
-      "count": 11,
-      "share": 16
+      "count": 9,
+      "share": 14
+    },
+    {
+      "id": "science",
+      "label": "Science & tools",
+      "count": 7,
+      "share": 11
     },
     {
       "id": "people",
       "label": "People & policy",
-      "count": 5,
-      "share": 7
+      "count": 4,
+      "share": 6
     },
     {
       "id": "setback",
       "label": "Cuts & setbacks",
       "count": 3,
-      "share": 4
+      "share": 5
     },
     {
       "id": "funding",
@@ -59,13 +65,13 @@
     {
       "title": "With Planned $41B Insmed Acquisition, Sanofi Inks Year’s Biggest M&A Deal",
       "link": "https://www.genengnews.com/topics/translational-medicine/with-planned-41b-insmed-acquisition-sanofi-inks-years-biggest-ma-deal/",
-      "pubDate": "2026-11-24T18:58:29.000Z",
+      "pubDate": "2026-11-25T12:02:17.000Z",
       "summary": "In announcing the deal overnight, Sanofi declared that the transaction was intended to broaden its presence in respiratory diseases—a key therapeutic area of Insmed along with immunology and inflammation, neuro, and rare disease drugs.",
       "source": "GEN",
       "bucket": "deal",
       "bucketLabel": "Deals & M&A",
       "money": {
-        "raw": "$41B",
+        "raw": "$41 billion",
         "currency": "$",
         "usdM": 41000
       },
@@ -76,11 +82,17 @@
         "Pfizer"
       ],
       "outlets": [
+        "Endpoints News",
         "GEN",
         "BioPharma Dive",
-        "Endpoints News"
+        "Fierce Biotech"
       ],
       "merged": [
+        {
+          "title": "The 38-year history behind Insmed, now Sanofi's strongest wager since 2004",
+          "link": "https://endpoints.news/the-38-year-history-behind-insmed-now-sanofis-strongest-wager-since-2004/",
+          "source": "Endpoints News"
+        },
         {
           "title": "Sanofi, with $41B Insmed buy, inks year’s biggest biopharma acquisition",
           "link": "https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/",
@@ -90,9 +102,14 @@
           "title": "Sanofi to buy Insmed for $41B in industry's largest acquisition in years",
           "link": "https://endpoints.news/sanofi-to-buy-insmed-for-41b-in-industrys-largest-acquisition-in-years/",
           "source": "Endpoints News"
+        },
+        {
+          "title": "Sanofi inks massive $41B Insmed buyout for post-Dupixent growth drivers",
+          "link": "https://www.fiercebiotech.com/pharma/sanofi-inks-41b-insmed-buyout-post-dupixent-growth-drivers",
+          "source": "Fierce Biotech"
         }
       ],
-      "score": 12
+      "score": 15
     },
     {
       "title": "Limb-girdle muscular dystrophy gets its first FDA-approved drug, from BridgeBio",
@@ -214,13 +231,13 @@
     {
       "title": "With Planned $41B Insmed Acquisition, Sanofi Inks Year’s Biggest M&A Deal",
       "link": "https://www.genengnews.com/topics/translational-medicine/with-planned-41b-insmed-acquisition-sanofi-inks-years-biggest-ma-deal/",
-      "pubDate": "2026-11-24T18:58:29.000Z",
+      "pubDate": "2026-11-25T12:02:17.000Z",
       "summary": "In announcing the deal overnight, Sanofi declared that the transaction was intended to broaden its presence in respiratory diseases—a key therapeutic area of Insmed along with immunology and inflammation, neuro, and rare disease drugs.",
       "source": "GEN",
       "bucket": "deal",
       "bucketLabel": "Deals & M&A",
       "money": {
-        "raw": "$41B",
+        "raw": "$41 billion",
         "currency": "$",
         "usdM": 41000
       },
@@ -231,11 +248,17 @@
         "Pfizer"
       ],
       "outlets": [
+        "Endpoints News",
         "GEN",
         "BioPharma Dive",
-        "Endpoints News"
+        "Fierce Biotech"
       ],
       "merged": [
+        {
+          "title": "The 38-year history behind Insmed, now Sanofi's strongest wager since 2004",
+          "link": "https://endpoints.news/the-38-year-history-behind-insmed-now-sanofis-strongest-wager-since-2004/",
+          "source": "Endpoints News"
+        },
         {
           "title": "Sanofi, with $41B Insmed buy, inks year’s biggest biopharma acquisition",
           "link": "https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/",
@@ -245,9 +268,14 @@
           "title": "Sanofi to buy Insmed for $41B in industry's largest acquisition in years",
           "link": "https://endpoints.news/sanofi-to-buy-insmed-for-41b-in-industrys-largest-acquisition-in-years/",
           "source": "Endpoints News"
+        },
+        {
+          "title": "Sanofi inks massive $41B Insmed buyout for post-Dupixent growth drivers",
+          "link": "https://www.fiercebiotech.com/pharma/sanofi-inks-41b-insmed-buyout-post-dupixent-growth-drivers",
+          "source": "Fierce Biotech"
         }
       ],
-      "score": 12
+      "score": 15
     },
     {
       "title": "Limb-girdle muscular dystrophy gets its first FDA-approved drug, from BridgeBio",
@@ -365,6 +393,30 @@
       "score": 8
     },
     {
+      "title": "ARM CEO reflects on ‘wild 12 months’ pushing back on FDA’s shifting gene therapy stance",
+      "link": "https://www.fiercebiotech.com/biotech/arm-ceo-reflects-wild-12-months-navigating-fdas-shifting-gene-therapy-stance",
+      "pubDate": "2026-11-24T02:39:00.000Z",
+      "summary": "When Fierce first met up with Tim Hunt back in November 2025, the CEO of the Alliance for Regenerative Medicine (ARM)—which represents over 400 members, including biotechs—was optimistic that cell and gene therapies were high on the government’s agenda.",
+      "source": "Fierce Biotech",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Fierce Biotech",
+        "BioPharma Dive"
+      ],
+      "merged": [
+        {
+          "title": "FDA again turns back Capricor Duchenne cell therapy",
+          "link": "https://www.biopharmadive.com/news/capricor-fda-duchenne-cell-therapy-deramiocel/875384/",
+          "source": "BioPharma Dive"
+        }
+      ],
+      "score": 8
+    },
+    {
       "title": "Kymera Therapeutics reports mid-stage eczema trial success for would-be Dupixent rival",
       "link": "https://www.statnews.com/2026/11/23/kymera-therapeutics-eczema-trial-success-potential-dupixent-rival/?utm_campaign=rss",
       "pubDate": "2026-11-23T14:53:55.000Z",
@@ -393,30 +445,6 @@
       "score": 8
     },
     {
-      "title": "FDA rejects Capricor Therapeutics’ Duchenne therapy, a decision that was a long time coming",
-      "link": "https://www.statnews.com/2026/11/20/fda-rejects-capricor-duchenne-therapy/?utm_campaign=rss",
-      "pubDate": "2026-11-21T20:46:00.000Z",
-      "summary": "In an unusual statement, the FDA accused Capricor of &ldquo;serious data integrity violations&rdquo; that compromised its study findings and led to deramiocel&rsquo;s second rejection since 2025.",
-      "source": "STAT News (Biotech)",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "BioPharma Dive",
-        "STAT News (Biotech)"
-      ],
-      "merged": [
-        {
-          "title": "FDA again turns back Capricor Duchenne cell therapy",
-          "link": "https://www.biopharmadive.com/news/capricor-fda-duchenne-cell-therapy-deramiocel/875384/",
-          "source": "BioPharma Dive"
-        }
-      ],
-      "score": 8
-    },
-    {
       "title": "New biotech aims to develop next generation CAR-T for multiple myeloma",
       "link": "https://www.statnews.com/2026/11/23/caronilex-dual-targeting-car-t-overcomes-myeloma-resistance/?utm_campaign=rss",
       "pubDate": "2026-11-25T14:00:00.000Z",
@@ -439,30 +467,6 @@
         }
       ],
       "score": 7
-    },
-    {
-      "title": "The 38-year history behind Insmed, now Sanofi's strongest wager since 2004",
-      "link": "https://endpoints.news/the-38-year-history-behind-insmed-now-sanofis-strongest-wager-since-2004/",
-      "pubDate": "2026-11-25T12:02:17.000Z",
-      "summary": "The biggest biopharma deal since 2023 — a $41 billion buyout of a respiratory drugmaker — was 38 years in the making. Sanofi's move Tuesday for Insmed marked the culmination of a complicated saga ...",
-      "source": "Endpoints News",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$41 billion",
-        "currency": "$",
-        "usdM": 41000
-      },
-      "phase": null,
-      "companies": [
-        "Insmed",
-        "Sanofi"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 6
     },
     {
       "title": "Schrödinger signs €22M biologics collab with sequencing automation outfit Enpicom",
@@ -506,30 +510,6 @@
       ],
       "outlets": [
         "Endpoints News"
-      ],
-      "merged": [],
-      "score": 6
-    },
-    {
-      "title": "Sanofi inks massive $41B Insmed buyout for post-Dupixent growth drivers",
-      "link": "https://www.fiercebiotech.com/pharma/sanofi-inks-41b-insmed-buyout-post-dupixent-growth-drivers",
-      "pubDate": "2026-11-24T03:08:00.000Z",
-      "summary": "Sanofi has struck a deal to acquire Insmed for $41 billion, securing three commercial and late-phase respiratory assets to offset Dupixent’s looming loss of exclusivity.",
-      "source": "Fierce Biotech",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$41B",
-        "currency": "$",
-        "usdM": 41000
-      },
-      "phase": null,
-      "companies": [
-        "Insmed",
-        "Sanofi"
-      ],
-      "outlets": [
-        "Fierce Biotech"
       ],
       "merged": [],
       "score": 6
@@ -870,23 +850,6 @@
       "score": 5
     },
     {
-      "title": "ARM CEO reflects on ‘wild 12 months’ pushing back on FDA’s shifting gene therapy stance",
-      "link": "https://www.fiercebiotech.com/biotech/arm-ceo-reflects-wild-12-months-navigating-fdas-shifting-gene-therapy-stance",
-      "pubDate": "2026-11-24T02:39:00.000Z",
-      "summary": "When Fierce first met up with Tim Hunt back in November 2025, the CEO of the Alliance for Regenerative Medicine (ARM)—which represents over 400 members, including biotechs—was optimistic that cell and gene therapies were high on the government’s agenda.",
-      "source": "Fierce Biotech",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Fierce Biotech"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "Medicare estimates $9.2 billion in savings from third round of negotiated drug prices",
       "link": "https://www.statnews.com/2026/11/23/medicare-drug-price-negotiations-announcement-third-round/?utm_campaign=rss",
       "pubDate": "2026-11-24T00:19:48.000Z",
@@ -1016,6 +979,23 @@
       "score": 5
     },
     {
+      "title": "FDA rejects Capricor Therapeutics’ Duchenne therapy, a decision that was a long time coming",
+      "link": "https://www.statnews.com/2026/11/20/fda-rejects-capricor-duchenne-therapy/?utm_campaign=rss",
+      "pubDate": "2026-11-20T23:43:53.000Z",
+      "summary": "The FDA said it had rejected a cell therapy intended for patients with Duchenne muscular dystrophy developed by Capricor Therapeutics.",
+      "source": "STAT News (Biotech)",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "STAT News (Biotech)"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
       "title": "Will the first approved psychedelic become a blockbuster?",
       "link": "https://www.biopharmadive.com/news/race-first-psilocybin-blockbuster-compass-usona/875369/",
       "pubDate": "2026-11-20T19:53:09.000Z",
@@ -1048,11 +1028,45 @@
       ],
       "merged": [],
       "score": 5
+    },
+    {
+      "title": "Two days in cell-free, three days in CHO: antibody sequence to data with Biointron’s RushDATA™",
+      "link": "https://www.labiotech.eu/partner/ai-antibody-design-validation/",
+      "pubDate": "2026-11-19T08:00:00.000Z",
+      "summary": "A few years ago, a drug discovery team could only rank a handful of candidates at a time. Today a generative model can propose several thousand sequences in hours.",
+      "source": "Labiotech",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Labiotech"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "The challenge of implementing European innovation in healthcare: AI, women’s health, and funding at EIT Health 2026",
+      "link": "https://www.labiotech.eu/trends-news/eit-health-summit-2026-ai-funding-womens-health/",
+      "pubDate": "2026-11-27T15:27:59.000Z",
+      "summary": "At the EIT Health Summit in Madrid, Spain, conversations around AI, funding, and collaboration took priority.",
+      "source": "Labiotech",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Labiotech"
+      ],
+      "merged": [],
+      "score": 4
     }
   ],
   "deals": [
     {
-      "raw": "$41B",
+      "raw": "$41 billion",
       "usdM": 41000,
       "title": "With Planned $41B Insmed Acquisition, Sanofi Inks Year’s Biggest M&A Deal",
       "link": "https://www.genengnews.com/topics/translational-medicine/with-planned-41b-insmed-acquisition-sanofi-inks-years-biggest-ma-deal/",
@@ -1061,30 +1075,6 @@
         "Insmed",
         "Sanofi",
         "Pfizer"
-      ],
-      "bucketLabel": "Deals & M&A"
-    },
-    {
-      "raw": "$41 billion",
-      "usdM": 41000,
-      "title": "The 38-year history behind Insmed, now Sanofi's strongest wager since 2004",
-      "link": "https://endpoints.news/the-38-year-history-behind-insmed-now-sanofis-strongest-wager-since-2004/",
-      "source": "Endpoints News",
-      "companies": [
-        "Insmed",
-        "Sanofi"
-      ],
-      "bucketLabel": "Deals & M&A"
-    },
-    {
-      "raw": "$41B",
-      "usdM": 41000,
-      "title": "Sanofi inks massive $41B Insmed buyout for post-Dupixent growth drivers",
-      "link": "https://www.fiercebiotech.com/pharma/sanofi-inks-41b-insmed-buyout-post-dupixent-growth-drivers",
-      "source": "Fierce Biotech",
-      "companies": [
-        "Insmed",
-        "Sanofi"
       ],
       "bucketLabel": "Deals & M&A"
     },
@@ -1145,26 +1135,6 @@
   ],
   "companies": [
     {
-      "name": "Sanofi",
-      "mentions": 5,
-      "buckets": [
-        "Deals & M&A",
-        "Trial data",
-        "People & policy"
-      ],
-      "title": "With Planned $41B Insmed Acquisition, Sanofi Inks Year’s Biggest M&A Deal",
-      "link": "https://www.genengnews.com/topics/translational-medicine/with-planned-41b-insmed-acquisition-sanofi-inks-years-biggest-ma-deal/"
-    },
-    {
-      "name": "Insmed",
-      "mentions": 3,
-      "buckets": [
-        "Deals & M&A"
-      ],
-      "title": "With Planned $41B Insmed Acquisition, Sanofi Inks Year’s Biggest M&A Deal",
-      "link": "https://www.genengnews.com/topics/translational-medicine/with-planned-41b-insmed-acquisition-sanofi-inks-years-biggest-ma-deal/"
-    },
-    {
       "name": "Kymera",
       "mentions": 3,
       "buckets": [
@@ -1179,6 +1149,17 @@
       "buckets": [
         "Deals & M&A",
         "Regulatory"
+      ],
+      "title": "With Planned $41B Insmed Acquisition, Sanofi Inks Year’s Biggest M&A Deal",
+      "link": "https://www.genengnews.com/topics/translational-medicine/with-planned-41b-insmed-acquisition-sanofi-inks-years-biggest-ma-deal/"
+    },
+    {
+      "name": "Sanofi",
+      "mentions": 3,
+      "buckets": [
+        "Deals & M&A",
+        "Trial data",
+        "People & policy"
       ],
       "title": "With Planned $41B Insmed Acquisition, Sanofi Inks Year’s Biggest M&A Deal",
       "link": "https://www.genengnews.com/topics/translational-medicine/with-planned-41b-insmed-acquisition-sanofi-inks-years-biggest-ma-deal/"
@@ -1256,6 +1237,15 @@
       ],
       "title": "GSK's autoimmune success; AbbVie drug gets expanded label for vitiligo",
       "link": "https://endpoints.news/gsks-autoimmune-success-abbvie-drug-gets-expanded-label-for-vitiligo/"
+    },
+    {
+      "name": "Hansoh",
+      "mentions": 1,
+      "buckets": [
+        "Deals & M&A"
+      ],
+      "title": "Bayer becomes latest Big Pharma to head to Hansoh in $3.3B deal for phase 1 ADC",
+      "link": "https://www.fiercebiotech.com/biotech/bayer-becomes-latest-big-pharma-head-hansoh-33b-deal-phase-1-adc"
     }
   ],
   "phases": [
@@ -1275,13 +1265,14 @@
   "history": [
     {
       "date": "2026-11-29",
-      "stories": 68,
+      "stories": 66,
       "buckets": {
-        "other": 17,
         "readout": 16,
         "regulatory": 14,
-        "deal": 11,
-        "people": 5,
+        "other": 11,
+        "deal": 9,
+        "science": 7,
+        "people": 4,
         "setback": 3,
         "funding": 2
       }

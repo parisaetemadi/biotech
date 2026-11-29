@@ -43,7 +43,10 @@ existing one without a CLAUDE.md? Add it.
   low-frequency and fixed-time — GitHub sheds frequent crons.
 - `node scripts/digest.test.mjs` and `node scripts/trials-rank.test.mjs`
   before pushing. The digest's clustering and bucketing are judgement calls,
-  so they are measured against `scripts/fixtures/real-batch.json` — one real
-  day of headlines with the duplicate pairs labelled by hand. A change that
-  drops recall below 0.7, or merges any of the labelled different pairs,
-  fails. Do not fix a failure by loosening the threshold.
+  so they are measured against two fixtures of real headlines with the
+  duplicate pairs labelled by hand: `real-batch.json` (32 headlines, four
+  outlets) and `wide-batch.json` (77, six). Keep both — the fixed rarity
+  cutoff passed on the narrow one and published the same deal three times on
+  the wide one. A change that drops recall below 0.7, or merges any of the
+  labelled different pairs, fails. Do not fix a failure by loosening the
+  threshold.
