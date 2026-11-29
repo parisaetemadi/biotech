@@ -1,0 +1,51 @@
+# The daily edition. Fetch, then digest, then commit — in that order, because
+# the digest reads the file the fetch just wrote.
+#
+# 12:43 UTC rather than a round hour: GitHub sheds scheduled jobs that land on
+# the minute everyone else picked, and a drifting start is harmless here.
+name: Build the daily digest
+
+on:
+  schedule:
+    - cron: '43 12 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      # The digest is all keyword rules, so a broken rule publishes quietly
+      # wrong buckets rather than failing. Check it before it runs.
+      - name: Check the digest rules before trusting them
+        run: node scripts/digest.test.mjs
+
+      - name: Fetch headlines
+        run: node scripts/fetch-headlines.mjs
+
+      - name: Build the digest
+        run: node scripts/digest.mjs
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet && { echo "nothing changed"; exit 0; }
+          git commit -m "Daily biotech digest"
+          for attempt in 1 2 3; do
+            if git push; then exit 0; fi
+            echo "push rejected, rebasing (attempt $attempt)"
+            git pull --rebase origin main
+          done
+          git push
