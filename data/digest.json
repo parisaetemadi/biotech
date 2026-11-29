@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T04:26:30.596Z",
+  "generatedAt": "2026-11-29T04:27:51.473Z",
   "date": "2026-11-29",
   "counts": {
     "headlines": 77,
@@ -75,169 +75,8 @@
         "currency": "$",
         "usdM": 41000
       },
-      "phase": null,
-      "companies": [
-        "Insmed",
-        "Sanofi",
-        "Pfizer"
-      ],
-      "outlets": [
-        "Endpoints News",
-        "GEN",
-        "BioPharma Dive",
-        "Fierce Biotech"
-      ],
-      "merged": [
-        {
-          "title": "The 38-year history behind Insmed, now Sanofi's strongest wager since 2004",
-          "link": "https://endpoints.news/the-38-year-history-behind-insmed-now-sanofis-strongest-wager-since-2004/",
-          "source": "Endpoints News"
-        },
-        {
-          "title": "Sanofi, with $41B Insmed buy, inks year’s biggest biopharma acquisition",
-          "link": "https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/",
-          "source": "BioPharma Dive"
-        },
-        {
-          "title": "Sanofi to buy Insmed for $41B in industry's largest acquisition in years",
-          "link": "https://endpoints.news/sanofi-to-buy-insmed-for-41b-in-industrys-largest-acquisition-in-years/",
-          "source": "Endpoints News"
-        },
-        {
-          "title": "Sanofi inks massive $41B Insmed buyout for post-Dupixent growth drivers",
-          "link": "https://www.fiercebiotech.com/pharma/sanofi-inks-41b-insmed-buyout-post-dupixent-growth-drivers",
-          "source": "Fierce Biotech"
-        }
-      ],
-      "score": 15
-    },
-    {
-      "title": "Limb-girdle muscular dystrophy gets its first FDA-approved drug, from BridgeBio",
-      "link": "https://www.statnews.com/2026/11/23/fda-approves-bridgebio-lgmd-drug-welgemda/?utm_campaign=rss",
-      "pubDate": "2026-11-24T16:36:00.000Z",
-      "summary": "Wall Street analysts say a price of nearly $1 million a year should drive blockbuster sales for a medicine that helped patients walk and breathe better.",
-      "source": "STAT News (Biotech)",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": {
-        "raw": "$1 million",
-        "currency": "$",
-        "usdM": 1
-      },
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "BioPharma Dive",
-        "STAT News (Biotech)"
-      ],
-      "merged": [
-        {
-          "title": "FDA approves BridgeBio muscular dystrophy drug",
-          "link": "https://www.biopharmadive.com/news/fda-bridgebio-welgemda-limb-girdle-muscle-disorder-approval/875610/",
-          "source": "BioPharma Dive"
-        }
-      ],
-      "score": 10
-    },
-    {
-      "title": "Kymera's historic $1.75B offering; DiaMedica's fetal growth restriction data",
-      "link": "https://endpoints.news/kymeras-historica-1-75b-offering-diamedicas-fetal-growth-restriction-data/",
-      "pubDate": "2026-11-24T16:11:32.000Z",
-      "summary": "Kymera Therapeutics notches a record at $1.75B: After standout data on Monday, the Boston-area drug developer priced an upsized stock offering at $1.75 billion, marking the largest-ever follow-on offering for a biotech company.",
-      "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": {
-        "raw": "$1.75B",
-        "currency": "$",
-        "usdM": 1750
-      },
-      "phase": "Phase 2",
-      "companies": [
-        "Kymera"
-      ],
-      "outlets": [
-        "Endpoints News",
-        "Fierce Biotech"
-      ],
-      "merged": [
-        {
-          "title": "DiaMedica shares signs that drug extends pregnancy in fetal growth restriction trial",
-          "link": "https://www.fiercebiotech.com/biotech/diamedica-shares-signs-drug-extends-pregnancy-fetal-growth-restriction-trial",
-          "source": "Fierce Biotech"
-        }
-      ],
-      "score": 10
-    },
-    {
-      "title": "Bayer becomes latest Big Pharma to head to Hansoh in $3.3B deal for phase 1 ADC",
-      "link": "https://www.fiercebiotech.com/biotech/bayer-becomes-latest-big-pharma-head-hansoh-33b-deal-phase-1-adc",
-      "pubDate": "2026-11-25T15:55:19.000Z",
-      "summary": "Hansoh Pharma continues to line up partners as dealmaking with China’s biotech industry shows no signs of abating. Bayer is the latest to sign up for a piece of Hansoh’s pipeline.",
-      "source": "Fierce Biotech",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$3.3B",
-        "currency": "$",
-        "usdM": 3300
-      },
-      "phase": "Phase 1",
-      "companies": [
-        "Bayer",
-        "Hansoh"
-      ],
-      "outlets": [
-        "Endpoints News",
-        "Fierce Biotech"
-      ],
-      "merged": [
-        {
-          "title": "Bayer goes to Hansoh for ADC deal worth $150M up front",
-          "link": "https://endpoints.news/bayer-goes-to-hansoh-for-adc-deal-worth-150m-up-front/",
-          "source": "Endpoints News"
-        }
-      ],
-      "score": 9
-    },
-    {
-      "title": "FDA clears Roche’s oral SERD as treatment in early-stage breast cancer",
-      "link": "https://www.biopharmadive.com/news/fda-roche-wilserdly-breast-cancer-approval-early-stage/875563/",
-      "pubDate": "2026-11-24T15:36:00.000Z",
-      "summary": "The latest approval represents a large market opportunity for a drug Roche has touted to become a top-selling, multibillion-dollar product.",
-      "source": "BioPharma Dive",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "phase": null,
-      "companies": [
-        "Roche"
-      ],
-      "outlets": [
-        "BioPharma Dive",
-        "STAT News (Biotech)"
-      ],
-      "merged": [
-        {
-          "title": "Roche’s potential breast cancer blockbuster drug wins second FDA nod",
-          "link": "https://www.statnews.com/2026/11/24/biotech-news-roche-potential-breast-cancer-blockbluster-drug-wins-second-fda-nod/?utm_campaign=rss",
-          "source": "STAT News (Biotech)"
-        }
-      ],
-      "score": 8
-    }
-  ],
-  "stories": [
-    {
-      "title": "With Planned $41B Insmed Acquisition, Sanofi Inks Year’s Biggest M&A Deal",
-      "link": "https://www.genengnews.com/topics/translational-medicine/with-planned-41b-insmed-acquisition-sanofi-inks-years-biggest-ma-deal/",
-      "pubDate": "2026-11-25T12:02:17.000Z",
-      "summary": "In announcing the deal overnight, Sanofi declared that the transaction was intended to broaden its presence in respiratory diseases—a key therapeutic area of Insmed along with immunology and inflammation, neuro, and rare disease drugs.",
-      "source": "GEN",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$41 billion",
+      "titleMoney": {
+        "raw": "$41B",
         "currency": "$",
         "usdM": 41000
       },
@@ -290,6 +129,7 @@
         "currency": "$",
         "usdM": 1
       },
+      "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
@@ -314,6 +154,11 @@
       "bucket": "readout",
       "bucketLabel": "Trial data",
       "money": {
+        "raw": "$1.75B",
+        "currency": "$",
+        "usdM": 1750
+      },
+      "titleMoney": {
         "raw": "$1.75B",
         "currency": "$",
         "usdM": 1750
@@ -348,6 +193,11 @@
         "currency": "$",
         "usdM": 3300
       },
+      "titleMoney": {
+        "raw": "$3.3B",
+        "currency": "$",
+        "usdM": 3300
+      },
       "phase": "Phase 1",
       "companies": [
         "Bayer",
@@ -375,6 +225,190 @@
       "bucket": "regulatory",
       "bucketLabel": "Regulatory",
       "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Roche"
+      ],
+      "outlets": [
+        "BioPharma Dive",
+        "STAT News (Biotech)"
+      ],
+      "merged": [
+        {
+          "title": "Roche’s potential breast cancer blockbuster drug wins second FDA nod",
+          "link": "https://www.statnews.com/2026/11/24/biotech-news-roche-potential-breast-cancer-blockbluster-drug-wins-second-fda-nod/?utm_campaign=rss",
+          "source": "STAT News (Biotech)"
+        }
+      ],
+      "score": 8
+    }
+  ],
+  "stories": [
+    {
+      "title": "With Planned $41B Insmed Acquisition, Sanofi Inks Year’s Biggest M&A Deal",
+      "link": "https://www.genengnews.com/topics/translational-medicine/with-planned-41b-insmed-acquisition-sanofi-inks-years-biggest-ma-deal/",
+      "pubDate": "2026-11-25T12:02:17.000Z",
+      "summary": "In announcing the deal overnight, Sanofi declared that the transaction was intended to broaden its presence in respiratory diseases—a key therapeutic area of Insmed along with immunology and inflammation, neuro, and rare disease drugs.",
+      "source": "GEN",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$41 billion",
+        "currency": "$",
+        "usdM": 41000
+      },
+      "titleMoney": {
+        "raw": "$41B",
+        "currency": "$",
+        "usdM": 41000
+      },
+      "phase": null,
+      "companies": [
+        "Insmed",
+        "Sanofi",
+        "Pfizer"
+      ],
+      "outlets": [
+        "Endpoints News",
+        "GEN",
+        "BioPharma Dive",
+        "Fierce Biotech"
+      ],
+      "merged": [
+        {
+          "title": "The 38-year history behind Insmed, now Sanofi's strongest wager since 2004",
+          "link": "https://endpoints.news/the-38-year-history-behind-insmed-now-sanofis-strongest-wager-since-2004/",
+          "source": "Endpoints News"
+        },
+        {
+          "title": "Sanofi, with $41B Insmed buy, inks year’s biggest biopharma acquisition",
+          "link": "https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/",
+          "source": "BioPharma Dive"
+        },
+        {
+          "title": "Sanofi to buy Insmed for $41B in industry's largest acquisition in years",
+          "link": "https://endpoints.news/sanofi-to-buy-insmed-for-41b-in-industrys-largest-acquisition-in-years/",
+          "source": "Endpoints News"
+        },
+        {
+          "title": "Sanofi inks massive $41B Insmed buyout for post-Dupixent growth drivers",
+          "link": "https://www.fiercebiotech.com/pharma/sanofi-inks-41b-insmed-buyout-post-dupixent-growth-drivers",
+          "source": "Fierce Biotech"
+        }
+      ],
+      "score": 15
+    },
+    {
+      "title": "Limb-girdle muscular dystrophy gets its first FDA-approved drug, from BridgeBio",
+      "link": "https://www.statnews.com/2026/11/23/fda-approves-bridgebio-lgmd-drug-welgemda/?utm_campaign=rss",
+      "pubDate": "2026-11-24T16:36:00.000Z",
+      "summary": "Wall Street analysts say a price of nearly $1 million a year should drive blockbuster sales for a medicine that helped patients walk and breathe better.",
+      "source": "STAT News (Biotech)",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": {
+        "raw": "$1 million",
+        "currency": "$",
+        "usdM": 1
+      },
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "BioPharma Dive",
+        "STAT News (Biotech)"
+      ],
+      "merged": [
+        {
+          "title": "FDA approves BridgeBio muscular dystrophy drug",
+          "link": "https://www.biopharmadive.com/news/fda-bridgebio-welgemda-limb-girdle-muscle-disorder-approval/875610/",
+          "source": "BioPharma Dive"
+        }
+      ],
+      "score": 10
+    },
+    {
+      "title": "Kymera's historic $1.75B offering; DiaMedica's fetal growth restriction data",
+      "link": "https://endpoints.news/kymeras-historica-1-75b-offering-diamedicas-fetal-growth-restriction-data/",
+      "pubDate": "2026-11-24T16:11:32.000Z",
+      "summary": "Kymera Therapeutics notches a record at $1.75B: After standout data on Monday, the Boston-area drug developer priced an upsized stock offering at $1.75 billion, marking the largest-ever follow-on offering for a biotech company.",
+      "source": "Endpoints News",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": {
+        "raw": "$1.75B",
+        "currency": "$",
+        "usdM": 1750
+      },
+      "titleMoney": {
+        "raw": "$1.75B",
+        "currency": "$",
+        "usdM": 1750
+      },
+      "phase": "Phase 2",
+      "companies": [
+        "Kymera"
+      ],
+      "outlets": [
+        "Endpoints News",
+        "Fierce Biotech"
+      ],
+      "merged": [
+        {
+          "title": "DiaMedica shares signs that drug extends pregnancy in fetal growth restriction trial",
+          "link": "https://www.fiercebiotech.com/biotech/diamedica-shares-signs-drug-extends-pregnancy-fetal-growth-restriction-trial",
+          "source": "Fierce Biotech"
+        }
+      ],
+      "score": 10
+    },
+    {
+      "title": "Bayer becomes latest Big Pharma to head to Hansoh in $3.3B deal for phase 1 ADC",
+      "link": "https://www.fiercebiotech.com/biotech/bayer-becomes-latest-big-pharma-head-hansoh-33b-deal-phase-1-adc",
+      "pubDate": "2026-11-25T15:55:19.000Z",
+      "summary": "Hansoh Pharma continues to line up partners as dealmaking with China’s biotech industry shows no signs of abating. Bayer is the latest to sign up for a piece of Hansoh’s pipeline.",
+      "source": "Fierce Biotech",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$3.3B",
+        "currency": "$",
+        "usdM": 3300
+      },
+      "titleMoney": {
+        "raw": "$3.3B",
+        "currency": "$",
+        "usdM": 3300
+      },
+      "phase": "Phase 1",
+      "companies": [
+        "Bayer",
+        "Hansoh"
+      ],
+      "outlets": [
+        "Endpoints News",
+        "Fierce Biotech"
+      ],
+      "merged": [
+        {
+          "title": "Bayer goes to Hansoh for ADC deal worth $150M up front",
+          "link": "https://endpoints.news/bayer-goes-to-hansoh-for-adc-deal-worth-150m-up-front/",
+          "source": "Endpoints News"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "FDA clears Roche’s oral SERD as treatment in early-stage breast cancer",
+      "link": "https://www.biopharmadive.com/news/fda-roche-wilserdly-breast-cancer-approval-early-stage/875563/",
+      "pubDate": "2026-11-24T15:36:00.000Z",
+      "summary": "The latest approval represents a large market opportunity for a drug Roche has touted to become a top-selling, multibillion-dollar product.",
+      "source": "BioPharma Dive",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [
         "Roche"
@@ -401,6 +435,7 @@
       "bucket": "regulatory",
       "bucketLabel": "Regulatory",
       "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
@@ -425,6 +460,7 @@
       "bucket": "readout",
       "bucketLabel": "Trial data",
       "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [
         "Kymera",
@@ -453,6 +489,7 @@
       "bucket": "deal",
       "bucketLabel": "Deals & M&A",
       "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
@@ -481,6 +518,11 @@
         "currency": "€",
         "usdM": 23.8
       },
+      "titleMoney": {
+        "raw": "€22M",
+        "currency": "€",
+        "usdM": 23.8
+      },
       "phase": null,
       "companies": [
         "Schrödinger"
@@ -504,6 +546,7 @@
         "currency": "$",
         "usdM": 2000
       },
+      "titleMoney": null,
       "phase": null,
       "companies": [
         "Novartis"
@@ -527,6 +570,11 @@
         "currency": "$",
         "usdM": 725
       },
+      "titleMoney": {
+        "raw": "$725M",
+        "currency": "$",
+        "usdM": 725
+      },
       "phase": null,
       "companies": [
         "Lilly"
@@ -546,6 +594,7 @@
       "bucket": "regulatory",
       "bucketLabel": "Regulatory",
       "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [
         "Vertex"
@@ -565,6 +614,7 @@
       "bucket": "readout",
       "bucketLabel": "Trial data",
       "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
@@ -582,6 +632,7 @@
       "bucket": "regulatory",
       "bucketLabel": "Regulatory",
       "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [
         "Pfizer"
@@ -601,6 +652,7 @@
       "bucket": "regulatory",
       "bucketLabel": "Regulatory",
       "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [
         "Amgen",
@@ -621,6 +673,7 @@
       "bucket": "regulatory",
       "bucketLabel": "Regulatory",
       "money": null,
+      "titleMoney": null,
       "phase": "Phase 3",
       "companies": [
         "AbbVie",
@@ -642,6 +695,7 @@
       "bucket": "readout",
       "bucketLabel": "Trial data",
       "money": null,
+      "titleMoney": null,
       "phase": "Phase 3",
       "companies": [
         "Bristol Myers Squibb"
@@ -661,6 +715,7 @@
       "bucket": "readout",
       "bucketLabel": "Trial data",
       "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
@@ -678,6 +733,7 @@
       "bucket": "readout",
       "bucketLabel": "Trial data",
       "money": null,
+      "titleMoney": null,
       "phase": "Phase 2",
       "companies": [],
       "outlets": [
@@ -695,6 +751,7 @@
       "bucket": "regulatory",
       "bucketLabel": "Regulatory",
       "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [
         "Thermo Fisher"
@@ -714,6 +771,7 @@
       "bucket": "regulatory",
       "bucketLabel": "Regulatory",
       "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [
         "Pfizer"
@@ -733,6 +791,7 @@
       "bucket": "readout",
       "bucketLabel": "Trial data",
       "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
@@ -750,6 +809,7 @@
       "bucket": "readout",
       "bucketLabel": "Trial data",
       "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
@@ -767,6 +827,7 @@
       "bucket": "regulatory",
       "bucketLabel": "Regulatory",
       "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
@@ -788,6 +849,7 @@
         "currency": "$",
         "usdM": 41
       },
+      "titleMoney": null,
       "phase": null,
       "companies": [
         "Sanofi"
@@ -807,6 +869,7 @@
       "bucket": "readout",
       "bucketLabel": "Trial data",
       "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
@@ -824,6 +887,7 @@
       "bucket": "readout",
       "bucketLabel": "Trial data",
       "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
@@ -841,6 +905,7 @@
       "bucket": "regulatory",
       "bucketLabel": "Regulatory",
       "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
@@ -862,6 +927,11 @@
         "currency": "$",
         "usdM": 9200
       },
+      "titleMoney": {
+        "raw": "$9.2 billion",
+        "currency": "$",
+        "usdM": 9200
+      },
       "phase": null,
       "companies": [],
       "outlets": [
@@ -879,6 +949,7 @@
       "bucket": "readout",
       "bucketLabel": "Trial data",
       "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
@@ -896,6 +967,7 @@
       "bucket": "readout",
       "bucketLabel": "Trial data",
       "money": null,
+      "titleMoney": null,
       "phase": "Phase 2",
       "companies": [
         "Kymera"
@@ -915,6 +987,7 @@
       "bucket": "regulatory",
       "bucketLabel": "Regulatory",
       "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
@@ -932,6 +1005,7 @@
       "bucket": "readout",
       "bucketLabel": "Trial data",
       "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
@@ -953,6 +1027,7 @@
         "currency": "$",
         "usdM": 150
       },
+      "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
@@ -970,6 +1045,7 @@
       "bucket": "readout",
       "bucketLabel": "Trial data",
       "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
@@ -987,6 +1063,7 @@
       "bucket": "regulatory",
       "bucketLabel": "Regulatory",
       "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
@@ -1004,6 +1081,7 @@
       "bucket": "regulatory",
       "bucketLabel": "Regulatory",
       "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
@@ -1021,6 +1099,7 @@
       "bucket": "readout",
       "bucketLabel": "Trial data",
       "money": null,
+      "titleMoney": null,
       "phase": "Phase 1",
       "companies": [],
       "outlets": [
@@ -1038,6 +1117,7 @@
       "bucket": "readout",
       "bucketLabel": "Trial data",
       "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
@@ -1055,6 +1135,7 @@
       "bucket": "deal",
       "bucketLabel": "Deals & M&A",
       "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
@@ -1066,15 +1147,14 @@
   ],
   "deals": [
     {
-      "raw": "$41 billion",
+      "raw": "$41B",
       "usdM": 41000,
       "title": "With Planned $41B Insmed Acquisition, Sanofi Inks Year’s Biggest M&A Deal",
       "link": "https://www.genengnews.com/topics/translational-medicine/with-planned-41b-insmed-acquisition-sanofi-inks-years-biggest-ma-deal/",
       "source": "GEN",
       "companies": [
         "Insmed",
-        "Sanofi",
-        "Pfizer"
+        "Sanofi"
       ],
       "bucketLabel": "Deals & M&A"
     },
@@ -1091,17 +1171,6 @@
       "bucketLabel": "Deals & M&A"
     },
     {
-      "raw": "$2 billion",
-      "usdM": 2000,
-      "title": "#SABCS26: Novartis, J&J unveil breast cancer data from biotech buyouts",
-      "link": "https://endpoints.news/sabcs26-novartis-jj-unveil-breast-cancer-data-from-biotech-buyouts/",
-      "source": "Endpoints News",
-      "companies": [
-        "Novartis"
-      ],
-      "bucketLabel": "Deals & M&A"
-    },
-    {
       "raw": "$725M",
       "usdM": 725,
       "title": "Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal",
@@ -1111,15 +1180,6 @@
         "Lilly"
       ],
       "bucketLabel": "Deals & M&A"
-    },
-    {
-      "raw": "$150 million",
-      "usdM": 150,
-      "title": "Why Iambic’s CEO believes preclinical cancer therapy could be ‘holy grail’ for CDK inhibitors",
-      "link": "https://www.fiercebiotech.com/research/iambic-ceo-says-they-have-holy-grail-cdk-inhibitors-cancer-therapies",
-      "source": "Fierce Biotech",
-      "companies": [],
-      "bucketLabel": "Funding & IPOs"
     },
     {
       "raw": "€22M",

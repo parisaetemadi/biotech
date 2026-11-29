@@ -284,14 +284,17 @@ export function cluster(prepared) {
     if (!twin.phase && item.phase) twin.phase = item.phase;
     twin.companies = [...new Set([...twin.companies, ...item.companies])];
     // The headline that carries the number is the more useful one to show.
-    const better = (item.money && !twin.titleHasMoney) ||
-      (Boolean(item.money) === twin.titleHasMoney && item.title.length > twin.title.length);
+    // titleMoney always describes the title currently displayed, so it moves
+    // only when the title does — carrying the largest figure across the
+    // cluster instead left a feature piece showing as the day's biggest deal.
+    const better = (item.titleMoney && !twin.titleMoney) ||
+      (Boolean(item.titleMoney) === Boolean(twin.titleMoney) && item.title.length > twin.title.length);
     if (better) {
       twin.merged[twin.merged.length - 1] = { title: twin.title, link: twin.link, source: twin.source };
       twin.title = item.title;
       twin.link = item.link;
       twin.source = item.source;
-      twin.titleHasMoney = Boolean(item.money);
+      twin.titleMoney = item.titleMoney;
     }
   }
   return kept;
@@ -307,7 +310,10 @@ export function prepare(item) {
     bucket: bucket.id,
     bucketLabel: bucket.label,
     money,
-    titleHasMoney: Boolean(extractMoney(item.title)),
+    // Money found in the headline itself, kept apart from money anywhere in
+    // the text. A drug priced at "nearly $1 million a year" inside a summary
+    // is not a deal, and tagging the approval with it read as one.
+    titleMoney: extractMoney(item.title),
     phase: extractPhase(text),
     companies: extractCompanies(text)
   };
@@ -316,7 +322,7 @@ export function prepare(item) {
 // What to read first: carried by more than one outlet, a number attached, and
 // an approval or a readout rather than a hire.
 export function enrich(story) {
-  const { words, titleHasMoney, ...rest } = story;
+  const { words, ...rest } = story;
   return {
     ...rest,
     score: story.outlets.length * 3
@@ -368,10 +374,20 @@ export function buildDigest(raw, previousHistory = [], now = new Date()) {
   // the page — Medicare's negotiated-price savings ran to $9.2B — and listing
   // it as the day's largest transaction is simply wrong.
   const deals = stories
-    .filter(s => s.money && (s.bucket === 'deal' || s.bucket === 'funding'))
-    .sort((a, b) => b.money.usdM - a.money.usdM)
+    .filter(s => s.titleMoney && (s.bucket === 'deal' || s.bucket === 'funding'))
+    .sort((a, b) => b.titleMoney.usdM - a.titleMoney.usdM)
     .slice(0, 8)
-    .map(s => ({ raw: s.money.raw, usdM: s.money.usdM, title: s.title, link: s.link, source: s.source, companies: s.companies, bucketLabel: s.bucketLabel }));
+    .map(s => ({
+      raw: s.titleMoney.raw,
+      usdM: s.titleMoney.usdM,
+      title: s.title,
+      link: s.link,
+      source: s.source,
+      // From the headline shown, not the union of every merged write-up: that
+      // put Pfizer in the "who" column of the Sanofi/Insmed deal.
+      companies: extractCompanies(s.title),
+      bucketLabel: s.bucketLabel
+    }));
 
   const dates = headlines.map(h => Date.parse(h.pubDate)).filter(n => isFinite(n));
 
