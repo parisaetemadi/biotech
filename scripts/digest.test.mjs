@@ -10,7 +10,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import {
   classify, extractMoney, extractPhase, extractCompanies,
-  titleWords, sameStory, cluster, prepare, cleanTitle, buildDigest, mergeHistory
+  titleWords, sameStory, cluster, prepare, cleanTitle, briefSummary, buildDigest, mergeHistory
 } from './digest.mjs';
 
 let passed = 0;
@@ -158,6 +158,32 @@ test('strips numeric entities and an outlet\'s own paywall prefix', () => {
 test('leaves an ordinary headline alone', () => {
   const plain = 'FDA approves BridgeBio muscular dystrophy drug';
   assert.equal(cleanTitle(plain), plain);
+});
+
+console.log('briefSummary');
+
+test('does not split a sentence inside a number', () => {
+  const out = briefSummary('The agency said it expects to save $9.2 billion on drugs next year. More follows.');
+  assert.ok(out.startsWith('The agency'), out);
+});
+
+test('keeps a space between the sentences it joins', () => {
+  const out = briefSummary('First sentence here. Second one follows.');
+  assert.equal(out, 'First sentence here. Second one follows.');
+});
+
+test('strips markup that reached the feed as escaped tags', () => {
+  assert.equal(briefSummary('<img src="x.jpg"> Real text here.'), 'Real text here.');
+});
+
+test('marks a blurb the feed had already cut off', () => {
+  const out = briefSummary('Wall Street analysts expect the launch to be slow given how few centres can');
+  assert.ok(out.endsWith('…'), out);
+});
+
+test('an empty description gives an empty string, not undefined', () => {
+  assert.equal(briefSummary(''), '');
+  assert.equal(briefSummary(null), '');
 });
 
 console.log('cluster — real batch');

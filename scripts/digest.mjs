@@ -83,6 +83,35 @@ const TITLE_NOISE = new Set([
 // Feeds that reach us with entities still in them, and the "STAT+:" style
 // prefix an outlet puts on its own paywalled items, which is not part of the
 // story and matched every other item from that outlet.
+// Feed summaries arrive with markup and half-sentences in them. Two sentences
+// is the whole brief: enough to know whether the story matters, short enough
+// that four of them fit on a card.
+const SUMMARY_MAX = 260;
+
+export function briefSummary(text) {
+  const plain = cleanTitle(String(text || '').replace(/<[^>]*>/g, ' '));
+  if (!plain) return '';
+  let out = '';
+  // Split on boundaries rather than match sentences. A sentence ends only
+  // where punctuation is followed by a space and a new sentence's first
+  // character — splitting on any full stop cut "$9.2 billion" in half, and
+  // matching instead of splitting silently dropped everything before it, so
+  // the summary began "2 billion on drugs...".
+  for (const sentence of plain.split(/(?<=[.!?])\s+(?=["“'(\[]?[A-Z0-9$€£])/)) {
+    if (out && (out + sentence).length + 1 > SUMMARY_MAX) break;
+    // The split consumed the space between sentences; put one back.
+    out += (out ? ' ' : '') + sentence;
+    if (out.length > 150) break;
+  }
+  out = (out || plain).trim();
+  // Nothing ended a sentence, so this is a truncated feed blurb: cut it at a
+  // word and say so, rather than stopping mid-word as though it were whole.
+  if (out.length > SUMMARY_MAX || (out === plain && !/[.!?]$/.test(out))) {
+    out = out.slice(0, SUMMARY_MAX).replace(/\s+\S*$/, '') + '…';
+  }
+  return out;
+}
+
 export function cleanTitle(title) {
   return String(title || '')
     .replace(/&#x([0-9a-f]+);/gi, (_, hex) => String.fromCodePoint(parseInt(hex, 16)))
@@ -188,7 +217,7 @@ export function flatten(raw) {
       title: cleanTitle(item.title),
       link: item.link,
       pubDate: item.pubDate,
-      summary: item.description || '',
+      summary: briefSummary(item.description || ''),
       source: src.name
     })))
     .filter(item => item.title && item.link);

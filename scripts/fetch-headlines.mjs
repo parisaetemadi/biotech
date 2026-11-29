@@ -46,9 +46,13 @@ function decodeEntities(str = '') {
     .replace(/&#(\d+);/g, (_, dec) => String.fromCodePoint(Number(dec)));
 }
 
+// Decode first, then strip. The other way round leaves an escaped &lt;img&gt;
+// in the text, decodes it into a real tag, and the dashboard renders a broken
+// image inside the summary.
 function extractTag(block, tag) {
   const match = block.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)<\\/${tag}>`, 'i'));
-  return match ? decodeEntities(stripTags(stripCdata(match[1]))) : '';
+  if (!match) return '';
+  return stripTags(decodeEntities(stripTags(stripCdata(match[1])))).replace(/\s+/g, ' ').trim();
 }
 
 // Not every feed emits a standard RFC822 pubDate — Fierce Biotech's is like
@@ -68,7 +72,7 @@ function parseRss(xml) {
     title: extractTag(block, 'title'),
     link: extractTag(block, 'link'),
     pubDate: normalizePubDate(extractTag(block, 'pubDate') || extractTag(block, 'dc:date')),
-    description: extractTag(block, 'description').slice(0, 240)
+    description: extractTag(block, 'description').slice(0, 400)
   })).filter(item => item.title && item.link);
 }
 
