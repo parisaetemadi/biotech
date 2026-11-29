@@ -62,19 +62,19 @@ const COMPANIES = [
   'AbbVie', 'Abcellera', 'Agios', 'Akero', 'Alector', 'Alkermes', 'Alnylam',
   'Amgen', 'Apellis', 'Arcus', 'Argenx', 'Arrowhead', 'Astellas', 'AstraZeneca',
   'Avidity', 'Bayer', 'Beam', 'BeiGene', 'Biogen', 'BioMarin', 'BioNTech',
-  'Blueprint Medicines', 'Boehringer Ingelheim', 'Bristol Myers Squibb',
-  'Bristol-Myers', 'Caribou', 'Catalent', 'Celldex', 'Cerevel', 'Charles River',
+  'Blueprint Medicines', 'Boehringer Ingelheim', 'BridgeBio', 'Bristol Myers Squibb',
+  'Bristol-Myers', 'Caribou', 'Cogent Biosciences', 'Cogent', 'Catalent', 'Celldex', 'Cerevel', 'Charles River',
   'Corcept', 'CRISPR Therapeutics', 'Cytokinetics', 'Daiichi Sankyo',
-  'Denali', 'Editas', 'Eisai', 'Eli Lilly', 'Lilly', 'Exelixis', 'Galapagos',
+  'Denali', 'DiaMedica', 'Editas', 'Eisai', 'Eli Lilly', 'Lilly', 'Exelixis', 'Galapagos',
   'Genentech', 'Genmab', 'Gilead', 'GSK', 'GlaxoSmithKline', 'Hansoh',
-  'Illumina', 'Incyte', 'Insmed', 'Intellia', 'Ionis', 'Ipsen', 'Iqvia',
+  'Iambic', 'Illumina', 'Incyte', 'Invivyd', 'Insmed', 'Intellia', 'Ionis', 'Ipsen', 'Iqvia',
   'Johnson & Johnson', 'Jazz Pharmaceuticals', 'Karuna', 'Kymera', 'Legend Biotech',
   'Madrigal', 'Merck', 'Mineralys', 'Moderna', 'Neurocrine', 'Novartis',
-  'Novo Nordisk', 'Nuvalent', 'Otsuka', 'Pfizer', 'Protagonist', 'Prothena',
+  'Novo Nordisk', 'Nuvalent', 'Otsuka', 'Pharming', 'Pfizer', 'Protagonist', 'Prothena',
   'Recursion', 'Regeneron', 'Relay', 'Replimune', 'Revolution Medicines',
   'Rhythm', 'Roche', 'Sage Therapeutics', 'Sanofi', 'Sarepta', 'Schrödinger',
   'Scholar Rock', 'Servier', 'Shionogi', 'Soleno', 'Summit Therapeutics',
-  'Sumitomo', 'Takeda', 'Tempus', 'Teva', 'Thermo Fisher', 'Travere',
+  'Sumitomo', 'Takeda', 'Tempus', 'Tourmaline', 'Teva', 'Thermo Fisher', 'Travere',
   'Ultragenyx', 'UCB', 'Vaxcyte', 'Verona', 'Vertex', 'Viking Therapeutics',
   'Vir Biotechnology', 'Wave Life Sciences', 'Xenon', 'Zealand Pharma', 'Zentalis'
 ];
@@ -128,6 +128,9 @@ export function cleanTitle(title) {
     .replace(/&#(\d+);/g, (_, dec) => String.fromCodePoint(Number(dec)))
     .replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&nbsp;/g, ' ')
     .replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    .replace(/&(?:rsquo|apos|#39);/g, '’').replace(/&lsquo;/g, '‘')
+    .replace(/&(?:ldquo|rdquo);/g, '"').replace(/&mdash;/g, '—')
+    .replace(/&ndash;/g, '–').replace(/&hellip;/g, '…')
     .replace(/^\s*[A-Z][A-Za-z ]{1,12}\+\s*:\s*/, '')
     .replace(/\s+/g, ' ')
     .trim();
@@ -173,6 +176,25 @@ const RARE_SHARED_MIN = 2;
 // deals table, each with the same $41B on it.
 export function rareCutoff(batchSize) {
   return Math.max(RARE_MIN_DF, Math.ceil(batchSize * RARE_SHARE));
+}
+
+// Words that name something: capitalised, or carrying a digit. The first
+// word counts too — it is where "Roche" and "Medicare" sit, and dropping it
+// as "capitalised either way" lost four of seven labelled pairs. Only words
+// that already overlap are tested against this, and those are never ordinary
+// sentence words. Rare words alone merged "New biotech aims to
+// develop next generation CAR-T" into "10 U.S. biotech incubators supporting
+// the next generation of startups" — "next" and "generation" are rare in a
+// day's batch and name nothing. An entity has to be shared as well.
+export function keyWords(title) {
+  return new Set(
+    cleanTitle(title).split(/\s+/)
+      // The possessive first: "Roche’s" became the key "roches", which never
+      // matched the word "roche" that the overlap had actually found.
+      .map(w => w.replace(/[’'`]s\b/, '').replace(/[^A-Za-z0-9-]/g, ''))
+      .filter(w => w.length > 3 && (/^[A-Z]/.test(w) || /\d/.test(w)))
+      .map(w => w.toLowerCase())
+  );
 }
 
 export function sharedRareWords(a, b, df, cutoff = RARE_MIN_DF) {
@@ -265,7 +287,12 @@ export function cluster(prepared) {
     let twin = null;
     let twinStrength = 0;
     for (const k of kept) {
-      const rare = bucketsAgree(k, item) ? sharedRareWords(k.words, item.words, df, cutoff).length : 0;
+      if (!bucketsAgree(k, item)) continue;
+      const shared = sharedRareWords(k.words, item.words, df, cutoff);
+      // Both routes need a shared name. Word overlap alone merged a CAR-T
+      // startup into a list of incubators on "next" and "generation".
+      if (!shared.some(w => k.keys.has(w) && item.keys.has(w))) continue;
+      const rare = shared.length;
       const ratioMatch = sameStory(k.words, item.words, 0.5);
       if (!ratioMatch && rare < RARE_SHARED_MIN) continue;
       const strength = rare + (ratioMatch ? RARE_SHARED_MIN : 0);
@@ -307,6 +334,7 @@ export function prepare(item) {
   return {
     ...item,
     words: titleWords(item.title),
+    keys: keyWords(item.title),
     bucket: bucket.id,
     bucketLabel: bucket.label,
     money,
@@ -322,9 +350,13 @@ export function prepare(item) {
 // What to read first: carried by more than one outlet, a number attached, and
 // an approval or a readout rather than a hire.
 export function enrich(story) {
-  const { words, ...rest } = story;
+  const { words, keys, ...rest } = story;
   return {
     ...rest,
+    // Recomputed from the story as it will be shown. The union across merged
+    // write-ups put Pfizer beside the Sanofi/Insmed deal, because another
+    // outlet's blurb mentioned it.
+    companies: extractCompanies(`${story.title} ${story.summary || ''}`),
     score: story.outlets.length * 3
       + (story.money ? 2 : 0)
       + (story.bucket === 'regulatory' || story.bucket === 'readout' ? 2 : 0)

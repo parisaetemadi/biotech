@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-29T04:27:51.473Z",
+  "generatedAt": "2026-11-29T04:35:07.439Z",
   "date": "2026-11-29",
   "counts": {
     "headlines": 77,
-    "stories": 66,
+    "stories": 67,
     "sources": 6,
-    "multiOutlet": 8
+    "multiOutlet": 7
   },
   "window": {
     "from": "2026-10-08T09:01:00.000Z",
@@ -27,20 +27,20 @@
     {
       "id": "other",
       "label": "Everything else",
-      "count": 11,
-      "share": 17
+      "count": 12,
+      "share": 18
     },
     {
       "id": "deal",
       "label": "Deals & M&A",
       "count": 9,
-      "share": 14
+      "share": 13
     },
     {
       "id": "science",
       "label": "Science & tools",
       "count": 7,
-      "share": 11
+      "share": 10
     },
     {
       "id": "people",
@@ -52,7 +52,7 @@
       "id": "setback",
       "label": "Cuts & setbacks",
       "count": 3,
-      "share": 5
+      "share": 4
     },
     {
       "id": "funding",
@@ -83,8 +83,7 @@
       "phase": null,
       "companies": [
         "Insmed",
-        "Sanofi",
-        "Pfizer"
+        "Sanofi"
       ],
       "outlets": [
         "Endpoints News",
@@ -131,7 +130,9 @@
       },
       "titleMoney": null,
       "phase": null,
-      "companies": [],
+      "companies": [
+        "BridgeBio"
+      ],
       "outlets": [
         "BioPharma Dive",
         "STAT News (Biotech)"
@@ -165,6 +166,7 @@
       },
       "phase": "Phase 2",
       "companies": [
+        "DiaMedica",
         "Kymera"
       ],
       "outlets": [
@@ -266,8 +268,7 @@
       "phase": null,
       "companies": [
         "Insmed",
-        "Sanofi",
-        "Pfizer"
+        "Sanofi"
       ],
       "outlets": [
         "Endpoints News",
@@ -314,7 +315,9 @@
       },
       "titleMoney": null,
       "phase": null,
-      "companies": [],
+      "companies": [
+        "BridgeBio"
+      ],
       "outlets": [
         "BioPharma Dive",
         "STAT News (Biotech)"
@@ -348,6 +351,7 @@
       },
       "phase": "Phase 2",
       "companies": [
+        "DiaMedica",
         "Kymera"
       ],
       "outlets": [
@@ -427,35 +431,10 @@
       "score": 8
     },
     {
-      "title": "ARM CEO reflects on ‘wild 12 months’ pushing back on FDA’s shifting gene therapy stance",
-      "link": "https://www.fiercebiotech.com/biotech/arm-ceo-reflects-wild-12-months-navigating-fdas-shifting-gene-therapy-stance",
-      "pubDate": "2026-11-24T02:39:00.000Z",
-      "summary": "When Fierce first met up with Tim Hunt back in November 2025, the CEO of the Alliance for Regenerative Medicine (ARM)—which represents over 400 members, including biotechs—was optimistic that cell and gene therapies were high on the government’s agenda.",
-      "source": "Fierce Biotech",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Fierce Biotech",
-        "BioPharma Dive"
-      ],
-      "merged": [
-        {
-          "title": "FDA again turns back Capricor Duchenne cell therapy",
-          "link": "https://www.biopharmadive.com/news/capricor-fda-duchenne-cell-therapy-deramiocel/875384/",
-          "source": "BioPharma Dive"
-        }
-      ],
-      "score": 8
-    },
-    {
       "title": "Kymera Therapeutics reports mid-stage eczema trial success for would-be Dupixent rival",
       "link": "https://www.statnews.com/2026/11/23/kymera-therapeutics-eczema-trial-success-potential-dupixent-rival/?utm_campaign=rss",
       "pubDate": "2026-11-23T14:53:55.000Z",
-      "summary": "The protein degrader drug showed \"biologic-like efficacy,\" according to Wall Street analysts who argued it could challenge Sanofi and Regeneron&rsquo;s market leader Dupixent.",
+      "summary": "The protein degrader drug showed \"biologic-like efficacy,\" according to Wall Street analysts who argued it could challenge Sanofi and Regeneron’s market leader Dupixent.",
       "source": "STAT News (Biotech)",
       "bucket": "readout",
       "bucketLabel": "Trial data",
@@ -481,29 +460,29 @@
       "score": 8
     },
     {
-      "title": "New biotech aims to develop next generation CAR-T for multiple myeloma",
-      "link": "https://www.statnews.com/2026/11/23/caronilex-dual-targeting-car-t-overcomes-myeloma-resistance/?utm_campaign=rss",
-      "pubDate": "2026-11-25T14:00:00.000Z",
-      "summary": "Discover 10 biotech incubators in the U.S. and how they support early-stage companies through laboratory space, funding, and partnerships.",
+      "title": "FDA rejects Capricor Therapeutics’ Duchenne therapy, a decision that was a long time coming",
+      "link": "https://www.statnews.com/2026/11/20/fda-rejects-capricor-duchenne-therapy/?utm_campaign=rss",
+      "pubDate": "2026-11-21T20:46:00.000Z",
+      "summary": "In an unusual statement, the FDA accused Capricor of \"serious data integrity violations\" that compromised its study findings and led to deramiocel’s second rejection since 2025.",
       "source": "STAT News (Biotech)",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
       "money": null,
       "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
-        "Labiotech",
+        "BioPharma Dive",
         "STAT News (Biotech)"
       ],
       "merged": [
         {
-          "title": "10 U.S. biotech incubators supporting the next generation of startups",
-          "link": "https://www.labiotech.eu/best-biotech/us-biotech-incubator/",
-          "source": "Labiotech"
+          "title": "FDA again turns back Capricor Duchenne cell therapy",
+          "link": "https://www.biopharmadive.com/news/capricor-fda-duchenne-cell-therapy-deramiocel/875384/",
+          "source": "BioPharma Dive"
         }
       ],
-      "score": 7
+      "score": 8
     },
     {
       "title": "Schrödinger signs €22M biologics collab with sequencing automation outfit Enpicom",
@@ -561,7 +540,7 @@
       "title": "Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal",
       "link": "https://www.biopharmadive.com/news/lilly-loqus-huntingtons-drug-acquisition-deal/875448/",
       "pubDate": "2026-11-23T16:17:09.000Z",
-      "summary": "The acquisition hands Lilly what could become a first-of-its-kind treatment designed to inhibit a protein, &ldquo;MSH3,&rdquo; that can exacerbate the genetic abnormalities underlying diseases like Huntington's.",
+      "summary": "The acquisition hands Lilly what could become a first-of-its-kind treatment designed to inhibit a protein, \"MSH3,\" that can exacerbate the genetic abnormalities underlying diseases like Huntington's.",
       "source": "BioPharma Dive",
       "bucket": "deal",
       "bucketLabel": "Deals & M&A",
@@ -635,6 +614,7 @@
       "titleMoney": null,
       "phase": null,
       "companies": [
+        "Cogent Biosciences",
         "Pfizer"
       ],
       "outlets": [
@@ -647,7 +627,7 @@
       "title": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
       "link": "https://www.biopharmadive.com/news/arcus-quemliclustat-belite-amgen-opdivo-biosimilar/875512/",
       "pubDate": "2026-11-25T16:24:00.000Z",
-      "summary": "It&rsquo;s the second big change to Bristol Myers&rsquo; executive ranks this month. Elsewhere, Cogent secured a cancer drug approval while Arcus Biosciences and Belite Bio hit setbacks.",
+      "summary": "It’s the second big change to Bristol Myers’ executive ranks this month. Elsewhere, Cogent secured a cancer drug approval while Arcus Biosciences and Belite Bio hit setbacks.",
       "source": "BioPharma Dive",
       "bucket": "regulatory",
       "bucketLabel": "Regulatory",
@@ -656,7 +636,8 @@
       "phase": null,
       "companies": [
         "Amgen",
-        "Arcus"
+        "Arcus",
+        "Cogent"
       ],
       "outlets": [
         "BioPharma Dive"
@@ -774,6 +755,7 @@
       "titleMoney": null,
       "phase": null,
       "companies": [
+        "Cogent Biosciences",
         "Pfizer"
       ],
       "outlets": [
@@ -889,7 +871,9 @@
       "money": null,
       "titleMoney": null,
       "phase": null,
-      "companies": [],
+      "companies": [
+        "Pharming"
+      ],
       "outlets": [
         "Endpoints News"
       ],
@@ -901,6 +885,24 @@
       "link": "https://www.fiercebiotech.com/medtech/fda-signs-siemens-healthineers-next-gen-multiple-sclerosis-blood-test",
       "pubDate": "2026-11-24T05:34:00.000Z",
       "summary": "The FDA has given de novo marketing authorization for Siemens Healthineers’ Atellica IM Neurofilament Light Chain (NfL) assay.",
+      "source": "Fierce Biotech",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Fierce Biotech"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "ARM CEO reflects on ‘wild 12 months’ pushing back on FDA’s shifting gene therapy stance",
+      "link": "https://www.fiercebiotech.com/biotech/arm-ceo-reflects-wild-12-months-navigating-fdas-shifting-gene-therapy-stance",
+      "pubDate": "2026-11-24T02:39:00.000Z",
+      "summary": "When Fierce first met up with Tim Hunt back in November 2025, the CEO of the Alliance for Regenerative Medicine (ARM)—which represents over 400 members, including biotechs—was optimistic that cell and gene therapies were high on the government’s agenda.",
       "source": "Fierce Biotech",
       "bucket": "regulatory",
       "bucketLabel": "Regulatory",
@@ -1007,7 +1009,9 @@
       "money": null,
       "titleMoney": null,
       "phase": null,
-      "companies": [],
+      "companies": [
+        "Invivyd"
+      ],
       "outlets": [
         "STAT News (Biotech)"
       ],
@@ -1029,7 +1033,9 @@
       },
       "titleMoney": null,
       "phase": null,
-      "companies": [],
+      "companies": [
+        "Iambic"
+      ],
       "outlets": [
         "Fierce Biotech"
       ],
@@ -1050,24 +1056,6 @@
       "companies": [],
       "outlets": [
         "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "FDA rejects Capricor Therapeutics’ Duchenne therapy, a decision that was a long time coming",
-      "link": "https://www.statnews.com/2026/11/20/fda-rejects-capricor-duchenne-therapy/?utm_campaign=rss",
-      "pubDate": "2026-11-20T23:43:53.000Z",
-      "summary": "The FDA said it had rejected a cell therapy intended for patients with Duchenne muscular dystrophy developed by Capricor Therapeutics.",
-      "source": "STAT News (Biotech)",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "STAT News (Biotech)"
       ],
       "merged": [],
       "score": 5
@@ -1143,6 +1131,24 @@
       ],
       "merged": [],
       "score": 4
+    },
+    {
+      "title": "Engineered Medical Gloves Cut Bacterial Transmission by Up to 99%",
+      "link": "https://www.genengnews.com/topics/infectious-diseases/engineered-medical-gloves-cut-bacterial-transmission-by-up-to-99/",
+      "pubDate": "2026-11-25T19:00:47.000Z",
+      "summary": "Researchers developed innovative medical gloves with microscopic fluid-repelling surfaces that reduce bacterial attachment and transmission by up to 99%, potentially helping prevent hospital-acquired infections.",
+      "source": "GEN",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 4
     }
   ],
   "deals": [
@@ -1204,16 +1210,6 @@
       "link": "https://endpoints.news/kymeras-historica-1-75b-offering-diamedicas-fetal-growth-restriction-data/"
     },
     {
-      "name": "Pfizer",
-      "mentions": 3,
-      "buckets": [
-        "Deals & M&A",
-        "Regulatory"
-      ],
-      "title": "With Planned $41B Insmed Acquisition, Sanofi Inks Year’s Biggest M&A Deal",
-      "link": "https://www.genengnews.com/topics/translational-medicine/with-planned-41b-insmed-acquisition-sanofi-inks-years-biggest-ma-deal/"
-    },
-    {
       "name": "Sanofi",
       "mentions": 3,
       "buckets": [
@@ -1233,6 +1229,34 @@
       ],
       "title": "Bayer becomes latest Big Pharma to head to Hansoh in $3.3B deal for phase 1 ADC",
       "link": "https://www.fiercebiotech.com/biotech/bayer-becomes-latest-big-pharma-head-hansoh-33b-deal-phase-1-adc"
+    },
+    {
+      "name": "Cogent Biosciences",
+      "mentions": 2,
+      "buckets": [
+        "Regulatory"
+      ],
+      "title": "FDA approves Cogent’s drug for rare stomach cancer",
+      "link": "https://www.statnews.com/2026/11/25/biotech-news-fda-approves-cogents-drug-for-rare-stomach-cancer/?utm_campaign=rss"
+    },
+    {
+      "name": "Pfizer",
+      "mentions": 2,
+      "buckets": [
+        "Regulatory"
+      ],
+      "title": "FDA approves Cogent’s drug for rare stomach cancer",
+      "link": "https://www.statnews.com/2026/11/25/biotech-news-fda-approves-cogents-drug-for-rare-stomach-cancer/?utm_campaign=rss"
+    },
+    {
+      "name": "Pharming",
+      "mentions": 2,
+      "buckets": [
+        "Trial data",
+        "Cuts & setbacks"
+      ],
+      "title": "Pharming eyes deals, awaits leniolisib readout as it looks for new CEO",
+      "link": "https://endpoints.news/pharming-eyes-deals-awaits-leniolisib-readout-as-it-looks-for-new-ceo/"
     },
     {
       "name": "Schrödinger",
@@ -1272,6 +1296,15 @@
       "link": "https://www.biopharmadive.com/news/arcus-quemliclustat-belite-amgen-opdivo-biosimilar/875512/"
     },
     {
+      "name": "BridgeBio",
+      "mentions": 1,
+      "buckets": [
+        "Regulatory"
+      ],
+      "title": "Limb-girdle muscular dystrophy gets its first FDA-approved drug, from BridgeBio",
+      "link": "https://www.statnews.com/2026/11/23/fda-approves-bridgebio-lgmd-drug-welgemda/?utm_campaign=rss"
+    },
+    {
       "name": "Bristol Myers Squibb",
       "mentions": 1,
       "buckets": [
@@ -1279,33 +1312,6 @@
       ],
       "title": "Bristol Myers reports one Phase 3 success, one failure in Sotyktu lupus trials",
       "link": "https://endpoints.news/bristol-myers-reports-one-phase-3-success-one-failure-in-sotyktu-lupus-trials/"
-    },
-    {
-      "name": "Genmab",
-      "mentions": 1,
-      "buckets": [
-        "Everything else"
-      ],
-      "title": "A string of wins with cancer drugs sets Genmab up for its next chapter",
-      "link": "https://www.statnews.com/2026/11/23/genmab-cancer-drugs-oncology-clinical-trials/?utm_campaign=rss"
-    },
-    {
-      "name": "GSK",
-      "mentions": 1,
-      "buckets": [
-        "Regulatory"
-      ],
-      "title": "GSK's autoimmune success; AbbVie drug gets expanded label for vitiligo",
-      "link": "https://endpoints.news/gsks-autoimmune-success-abbvie-drug-gets-expanded-label-for-vitiligo/"
-    },
-    {
-      "name": "Hansoh",
-      "mentions": 1,
-      "buckets": [
-        "Deals & M&A"
-      ],
-      "title": "Bayer becomes latest Big Pharma to head to Hansoh in $3.3B deal for phase 1 ADC",
-      "link": "https://www.fiercebiotech.com/biotech/bayer-becomes-latest-big-pharma-head-hansoh-33b-deal-phase-1-adc"
     }
   ],
   "phases": [
@@ -1325,11 +1331,11 @@
   "history": [
     {
       "date": "2026-11-29",
-      "stories": 66,
+      "stories": 67,
       "buckets": {
         "readout": 16,
         "regulatory": 14,
-        "other": 11,
+        "other": 12,
         "deal": 9,
         "science": 7,
         "people": 4,

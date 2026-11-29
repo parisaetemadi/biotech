@@ -10,7 +10,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import {
   classify, extractMoney, extractPhase, extractCompanies,
-  titleWords, sameStory, cluster, prepare, cleanTitle, briefSummary, buildDigest, mergeHistory
+  titleWords, sameStory, cluster, prepare, cleanTitle, briefSummary, keyWords, buildDigest, mergeHistory
 } from './digest.mjs';
 
 let passed = 0;
@@ -191,6 +191,27 @@ test('an empty description gives an empty string, not undefined', () => {
   assert.equal(briefSummary(null), '');
 });
 
+test('decodes the named entities the feeds emit', () => {
+  assert.equal(cleanTitle('Regeneron&rsquo;s rival'), 'Regeneron’s rival');
+  assert.equal(cleanTitle('Sanofi &mdash; Insmed'), 'Sanofi — Insmed');
+});
+
+console.log('keyWords');
+
+test('keeps names and figures, drops ordinary words', () => {
+  const k = keyWords('Bayer goes to Hansoh for ADC deal worth $150M up front');
+  assert.ok(k.has('hansoh'), [...k].join(','));
+  assert.ok(!k.has('front'), [...k].join(','));
+});
+
+test('counts the first word, where a company name usually sits', () => {
+  assert.ok(keyWords('Roche wins second FDA nod').has('roche'));
+});
+
+test('strips the possessive so the key matches the word', () => {
+  assert.ok(keyWords('Roche’s drug wins a nod').has('roche'));
+});
+
 console.log('cluster — real batch');
 
 /* One real day of 32 headlines across four outlets, with the pairs that are
@@ -278,7 +299,8 @@ const WIDE_DIFFERENT = [
   ['head to Hansoh in $3.3B', 'Bayer pulls blockbuster drug'],
   ['Sanofi to buy Insmed for $41B', 'FDA approves BridgeBio'],
   ['Kymera eczema pill', 'wins second FDA nod'],
-  ['FDA approves BridgeBio', 'oral SERD']
+  ['FDA approves BridgeBio', 'oral SERD'],
+  ['New biotech aims to develop next generation CAR-T', '10 U.S. biotech incubators']
 ];
 
 const wideClusters = cluster(
