@@ -1,58 +1,58 @@
 {
-  "generatedAt": "2026-11-29T20:52:03.645Z",
-  "date": "2026-11-29",
+  "generatedAt": "2026-11-30T16:57:25.500Z",
+  "date": "2026-11-30",
   "counts": {
     "headlines": 77,
-    "stories": 67,
+    "stories": 64,
     "sources": 6,
-    "multiOutlet": 7
+    "multiOutlet": 9
   },
   "window": {
-    "from": "2026-10-08T09:01:00.000Z",
-    "to": "2026-11-27T16:00:54.000Z"
+    "from": "2025-12-22T15:30:00.000Z",
+    "to": "2026-11-30T16:22:20.000Z"
   },
   "buckets": [
     {
       "id": "readout",
       "label": "Trial data",
-      "count": 16,
-      "share": 24
+      "count": 17,
+      "share": 27
     },
     {
       "id": "regulatory",
       "label": "Regulatory",
-      "count": 14,
-      "share": 21
-    },
-    {
-      "id": "other",
-      "label": "Everything else",
       "count": 12,
-      "share": 18
+      "share": 19
     },
     {
       "id": "deal",
       "label": "Deals & M&A",
+      "count": 10,
+      "share": 16
+    },
+    {
+      "id": "other",
+      "label": "Everything else",
       "count": 9,
-      "share": 13
+      "share": 14
     },
     {
       "id": "science",
       "label": "Science & tools",
-      "count": 7,
-      "share": 10
+      "count": 6,
+      "share": 9
     },
     {
       "id": "people",
       "label": "People & policy",
-      "count": 4,
-      "share": 6
+      "count": 5,
+      "share": 8
     },
     {
       "id": "setback",
       "label": "Cuts & setbacks",
       "count": 3,
-      "share": 4
+      "share": 5
     },
     {
       "id": "funding",
@@ -63,6 +63,48 @@
   ],
   "leads": [
     {
+      "title": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
+      "link": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
+      "pubDate": "2026-11-30T15:40:00.000Z",
+      "summary": "Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. Elsewhere, a J&J buyout paid dividends.",
+      "source": "BioPharma Dive",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": {
+        "raw": "$3.1B",
+        "currency": "$",
+        "usdM": 3100
+      },
+      "titleMoney": {
+        "raw": "$3.1B",
+        "currency": "$",
+        "usdM": 3100
+      },
+      "phase": null,
+      "companies": [
+        "Bayer",
+        "Vertex"
+      ],
+      "outlets": [
+        "BioPharma Dive",
+        "Fierce Biotech",
+        "STAT News (Biotech)"
+      ],
+      "merged": [
+        {
+          "title": "FDA delays Vertex kidney disease drug decision by 3 months, but analysts remain bullish",
+          "link": "https://www.fiercebiotech.com/biotech/fda-delays-vertex-kidney-disease-drug-decision-3-months-analysts-remain-bullish",
+          "source": "Fierce Biotech"
+        },
+        {
+          "title": "FDA extends assessment of experimental Vertex kidney drug",
+          "link": "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/?utm_campaign=rss",
+          "source": "STAT News (Biotech)"
+        }
+      ],
+      "score": 13
+    },
+    {
       "title": "With Planned $41B Insmed Acquisition, Sanofi Inks Year’s Biggest M&A Deal",
       "link": "https://www.genengnews.com/topics/translational-medicine/with-planned-41b-insmed-acquisition-sanofi-inks-years-biggest-ma-deal/",
       "pubDate": "2026-11-25T12:02:17.000Z",
@@ -88,8 +130,7 @@
       "outlets": [
         "Endpoints News",
         "GEN",
-        "BioPharma Dive",
-        "Fierce Biotech"
+        "BioPharma Dive"
       ],
       "merged": [
         {
@@ -101,19 +142,40 @@
           "title": "Sanofi, with $41B Insmed buy, inks year’s biggest biopharma acquisition",
           "link": "https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/",
           "source": "BioPharma Dive"
-        },
+        }
+      ],
+      "score": 12
+    },
+    {
+      "title": "Summit’s ivonescimab beats Keytruda combo in global lung cancer trial with 30% progression or death benefit",
+      "link": "https://www.fiercebiotech.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death",
+      "pubDate": "2026-11-30T16:04:02.000Z",
+      "summary": "Summit’s ivonescimab has posted the first global phase 3 win against Keytruda in certain patients with first-line non-small cell lung cancer, bolstering the case for the PD-1xVEGF antibody—and the entire class—as a potential next-generation oncology backbone.",
+      "source": "Fierce Biotech",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": "Phase 3",
+      "companies": [],
+      "outlets": [
+        "Endpoints News",
+        "STAT News (Biotech)",
+        "Fierce Biotech"
+      ],
+      "merged": [
         {
-          "title": "Sanofi to buy Insmed for $41B in industry's largest acquisition in years",
-          "link": "https://endpoints.news/sanofi-to-buy-insmed-for-41b-in-industrys-largest-acquisition-in-years/",
+          "title": "In a first, Summit says ivonescimab beat Keytruda in global lung cancer trial",
+          "link": "https://endpoints.news/in-a-first-summit-says-ivonescimab-beat-keytruda-in-global-lung-cancer-trial/",
           "source": "Endpoints News"
         },
         {
-          "title": "Sanofi inks massive $41B Insmed buyout for post-Dupixent growth drivers",
-          "link": "https://www.fiercebiotech.com/pharma/sanofi-inks-41b-insmed-buyout-post-dupixent-growth-drivers",
-          "source": "Fierce Biotech"
+          "title": "Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
+          "link": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
+          "source": "STAT News (Biotech)"
         }
       ],
-      "score": 15
+      "score": 11
     },
     {
       "title": "Limb-girdle muscular dystrophy gets its first FDA-approved drug, from BridgeBio",
@@ -147,27 +209,27 @@
       "score": 10
     },
     {
-      "title": "Kymera's historic $1.75B offering; DiaMedica's fetal growth restriction data",
-      "link": "https://endpoints.news/kymeras-historica-1-75b-offering-diamedicas-fetal-growth-restriction-data/",
-      "pubDate": "2026-11-24T16:11:32.000Z",
-      "summary": "Kymera Therapeutics notches a record at $1.75B: After standout data on Monday, the Boston-area drug developer priced an upsized stock offering at $1.75 billion, marking the largest-ever follow-on offering for a biotech company.",
-      "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
+      "title": "Bayer becomes latest Big Pharma to head to Hansoh in $3.3B deal for phase 1 ADC",
+      "link": "https://www.fiercebiotech.com/biotech/bayer-becomes-latest-big-pharma-head-hansoh-33b-deal-phase-1-adc",
+      "pubDate": "2026-11-25T15:55:19.000Z",
+      "summary": "Hansoh Pharma continues to line up partners as dealmaking with China’s biotech industry shows no signs of abating. Bayer is the latest to sign up for a piece of Hansoh’s pipeline.",
+      "source": "Fierce Biotech",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
       "money": {
-        "raw": "$1.75B",
+        "raw": "$3.3B",
         "currency": "$",
-        "usdM": 1750
+        "usdM": 3300
       },
       "titleMoney": {
-        "raw": "$1.75B",
+        "raw": "$3.3B",
         "currency": "$",
-        "usdM": 1750
+        "usdM": 3300
       },
-      "phase": "Phase 2",
+      "phase": "Phase 1",
       "companies": [
-        "DiaMedica",
-        "Kymera"
+        "Bayer",
+        "Hansoh"
       ],
       "outlets": [
         "Endpoints News",
@@ -175,9 +237,157 @@
       ],
       "merged": [
         {
-          "title": "DiaMedica shares signs that drug extends pregnancy in fetal growth restriction trial",
-          "link": "https://www.fiercebiotech.com/biotech/diamedica-shares-signs-drug-extends-pregnancy-fetal-growth-restriction-trial",
+          "title": "Bayer goes to Hansoh for ADC deal worth $150M up front",
+          "link": "https://endpoints.news/bayer-goes-to-hansoh-for-adc-deal-worth-150m-up-front/",
+          "source": "Endpoints News"
+        }
+      ],
+      "score": 9
+    }
+  ],
+  "stories": [
+    {
+      "title": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
+      "link": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
+      "pubDate": "2026-11-30T15:40:00.000Z",
+      "summary": "Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. Elsewhere, a J&J buyout paid dividends.",
+      "source": "BioPharma Dive",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": {
+        "raw": "$3.1B",
+        "currency": "$",
+        "usdM": 3100
+      },
+      "titleMoney": {
+        "raw": "$3.1B",
+        "currency": "$",
+        "usdM": 3100
+      },
+      "phase": null,
+      "companies": [
+        "Bayer",
+        "Vertex"
+      ],
+      "outlets": [
+        "BioPharma Dive",
+        "Fierce Biotech",
+        "STAT News (Biotech)"
+      ],
+      "merged": [
+        {
+          "title": "FDA delays Vertex kidney disease drug decision by 3 months, but analysts remain bullish",
+          "link": "https://www.fiercebiotech.com/biotech/fda-delays-vertex-kidney-disease-drug-decision-3-months-analysts-remain-bullish",
           "source": "Fierce Biotech"
+        },
+        {
+          "title": "FDA extends assessment of experimental Vertex kidney drug",
+          "link": "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/?utm_campaign=rss",
+          "source": "STAT News (Biotech)"
+        }
+      ],
+      "score": 13
+    },
+    {
+      "title": "With Planned $41B Insmed Acquisition, Sanofi Inks Year’s Biggest M&A Deal",
+      "link": "https://www.genengnews.com/topics/translational-medicine/with-planned-41b-insmed-acquisition-sanofi-inks-years-biggest-ma-deal/",
+      "pubDate": "2026-11-25T12:02:17.000Z",
+      "summary": "In announcing the deal overnight, Sanofi declared that the transaction was intended to broaden its presence in respiratory diseases—a key therapeutic area of Insmed along with immunology and inflammation, neuro, and rare disease drugs.",
+      "source": "GEN",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$41 billion",
+        "currency": "$",
+        "usdM": 41000
+      },
+      "titleMoney": {
+        "raw": "$41B",
+        "currency": "$",
+        "usdM": 41000
+      },
+      "phase": null,
+      "companies": [
+        "Insmed",
+        "Sanofi"
+      ],
+      "outlets": [
+        "Endpoints News",
+        "GEN",
+        "BioPharma Dive"
+      ],
+      "merged": [
+        {
+          "title": "The 38-year history behind Insmed, now Sanofi's strongest wager since 2004",
+          "link": "https://endpoints.news/the-38-year-history-behind-insmed-now-sanofis-strongest-wager-since-2004/",
+          "source": "Endpoints News"
+        },
+        {
+          "title": "Sanofi, with $41B Insmed buy, inks year’s biggest biopharma acquisition",
+          "link": "https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/",
+          "source": "BioPharma Dive"
+        }
+      ],
+      "score": 12
+    },
+    {
+      "title": "Summit’s ivonescimab beats Keytruda combo in global lung cancer trial with 30% progression or death benefit",
+      "link": "https://www.fiercebiotech.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death",
+      "pubDate": "2026-11-30T16:04:02.000Z",
+      "summary": "Summit’s ivonescimab has posted the first global phase 3 win against Keytruda in certain patients with first-line non-small cell lung cancer, bolstering the case for the PD-1xVEGF antibody—and the entire class—as a potential next-generation oncology backbone.",
+      "source": "Fierce Biotech",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": "Phase 3",
+      "companies": [],
+      "outlets": [
+        "Endpoints News",
+        "STAT News (Biotech)",
+        "Fierce Biotech"
+      ],
+      "merged": [
+        {
+          "title": "In a first, Summit says ivonescimab beat Keytruda in global lung cancer trial",
+          "link": "https://endpoints.news/in-a-first-summit-says-ivonescimab-beat-keytruda-in-global-lung-cancer-trial/",
+          "source": "Endpoints News"
+        },
+        {
+          "title": "Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
+          "link": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
+          "source": "STAT News (Biotech)"
+        }
+      ],
+      "score": 11
+    },
+    {
+      "title": "Limb-girdle muscular dystrophy gets its first FDA-approved drug, from BridgeBio",
+      "link": "https://www.statnews.com/2026/11/23/fda-approves-bridgebio-lgmd-drug-welgemda/?utm_campaign=rss",
+      "pubDate": "2026-11-24T16:36:00.000Z",
+      "summary": "Wall Street analysts say a price of nearly $1 million a year should drive blockbuster sales for a medicine that helped patients walk and breathe better.",
+      "source": "STAT News (Biotech)",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": {
+        "raw": "$1 million",
+        "currency": "$",
+        "usdM": 1
+      },
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "BridgeBio"
+      ],
+      "outlets": [
+        "BioPharma Dive",
+        "STAT News (Biotech)"
+      ],
+      "merged": [
+        {
+          "title": "FDA approves BridgeBio muscular dystrophy drug",
+          "link": "https://www.biopharmadive.com/news/fda-bridgebio-welgemda-limb-girdle-muscle-disorder-approval/875610/",
+          "source": "BioPharma Dive"
         }
       ],
       "score": 10
@@ -219,189 +429,59 @@
       "score": 9
     },
     {
-      "title": "FDA clears Roche’s oral SERD as treatment in early-stage breast cancer",
-      "link": "https://www.biopharmadive.com/news/fda-roche-wilserdly-breast-cancer-approval-early-stage/875563/",
-      "pubDate": "2026-11-24T15:36:00.000Z",
-      "summary": "The latest approval represents a large market opportunity for a drug Roche has touted to become a top-selling, multibillion-dollar product.",
-      "source": "BioPharma Dive",
+      "title": "FDA dims Candel’s hopes of prostate cancer drug approval, sinking stock",
+      "link": "https://www.fiercebiotech.com/biotech/fda-dims-candels-hopes-prostate-cancer-drug-approval-sinking-stock",
+      "pubDate": "2026-11-30T16:22:20.000Z",
+      "summary": "The FDA warned Candel Therapeutics that data the company plans to submit for a prostate cancer drug review are “incomplete,” providing feedback that took some Wall Street analysts by surprise and triggered a stock slide. ...",
+      "source": "Fierce Biotech",
       "bucket": "regulatory",
       "bucketLabel": "Regulatory",
       "money": null,
       "titleMoney": null,
       "phase": null,
-      "companies": [
-        "Roche"
-      ],
+      "companies": [],
       "outlets": [
-        "BioPharma Dive",
-        "STAT News (Biotech)"
+        "Endpoints News",
+        "Fierce Biotech"
       ],
       "merged": [
         {
-          "title": "Roche’s potential breast cancer blockbuster drug wins second FDA nod",
-          "link": "https://www.statnews.com/2026/11/24/biotech-news-roche-potential-breast-cancer-blockbluster-drug-wins-second-fda-nod/?utm_campaign=rss",
-          "source": "STAT News (Biotech)"
+          "title": "Candel plunges as FDA flags 'incomplete' data for prostate cancer drug",
+          "link": "https://endpoints.news/candel-plunges-as-fda-flags-incomplete-data-for-prostate-cancer-drug/",
+          "source": "Endpoints News"
         }
       ],
       "score": 8
-    }
-  ],
-  "stories": [
-    {
-      "title": "With Planned $41B Insmed Acquisition, Sanofi Inks Year’s Biggest M&A Deal",
-      "link": "https://www.genengnews.com/topics/translational-medicine/with-planned-41b-insmed-acquisition-sanofi-inks-years-biggest-ma-deal/",
-      "pubDate": "2026-11-25T12:02:17.000Z",
-      "summary": "In announcing the deal overnight, Sanofi declared that the transaction was intended to broaden its presence in respiratory diseases—a key therapeutic area of Insmed along with immunology and inflammation, neuro, and rare disease drugs.",
-      "source": "GEN",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$41 billion",
-        "currency": "$",
-        "usdM": 41000
-      },
-      "titleMoney": {
-        "raw": "$41B",
-        "currency": "$",
-        "usdM": 41000
-      },
-      "phase": null,
-      "companies": [
-        "Insmed",
-        "Sanofi"
-      ],
-      "outlets": [
-        "Endpoints News",
-        "GEN",
-        "BioPharma Dive",
-        "Fierce Biotech"
-      ],
-      "merged": [
-        {
-          "title": "The 38-year history behind Insmed, now Sanofi's strongest wager since 2004",
-          "link": "https://endpoints.news/the-38-year-history-behind-insmed-now-sanofis-strongest-wager-since-2004/",
-          "source": "Endpoints News"
-        },
-        {
-          "title": "Sanofi, with $41B Insmed buy, inks year’s biggest biopharma acquisition",
-          "link": "https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/",
-          "source": "BioPharma Dive"
-        },
-        {
-          "title": "Sanofi to buy Insmed for $41B in industry's largest acquisition in years",
-          "link": "https://endpoints.news/sanofi-to-buy-insmed-for-41b-in-industrys-largest-acquisition-in-years/",
-          "source": "Endpoints News"
-        },
-        {
-          "title": "Sanofi inks massive $41B Insmed buyout for post-Dupixent growth drivers",
-          "link": "https://www.fiercebiotech.com/pharma/sanofi-inks-41b-insmed-buyout-post-dupixent-growth-drivers",
-          "source": "Fierce Biotech"
-        }
-      ],
-      "score": 15
     },
     {
-      "title": "Limb-girdle muscular dystrophy gets its first FDA-approved drug, from BridgeBio",
-      "link": "https://www.statnews.com/2026/11/23/fda-approves-bridgebio-lgmd-drug-welgemda/?utm_campaign=rss",
-      "pubDate": "2026-11-24T16:36:00.000Z",
-      "summary": "Wall Street analysts say a price of nearly $1 million a year should drive blockbuster sales for a medicine that helped patients walk and breathe better.",
-      "source": "STAT News (Biotech)",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": {
-        "raw": "$1 million",
-        "currency": "$",
-        "usdM": 1
-      },
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "BridgeBio"
-      ],
-      "outlets": [
-        "BioPharma Dive",
-        "STAT News (Biotech)"
-      ],
-      "merged": [
-        {
-          "title": "FDA approves BridgeBio muscular dystrophy drug",
-          "link": "https://www.biopharmadive.com/news/fda-bridgebio-welgemda-limb-girdle-muscle-disorder-approval/875610/",
-          "source": "BioPharma Dive"
-        }
-      ],
-      "score": 10
-    },
-    {
-      "title": "Kymera's historic $1.75B offering; DiaMedica's fetal growth restriction data",
-      "link": "https://endpoints.news/kymeras-historica-1-75b-offering-diamedicas-fetal-growth-restriction-data/",
-      "pubDate": "2026-11-24T16:11:32.000Z",
-      "summary": "Kymera Therapeutics notches a record at $1.75B: After standout data on Monday, the Boston-area drug developer priced an upsized stock offering at $1.75 billion, marking the largest-ever follow-on offering for a biotech company.",
+      "title": "Bristol Myers reports one Phase 3 success, one failure in Sotyktu lupus trials",
+      "link": "https://endpoints.news/bristol-myers-reports-one-phase-3-success-one-failure-in-sotyktu-lupus-trials/",
+      "pubDate": "2026-11-30T16:18:27.000Z",
+      "summary": "Zenas BioPharma’s monoclonal antibody failed a Phase 2 trial, raising questions about the drug’s path forward in lupus. Obexelimab did not significantly reduce disease activity at week 24, measured by a ...",
       "source": "Endpoints News",
       "bucket": "readout",
       "bucketLabel": "Trial data",
-      "money": {
-        "raw": "$1.75B",
-        "currency": "$",
-        "usdM": 1750
-      },
-      "titleMoney": {
-        "raw": "$1.75B",
-        "currency": "$",
-        "usdM": 1750
-      },
+      "money": null,
+      "titleMoney": null,
       "phase": "Phase 2",
-      "companies": [
-        "DiaMedica",
-        "Kymera"
-      ],
+      "companies": [],
       "outlets": [
         "Endpoints News",
         "Fierce Biotech"
       ],
       "merged": [
         {
-          "title": "DiaMedica shares signs that drug extends pregnancy in fetal growth restriction trial",
-          "link": "https://www.fiercebiotech.com/biotech/diamedica-shares-signs-drug-extends-pregnancy-fetal-growth-restriction-trial",
+          "title": "Zenas reports Phase 2 miss in lupus, touts subgroup results",
+          "link": "https://endpoints.news/zenas-reports-ph2-miss-in-lupus-touts-subgroup-results/",
+          "source": "Endpoints News"
+        },
+        {
+          "title": "Zenas’ BMS-partnered autoimmune antibody fails phase 2 lupus trial",
+          "link": "https://www.fiercebiotech.com/biotech/zenas-bms-partnered-autoimmune-antibody-fails-phase-2-lupus-trial",
           "source": "Fierce Biotech"
         }
       ],
-      "score": 10
-    },
-    {
-      "title": "Bayer becomes latest Big Pharma to head to Hansoh in $3.3B deal for phase 1 ADC",
-      "link": "https://www.fiercebiotech.com/biotech/bayer-becomes-latest-big-pharma-head-hansoh-33b-deal-phase-1-adc",
-      "pubDate": "2026-11-25T15:55:19.000Z",
-      "summary": "Hansoh Pharma continues to line up partners as dealmaking with China’s biotech industry shows no signs of abating. Bayer is the latest to sign up for a piece of Hansoh’s pipeline.",
-      "source": "Fierce Biotech",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$3.3B",
-        "currency": "$",
-        "usdM": 3300
-      },
-      "titleMoney": {
-        "raw": "$3.3B",
-        "currency": "$",
-        "usdM": 3300
-      },
-      "phase": "Phase 1",
-      "companies": [
-        "Bayer",
-        "Hansoh"
-      ],
-      "outlets": [
-        "Endpoints News",
-        "Fierce Biotech"
-      ],
-      "merged": [
-        {
-          "title": "Bayer goes to Hansoh for ADC deal worth $150M up front",
-          "link": "https://endpoints.news/bayer-goes-to-hansoh-for-adc-deal-worth-150m-up-front/",
-          "source": "Endpoints News"
-        }
-      ],
-      "score": 9
+      "score": 8
     },
     {
       "title": "FDA clears Roche’s oral SERD as treatment in early-stage breast cancer",
@@ -460,35 +540,62 @@
       "score": 8
     },
     {
-      "title": "FDA rejects Capricor Therapeutics’ Duchenne therapy, a decision that was a long time coming",
-      "link": "https://www.statnews.com/2026/11/20/fda-rejects-capricor-duchenne-therapy/?utm_campaign=rss",
-      "pubDate": "2026-11-21T20:46:00.000Z",
-      "summary": "In an unusual statement, the FDA accused Capricor of \"serious data integrity violations\" that compromised its study findings and led to deramiocel’s second rejection since 2025.",
-      "source": "STAT News (Biotech)",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
+      "title": "Points of Attack: Lilly, Stipple Bio Launch Up-to-$5.9B Cancer Collaboration, Using a Platform That Imitates Art",
+      "link": "https://www.genengnews.com/topics/cancer/points-of-attack-lilly-stipple-bio-launch-up-to-5-9b-cancer-collaboration-using-a-platform-that-imitates-art/",
+      "pubDate": "2026-11-30T14:59:32.000Z",
+      "summary": "Stipple has agreed to apply its Pointillist platform and research expertise to discover tumor-specific cell surface epitope binders.",
+      "source": "GEN",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$5.9B",
+        "currency": "$",
+        "usdM": 5900
+      },
+      "titleMoney": {
+        "raw": "$5.9B",
+        "currency": "$",
+        "usdM": 5900
+      },
       "phase": null,
-      "companies": [],
+      "companies": [
+        "Lilly"
+      ],
       "outlets": [
-        "BioPharma Dive",
-        "STAT News (Biotech)"
+        "GEN"
       ],
-      "merged": [
-        {
-          "title": "FDA again turns back Capricor Duchenne cell therapy",
-          "link": "https://www.biopharmadive.com/news/capricor-fda-duchenne-cell-therapy-deramiocel/875384/",
-          "source": "BioPharma Dive"
-        }
-      ],
-      "score": 8
+      "merged": [],
+      "score": 6
     },
     {
-      "title": "Schrödinger signs €22M biologics collab with sequencing automation outfit Enpicom",
+      "title": "J&J’s IL-13 and TSLP bispecific clears mid-stage atopic dermatitis trial",
+      "link": "https://www.fiercebiotech.com/biotech/jjs-bispecific-atopic-dermatitis-clears-mid-stage-trial",
+      "pubDate": "2026-11-30T09:44:00.000Z",
+      "summary": "A bispecific antibody Johnson & Johnson picked up in the $850 million acquisition of Proteologix has passed a mid-stage test in atopic dermatitis.",
+      "source": "Fierce Biotech",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$850 million",
+        "currency": "$",
+        "usdM": 850
+      },
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Johnson & Johnson"
+      ],
+      "outlets": [
+        "Fierce Biotech"
+      ],
+      "merged": [],
+      "score": 6
+    },
+    {
+      "title": "Schrödinger acquires sequencing automation outfit Enpicom in €22M biologics deal",
       "link": "https://www.fiercebiotech.com/biotech/schrodinger-forms-ties-sequencing-automation-outfit-enpicom-eur22m",
       "pubDate": "2026-11-25T09:09:00.000Z",
-      "summary": "Computational discovery biotech Schrödinger has finalized a collaboration with sequencing automation company Enpicom in an all-cash deal worth €22 million.",
+      "summary": "Computational discovery biotech Schrödinger has acquired sequencing automation company Enpicom in an all-cash deal worth €22 million.",
       "source": "Fierce Biotech",
       "bucket": "deal",
       "bucketLabel": "Deals & M&A",
@@ -508,30 +615,6 @@
       ],
       "outlets": [
         "Fierce Biotech"
-      ],
-      "merged": [],
-      "score": 6
-    },
-    {
-      "title": "#SABCS26: Novartis, J&J unveil breast cancer data from biotech buyouts",
-      "link": "https://endpoints.news/sabcs26-novartis-jj-unveil-breast-cancer-data-from-biotech-buyouts/",
-      "pubDate": "2026-11-24T15:41:58.000Z",
-      "summary": "The San Antonio Breast Cancer Symposium kicks off early next month, and abstracts went live Monday. Endpoints News looked at two of them, featuring assets from Novartis' $2 billion upfront deal with ...",
-      "source": "Endpoints News",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$2 billion",
-        "currency": "$",
-        "usdM": 2000
-      },
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Novartis"
-      ],
-      "outlets": [
-        "Endpoints News"
       ],
       "merged": [],
       "score": 6
@@ -565,21 +648,119 @@
       "score": 6
     },
     {
-      "title": "FDA extends assessment of experimental Vertex kidney drug",
-      "link": "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/?utm_campaign=rss",
-      "pubDate": "2026-11-27T16:00:54.000Z",
-      "summary": "The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns.",
+      "title": "How Structure Therapeutics plans to break into the obesity pill market",
+      "link": "https://endpoints.news/how-structure-therapeutics-plans-to-break-into-the-obesity-pill-market/",
+      "pubDate": "2026-11-30T11:00:09.000Z",
+      "summary": "LONDON — Structure Therapeutics is hoping to prove that obesity pills can be as powerful as injections. Its lead candidate, called aleniglipron, is in two pivotal trials in obesity patients and patients with obesity and diabetes ...",
+      "source": "Endpoints News",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "The U.S. wants faster clinical trials. But first, it needs more willing patients",
+      "link": "https://www.statnews.com/2026/11/30/faster-clinical-trials-act-operation-trialblazer-increase-patient-trust/?utm_campaign=rss",
+      "pubDate": "2026-11-30T09:30:00.000Z",
+      "summary": "Advocates want to improve the U.S. clinical trial infrastructure. But do Americans trust the U.S. health care system enough to take part?",
+      "source": "STAT News (Biotech)",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "STAT News (Biotech)"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
+      "link": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss",
+      "pubDate": "2026-11-30T09:30:00.000Z",
+      "summary": "FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya.",
       "source": "STAT News (Biotech)",
       "bucket": "regulatory",
       "bucketLabel": "Regulatory",
       "money": null,
       "titleMoney": null,
       "phase": null,
-      "companies": [
-        "Vertex"
-      ],
+      "companies": [],
       "outlets": [
         "STAT News (Biotech)"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Phase 1 trial starts dip as China attains ‘dominant position’ for clinical studies: report",
+      "link": "https://www.fiercebiotech.com/biotech/phase-1-trial-starts-fall-amid-vc-shift-and-fda-dosing-reforms",
+      "pubDate": "2026-11-30T05:02:00.000Z",
+      "summary": "Starts of industry-sponsored phase 1 studies have fallen amid near-record levels of overall clinical trial activity, according to a report by EFPIA and IQVIA.",
+      "source": "Fierce Biotech",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": "Phase 1",
+      "companies": [
+        "Iqvia"
+      ],
+      "outlets": [
+        "Fierce Biotech"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Xzōm showcases Xeed platform and new EV characterization data at ISEVxTech 2026",
+      "link": "https://www.fiercebiotech.com/medtech/xzom-showcases-xeed-platform-and-new-ev-characterization-data-isevxtech-2026",
+      "pubDate": "2026-11-30T02:58:00.000Z",
+      "summary": "Extracellular vesicle diagnostic company Xzōm has presented early data from its Xeed platform at the extracellular vesicle (EV) Technology and Translation Summit hosted by the International Society for Extracellular Vesicles.",
+      "source": "Fierce Biotech",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Fierce Biotech"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Lab-grown human organs to support treatment research in new £20M Cambridge hub",
+      "link": "https://www.fiercebiotech.com/medtech/lab-grown-human-organs-support-treatment-research-new-ps20m-cambridge-hub",
+      "pubDate": "2026-11-30T02:34:00.000Z",
+      "summary": "A new £20 million ($26.1 million) Cambridge, England hub has opened where miniature lab-grown human organs will help scientists test next-gen medicines.",
+      "source": "Fierce Biotech",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": {
+        "raw": "£20M",
+        "currency": "£",
+        "usdM": 25.4
+      },
+      "titleMoney": {
+        "raw": "£20M",
+        "currency": "£",
+        "usdM": 25.4
+      },
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Fierce Biotech"
       ],
       "merged": [],
       "score": 5
@@ -668,26 +849,6 @@
       "score": 5
     },
     {
-      "title": "Bristol Myers reports one Phase 3 success, one failure in Sotyktu lupus trials",
-      "link": "https://endpoints.news/bristol-myers-reports-one-phase-3-success-one-failure-in-sotyktu-lupus-trials/",
-      "pubDate": "2026-11-25T14:27:50.000Z",
-      "summary": "Bristol Myers Squibb’s attempt to push Sotyktu, its oral TYK2 inhibitor, into lupus has hit a snag. The drug was being tested in two Phase 3 studies for systemic lupus, with Bristol Myers toplining the ...",
-      "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": "Phase 3",
-      "companies": [
-        "Bristol Myers Squibb"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "Opinion: Washington and Beijing are building walls around biotechnology. That’s the wrong approach",
       "link": "https://www.statnews.com/2026/11/25/us-china-biotech-race-policy-data/?utm_campaign=rss",
       "pubDate": "2026-11-25T09:30:00.000Z",
@@ -717,26 +878,6 @@
       "titleMoney": null,
       "phase": "Phase 2",
       "companies": [],
-      "outlets": [
-        "Fierce Biotech"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Thermo Fisher Scientific nabs FDA expanded use clearance for EXENT analyser system",
-      "link": "https://www.fiercebiotech.com/medtech/thermo-fisher-scientific-nabs-fda-expanded-use-clearance-exent-analyser-system",
-      "pubDate": "2026-11-25T02:04:00.000Z",
-      "summary": "Thermo Fisher Scientific announced FDA clearance for expanded intended use of its EXENT Analyser with the EXENT GAM Assay.",
-      "source": "Fierce Biotech",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Thermo Fisher"
-      ],
       "outlets": [
         "Fierce Biotech"
       ],
@@ -861,62 +1002,6 @@
       "score": 5
     },
     {
-      "title": "Pharming eyes deals, awaits leniolisib readout as it looks for new CEO",
-      "link": "https://endpoints.news/pharming-eyes-deals-awaits-leniolisib-readout-as-it-looks-for-new-ceo/",
-      "pubDate": "2026-11-24T16:20:55.000Z",
-      "summary": "LONDON — Pharming is looking to stay on course to hit its milestones as the drugmaker hunts for its next leader. On the sidelines of last week's Jefferies Healthcare conference, interim co-CEOs Leverne Marsh and Kenneth ...",
-      "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Pharming"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "FDA signs off on Siemens Healthineers next gen multiple sclerosis blood test",
-      "link": "https://www.fiercebiotech.com/medtech/fda-signs-siemens-healthineers-next-gen-multiple-sclerosis-blood-test",
-      "pubDate": "2026-11-24T05:34:00.000Z",
-      "summary": "The FDA has given de novo marketing authorization for Siemens Healthineers’ Atellica IM Neurofilament Light Chain (NfL) assay.",
-      "source": "Fierce Biotech",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Fierce Biotech"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "ARM CEO reflects on ‘wild 12 months’ pushing back on FDA’s shifting gene therapy stance",
-      "link": "https://www.fiercebiotech.com/biotech/arm-ceo-reflects-wild-12-months-navigating-fdas-shifting-gene-therapy-stance",
-      "pubDate": "2026-11-24T02:39:00.000Z",
-      "summary": "When Fierce first met up with Tim Hunt back in November 2025, the CEO of the Alliance for Regenerative Medicine (ARM)—which represents over 400 members, including biotechs—was optimistic that cell and gene therapies were high on the government’s agenda.",
-      "source": "Fierce Biotech",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Fierce Biotech"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "Medicare estimates $9.2 billion in savings from third round of negotiated drug prices",
       "link": "https://www.statnews.com/2026/11/23/medicare-drug-price-negotiations-announcement-third-round/?utm_campaign=rss",
       "pubDate": "2026-11-24T00:19:48.000Z",
@@ -938,24 +1023,6 @@
       "companies": [],
       "outlets": [
         "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Metabolic Pathway Identified as Potential Target for Liver Diseases",
-      "link": "https://www.genengnews.com/topics/drug-discovery/metabolic-pathway-identified-as-potential-target-for-liver-diseases/",
-      "pubDate": "2026-11-23T20:55:58.000Z",
-      "summary": "A study identified increased levels of the enzyme EPHX1 in the livers of mice and patients with advanced fibrosis and showed that EPHX1 promotes liver fibrosis by decreasing EET levels.",
-      "source": "GEN",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "GEN"
       ],
       "merged": [],
       "score": 5
@@ -1019,30 +1086,6 @@
       "score": 5
     },
     {
-      "title": "Why Iambic’s CEO believes preclinical cancer therapy could be ‘holy grail’ for CDK inhibitors",
-      "link": "https://www.fiercebiotech.com/research/iambic-ceo-says-they-have-holy-grail-cdk-inhibitors-cancer-therapies",
-      "pubDate": "2026-11-23T11:27:00.000Z",
-      "summary": "Fresh off a $150 million IPO, Iambic Therapeutics has unveiled preclinical data for a potential challenger in one of oncology's most competitive drug classes: cyclin-dependent kinases.",
-      "source": "Fierce Biotech",
-      "bucket": "funding",
-      "bucketLabel": "Funding & IPOs",
-      "money": {
-        "raw": "$150 million",
-        "currency": "$",
-        "usdM": 150
-      },
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Iambic"
-      ],
-      "outlets": [
-        "Fierce Biotech"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "Why today’s leading drug developers are fine-tuning open models on their own data",
       "link": "https://www.biopharmadive.com/spons/why-todays-leading-drug-developers-are-fine-tuning-open-models-on-their-ow/875153/",
       "pubDate": "2026-11-23T10:00:00.000Z",
@@ -1061,10 +1104,10 @@
       "score": 5
     },
     {
-      "title": "Will the first approved psychedelic become a blockbuster?",
-      "link": "https://www.biopharmadive.com/news/race-first-psilocybin-blockbuster-compass-usona/875369/",
-      "pubDate": "2026-11-20T19:53:09.000Z",
-      "summary": "Compass and Usona are vying for an FDA first, but pricing, payer coverage and patient access could determine the commercial winner.",
+      "title": "FDA again turns back Capricor Duchenne cell therapy",
+      "link": "https://www.biopharmadive.com/news/capricor-fda-duchenne-cell-therapy-deramiocel/875384/",
+      "pubDate": "2026-11-21T20:46:00.000Z",
+      "summary": "In an unusual statement, the FDA accused Capricor of \"serious data integrity violations\" that compromised its study findings and led to deramiocel’s second rejection since 2025.",
       "source": "BioPharma Dive",
       "bucket": "regulatory",
       "bucketLabel": "Regulatory",
@@ -1074,24 +1117,6 @@
       "companies": [],
       "outlets": [
         "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Early results for Alterome’s KRAS drug for pancreas, lung and colon cancer arrive",
-      "link": "https://www.statnews.com/2026/11/20/biotech-news-early-results-for-alterome-kras-drug-arrive/?utm_campaign=rss",
-      "pubDate": "2026-11-20T14:01:41.000Z",
-      "summary": "Alterome presented preliminary Phase 1 results of its drug “selectively” targeting a range of KRAS mutations — drivers of cancers in the pancreas, lung and…",
-      "source": "STAT News (Biotech)",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": "Phase 1",
-      "companies": [],
-      "outlets": [
-        "STAT News (Biotech)"
       ],
       "merged": [],
       "score": 5
@@ -1115,37 +1140,51 @@
       "score": 5
     },
     {
-      "title": "The challenge of implementing European innovation in healthcare: AI, women’s health, and funding at EIT Health 2026",
-      "link": "https://www.labiotech.eu/trends-news/eit-health-summit-2026-ai-funding-womens-health/",
-      "pubDate": "2026-11-27T15:27:59.000Z",
-      "summary": "At the EIT Health Summit in Madrid, Spain, conversations around AI, funding, and collaboration took priority.",
-      "source": "Labiotech",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": null,
-      "titleMoney": null,
+      "title": "Fierce Biotech Fundraising Tracker '26: Allink accrues $70M series B; Ritzey reveals $112.5M",
+      "link": "https://www.fiercebiotech.com/biotech/fierce-biotech-fundraising-tracker-26",
+      "pubDate": "2025-12-22T15:30:00.000Z",
+      "summary": "The Fierce Biotech Fundraising Tracker records venture capital rounds of $50 million or more secured by biotechs.",
+      "source": "Fierce Biotech",
+      "bucket": "funding",
+      "bucketLabel": "Funding & IPOs",
+      "money": {
+        "raw": "$70M",
+        "currency": "$",
+        "usdM": 70
+      },
+      "titleMoney": {
+        "raw": "$70M",
+        "currency": "$",
+        "usdM": 70
+      },
       "phase": null,
       "companies": [],
       "outlets": [
-        "Labiotech"
+        "Fierce Biotech"
       ],
       "merged": [],
-      "score": 4
+      "score": 5
     },
     {
-      "title": "Engineered Medical Gloves Cut Bacterial Transmission by Up to 99%",
-      "link": "https://www.genengnews.com/topics/infectious-diseases/engineered-medical-gloves-cut-bacterial-transmission-by-up-to-99/",
-      "pubDate": "2026-11-25T19:00:47.000Z",
-      "summary": "Researchers developed innovative medical gloves with microscopic fluid-repelling surfaces that reduce bacterial attachment and transmission by up to 99%, potentially helping prevent hospital-acquired infections.",
-      "source": "GEN",
+      "title": "Biogen and METiS' LNP deal; mixed results for Novartis in skin disease",
+      "link": "https://endpoints.news/biogen-and-metis-lnp-deal-mixed-results-for-novartis-in-skin-disease/",
+      "pubDate": "2026-11-30T16:07:53.000Z",
+      "summary": "Plus news about Vertex, Johnson & Johnson, Simcere Pharmaceutical, Almirall, Phathom Pharmaceuticals, Legend Biotech, Valneva and Allink Biotherapeutics.",
+      "source": "Endpoints News",
       "bucket": "deal",
       "bucketLabel": "Deals & M&A",
       "money": null,
       "titleMoney": null,
       "phase": null,
-      "companies": [],
+      "companies": [
+        "Biogen",
+        "Johnson & Johnson",
+        "Legend Biotech",
+        "Novartis",
+        "Vertex"
+      ],
       "outlets": [
-        "GEN"
+        "Endpoints News"
       ],
       "merged": [],
       "score": 4
@@ -1161,6 +1200,17 @@
       "companies": [
         "Insmed",
         "Sanofi"
+      ],
+      "bucketLabel": "Deals & M&A"
+    },
+    {
+      "raw": "$5.9B",
+      "usdM": 5900,
+      "title": "Points of Attack: Lilly, Stipple Bio Launch Up-to-$5.9B Cancer Collaboration, Using a Platform That Imitates Art",
+      "link": "https://www.genengnews.com/topics/cancer/points-of-attack-lilly-stipple-bio-launch-up-to-5-9b-cancer-collaboration-using-a-platform-that-imitates-art/",
+      "source": "GEN",
+      "companies": [
+        "Lilly"
       ],
       "bucketLabel": "Deals & M&A"
     },
@@ -1188,9 +1238,18 @@
       "bucketLabel": "Deals & M&A"
     },
     {
+      "raw": "$70M",
+      "usdM": 70,
+      "title": "Fierce Biotech Fundraising Tracker '26: Allink accrues $70M series B; Ritzey reveals $112.5M",
+      "link": "https://www.fiercebiotech.com/biotech/fierce-biotech-fundraising-tracker-26",
+      "source": "Fierce Biotech",
+      "companies": [],
+      "bucketLabel": "Funding & IPOs"
+    },
+    {
       "raw": "€22M",
       "usdM": 23.8,
-      "title": "Schrödinger signs €22M biologics collab with sequencing automation outfit Enpicom",
+      "title": "Schrödinger acquires sequencing automation outfit Enpicom in €22M biologics deal",
       "link": "https://www.fiercebiotech.com/biotech/schrodinger-forms-ties-sequencing-automation-outfit-enpicom-eur22m",
       "source": "Fierce Biotech",
       "companies": [
@@ -1201,13 +1260,25 @@
   ],
   "companies": [
     {
-      "name": "Kymera",
+      "name": "Bayer",
       "mentions": 3,
       "buckets": [
-        "Trial data"
+        "Regulatory",
+        "Deals & M&A",
+        "People & policy"
       ],
-      "title": "Kymera's historic $1.75B offering; DiaMedica's fetal growth restriction data",
-      "link": "https://endpoints.news/kymeras-historica-1-75b-offering-diamedicas-fetal-growth-restriction-data/"
+      "title": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
+      "link": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/"
+    },
+    {
+      "name": "GSK",
+      "mentions": 3,
+      "buckets": [
+        "Regulatory",
+        "People & policy"
+      ],
+      "title": "GSK's autoimmune success; AbbVie drug gets expanded label for vitiligo",
+      "link": "https://endpoints.news/gsks-autoimmune-success-abbvie-drug-gets-expanded-label-for-vitiligo/"
     },
     {
       "name": "Sanofi",
@@ -1221,14 +1292,13 @@
       "link": "https://www.genengnews.com/topics/translational-medicine/with-planned-41b-insmed-acquisition-sanofi-inks-years-biggest-ma-deal/"
     },
     {
-      "name": "Bayer",
+      "name": "BioNTech",
       "mentions": 2,
       "buckets": [
-        "Deals & M&A",
         "People & policy"
       ],
-      "title": "Bayer becomes latest Big Pharma to head to Hansoh in $3.3B deal for phase 1 ADC",
-      "link": "https://www.fiercebiotech.com/biotech/bayer-becomes-latest-big-pharma-head-hansoh-33b-deal-phase-1-adc"
+      "title": "BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs",
+      "link": "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss"
     },
     {
       "name": "Cogent Biosciences",
@@ -1240,6 +1310,33 @@
       "link": "https://www.statnews.com/2026/11/25/biotech-news-fda-approves-cogents-drug-for-rare-stomach-cancer/?utm_campaign=rss"
     },
     {
+      "name": "Johnson & Johnson",
+      "mentions": 2,
+      "buckets": [
+        "Deals & M&A"
+      ],
+      "title": "J&J’s IL-13 and TSLP bispecific clears mid-stage atopic dermatitis trial",
+      "link": "https://www.fiercebiotech.com/biotech/jjs-bispecific-atopic-dermatitis-clears-mid-stage-trial"
+    },
+    {
+      "name": "Kymera",
+      "mentions": 2,
+      "buckets": [
+        "Trial data"
+      ],
+      "title": "Kymera Therapeutics reports mid-stage eczema trial success for would-be Dupixent rival",
+      "link": "https://www.statnews.com/2026/11/23/kymera-therapeutics-eczema-trial-success-potential-dupixent-rival/?utm_campaign=rss"
+    },
+    {
+      "name": "Lilly",
+      "mentions": 2,
+      "buckets": [
+        "Deals & M&A"
+      ],
+      "title": "Points of Attack: Lilly, Stipple Bio Launch Up-to-$5.9B Cancer Collaboration, Using a Platform That Imitates Art",
+      "link": "https://www.genengnews.com/topics/cancer/points-of-attack-lilly-stipple-bio-launch-up-to-5-9b-cancer-collaboration-using-a-platform-that-imitates-art/"
+    },
+    {
       "name": "Pfizer",
       "mentions": 2,
       "buckets": [
@@ -1249,24 +1346,24 @@
       "link": "https://www.statnews.com/2026/11/25/biotech-news-fda-approves-cogents-drug-for-rare-stomach-cancer/?utm_campaign=rss"
     },
     {
-      "name": "Pharming",
-      "mentions": 2,
-      "buckets": [
-        "Trial data",
-        "Cuts & setbacks"
-      ],
-      "title": "Pharming eyes deals, awaits leniolisib readout as it looks for new CEO",
-      "link": "https://endpoints.news/pharming-eyes-deals-awaits-leniolisib-readout-as-it-looks-for-new-ceo/"
-    },
-    {
       "name": "Schrödinger",
       "mentions": 2,
       "buckets": [
         "Deals & M&A",
         "Regulatory"
       ],
-      "title": "Schrödinger signs €22M biologics collab with sequencing automation outfit Enpicom",
+      "title": "Schrödinger acquires sequencing automation outfit Enpicom in €22M biologics deal",
       "link": "https://www.fiercebiotech.com/biotech/schrodinger-forms-ties-sequencing-automation-outfit-enpicom-eur22m"
+    },
+    {
+      "name": "Vertex",
+      "mentions": 2,
+      "buckets": [
+        "Regulatory",
+        "Deals & M&A"
+      ],
+      "title": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
+      "link": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/"
     },
     {
       "name": "AbbVie",
@@ -1276,42 +1373,6 @@
       ],
       "title": "GSK's autoimmune success; AbbVie drug gets expanded label for vitiligo",
       "link": "https://endpoints.news/gsks-autoimmune-success-abbvie-drug-gets-expanded-label-for-vitiligo/"
-    },
-    {
-      "name": "Amgen",
-      "mentions": 1,
-      "buckets": [
-        "Regulatory"
-      ],
-      "title": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
-      "link": "https://www.biopharmadive.com/news/arcus-quemliclustat-belite-amgen-opdivo-biosimilar/875512/"
-    },
-    {
-      "name": "Arcus",
-      "mentions": 1,
-      "buckets": [
-        "Regulatory"
-      ],
-      "title": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
-      "link": "https://www.biopharmadive.com/news/arcus-quemliclustat-belite-amgen-opdivo-biosimilar/875512/"
-    },
-    {
-      "name": "BridgeBio",
-      "mentions": 1,
-      "buckets": [
-        "Regulatory"
-      ],
-      "title": "Limb-girdle muscular dystrophy gets its first FDA-approved drug, from BridgeBio",
-      "link": "https://www.statnews.com/2026/11/23/fda-approves-bridgebio-lgmd-drug-welgemda/?utm_campaign=rss"
-    },
-    {
-      "name": "Bristol Myers Squibb",
-      "mentions": 1,
-      "buckets": [
-        "Trial data"
-      ],
-      "title": "Bristol Myers reports one Phase 3 success, one failure in Sotyktu lupus trials",
-      "link": "https://endpoints.news/bristol-myers-reports-one-phase-3-success-one-failure-in-sotyktu-lupus-trials/"
     }
   ],
   "phases": [
@@ -1339,6 +1400,20 @@
         "deal": 9,
         "science": 7,
         "people": 4,
+        "setback": 3,
+        "funding": 2
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "stories": 64,
+      "buckets": {
+        "readout": 17,
+        "regulatory": 12,
+        "deal": 10,
+        "other": 9,
+        "science": 6,
+        "people": 5,
         "setback": 3,
         "funding": 2
       }

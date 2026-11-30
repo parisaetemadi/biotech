@@ -1,9 +1,75 @@
 {
-  "generatedAt": "2026-11-29T20:52:02.668Z",
+  "generatedAt": "2026-11-30T16:57:24.490Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
       "items": [
+        {
+          "title": "GSK subs in AZ vet to replace cancer chief heading to BioNTech",
+          "link": "https://www.fiercebiotech.com/biotech/gsk-subs-az-vet-replace-cancer-chief-heading-biontech",
+          "pubDate": "2026-11-30T10:24:00.000Z",
+          "description": "GSK’s oncology chief is heading to BioNTech, but the Big Pharma has already sourced a suitable replacement from fellow U.K.-based drugmaker AstraZeneca."
+        },
+        {
+          "title": "J&J’s IL-13 and TSLP bispecific clears mid-stage atopic dermatitis trial",
+          "link": "https://www.fiercebiotech.com/biotech/jjs-bispecific-atopic-dermatitis-clears-mid-stage-trial",
+          "pubDate": "2026-11-30T09:44:00.000Z",
+          "description": "A bispecific antibody Johnson &amp; Johnson picked up in the $850 million acquisition of Proteologix has passed a mid-stage test in atopic dermatitis."
+        },
+        {
+          "title": "Summit’s ivonescimab beats Keytruda combo in global lung cancer trial with 30% progression or death benefit",
+          "link": "https://www.fiercebiotech.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death",
+          "pubDate": "2026-11-30T09:42:00.000Z",
+          "description": "Summit’s ivonescimab has posted the first global phase 3 win against Keytruda in certain patients with first-line non-small cell lung cancer, bolstering the case for the PD-1xVEGF antibody—and the entire class—as a potential next-generation oncology backbone."
+        },
+        {
+          "title": "FDA dims Candel’s hopes of prostate cancer drug approval, sinking stock",
+          "link": "https://www.fiercebiotech.com/biotech/fda-dims-candels-hopes-prostate-cancer-drug-approval-sinking-stock",
+          "pubDate": "2026-11-30T08:45:00.000Z",
+          "description": "The FDA has dealt a blow to Candel Therapeutics’ hopes of getting its prostate cancer drug approved, with the agency raising doubts about the biotech’s disease-free survival data."
+        },
+        {
+          "title": "Zenas’ BMS-partnered autoimmune antibody fails phase 2 lupus trial",
+          "link": "https://www.fiercebiotech.com/biotech/zenas-bms-partnered-autoimmune-antibody-fails-phase-2-lupus-trial",
+          "pubDate": "2026-11-30T08:18:00.000Z",
+          "description": "A phase 2 study of Zenas BioPharma’s obexelimab in systemic lupus erythematosus has missed its primary endpoint, denting efforts to broaden the use of the Bristol Myers Squibb-partnered antibody."
+        },
+        {
+          "title": "Fierce Biotech Fundraising Tracker '26: Allink accrues $70M series B; Ritzey reveals $112.5M",
+          "link": "https://www.fiercebiotech.com/biotech/fierce-biotech-fundraising-tracker-26",
+          "pubDate": "2025-12-22T15:30:00.000Z",
+          "description": "The Fierce Biotech Fundraising Tracker records venture capital rounds of $50 million or more secured by biotechs."
+        },
+        {
+          "title": "Building a More Resilient Biomanufacturing Supply Network",
+          "link": "https://www.fiercebiotech.com/sponsored/building-more-resilient-biomanufacturing-supply-network",
+          "pubDate": "2026-11-12T11:05:00.000Z",
+          "description": "How harmonized sites, digital visibility and agility strengthen biomanufacturing supply"
+        },
+        {
+          "title": "Phase 1 trial starts dip as China attains ‘dominant position’ for clinical studies: report",
+          "link": "https://www.fiercebiotech.com/biotech/phase-1-trial-starts-fall-amid-vc-shift-and-fda-dosing-reforms",
+          "pubDate": "2026-11-30T05:02:00.000Z",
+          "description": "Starts of industry-sponsored phase 1 studies have fallen amid near-record levels of overall clinical trial activity, according to a report by EFPIA and IQVIA."
+        },
+        {
+          "title": "FDA delays Vertex kidney disease drug decision by 3 months, but analysts remain bullish",
+          "link": "https://www.fiercebiotech.com/biotech/fda-delays-vertex-kidney-disease-drug-decision-3-months-analysts-remain-bullish",
+          "pubDate": "2026-11-30T04:44:00.000Z",
+          "description": "The FDA has delayed its approval decision for Vertex Pharmaceuticals’ kidney disease treatment povetacicept by three months, although analysts remain bullish about the drug’s prospects."
+        },
+        {
+          "title": "Xzōm showcases Xeed platform and new EV characterization data at ISEVxTech 2026",
+          "link": "https://www.fiercebiotech.com/medtech/xzom-showcases-xeed-platform-and-new-ev-characterization-data-isevxtech-2026",
+          "pubDate": "2026-11-30T02:58:00.000Z",
+          "description": "Extracellular vesicle diagnostic company Xzōm has presented early data from its Xeed platform at the extracellular vesicle (EV) Technology and Translation Summit hosted by the International Society for Extracellular Vesicles."
+        },
+        {
+          "title": "Lab-grown human organs to support treatment research in new £20M Cambridge hub",
+          "link": "https://www.fiercebiotech.com/medtech/lab-grown-human-organs-support-treatment-research-new-ps20m-cambridge-hub",
+          "pubDate": "2026-11-30T02:34:00.000Z",
+          "description": "A new £20 million ($26.1 million) Cambridge, England hub has opened where miniature lab-grown human organs will help scientists test next-gen medicines."
+        },
         {
           "title": "Bayer becomes latest Big Pharma to head to Hansoh in $3.3B deal for phase 1 ADC",
           "link": "https://www.fiercebiotech.com/biotech/bayer-becomes-latest-big-pharma-head-hansoh-33b-deal-phase-1-adc",
@@ -11,10 +77,10 @@
           "description": "Bayer has become the latest drug giant to turn to Hansoh Pharma for its antibody-drug conjugate expertise."
         },
         {
-          "title": "Schrödinger signs €22M biologics collab with sequencing automation outfit Enpicom",
+          "title": "Schrödinger acquires sequencing automation outfit Enpicom in €22M biologics deal",
           "link": "https://www.fiercebiotech.com/biotech/schrodinger-forms-ties-sequencing-automation-outfit-enpicom-eur22m",
           "pubDate": "2026-11-25T09:09:00.000Z",
-          "description": "Computational discovery biotech Schrödinger has finalized a collaboration with sequencing automation company Enpicom in an all-cash deal worth €22 million."
+          "description": "Computational discovery biotech Schrödinger has acquired sequencing automation company Enpicom in an all-cash deal worth €22 million."
         },
         {
           "title": "FDA issues noncompliance letters to 2 biotechs over lack of trial data reporting",
@@ -27,78 +93,42 @@
           "link": "https://www.fiercebiotech.com/biotech/desentum-delivers-durable-symptom-relief-phase-2-birch-pollen-allergy-trial",
           "pubDate": "2026-11-25T08:23:00.000Z",
           "description": "A phase 2 trial of Desentum’s birch pollen allergen immunotherapy has hit its primary endpoint, teeing up further study of a short-course medication that could provide a persistent effect."
-        },
-        {
-          "title": "‘The potential is there’: BetterLife’s LSD cousin mirrors neuroplasticity in mice without the hallucinations",
-          "link": "https://www.fiercebiotech.com/research/betterlifes-lsd-cousin-mirrors-neuroplasticity-without-hallucinations-mice",
-          "pubDate": "2026-11-24T23:19:00.000Z",
-          "description": "With the boom in researching psychedelics to treat neurological conditions, scientists have begun to explore ways to alter these drugs to remove the hallucinogenic effects while salvaging the neuroplastic tendencies of these drugs."
-        },
-        {
-          "title": "Thermo Fisher Scientific nabs FDA expanded use clearance for EXENT analyser system",
-          "link": "https://www.fiercebiotech.com/medtech/thermo-fisher-scientific-nabs-fda-expanded-use-clearance-exent-analyser-system",
-          "pubDate": "2026-11-25T02:04:00.000Z",
-          "description": "Thermo Fisher Scientific announced FDA clearance for expanded intended use of its EXENT Analyser with the EXENT GAM Assay."
-        },
-        {
-          "title": "ARM CEO reflects on ‘wild 12 months’ pushing back on FDA’s shifting gene therapy stance",
-          "link": "https://www.fiercebiotech.com/biotech/arm-ceo-reflects-wild-12-months-navigating-fdas-shifting-gene-therapy-stance",
-          "pubDate": "2026-11-24T02:39:00.000Z",
-          "description": "When Fierce first met up with Tim Hunt back in November 2025, the CEO of the Alliance for Regenerative Medicine (ARM)—which represents over 400 members, including biotechs—was optimistic that cell and gene therapies were high on the government’s agenda."
-        },
-        {
-          "title": "DiaMedica shares signs that drug extends pregnancy in fetal growth restriction trial",
-          "link": "https://www.fiercebiotech.com/biotech/diamedica-shares-signs-drug-extends-pregnancy-fetal-growth-restriction-trial",
-          "pubDate": "2026-11-24T09:34:00.000Z",
-          "description": "DiaMedica Therapeutics has shared phase 2 results in severe early-onset fetal growth restriction, reporting that most participants with known delivery dates remained pregnant longer than expected."
-        },
-        {
-          "title": "Why Iambic’s CEO believes preclinical cancer therapy could be ‘holy grail’ for CDK inhibitors",
-          "link": "https://www.fiercebiotech.com/research/iambic-ceo-says-they-have-holy-grail-cdk-inhibitors-cancer-therapies",
-          "pubDate": "2026-11-23T11:27:00.000Z",
-          "description": "Fresh off a $150 million IPO, Iambic Therapeutics has unveiled preclinical data for a potential challenger in one of oncology's most competitive drug classes: cyclin-dependent kinases."
-        },
-        {
-          "title": "‘We’ve been a quiet company’: Why viral biotech Vyriad attracts Big Pharmas despite low profile",
-          "link": "https://www.fiercebiotech.com/biotech/vyriad-tells-fierce-how-it-manages-quietly-attract-big-pharmas",
-          "pubDate": "2026-10-08T09:01:00.000Z",
-          "description": "Vyriad's leadership may describe the biotech as a “very quiet company” when compared to some of its more buzzy peers, but the drug developer's partnerships speak for themselves."
-        },
-        {
-          "title": "FDA signs off on Siemens Healthineers next gen multiple sclerosis blood test",
-          "link": "https://www.fiercebiotech.com/medtech/fda-signs-siemens-healthineers-next-gen-multiple-sclerosis-blood-test",
-          "pubDate": "2026-11-24T05:34:00.000Z",
-          "description": "The FDA has given de novo marketing authorization for Siemens Healthineers’ Atellica IM Neurofilament Light Chain (NfL) assay."
-        },
-        {
-          "title": "GE HealthCare launches ViewPoint Ultra to simplify ultrasound workflows",
-          "link": "https://www.fiercebiotech.com/medtech/ge-healthcare-launches-viewpoint-ultra-simplify-ultrasound-workflows",
-          "pubDate": "2026-11-24T05:25:00.000Z",
-          "description": "GE HealthCare has launched ViewPoint Ultra, an ultrasound workflow solution designed to help health systems standardize clinical documentation and reporting across sites and departments while supporting specialized individual care needs."
-        },
-        {
-          "title": "Sanofi inks massive $41B Insmed buyout for post-Dupixent growth drivers",
-          "link": "https://www.fiercebiotech.com/pharma/sanofi-inks-41b-insmed-buyout-post-dupixent-growth-drivers",
-          "pubDate": "2026-11-24T03:08:00.000Z",
-          "description": "Sanofi has struck a deal to acquire Insmed for $41 billion, securing three commercial and late-phase respiratory assets to offset Dupixent’s looming loss of exclusivity."
-        },
-        {
-          "title": "Exicure expands work into Parkinson’s with X-CUE smart glasses",
-          "link": "https://www.fiercebiotech.com/medtech/exicure-expands-work-parkinsons-x-cue-smart-glasses",
-          "pubDate": "2026-11-24T02:48:00.000Z",
-          "description": "Exicure is partnering with NeuroQ Biologics and the South Korean medtech company Laonz to expand its business into medical device technologies designed to assist patients with Parkinson’s disease."
-        },
-        {
-          "title": "House panel pushes to reverse 'hollowing out' of US biotech amid China's rise",
-          "link": "https://www.fiercebiotech.com/biotech/select-committee-china-makes-final-push-us-biotech-vs-china",
-          "pubDate": "2026-11-23T14:45:00.000Z",
-          "description": "The U.S. House Select Committee on China has published a report detailing policy recommendations to “reverse the hollowing out of the U.S. drug innovation industry.”"
         }
       ]
     },
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "Candel plunges as FDA flags 'incomplete' data for prostate cancer drug",
+          "link": "https://endpoints.news/candel-plunges-as-fda-flags-incomplete-data-for-prostate-cancer-drug/",
+          "pubDate": "2026-11-30T16:22:20.000Z",
+          "description": "The FDA warned Candel Therapeutics that data the company plans to submit for a prostate cancer drug review are “incomplete,” providing feedback that took some Wall Street analysts by surprise and triggered a stock slide. ..."
+        },
+        {
+          "title": "Zenas reports Phase 2 miss in lupus, touts subgroup results",
+          "link": "https://endpoints.news/zenas-reports-ph2-miss-in-lupus-touts-subgroup-results/",
+          "pubDate": "2026-11-30T16:18:27.000Z",
+          "description": "Zenas BioPharma’s monoclonal antibody failed a Phase 2 trial, raising questions about the drug’s path forward in lupus. Obexelimab did not significantly reduce disease activity at week 24, measured by a ..."
+        },
+        {
+          "title": "Biogen and METiS' LNP deal; mixed results for Novartis in skin disease",
+          "link": "https://endpoints.news/biogen-and-metis-lnp-deal-mixed-results-for-novartis-in-skin-disease/",
+          "pubDate": "2026-11-30T16:07:53.000Z",
+          "description": "Plus news about Vertex, Johnson & Johnson, Simcere Pharmaceutical, Almirall, Phathom Pharmaceuticals, Legend Biotech, Valneva and Allink Biotherapeutics. Biogen and METiS TechBio strike LNP research deal: The Chinese AI drug delivery company will receive “up ..."
+        },
+        {
+          "title": "In a first, Summit says ivonescimab beat Keytruda in global lung cancer trial",
+          "link": "https://endpoints.news/in-a-first-summit-says-ivonescimab-beat-keytruda-in-global-lung-cancer-trial/",
+          "pubDate": "2026-11-30T16:04:02.000Z",
+          "description": "Summit Therapeutics’ experimental cancer treatment ivonescimab beat Merck’s Keytruda in a global head-to-head study for the first time, Summit said Monday morning, likely answering a key question about the drug’s viability outside of China. When ..."
+        },
+        {
+          "title": "How Structure Therapeutics plans to break into the obesity pill market",
+          "link": "https://endpoints.news/how-structure-therapeutics-plans-to-break-into-the-obesity-pill-market/",
+          "pubDate": "2026-11-30T11:00:09.000Z",
+          "description": "LONDON — Structure Therapeutics is hoping to prove that obesity pills can be as powerful as injections. Its lead candidate, called aleniglipron, is in two pivotal trials in obesity patients and patients with obesity and diabetes ..."
+        },
         {
           "title": "Bayer goes to Hansoh for ADC deal worth $150M up front",
           "link": "https://endpoints.news/bayer-goes-to-hansoh-for-adc-deal-worth-150m-up-front/",
@@ -127,7 +157,7 @@
           "title": "Bristol Myers reports one Phase 3 success, one failure in Sotyktu lupus trials",
           "link": "https://endpoints.news/bristol-myers-reports-one-phase-3-success-one-failure-in-sotyktu-lupus-trials/",
           "pubDate": "2026-11-25T14:27:50.000Z",
-          "description": "Bristol Myers Squibb’s attempt to push Sotyktu, its oral TYK2 inhibitor, into lupus has hit a snag. The drug was being tested in two Phase 3 studies for systemic lupus, with Bristol Myers toplining the ..."
+          "description": "Bristol Myers Squibb’s attempt to push its oral TYK2 inhibitor Sotyktu into lupus has hit a snag. The drug was being tested in two Phase 3 studies for systemic lupus, with Bristol Myers toplining the ..."
         },
         {
           "title": "Pharming pauses Ruconest production, warns of supply interruption",
@@ -158,42 +188,42 @@
           "link": "https://endpoints.news/sanofi-makes-a-huge-bet-on-life-after-dupixent/",
           "pubDate": "2026-11-24T18:31:26.000Z",
           "description": "Sanofi may be getting its mojo back. Shares in the French drugmaker jumped more than 10% on Tuesday as investors and analysts cheered the audacity of CEO Belén Garijo’s $41 billion"
-        },
-        {
-          "title": "Pharming eyes deals, awaits leniolisib readout as it looks for new CEO",
-          "link": "https://endpoints.news/pharming-eyes-deals-awaits-leniolisib-readout-as-it-looks-for-new-ceo/",
-          "pubDate": "2026-11-24T16:20:55.000Z",
-          "description": "LONDON — Pharming is looking to stay on course to hit its milestones as the drugmaker hunts for its next leader. On the sidelines of last week's Jefferies Healthcare conference, interim co-CEOs Leverne Marsh and Kenneth ..."
-        },
-        {
-          "title": "Consumers’ changing relationships with blood testing",
-          "link": "https://endpoints.news/consumers-changing-relationships-with-blood-testing/",
-          "pubDate": "2026-11-24T16:11:38.000Z",
-          "description": "In the past few years, lab giant Quest Diagnostics has been growing its consumer business. So far, Patrick Plewman, SVP of Diagnostic Services told me at HLTH last week, the business is still fairly small: ..."
-        },
-        {
-          "title": "Kymera's historic $1.75B offering; DiaMedica's fetal growth restriction data",
-          "link": "https://endpoints.news/kymeras-historica-1-75b-offering-diamedicas-fetal-growth-restriction-data/",
-          "pubDate": "2026-11-24T16:11:32.000Z",
-          "description": "Kymera Therapeutics notches a record at $1.75B: After standout data on Monday, the Boston-area drug developer priced an upsized stock offering at $1.75 billion, marking the largest-ever follow-on offering for a biotech company. Revolution Medicines ..."
-        },
-        {
-          "title": "#SABCS26: Novartis, J&J unveil breast cancer data from biotech buyouts",
-          "link": "https://endpoints.news/sabcs26-novartis-jj-unveil-breast-cancer-data-from-biotech-buyouts/",
-          "pubDate": "2026-11-24T15:41:58.000Z",
-          "description": "The San Antonio Breast Cancer Symposium kicks off early next month, and abstracts went live Monday. Endpoints News looked at two of them, featuring assets from Novartis' $2 billion upfront deal with ..."
-        },
-        {
-          "title": "Sanofi to buy Insmed for $41B in industry's largest acquisition in years",
-          "link": "https://endpoints.news/sanofi-to-buy-insmed-for-41b-in-industrys-largest-acquisition-in-years/",
-          "pubDate": "2026-11-24T08:20:00.000Z",
-          "description": "Sanofi has made it official: The French pharma plans to acquire Insmed for $41 billion in cash, marking the first megadeal in the biopharma industry since Pfizer's $43 billion takeover of ..."
         }
       ]
     },
     "statnews": {
       "name": "STAT News (Biotech)",
       "items": [
+        {
+          "title": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs",
+          "link": "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss",
+          "pubDate": "2026-11-30T15:05:28.000Z",
+          "description": "BioNTech has hired GSK’s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer."
+        },
+        {
+          "title": "STAT+: Particle accelerator sales on the rise",
+          "link": "https://www.statnews.com/2026/11/30/biotech-news-particle-accelerator-sales-on-the-rise/?utm_campaign=rss",
+          "pubDate": "2026-11-30T14:41:07.000Z",
+          "description": "Ion Beam Applications is already making money on the radiopharma boom by selling the machines that make the isotopes:"
+        },
+        {
+          "title": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
+          "link": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
+          "pubDate": "2026-11-30T13:05:02.000Z",
+          "description": "Summit Therapeutics said its experimental drug ivonescimab beat Merck’s megablockbuster Keytruda for the first time in a head-to-head lung cancer study conducted outside of China."
+        },
+        {
+          "title": "STAT+: The U.S. wants faster clinical trials. But first, it needs more willing patients",
+          "link": "https://www.statnews.com/2026/11/30/faster-clinical-trials-act-operation-trialblazer-increase-patient-trust/?utm_campaign=rss",
+          "pubDate": "2026-11-30T09:30:00.000Z",
+          "description": "Advocates want to improve the U.S. clinical trial infrastructure. But do Americans trust the U.S. health care system enough to take part?"
+        },
+        {
+          "title": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
+          "link": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss",
+          "pubDate": "2026-11-30T09:30:00.000Z",
+          "description": "FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya."
+        },
         {
           "title": "STAT+: FDA extends assessment of experimental Vertex kidney drug",
           "link": "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/?utm_campaign=rss",
@@ -253,42 +283,18 @@
           "link": "https://www.statnews.com/2026/11/23/genmab-cancer-drugs-oncology-clinical-trials/?utm_campaign=rss",
           "pubDate": "2026-11-23T09:30:00.000Z",
           "description": "The Danish biotech Genmab in on a roll with cancer drugs, with success in three late-stage clinical trials over the course of a month."
-        },
-        {
-          "title": "STAT+: New biotech aims to develop next generation CAR-T for multiple myeloma",
-          "link": "https://www.statnews.com/2026/11/23/caronilex-dual-targeting-car-t-overcomes-myeloma-resistance/?utm_campaign=rss",
-          "pubDate": "2026-11-23T09:30:00.000Z",
-          "description": "Relapse in multiple myeloma is common. A new type of CAR-T aims to avoid that by adding a target to evade the tumor."
-        },
-        {
-          "title": "STAT+: FDA rejects Capricor Therapeutics’ Duchenne therapy, a decision that was a long time coming",
-          "link": "https://www.statnews.com/2026/11/20/fda-rejects-capricor-duchenne-therapy/?utm_campaign=rss",
-          "pubDate": "2026-11-20T23:43:53.000Z",
-          "description": "The FDA said it had rejected a cell therapy intended for patients with Duchenne muscular dystrophy developed by Capricor Therapeutics."
-        },
-        {
-          "title": "STAT+: Early results for Alterome’s KRAS drug for pancreas, lung and colon cancer arrive",
-          "link": "https://www.statnews.com/2026/11/20/biotech-news-early-results-for-alterome-kras-drug-arrive/?utm_campaign=rss",
-          "pubDate": "2026-11-20T14:01:41.000Z",
-          "description": "Alterome presented preliminary Phase 1 results of its drug “selectively” targeting a range of KRAS mutations — drivers of cancers in the pancreas, lung and colon:"
-        },
-        {
-          "title": "STAT+: Lawmakers want U.S. biotech to outcompete China",
-          "link": "https://www.statnews.com/2026/11/19/biotech-news-lawmakers-want-us-biotech-to-outcompete-china/?utm_campaign=rss",
-          "pubDate": "2026-11-19T17:04:46.000Z",
-          "description": "Lawmakers leading the congressional BIOTech Caucus say Washington needs to act in the sector — and fast:"
-        },
-        {
-          "title": "STAT+: Peptide market poised to explode with new Hims and Noom launches",
-          "link": "https://www.statnews.com/2026/11/19/hims-noom-enter-peptide-market-mainstream-products-health-risks/?utm_campaign=rss",
-          "pubDate": "2026-11-19T16:59:47.000Z",
-          "description": "Two telehealth giants rolled out peptide programs this week after HHS made it easier for compounding pharmacies to offer drugs like BPC-157."
         }
       ]
     },
     "biopharmadive": {
       "name": "BioPharma Dive",
       "items": [
+        {
+          "title": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
+          "link": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
+          "pubDate": "2026-11-30T15:40:00.000Z",
+          "description": "Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex&rsquo;s IgA nephropathy drug at a commercial disadvantage. Elsewhere, a J&amp;J buyout paid dividends."
+        },
         {
           "title": "Medicare sets 2028 prices for 13 new drugs under Biden-era law",
           "link": "https://www.biopharmadive.com/news/inflation-reduction-act-2028-final-medicare-drug-price/875717/",
@@ -342,18 +348,18 @@
           "link": "https://www.biopharmadive.com/news/capricor-fda-duchenne-cell-therapy-deramiocel/875384/",
           "pubDate": "2026-11-21T20:46:00.000Z",
           "description": "In an unusual statement, the FDA accused Capricor of&nbsp;&ldquo;serious data integrity violations&rdquo; that compromised its study findings and led to deramiocel&rsquo;s second rejection since 2025."
-        },
-        {
-          "title": "Will the first approved psychedelic become a blockbuster?",
-          "link": "https://www.biopharmadive.com/news/race-first-psilocybin-blockbuster-compass-usona/875369/",
-          "pubDate": "2026-11-20T19:53:09.000Z",
-          "description": "Compass and Usona are vying for an FDA first, but pricing, payer coverage and patient access could determine the commercial winner."
         }
       ]
     },
     "gen": {
       "name": "GEN",
       "items": [
+        {
+          "title": "Points of Attack: Lilly, Stipple Bio Launch Up-to-$5.9B Cancer Collaboration, Using a Platform That Imitates Art",
+          "link": "https://www.genengnews.com/topics/cancer/points-of-attack-lilly-stipple-bio-launch-up-to-5-9b-cancer-collaboration-using-a-platform-that-imitates-art/",
+          "pubDate": "2026-11-30T14:59:32.000Z",
+          "description": "Stipple has agreed to apply its Pointillist platform and research expertise to discover tumor-specific cell surface epitope binders. Lilly in turn has agreed to combine its own oncology technologies with Stipple’s binders to advance compounds across multiple modalities. The post Points of Attack: Lilly, Stipple Bio Launch Up-to-$5.9B Cancer Collaboration, Using a Platform That Imitates Art appeare"
+        },
         {
           "title": "Engineered Medical Gloves Cut Bacterial Transmission by Up to 99%",
           "link": "https://www.genengnews.com/topics/infectious-diseases/engineered-medical-gloves-cut-bacterial-transmission-by-up-to-99/",
@@ -407,18 +413,18 @@
           "link": "https://www.genengnews.com/topics/omics/bcr-merfish-reveals-diversity-and-spatial-organization-of-antibody-producing-cells/",
           "pubDate": "2026-11-23T21:12:59.000Z",
           "description": "BCR-MERFISH is a new imaging technology that maps antibody-producing immune cells and their diversity within tissues, offering new insights into immune responses, inflammation, and diseases such as Crohn’s disease. The post BCR-MERFISH Reveals Diversity and Spatial Organization of Antibody-Producing Cells appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "Metabolic Pathway Identified as Potential Target for Liver Diseases",
-          "link": "https://www.genengnews.com/topics/drug-discovery/metabolic-pathway-identified-as-potential-target-for-liver-diseases/",
-          "pubDate": "2026-11-23T20:55:58.000Z",
-          "description": "A study identified increased levels of the enzyme EPHX1 in the livers of mice and patients with advanced fibrosis and showed that EPHX1 promotes liver fibrosis by decreasing EET levels. The post Metabolic Pathway Identified as Potential Target for Liver Diseases appeared first on GEN - Genetic Engineering and Biotechnology News."
         }
       ]
     },
     "labiotech": {
       "name": "Labiotech",
       "items": [
+        {
+          "title": "The next wave of epigenetic drug development in oncology",
+          "link": "https://www.labiotech.eu/in-depth/epigenetic-modulation/",
+          "pubDate": "2026-11-30T14:04:27.000Z",
+          "description": "From menin to PRMT5 and EZH2 inhibitors, explore how drugmakers are targeting epigenetic modulation to treat blood cancers and solid tumors. The post The next wave of epigenetic drug development in oncology appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner"
+        },
         {
           "title": "The challenge of implementing European innovation in healthcare: AI, women’s health, and funding at EIT Health 2026",
           "link": "https://www.labiotech.eu/trends-news/eit-health-summit-2026-ai-funding-womens-health/",
@@ -484,12 +490,6 @@
           "link": "https://www.labiotech.eu/in-depth/chinese-biotech-competition-european-biotech/",
           "pubDate": "2026-11-18T09:00:00.000Z",
           "description": "At BIO-Europe last week one preclinical company explained how it was building its drug development program with a focus on fitting prescribing and reimbursement models. This direction, the executive explained, was not selected because these models suited cancer interception, but instead because future partners in top pharma would need to be assured of the business […] The post Chinese biotech comp"
-        },
-        {
-          "title": "CNS drug discovery: How AI-powered EEG profiling can sharpen go/no-go decisions",
-          "link": "https://www.labiotech.eu/partner/cns-drug-discovery-ai-eeg/",
-          "pubDate": "2026-11-17T18:00:00.000Z",
-          "description": "Learn how quantitative EEG and AI give CNS drug discovery teams the evidence to progress or drop candidates before costly later-stage studies. The post CNS drug discovery: How AI-powered EEG profiling can sharpen go/no-go decisions appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this s"
         }
       ]
     }
