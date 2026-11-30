@@ -1,13 +1,22 @@
 # The daily edition. Fetch, then digest, then commit — in that order, because
 # the digest reads the file the fetch just wrote.
 #
-# 12:43 UTC rather than a round hour: GitHub sheds scheduled jobs that land on
-# the minute everyone else picked, and a drifting start is harmless here.
+# Three fixed entries, not one. GitHub fires a fixed daily schedule reliably
+# but queues it late under load: the first scheduled run here was asked for
+# 12:43 and ran at 20:51. One entry means the digest can be eight hours stale;
+# three spread across the day mean the next one is never far off, and a run
+# that finds nothing new commits nothing. Off-round minutes on purpose —
+# jobs asked for :00 are shed hardest.
+#
+# Re-running the same day is safe: the history keeps one entry per date and
+# the later run replaces it.
 name: Build the daily digest
 
 on:
   schedule:
+    - cron: '17 5 * * *'
     - cron: '43 12 * * *'
+    - cron: '29 19 * * *'
   workflow_dispatch: {}
 
 permissions:
