@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-11-30T16:57:25.500Z",
-  "date": "2026-11-30",
+  "generatedAt": "2026-12-01T03:08:11.627Z",
+  "date": "2026-12-01",
   "counts": {
     "headlines": 77,
-    "stories": 64,
+    "stories": 63,
     "sources": 6,
     "multiOutlet": 9
   },
   "window": {
     "from": "2025-12-22T15:30:00.000Z",
-    "to": "2026-11-30T16:22:20.000Z"
+    "to": "2026-12-01T00:37:28.000Z"
   },
   "buckets": [
     {
       "id": "readout",
       "label": "Trial data",
-      "count": 17,
-      "share": 27
+      "count": 15,
+      "share": 24
     },
     {
       "id": "regulatory",
@@ -27,26 +27,26 @@
     {
       "id": "deal",
       "label": "Deals & M&A",
-      "count": 10,
-      "share": 16
+      "count": 11,
+      "share": 17
     },
     {
       "id": "other",
       "label": "Everything else",
-      "count": 9,
-      "share": 14
+      "count": 11,
+      "share": 17
     },
     {
       "id": "science",
       "label": "Science & tools",
-      "count": 6,
-      "share": 9
+      "count": 5,
+      "share": 8
     },
     {
       "id": "people",
       "label": "People & policy",
-      "count": 5,
-      "share": 8
+      "count": 4,
+      "share": 6
     },
     {
       "id": "setback",
@@ -62,6 +62,43 @@
     }
   ],
   "leads": [
+    {
+      "title": "Summit’s ivonescimab beats Keytruda combo in global lung cancer trial with 30% progression or death benefit",
+      "link": "https://www.fiercebiotech.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death",
+      "pubDate": "2026-11-30T17:22:00.000Z",
+      "summary": "Summit’s ivonescimab has posted the first global phase 3 win against Keytruda in certain patients with first-line non-small cell lung cancer, bolstering the case for the PD-1xVEGF antibody—and the entire class—as a potential next-generation oncology backbone.",
+      "source": "Fierce Biotech",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": "Phase 3",
+      "companies": [],
+      "outlets": [
+        "BioPharma Dive",
+        "Endpoints News",
+        "STAT News (Biotech)",
+        "Fierce Biotech"
+      ],
+      "merged": [
+        {
+          "title": "Summit shares rebound with frontline lung cancer data",
+          "link": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/",
+          "source": "BioPharma Dive"
+        },
+        {
+          "title": "In a first, Summit says ivonescimab beat Keytruda in global lung cancer trial",
+          "link": "https://endpoints.news/in-a-first-summit-says-ivonescimab-beat-keytruda-in-global-lung-cancer-trial/",
+          "source": "Endpoints News"
+        },
+        {
+          "title": "Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
+          "link": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
+          "source": "STAT News (Biotech)"
+        }
+      ],
+      "score": 14
+    },
     {
       "title": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
       "link": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
@@ -145,37 +182,6 @@
         }
       ],
       "score": 12
-    },
-    {
-      "title": "Summit’s ivonescimab beats Keytruda combo in global lung cancer trial with 30% progression or death benefit",
-      "link": "https://www.fiercebiotech.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death",
-      "pubDate": "2026-11-30T16:04:02.000Z",
-      "summary": "Summit’s ivonescimab has posted the first global phase 3 win against Keytruda in certain patients with first-line non-small cell lung cancer, bolstering the case for the PD-1xVEGF antibody—and the entire class—as a potential next-generation oncology backbone.",
-      "source": "Fierce Biotech",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": "Phase 3",
-      "companies": [],
-      "outlets": [
-        "Endpoints News",
-        "STAT News (Biotech)",
-        "Fierce Biotech"
-      ],
-      "merged": [
-        {
-          "title": "In a first, Summit says ivonescimab beat Keytruda in global lung cancer trial",
-          "link": "https://endpoints.news/in-a-first-summit-says-ivonescimab-beat-keytruda-in-global-lung-cancer-trial/",
-          "source": "Endpoints News"
-        },
-        {
-          "title": "Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
-          "link": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
-          "source": "STAT News (Biotech)"
-        }
-      ],
-      "score": 11
     },
     {
       "title": "Limb-girdle muscular dystrophy gets its first FDA-approved drug, from BridgeBio",
@@ -247,6 +253,43 @@
   ],
   "stories": [
     {
+      "title": "Summit’s ivonescimab beats Keytruda combo in global lung cancer trial with 30% progression or death benefit",
+      "link": "https://www.fiercebiotech.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death",
+      "pubDate": "2026-11-30T17:22:00.000Z",
+      "summary": "Summit’s ivonescimab has posted the first global phase 3 win against Keytruda in certain patients with first-line non-small cell lung cancer, bolstering the case for the PD-1xVEGF antibody—and the entire class—as a potential next-generation oncology backbone.",
+      "source": "Fierce Biotech",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": "Phase 3",
+      "companies": [],
+      "outlets": [
+        "BioPharma Dive",
+        "Endpoints News",
+        "STAT News (Biotech)",
+        "Fierce Biotech"
+      ],
+      "merged": [
+        {
+          "title": "Summit shares rebound with frontline lung cancer data",
+          "link": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/",
+          "source": "BioPharma Dive"
+        },
+        {
+          "title": "In a first, Summit says ivonescimab beat Keytruda in global lung cancer trial",
+          "link": "https://endpoints.news/in-a-first-summit-says-ivonescimab-beat-keytruda-in-global-lung-cancer-trial/",
+          "source": "Endpoints News"
+        },
+        {
+          "title": "Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
+          "link": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
+          "source": "STAT News (Biotech)"
+        }
+      ],
+      "score": 14
+    },
+    {
       "title": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
       "link": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
       "pubDate": "2026-11-30T15:40:00.000Z",
@@ -329,37 +372,6 @@
         }
       ],
       "score": 12
-    },
-    {
-      "title": "Summit’s ivonescimab beats Keytruda combo in global lung cancer trial with 30% progression or death benefit",
-      "link": "https://www.fiercebiotech.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death",
-      "pubDate": "2026-11-30T16:04:02.000Z",
-      "summary": "Summit’s ivonescimab has posted the first global phase 3 win against Keytruda in certain patients with first-line non-small cell lung cancer, bolstering the case for the PD-1xVEGF antibody—and the entire class—as a potential next-generation oncology backbone.",
-      "source": "Fierce Biotech",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": "Phase 3",
-      "companies": [],
-      "outlets": [
-        "Endpoints News",
-        "STAT News (Biotech)",
-        "Fierce Biotech"
-      ],
-      "merged": [
-        {
-          "title": "In a first, Summit says ivonescimab beat Keytruda in global lung cancer trial",
-          "link": "https://endpoints.news/in-a-first-summit-says-ivonescimab-beat-keytruda-in-global-lung-cancer-trial/",
-          "source": "Endpoints News"
-        },
-        {
-          "title": "Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
-          "link": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
-          "source": "STAT News (Biotech)"
-        }
-      ],
-      "score": 11
     },
     {
       "title": "Limb-girdle muscular dystrophy gets its first FDA-approved drug, from BridgeBio",
@@ -540,6 +552,30 @@
       "score": 8
     },
     {
+      "title": "Novartis pill posts mixed results against tough-to-treat skin disease",
+      "link": "https://www.biopharmadive.com/news/novartis-remibrutinib-rhapsido-hidradentitis-suppurativa-study-results/875846/",
+      "pubDate": "2026-11-30T17:05:00.000Z",
+      "summary": "The findings fueled doubt about a possible approval in hidradenitis suppurativa for Rhapsido, a drug Novartis sees eventually generating $4 billion in peak yearly sales.",
+      "source": "BioPharma Dive",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": {
+        "raw": "$4 billion",
+        "currency": "$",
+        "usdM": 4000
+      },
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Novartis"
+      ],
+      "outlets": [
+        "BioPharma Dive"
+      ],
+      "merged": [],
+      "score": 7
+    },
+    {
       "title": "Points of Attack: Lilly, Stipple Bio Launch Up-to-$5.9B Cancer Collaboration, Using a Platform That Imitates Art",
       "link": "https://www.genengnews.com/topics/cancer/points-of-attack-lilly-stipple-bio-launch-up-to-5-9b-cancer-collaboration-using-a-platform-that-imitates-art/",
       "pubDate": "2026-11-30T14:59:32.000Z",
@@ -648,6 +684,24 @@
       "score": 6
     },
     {
+      "title": "Trump admin health official Sara Brenner named acting head of FDA",
+      "link": "https://endpoints.news/trump-admin-health-official-sara-brenner-named-acting-head-of-fda/",
+      "pubDate": "2026-12-01T00:37:28.000Z",
+      "summary": "Sara Brenner, who has held multiple health posts in the Trump administration, will take over as acting commissioner of the FDA, HHS Secretary Robert F.",
+      "source": "Endpoints News",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
       "title": "How Structure Therapeutics plans to break into the obesity pill market",
       "link": "https://endpoints.news/how-structure-therapeutics-plans-to-break-into-the-obesity-pill-market/",
       "pubDate": "2026-11-30T11:00:09.000Z",
@@ -743,7 +797,7 @@
       "title": "Lab-grown human organs to support treatment research in new £20M Cambridge hub",
       "link": "https://www.fiercebiotech.com/medtech/lab-grown-human-organs-support-treatment-research-new-ps20m-cambridge-hub",
       "pubDate": "2026-11-30T02:34:00.000Z",
-      "summary": "A new £20 million ($26.1 million) Cambridge, England hub has opened where miniature lab-grown human organs will help scientists test next-gen medicines.",
+      "summary": "A new £20 million ($26.1 million) Cambridge, England, hub has opened where miniature lab-grown human organs will help scientists test next-gen medicines.",
       "source": "Fierce Biotech",
       "bucket": "other",
       "bucketLabel": "Everything else",
@@ -867,24 +921,6 @@
       "score": 5
     },
     {
-      "title": "Finnish biotech delivers durable symptom relief in phase 2 birch pollen allergy trial",
-      "link": "https://www.fiercebiotech.com/biotech/desentum-delivers-durable-symptom-relief-phase-2-birch-pollen-allergy-trial",
-      "pubDate": "2026-11-25T08:23:00.000Z",
-      "summary": "A phase 2 trial of Desentum’s birch pollen allergen immunotherapy has hit its primary endpoint, teeing up further study of a short-course medication that could provide a persistent effect.",
-      "source": "Fierce Biotech",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": "Phase 2",
-      "companies": [],
-      "outlets": [
-        "Fierce Biotech"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "Cogent prepares for first commercial launch with GI tumor treatment",
       "link": "https://endpoints.news/cogent-prepares-for-first-commercial-launch-with-gi-tumor-treatment/",
       "pubDate": "2026-11-24T21:54:24.000Z",
@@ -937,48 +973,6 @@
       "companies": [],
       "outlets": [
         "GEN"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Drug labels must flag accelerated approval to patients, FDA says",
-      "link": "https://endpoints.news/drug-labels-must-flag-accelerated-approval-to-patients-fda-says/",
-      "pubDate": "2026-11-24T18:58:04.000Z",
-      "summary": "Drugs and biologics authorized through an accelerated approval will now have to note that nontraditional pathway on their patient labels, the Food and Drug Administration announced Monday.",
-      "source": "Endpoints News",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Sanofi makes a huge bet on life after Dupixent",
-      "link": "https://endpoints.news/sanofi-makes-a-huge-bet-on-life-after-dupixent/",
-      "pubDate": "2026-11-24T18:31:26.000Z",
-      "summary": "Sanofi may be getting its mojo back. Shares in the French drugmaker jumped more than 10% on Tuesday as investors and analysts cheered the audacity of CEO Belén Garijo’s $41…",
-      "source": "Endpoints News",
-      "bucket": "people",
-      "bucketLabel": "People & policy",
-      "money": {
-        "raw": "$41",
-        "currency": "$",
-        "usdM": 41
-      },
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Sanofi"
-      ],
-      "outlets": [
-        "Endpoints News"
       ],
       "merged": [],
       "score": 5
@@ -1086,42 +1080,6 @@
       "score": 5
     },
     {
-      "title": "Why today’s leading drug developers are fine-tuning open models on their own data",
-      "link": "https://www.biopharmadive.com/spons/why-todays-leading-drug-developers-are-fine-tuning-open-models-on-their-ow/875153/",
-      "pubDate": "2026-11-23T10:00:00.000Z",
-      "summary": "Open or proprietary AI models? What drug developers should weigh before they fine-tune.",
-      "source": "BioPharma Dive",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "FDA again turns back Capricor Duchenne cell therapy",
-      "link": "https://www.biopharmadive.com/news/capricor-fda-duchenne-cell-therapy-deramiocel/875384/",
-      "pubDate": "2026-11-21T20:46:00.000Z",
-      "summary": "In an unusual statement, the FDA accused Capricor of \"serious data integrity violations\" that compromised its study findings and led to deramiocel’s second rejection since 2025.",
-      "source": "BioPharma Dive",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "Two days in cell-free, three days in CHO: antibody sequence to data with Biointron’s RushDATA™",
       "link": "https://www.labiotech.eu/partner/ai-antibody-design-validation/",
       "pubDate": "2026-11-19T08:00:00.000Z",
@@ -1166,7 +1124,7 @@
       "score": 5
     },
     {
-      "title": "Biogen and METiS' LNP deal; mixed results for Novartis in skin disease",
+      "title": "Biogen and METiS' LNP deal; Mixed results for Novartis in skin disease",
       "link": "https://endpoints.news/biogen-and-metis-lnp-deal-mixed-results-for-novartis-in-skin-disease/",
       "pubDate": "2026-11-30T16:07:53.000Z",
       "summary": "Plus news about Vertex, Johnson & Johnson, Simcere Pharmaceutical, Almirall, Phathom Pharmaceuticals, Legend Biotech, Valneva and Allink Biotherapeutics.",
@@ -1185,6 +1143,60 @@
       ],
       "outlets": [
         "Endpoints News"
+      ],
+      "merged": [],
+      "score": 4
+    },
+    {
+      "title": "Labcorp snaps up ‘select assets’ of MAKO Medical to boost lab, diagnostic offerings",
+      "link": "https://www.fiercebiotech.com/medtech/labcorp-snaps-select-assets-mako-medical-boost-lab-diagnostic-offerings",
+      "pubDate": "2026-11-30T10:33:00.000Z",
+      "summary": "Labcorp is ending the year on a buying high as it pens a deal to acquire certain parts of MAKO Medical’s business.",
+      "source": "Fierce Biotech",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Fierce Biotech"
+      ],
+      "merged": [],
+      "score": 4
+    },
+    {
+      "title": "The challenge of implementing European innovation in healthcare: AI, women’s health, and funding at EIT Health 2026",
+      "link": "https://www.labiotech.eu/trends-news/eit-health-summit-2026-ai-funding-womens-health/",
+      "pubDate": "2026-11-27T15:27:59.000Z",
+      "summary": "At the EIT Health Summit in Madrid, Spain, conversations around AI, funding, and collaboration took priority.",
+      "source": "Labiotech",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Labiotech"
+      ],
+      "merged": [],
+      "score": 4
+    },
+    {
+      "title": "Engineered Medical Gloves Cut Bacterial Transmission by Up to 99%",
+      "link": "https://www.genengnews.com/topics/infectious-diseases/engineered-medical-gloves-cut-bacterial-transmission-by-up-to-99/",
+      "pubDate": "2026-11-25T19:00:47.000Z",
+      "summary": "Researchers developed innovative medical gloves with microscopic fluid-repelling surfaces that reduce bacterial attachment and transmission by up to 99%, potentially helping prevent hospital-acquired infections.",
+      "source": "GEN",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
       ],
       "merged": [],
       "score": 4
@@ -1281,17 +1293,6 @@
       "link": "https://endpoints.news/gsks-autoimmune-success-abbvie-drug-gets-expanded-label-for-vitiligo/"
     },
     {
-      "name": "Sanofi",
-      "mentions": 3,
-      "buckets": [
-        "Deals & M&A",
-        "Trial data",
-        "People & policy"
-      ],
-      "title": "With Planned $41B Insmed Acquisition, Sanofi Inks Year’s Biggest M&A Deal",
-      "link": "https://www.genengnews.com/topics/translational-medicine/with-planned-41b-insmed-acquisition-sanofi-inks-years-biggest-ma-deal/"
-    },
-    {
       "name": "BioNTech",
       "mentions": 2,
       "buckets": [
@@ -1308,6 +1309,16 @@
       ],
       "title": "FDA approves Cogent’s drug for rare stomach cancer",
       "link": "https://www.statnews.com/2026/11/25/biotech-news-fda-approves-cogents-drug-for-rare-stomach-cancer/?utm_campaign=rss"
+    },
+    {
+      "name": "Iqvia",
+      "mentions": 2,
+      "buckets": [
+        "Trial data",
+        "Everything else"
+      ],
+      "title": "Phase 1 trial starts dip as China attains ‘dominant position’ for clinical studies: report",
+      "link": "https://www.fiercebiotech.com/biotech/phase-1-trial-starts-fall-amid-vc-shift-and-fda-dosing-reforms"
     },
     {
       "name": "Johnson & Johnson",
@@ -1337,6 +1348,16 @@
       "link": "https://www.genengnews.com/topics/cancer/points-of-attack-lilly-stipple-bio-launch-up-to-5-9b-cancer-collaboration-using-a-platform-that-imitates-art/"
     },
     {
+      "name": "Novartis",
+      "mentions": 2,
+      "buckets": [
+        "Regulatory",
+        "Deals & M&A"
+      ],
+      "title": "Novartis pill posts mixed results against tough-to-treat skin disease",
+      "link": "https://www.biopharmadive.com/news/novartis-remibrutinib-rhapsido-hidradentitis-suppurativa-study-results/875846/"
+    },
+    {
       "name": "Pfizer",
       "mentions": 2,
       "buckets": [
@@ -1344,6 +1365,16 @@
       ],
       "title": "FDA approves Cogent’s drug for rare stomach cancer",
       "link": "https://www.statnews.com/2026/11/25/biotech-news-fda-approves-cogents-drug-for-rare-stomach-cancer/?utm_campaign=rss"
+    },
+    {
+      "name": "Sanofi",
+      "mentions": 2,
+      "buckets": [
+        "Deals & M&A",
+        "Trial data"
+      ],
+      "title": "With Planned $41B Insmed Acquisition, Sanofi Inks Year’s Biggest M&A Deal",
+      "link": "https://www.genengnews.com/topics/translational-medicine/with-planned-41b-insmed-acquisition-sanofi-inks-years-biggest-ma-deal/"
     },
     {
       "name": "Schrödinger",
@@ -1354,25 +1385,6 @@
       ],
       "title": "Schrödinger acquires sequencing automation outfit Enpicom in €22M biologics deal",
       "link": "https://www.fiercebiotech.com/biotech/schrodinger-forms-ties-sequencing-automation-outfit-enpicom-eur22m"
-    },
-    {
-      "name": "Vertex",
-      "mentions": 2,
-      "buckets": [
-        "Regulatory",
-        "Deals & M&A"
-      ],
-      "title": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
-      "link": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/"
-    },
-    {
-      "name": "AbbVie",
-      "mentions": 1,
-      "buckets": [
-        "Regulatory"
-      ],
-      "title": "GSK's autoimmune success; AbbVie drug gets expanded label for vitiligo",
-      "link": "https://endpoints.news/gsks-autoimmune-success-abbvie-drug-gets-expanded-label-for-vitiligo/"
     }
   ],
   "phases": [
@@ -1382,7 +1394,7 @@
     },
     {
       "phase": "Phase 2",
-      "count": 3
+      "count": 2
     },
     {
       "phase": "Phase 3",
@@ -1414,6 +1426,20 @@
         "other": 9,
         "science": 6,
         "people": 5,
+        "setback": 3,
+        "funding": 2
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "stories": 63,
+      "buckets": {
+        "readout": 15,
+        "regulatory": 12,
+        "deal": 11,
+        "other": 11,
+        "science": 5,
+        "people": 4,
         "setback": 3,
         "funding": 2
       }
