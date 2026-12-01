@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-01T03:08:11.627Z",
+  "generatedAt": "2026-12-01T09:03:09.822Z",
   "date": "2026-12-01",
   "counts": {
     "headlines": 77,
-    "stories": 63,
+    "stories": 62,
     "sources": 6,
-    "multiOutlet": 9
+    "multiOutlet": 10
   },
   "window": {
     "from": "2025-12-22T15:30:00.000Z",
-    "to": "2026-12-01T00:37:28.000Z"
+    "to": "2026-12-01T03:00:00.000Z"
   },
   "buckets": [
     {
       "id": "readout",
       "label": "Trial data",
-      "count": 15,
-      "share": 24
+      "count": 14,
+      "share": 23
     },
     {
       "id": "regulatory",
@@ -28,13 +28,13 @@
       "id": "deal",
       "label": "Deals & M&A",
       "count": 11,
-      "share": 17
+      "share": 18
     },
     {
       "id": "other",
       "label": "Everything else",
       "count": 11,
-      "share": 17
+      "share": 18
     },
     {
       "id": "science",
@@ -215,36 +215,36 @@
       "score": 10
     },
     {
-      "title": "Bayer becomes latest Big Pharma to head to Hansoh in $3.3B deal for phase 1 ADC",
-      "link": "https://www.fiercebiotech.com/biotech/bayer-becomes-latest-big-pharma-head-hansoh-33b-deal-phase-1-adc",
-      "pubDate": "2026-11-25T15:55:19.000Z",
-      "summary": "Hansoh Pharma continues to line up partners as dealmaking with China’s biotech industry shows no signs of abating. Bayer is the latest to sign up for a piece of Hansoh’s pipeline.",
+      "title": "Biogen follows Lilly’s lead by penning $515M LNP deal with China’s Metis TechBio",
+      "link": "https://www.fiercebiotech.com/biotech/biogen-follows-lillys-lead-penning-515m-lnp-deal-chinas-metis-techbio",
+      "pubDate": "2026-12-01T03:00:00.000Z",
+      "summary": "Biogen has followed in the footsteps of Eli Lilly by seeking to access Metis TechBio’s AI drug delivery platform to develop muscle-targeted lipid nanoparticle therapies.",
       "source": "Fierce Biotech",
       "bucket": "deal",
       "bucketLabel": "Deals & M&A",
       "money": {
-        "raw": "$3.3B",
+        "raw": "$515M",
         "currency": "$",
-        "usdM": 3300
+        "usdM": 515
       },
       "titleMoney": {
-        "raw": "$3.3B",
+        "raw": "$515M",
         "currency": "$",
-        "usdM": 3300
+        "usdM": 515
       },
-      "phase": "Phase 1",
+      "phase": null,
       "companies": [
-        "Bayer",
-        "Hansoh"
+        "Biogen",
+        "Eli Lilly"
       ],
       "outlets": [
-        "Endpoints News",
-        "Fierce Biotech"
+        "Fierce Biotech",
+        "Endpoints News"
       ],
       "merged": [
         {
-          "title": "Bayer goes to Hansoh for ADC deal worth $150M up front",
-          "link": "https://endpoints.news/bayer-goes-to-hansoh-for-adc-deal-worth-150m-up-front/",
+          "title": "Biogen and METiS' LNP deal; Mixed results for Novartis in skin disease",
+          "link": "https://endpoints.news/biogen-and-metis-lnp-deal-mixed-results-for-novartis-in-skin-disease/",
           "source": "Endpoints News"
         }
       ],
@@ -403,6 +403,42 @@
         }
       ],
       "score": 10
+    },
+    {
+      "title": "Biogen follows Lilly’s lead by penning $515M LNP deal with China’s Metis TechBio",
+      "link": "https://www.fiercebiotech.com/biotech/biogen-follows-lillys-lead-penning-515m-lnp-deal-chinas-metis-techbio",
+      "pubDate": "2026-12-01T03:00:00.000Z",
+      "summary": "Biogen has followed in the footsteps of Eli Lilly by seeking to access Metis TechBio’s AI drug delivery platform to develop muscle-targeted lipid nanoparticle therapies.",
+      "source": "Fierce Biotech",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$515M",
+        "currency": "$",
+        "usdM": 515
+      },
+      "titleMoney": {
+        "raw": "$515M",
+        "currency": "$",
+        "usdM": 515
+      },
+      "phase": null,
+      "companies": [
+        "Biogen",
+        "Eli Lilly"
+      ],
+      "outlets": [
+        "Fierce Biotech",
+        "Endpoints News"
+      ],
+      "merged": [
+        {
+          "title": "Biogen and METiS' LNP deal; Mixed results for Novartis in skin disease",
+          "link": "https://endpoints.news/biogen-and-metis-lnp-deal-mixed-results-for-novartis-in-skin-disease/",
+          "source": "Endpoints News"
+        }
+      ],
+      "score": 9
     },
     {
       "title": "Bayer becomes latest Big Pharma to head to Hansoh in $3.3B deal for phase 1 ADC",
@@ -978,24 +1014,6 @@
       "score": 5
     },
     {
-      "title": "FDA issues noncompliance letters to 2 biotechs over lack of trial data reporting",
-      "link": "https://www.fiercebiotech.com/biotech/fda-issues-noncompliance-letters-biotechs-over-lack-trial-data-reporting",
-      "pubDate": "2026-11-24T18:09:00.000Z",
-      "summary": "The FDA has issued two biotechs with noncompliance letters for failure to report clinical trial results.",
-      "source": "Fierce Biotech",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Fierce Biotech"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "Medicare estimates $9.2 billion in savings from third round of negotiated drug prices",
       "link": "https://www.statnews.com/2026/11/23/medicare-drug-price-negotiations-announcement-third-round/?utm_campaign=rss",
       "pubDate": "2026-11-24T00:19:48.000Z",
@@ -1124,30 +1142,6 @@
       "score": 5
     },
     {
-      "title": "Biogen and METiS' LNP deal; Mixed results for Novartis in skin disease",
-      "link": "https://endpoints.news/biogen-and-metis-lnp-deal-mixed-results-for-novartis-in-skin-disease/",
-      "pubDate": "2026-11-30T16:07:53.000Z",
-      "summary": "Plus news about Vertex, Johnson & Johnson, Simcere Pharmaceutical, Almirall, Phathom Pharmaceuticals, Legend Biotech, Valneva and Allink Biotherapeutics.",
-      "source": "Endpoints News",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Biogen",
-        "Johnson & Johnson",
-        "Legend Biotech",
-        "Novartis",
-        "Vertex"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 4
-    },
-    {
       "title": "Labcorp snaps up ‘select assets’ of MAKO Medical to boost lab, diagnostic offerings",
       "link": "https://www.fiercebiotech.com/medtech/labcorp-snaps-select-assets-mako-medical-boost-lab-diagnostic-offerings",
       "pubDate": "2026-11-30T10:33:00.000Z",
@@ -1200,6 +1194,24 @@
       ],
       "merged": [],
       "score": 4
+    },
+    {
+      "title": "10 U.S. biotech incubators supporting the next generation of startups",
+      "link": "https://www.labiotech.eu/best-biotech/us-biotech-incubator/",
+      "pubDate": "2026-11-25T14:00:00.000Z",
+      "summary": "Discover 10 biotech incubators in the U.S. and how they support early-stage companies through laboratory space, funding, and partnerships.",
+      "source": "Labiotech",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Labiotech"
+      ],
+      "merged": [],
+      "score": 4
     }
   ],
   "deals": [
@@ -1245,6 +1257,18 @@
       "link": "https://www.biopharmadive.com/news/lilly-loqus-huntingtons-drug-acquisition-deal/875448/",
       "source": "BioPharma Dive",
       "companies": [
+        "Lilly"
+      ],
+      "bucketLabel": "Deals & M&A"
+    },
+    {
+      "raw": "$515M",
+      "usdM": 515,
+      "title": "Biogen follows Lilly’s lead by penning $515M LNP deal with China’s Metis TechBio",
+      "link": "https://www.fiercebiotech.com/biotech/biogen-follows-lillys-lead-penning-515m-lnp-deal-chinas-metis-techbio",
+      "source": "Fierce Biotech",
+      "companies": [
+        "Biogen",
         "Lilly"
       ],
       "bucketLabel": "Deals & M&A"
@@ -1321,15 +1345,6 @@
       "link": "https://www.fiercebiotech.com/biotech/phase-1-trial-starts-fall-amid-vc-shift-and-fda-dosing-reforms"
     },
     {
-      "name": "Johnson & Johnson",
-      "mentions": 2,
-      "buckets": [
-        "Deals & M&A"
-      ],
-      "title": "J&J’s IL-13 and TSLP bispecific clears mid-stage atopic dermatitis trial",
-      "link": "https://www.fiercebiotech.com/biotech/jjs-bispecific-atopic-dermatitis-clears-mid-stage-trial"
-    },
-    {
       "name": "Kymera",
       "mentions": 2,
       "buckets": [
@@ -1346,16 +1361,6 @@
       ],
       "title": "Points of Attack: Lilly, Stipple Bio Launch Up-to-$5.9B Cancer Collaboration, Using a Platform That Imitates Art",
       "link": "https://www.genengnews.com/topics/cancer/points-of-attack-lilly-stipple-bio-launch-up-to-5-9b-cancer-collaboration-using-a-platform-that-imitates-art/"
-    },
-    {
-      "name": "Novartis",
-      "mentions": 2,
-      "buckets": [
-        "Regulatory",
-        "Deals & M&A"
-      ],
-      "title": "Novartis pill posts mixed results against tough-to-treat skin disease",
-      "link": "https://www.biopharmadive.com/news/novartis-remibrutinib-rhapsido-hidradentitis-suppurativa-study-results/875846/"
     },
     {
       "name": "Pfizer",
@@ -1385,6 +1390,24 @@
       ],
       "title": "Schrödinger acquires sequencing automation outfit Enpicom in €22M biologics deal",
       "link": "https://www.fiercebiotech.com/biotech/schrodinger-forms-ties-sequencing-automation-outfit-enpicom-eur22m"
+    },
+    {
+      "name": "AbbVie",
+      "mentions": 1,
+      "buckets": [
+        "Regulatory"
+      ],
+      "title": "GSK's autoimmune success; AbbVie drug gets expanded label for vitiligo",
+      "link": "https://endpoints.news/gsks-autoimmune-success-abbvie-drug-gets-expanded-label-for-vitiligo/"
+    },
+    {
+      "name": "Amgen",
+      "mentions": 1,
+      "buckets": [
+        "Regulatory"
+      ],
+      "title": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
+      "link": "https://www.biopharmadive.com/news/arcus-quemliclustat-belite-amgen-opdivo-biosimilar/875512/"
     }
   ],
   "phases": [
@@ -1432,9 +1455,9 @@
     },
     {
       "date": "2026-12-01",
-      "stories": 63,
+      "stories": 62,
       "buckets": {
-        "readout": 15,
+        "readout": 14,
         "regulatory": 12,
         "deal": 11,
         "other": 11,

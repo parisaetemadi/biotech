@@ -1,9 +1,15 @@
 {
-  "generatedAt": "2026-12-01T03:08:11.132Z",
+  "generatedAt": "2026-12-01T09:03:09.394Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
       "items": [
+        {
+          "title": "Biogen follows Lilly’s lead by penning $515M LNP deal with China’s Metis TechBio",
+          "link": "https://www.fiercebiotech.com/biotech/biogen-follows-lillys-lead-penning-515m-lnp-deal-chinas-metis-techbio",
+          "pubDate": "2026-12-01T03:00:00.000Z",
+          "description": "Biogen has followed in the footsteps of Eli Lilly by seeking to access Metis TechBio’s AI drug delivery platform to develop muscle-targeted lipid nanoparticle therapies."
+        },
         {
           "title": "Labcorp snaps up ‘select assets’ of MAKO Medical to boost lab, diagnostic offerings",
           "link": "https://www.fiercebiotech.com/medtech/labcorp-snaps-select-assets-mako-medical-boost-lab-diagnostic-offerings",
@@ -87,12 +93,6 @@
           "link": "https://www.fiercebiotech.com/biotech/schrodinger-forms-ties-sequencing-automation-outfit-enpicom-eur22m",
           "pubDate": "2026-11-25T09:09:00.000Z",
           "description": "Computational discovery biotech Schrödinger has acquired sequencing automation company Enpicom in an all-cash deal worth €22 million."
-        },
-        {
-          "title": "FDA issues noncompliance letters to 2 biotechs over lack of trial data reporting",
-          "link": "https://www.fiercebiotech.com/biotech/fda-issues-noncompliance-letters-biotechs-over-lack-trial-data-reporting",
-          "pubDate": "2026-11-24T18:09:00.000Z",
-          "description": "The FDA has issued two biotechs with noncompliance letters for failure to report clinical trial results."
         }
       ]
     },
