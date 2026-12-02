@@ -1,9 +1,15 @@
 {
-  "generatedAt": "2026-12-01T23:54:20.507Z",
+  "generatedAt": "2026-12-02T11:17:47.050Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
       "items": [
+        {
+          "title": "Argenx’s Vyvgart follow-up hits goals in muscular disease phase 3 study",
+          "link": "https://www.fiercebiotech.com/biotech/argenxs-vyvgart-follow-hits-goals-muscular-disease-phase-3-study",
+          "pubDate": "2026-12-02T04:51:00.000Z",
+          "description": "Argenx’s attempts to bring another drug to market in the wake of its blockbuster Vyvgart came one step closer as the biopharma unveiled a phase 3 win for its muscular disease therapy."
+        },
         {
           "title": "IQVIA launches AI model to ‘identify and mitigate risk’ for speedier clinical trial outcomes",
           "link": "https://www.fiercebiotech.com/cro/iqvia-launches-ai-model-identify-and-mitigate-risk-speedier-clinical-trial-outcomes",
@@ -87,12 +93,6 @@
           "link": "https://www.fiercebiotech.com/biotech/fda-dims-candels-hopes-prostate-cancer-drug-approval-sinking-stock",
           "pubDate": "2026-11-30T08:45:00.000Z",
           "description": "The FDA has dealt a blow to Candel Therapeutics’ hopes of getting its prostate cancer drug approved, with the agency raising doubts about the biotech’s disease-free survival data."
-        },
-        {
-          "title": "Zenas’ BMS-partnered autoimmune antibody fails phase 2 lupus trial",
-          "link": "https://www.fiercebiotech.com/biotech/zenas-bms-partnered-autoimmune-antibody-fails-phase-2-lupus-trial",
-          "pubDate": "2026-11-30T08:18:00.000Z",
-          "description": "A phase 2 study of Zenas BioPharma’s obexelimab in systemic lupus erythematosus has missed its primary endpoint, denting efforts to broaden the use of the Bristol Myers Squibb-partnered antibody."
         }
       ]
     },
@@ -195,6 +195,12 @@
       "name": "STAT News (Biotech)",
       "items": [
         {
+          "title": "STAT+: Argenx looks to get second drug on the market after positive muscle disease study",
+          "link": "https://www.statnews.com/2026/12/02/argenx-empasiprubart-multifocal-motor-neuropathy-phase-3-study/?utm_campaign=rss",
+          "pubDate": "2026-12-02T08:37:31.000Z",
+          "description": "An experimental drug from Argenx hit its mark in a study in a rare muscular disease, giving the company a path to getting its second medicine approved."
+        },
+        {
           "title": "STAT+: What to know about RFK Jr.’s new picks to lead the FDA",
           "link": "https://www.statnews.com/2026/12/01/fda-new-leadership-sara-brenner-jeff-vacirca-what-to-know/?utm_campaign=rss",
           "pubDate": "2026-12-01T22:31:54.000Z",
@@ -277,12 +283,6 @@
           "link": "https://www.statnews.com/2026/11/23/fda-approves-bridgebio-lgmd-drug-welgemda/?utm_campaign=rss",
           "pubDate": "2026-11-23T21:23:42.000Z",
           "description": "A type of muscular dystrophy that was long ignored has its first drug — and it could earn BridgeBio a billion dollars a year."
-        },
-        {
-          "title": "STAT+: A big win for a potential competitor for Dupixent eczema treatment",
-          "link": "https://www.statnews.com/2026/11/23/biotech-news-a-big-win-for-potential-dupixent-competitor-eczema-treatment/?utm_campaign=rss",
-          "pubDate": "2026-11-23T14:43:21.000Z",
-          "description": "Kymera Therapeutics has a shot at giving eczema patients Dupixent-like relief in a pill, a new 244-patient Phase 2 trial finds:"
         }
       ]
     },

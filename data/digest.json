@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T23:54:21.225Z",
-  "date": "2026-12-01",
+  "generatedAt": "2026-12-02T11:17:48.183Z",
+  "date": "2026-12-02",
   "counts": {
     "headlines": 77,
     "stories": 66,
@@ -9,7 +9,7 @@
   },
   "window": {
     "from": "2026-11-18T14:00:00.000Z",
-    "to": "2026-12-01T23:33:55.000Z"
+    "to": "2026-12-02T08:37:31.000Z"
   },
   "buckets": [
     {
@@ -21,20 +21,20 @@
     {
       "id": "regulatory",
       "label": "Regulatory",
-      "count": 13,
-      "share": 20
-    },
-    {
-      "id": "readout",
-      "label": "Trial data",
-      "count": 11,
-      "share": 17
+      "count": 14,
+      "share": 21
     },
     {
       "id": "deal",
       "label": "Deals & M&A",
       "count": 11,
       "share": 17
+    },
+    {
+      "id": "readout",
+      "label": "Trial data",
+      "count": 10,
+      "share": 15
     },
     {
       "id": "people",
@@ -601,6 +601,46 @@
       "score": 6
     },
     {
+      "title": "Argenx looks to get second drug on the market after positive muscle disease study",
+      "link": "https://www.statnews.com/2026/12/02/argenx-empasiprubart-multifocal-motor-neuropathy-phase-3-study/?utm_campaign=rss",
+      "pubDate": "2026-12-02T08:37:31.000Z",
+      "summary": "An experimental drug from Argenx hit its mark in a study in a rare muscular disease, giving the company a path to getting its second medicine approved.",
+      "source": "STAT News (Biotech)",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Argenx"
+      ],
+      "outlets": [
+        "STAT News (Biotech)"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Argenx’s Vyvgart follow-up hits goals in muscular disease phase 3 study",
+      "link": "https://www.fiercebiotech.com/biotech/argenxs-vyvgart-follow-hits-goals-muscular-disease-phase-3-study",
+      "pubDate": "2026-12-02T04:51:00.000Z",
+      "summary": "Argenx’s attempts to bring another drug to market in the wake of its blockbuster Vyvgart came one step closer as the biopharma unveiled a phase 3 win for its muscular disease therapy.",
+      "source": "Fierce Biotech",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": "Phase 3",
+      "companies": [
+        "Argenx"
+      ],
+      "outlets": [
+        "Fierce Biotech"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
       "title": "What to know about RFK Jr.’s new picks to lead the FDA",
       "link": "https://www.statnews.com/2026/12/01/fda-new-leadership-sara-brenner-jeff-vacirca-what-to-know/?utm_campaign=rss",
       "pubDate": "2026-12-01T22:31:54.000Z",
@@ -766,26 +806,6 @@
       "score": 5
     },
     {
-      "title": "Zenas’ BMS-partnered autoimmune antibody fails phase 2 lupus trial",
-      "link": "https://www.fiercebiotech.com/biotech/zenas-bms-partnered-autoimmune-antibody-fails-phase-2-lupus-trial",
-      "pubDate": "2026-11-30T08:18:00.000Z",
-      "summary": "A phase 2 study of Zenas BioPharma’s obexelimab in systemic lupus erythematosus has missed its primary endpoint, denting efforts to broaden the use of the Bristol Myers Squibb-partnered antibody.",
-      "source": "Fierce Biotech",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": "Phase 2",
-      "companies": [
-        "Bristol Myers Squibb"
-      ],
-      "outlets": [
-        "Fierce Biotech"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "PerturbAI and OpenAI turn CRISPR data into drug targets",
       "link": "https://www.labiotech.eu/podcast/perturbai-and-openai-turn-crispr-data-into-drug-targets/",
       "pubDate": "2026-11-27T09:03:36.000Z",
@@ -923,26 +943,6 @@
       "phase": null,
       "companies": [
         "BridgeBio"
-      ],
-      "outlets": [
-        "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "A big win for a potential competitor for Dupixent eczema treatment",
-      "link": "https://www.statnews.com/2026/11/23/biotech-news-a-big-win-for-potential-dupixent-competitor-eczema-treatment/?utm_campaign=rss",
-      "pubDate": "2026-11-23T14:43:21.000Z",
-      "summary": "Kymera Therapeutics has a shot at giving eczema patients Dupixent-like relief in a pill, a new 244-patient Phase 2 trial…",
-      "source": "STAT News (Biotech)",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": "Phase 2",
-      "companies": [
-        "Kymera"
       ],
       "outlets": [
         "STAT News (Biotech)"
@@ -1199,6 +1199,16 @@
       "link": "https://endpoints.news/biontech-takeda-find-rd-heads-as-acadia-names-its-fourth-in-four-years/"
     },
     {
+      "name": "Argenx",
+      "mentions": 2,
+      "buckets": [
+        "Regulatory",
+        "Trial data"
+      ],
+      "title": "Argenx looks to get second drug on the market after positive muscle disease study",
+      "link": "https://www.statnews.com/2026/12/02/argenx-empasiprubart-multifocal-motor-neuropathy-phase-3-study/?utm_campaign=rss"
+    },
+    {
       "name": "GSK",
       "mentions": 2,
       "buckets": [
@@ -1291,25 +1301,12 @@
       ],
       "title": "GSK subs in AZ vet to replace cancer chief heading to BioNTech",
       "link": "https://www.fiercebiotech.com/biotech/gsk-subs-az-vet-replace-cancer-chief-heading-biontech"
-    },
-    {
-      "name": "Bayer",
-      "mentions": 1,
-      "buckets": [
-        "Regulatory"
-      ],
-      "title": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
-      "link": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/"
     }
   ],
   "phases": [
     {
-      "phase": "Phase 2",
-      "count": 2
-    },
-    {
       "phase": "Phase 3",
-      "count": 4
+      "count": 5
     }
   ],
   "history": [
@@ -1349,6 +1346,20 @@
         "regulatory": 13,
         "readout": 11,
         "deal": 11,
+        "people": 8,
+        "science": 4,
+        "setback": 2,
+        "funding": 1
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "stories": 66,
+      "buckets": {
+        "other": 16,
+        "regulatory": 14,
+        "deal": 11,
+        "readout": 10,
         "people": 8,
         "science": 4,
         "setback": 2,
