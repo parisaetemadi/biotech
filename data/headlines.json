@@ -1,9 +1,39 @@
 {
-  "generatedAt": "2026-12-02T11:17:47.050Z",
+  "generatedAt": "2026-12-02T15:44:48.573Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
       "items": [
+        {
+          "title": "Gilead adds targets to Genesis AI alliance in expanded $1.3B deal",
+          "link": "https://www.fiercebiotech.com/biotech/gilead-adds-targets-genesis-ai-alliance-expanded-13b-deal",
+          "pubDate": "2026-12-02T09:32:00.000Z",
+          "description": "Gilead has expanded its collaboration with Genesis Molecular AI, paying $25 million upfront and swelling the milestones up to $1.3 billion to add two targets to the alliance."
+        },
+        {
+          "title": "CatalYm raises $153M to race Pfizer for oncology opportunity",
+          "link": "https://www.fiercebiotech.com/biotech/catalym-raises-153m-race-pfizer-oncology-opportunity",
+          "pubDate": "2026-12-02T09:06:00.000Z",
+          "description": "CatalYm has raised a 140.8 million euro ($153 million) series E round, securing funding for a late-phase oncology race with Pfizer."
+        },
+        {
+          "title": "Fierce Biotech Fundraising Tracker '26: CatalYm raises $153M to race Pfizer; Alterome bags $140M series C",
+          "link": "https://www.fiercebiotech.com/biotech/fierce-biotech-fundraising-tracker-26",
+          "pubDate": "2025-12-22T15:30:00.000Z",
+          "description": "The Fierce Biotech Fundraising Tracker records venture capital rounds of $50 million or more secured by biotechs."
+        },
+        {
+          "title": "Alterome picks up $140M series C to advance oral KRAS solid tumor drug through clinic",
+          "link": "https://www.fiercebiotech.com/biotech/alterome-picks-140m-series-c-carry-kras-candidate-past-early-stages",
+          "pubDate": "2026-12-01T14:48:00.000Z",
+          "description": "Precision oncology biotech Alterome Therapeutics has raked in a $140 million series C round to support an early-stage clinical KRAS inhibitor for solid tumors."
+        },
+        {
+          "title": "Quantum-focused biotech Qubit Pharma shuts down after 6 years",
+          "link": "https://www.fiercebiotech.com/biotech/quantum-focused-biotech-qubit-closes-after-6-years",
+          "pubDate": "2026-12-02T05:41:00.000Z",
+          "description": "Quantum computing may eventually become the future of drug development, but one biotech won’t be around to see that world come into being."
+        },
         {
           "title": "Argenx’s Vyvgart follow-up hits goals in muscular disease phase 3 study",
           "link": "https://www.fiercebiotech.com/biotech/argenxs-vyvgart-follow-hits-goals-muscular-disease-phase-3-study",
@@ -63,42 +93,36 @@
           "link": "https://www.fiercebiotech.com/biotech/biogen-follows-lillys-lead-penning-515m-lnp-deal-chinas-metis-techbio",
           "pubDate": "2026-12-01T03:00:00.000Z",
           "description": "Biogen has followed in the footsteps of Eli Lilly by seeking to access Metis TechBio’s AI drug delivery platform to develop muscle-targeted lipid nanoparticle therapies."
-        },
-        {
-          "title": "Labcorp snaps up ‘select assets’ of MAKO Medical to boost lab, diagnostic offerings",
-          "link": "https://www.fiercebiotech.com/medtech/labcorp-snaps-select-assets-mako-medical-boost-lab-diagnostic-offerings",
-          "pubDate": "2026-11-30T10:33:00.000Z",
-          "description": "Labcorp is ending the year on a buying high as it pens a deal to acquire certain parts of MAKO Medical’s business."
-        },
-        {
-          "title": "GSK subs in AZ vet to replace cancer chief heading to BioNTech",
-          "link": "https://www.fiercebiotech.com/biotech/gsk-subs-az-vet-replace-cancer-chief-heading-biontech",
-          "pubDate": "2026-11-30T10:24:00.000Z",
-          "description": "GSK’s oncology chief is heading to BioNTech, but the Big Pharma has already sourced a suitable replacement from fellow U.K.-based drugmaker AstraZeneca."
-        },
-        {
-          "title": "J&J’s IL-13 and TSLP bispecific clears mid-stage atopic dermatitis trial",
-          "link": "https://www.fiercebiotech.com/biotech/jjs-bispecific-atopic-dermatitis-clears-mid-stage-trial",
-          "pubDate": "2026-11-30T09:44:00.000Z",
-          "description": "A bispecific antibody Johnson &amp; Johnson picked up in the $850 million acquisition of Proteologix has passed a mid-stage test in atopic dermatitis."
-        },
-        {
-          "title": "Summit’s ivonescimab beats Keytruda combo in global lung cancer trial with 30% progression or death benefit",
-          "link": "https://www.fiercebiotech.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death",
-          "pubDate": "2026-11-30T09:42:00.000Z",
-          "description": "Summit’s ivonescimab has posted the first global phase 3 win against Keytruda in certain patients with first-line non-small cell lung cancer, bolstering the case for the PD-1xVEGF antibody—and the entire class—as a potential next-generation oncology backbone."
-        },
-        {
-          "title": "FDA dims Candel’s hopes of prostate cancer drug approval, sinking stock",
-          "link": "https://www.fiercebiotech.com/biotech/fda-dims-candels-hopes-prostate-cancer-drug-approval-sinking-stock",
-          "pubDate": "2026-11-30T08:45:00.000Z",
-          "description": "The FDA has dealt a blow to Candel Therapeutics’ hopes of getting its prostate cancer drug approved, with the agency raising doubts about the biotech’s disease-free survival data."
         }
       ]
     },
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "Q&A: Chronicle Bio CEO Fidji Simo on tackling POTS, ME/CFS, long Covid",
+          "link": "https://endpoints.news/qa-chronicle-bio-ceo-fidji-simo-on-tackling-pots-me-cfs-long-covid/",
+          "pubDate": "2026-12-02T14:00:31.000Z",
+          "description": "This summer, Fidji Simo’s tech career took a backseat to her illness. Diagnosed in 2019 with POTS, or postural orthostatic tachycardia syndrome, Simo was able to balance her illness with high-pressure jobs for a time ..."
+        },
+        {
+          "title": "CatalYm collects $153M for cancer cachexia competition with Pfizer",
+          "link": "https://endpoints.news/catalym-collects-153m-for-cancer-cachexia-competition-with-pfizer/",
+          "pubDate": "2026-12-02T12:00:25.000Z",
+          "description": "A single-drug German biotech with 70 employees is betting it can keep pace with Pfizer in cancer cachexia — and it just raised €140.8 million ($153 million) to try. CatalYm's Series E marked the industry's second ..."
+        },
+        {
+          "title": "Alterome lines up $140M Series C as KRAS momentum builds",
+          "link": "https://endpoints.news/alterome-lines-up-140m-series-c-as-kras-momentum-builds/",
+          "pubDate": "2026-12-02T12:00:17.000Z",
+          "description": "Alterome Therapeutics is cashing in on momentum from last month's Phase 1/1b cancer data and broader excitement for the RAS and KRAS field generated by Revolution Medicines' landmark therapy Rasonque. New and ..."
+        },
+        {
+          "title": "Argenx reports Phase 3 empasiprubart data in multifocal motor neuropathy",
+          "link": "https://endpoints.news/argenx-reports-phase-3-empasiprubart-data-in-multifocal-motor-neuropathy/",
+          "pubDate": "2026-12-02T11:20:29.000Z",
+          "description": "Vyvgart maker argenx could get its second drug approved after its therapy for a rare neurological condition succeeded in a Phase 3 trial. The drugmaker said in a ..."
+        },
         {
           "title": "Lundbeck scores Phase 3 win for epilepsy drug from Longboard",
           "link": "https://endpoints.news/lundbeck-scores-phase-3-win-for-epilepsy-drug-from-longboard/",
@@ -164,36 +188,18 @@
           "link": "https://endpoints.news/pharming-reports-positive-phase-2-immunodeficiency-trial-data-eyes-blockbuster-potential/",
           "pubDate": "2026-12-01T12:01:53.000Z",
           "description": "Pharming said its selective PI3Kδ inhibitor has improved symptoms of common variable immunodeficiency (CVID) in a Phase 2 study, bolstering the company’s plans to pursue approval through a single registrational trial. The Dutch drugmaker’s leniolisib ..."
-        },
-        {
-          "title": "BioNTech, Takeda find R&D heads as Acadia names its fourth in four years",
-          "link": "https://endpoints.news/biontech-takeda-find-rd-heads-as-acadia-names-its-fourth-in-four-years/",
-          "pubDate": "2026-12-01T12:00:19.000Z",
-          "description": "Perhaps new research leaders are like London buses: You wait ages, and then three come along at once. BioNTech, Takeda and Acadia Pharmaceuticals all announced new hires in this space on Monday, and the three ..."
-        },
-        {
-          "title": "Shionogi to buy out antifungal partner F2G for up to $1.55B",
-          "link": "https://endpoints.news/shionogi-to-buy-out-antifungal-partner-f2g-for-up-to-1-55b/",
-          "pubDate": "2026-12-01T11:18:09.000Z",
-          "description": "Biotechs with long, complicated journeys appear to be having a moment. Shionogi became the latest pharma to be won over by a biotech with a winding history. The Japanese drugmaker said ..."
-        },
-        {
-          "title": "Trump administration health official Sara Brenner named acting head of FDA",
-          "link": "https://endpoints.news/trump-admin-health-official-sara-brenner-named-acting-head-of-fda/",
-          "pubDate": "2026-12-01T00:37:28.000Z",
-          "description": "Sara Brenner, who has held multiple health posts in the Trump administration, will take over as acting commissioner of the FDA, HHS Secretary Robert F. Kennedy Jr. announced on Monday. Jeff ..."
-        },
-        {
-          "title": "China cements status as global leader in clinical trials",
-          "link": "https://endpoints.news/china-cements-status-as-global-leader-in-clinical-trials/",
-          "pubDate": "2026-11-30T19:55:12.000Z",
-          "description": "China now hosts the largest share of global industry-sponsored clinical trials, according to a new report from the research company IQVIA and the European Federation of Pharmaceutical Industries and Associations (EFPIA). Nearly 23% of trials ..."
         }
       ]
     },
     "statnews": {
       "name": "STAT News (Biotech)",
       "items": [
+        {
+          "title": "STAT+: CatalYm, whose experimental cancer drug is being closely watched, raises $153 million",
+          "link": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/?utm_campaign=rss",
+          "pubDate": "2026-12-02T12:00:00.000Z",
+          "description": "The biotech CatalYm said it had raised roughly $153 million in new funding to cover new trials for its closely watched experimental cancer medicine."
+        },
         {
           "title": "STAT+: Argenx looks to get second drug on the market after positive muscle disease study",
           "link": "https://www.statnews.com/2026/12/02/argenx-empasiprubart-multifocal-motor-neuropathy-phase-3-study/?utm_campaign=rss",
@@ -277,18 +283,24 @@
           "link": "https://www.statnews.com/2026/11/23/medicare-drug-price-negotiations-announcement-third-round/?utm_campaign=rss",
           "pubDate": "2026-11-24T00:19:48.000Z",
           "description": "The Trump administration said that the federal government will save $9.2 billion on drugs purchased through Medicare next year as a result of price negotiations."
-        },
-        {
-          "title": "STAT+: Limb-girdle muscular dystrophy gets its first FDA-approved drug, from BridgeBio",
-          "link": "https://www.statnews.com/2026/11/23/fda-approves-bridgebio-lgmd-drug-welgemda/?utm_campaign=rss",
-          "pubDate": "2026-11-23T21:23:42.000Z",
-          "description": "A type of muscular dystrophy that was long ignored has its first drug — and it could earn BridgeBio a billion dollars a year."
         }
       ]
     },
     "biopharmadive": {
       "name": "BioPharma Dive",
       "items": [
+        {
+          "title": "Cancer specialist CatalYm reloads with $153M",
+          "link": "https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063/",
+          "pubDate": "2026-12-02T14:14:00.000Z",
+          "description": "CatalYm is betting that its lead drug&nbsp;visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting condition called cachexia."
+        },
+        {
+          "title": "Alterome banks $140M in search of a better KRAS drug",
+          "link": "https://www.biopharmadive.com/news/alterome-kras-drugs-cancer-series-c-rasonque-revmed/876030/",
+          "pubDate": "2026-12-02T12:00:00.000Z",
+          "description": "The biotech firm is developing a medicine it sees as potentially more precise and broadly effective than existing cancer drugs targeting KRAS mutations."
+        },
         {
           "title": "Icotyde, J&J’s blockbuster hopeful, shows ‘compelling’ potential in Crohn’s disease",
           "link": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
@@ -336,18 +348,6 @@
           "link": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
           "pubDate": "2026-11-30T15:40:00.000Z",
           "description": "Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex&rsquo;s IgA nephropathy drug at a commercial disadvantage. Elsewhere, a J&amp;J buyout paid dividends."
-        },
-        {
-          "title": "Medicare sets 2028 prices for 13 new drugs under Biden-era law",
-          "link": "https://www.biopharmadive.com/news/inflation-reduction-act-2028-final-medicare-drug-price/875717/",
-          "pubDate": "2026-11-25T16:26:00.000Z",
-          "description": "Drugs nearing or past patent expiration are facing steep cuts as the Inflation Reduction Act expands the number of medicines subject to cost controls."
-        },
-        {
-          "title": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
-          "link": "https://www.biopharmadive.com/news/arcus-quemliclustat-belite-amgen-opdivo-biosimilar/875512/",
-          "pubDate": "2026-11-25T16:24:00.000Z",
-          "description": "It&rsquo;s the second big change to Bristol Myers&rsquo; executive ranks this month. Elsewhere, Cogent secured a cancer drug approval while Arcus Biosciences and Belite Bio hit setbacks."
         }
       ]
     },
@@ -420,6 +420,18 @@
       "name": "Labiotech",
       "items": [
         {
+          "title": "The biggest biotech funding rounds in November 2026",
+          "link": "https://www.labiotech.eu/in-depth/biotech-funding-rounds-november-2026/",
+          "pubDate": "2026-12-02T14:00:37.000Z",
+          "description": "The companies Isomorphic Labs, Kymera Therapeutics, and Windward Bio bagged the biggest biotech funding rounds overall in November 2026. The post The biggest biotech funding rounds in November 2026 appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is stric"
+        },
+        {
+          "title": "Six biotechs in Belgium making leaps in the clinic",
+          "link": "https://www.labiotech.eu/best-biotech/biotech-companies-belgium/",
+          "pubDate": "2026-12-02T09:00:00.000Z",
+          "description": "Meet promising clinical-stage biotechs in Belgium, a country that makes a huge contribution to the biotech industry. The post Six biotechs in Belgium making leaps in the clinic appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly prohibited. Excer"
+        },
+        {
           "title": "Boehringer Ingelheim’s pipeline strategy in 2026: Building on last year’s ambitions",
           "link": "https://www.labiotech.eu/top-pharma-strategy/boehringer-ingelheim-pipeline-2026/",
           "pubDate": "2026-12-01T14:00:00.000Z",
@@ -478,18 +490,6 @@
           "link": "https://www.labiotech.eu/podcast/the-adc-patent-cliff-a-turning-point-for-rare-cancer-treatment/",
           "pubDate": "2026-11-20T09:00:00.000Z",
           "description": "Our guest today is Robert Andrews, Partner and Patent Attorney at Mewburn Ellis. Robert has spent more than 20 years advising ADC companies on patent strategy. The post The ADC patent cliff: a turning point for rare cancer treatment appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this "
-        },
-        {
-          "title": "Two days in cell-free, three days in CHO: antibody sequence to data with Biointron’s RushDATA™",
-          "link": "https://www.labiotech.eu/partner/ai-antibody-design-validation/",
-          "pubDate": "2026-11-19T08:00:00.000Z",
-          "description": "A few years ago, a drug discovery team could only rank a handful of candidates at a time. Today a generative model can propose several thousand sequences in hours. The design step, once the slowest part of antibody discovery, has become one of the fastest. Validation is where the calendar time now sits. Expression, binding […] The post Two days in cell-free, three days in CHO: antibody sequence to"
-        },
-        {
-          "title": "Oncology biotech news: Key moves to watch in November 2026",
-          "link": "https://www.labiotech.eu/trends-news/oncology-news-november-2026/",
-          "pubDate": "2026-11-18T14:00:00.000Z",
-          "description": "Delve into Labiotech's November oncology roundup and find out about the news that caught our attention this last month. The post Oncology biotech news: Key moves to watch in November 2026 appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly prohib"
         }
       ]
     }
