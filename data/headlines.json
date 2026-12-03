@@ -1,9 +1,27 @@
 {
-  "generatedAt": "2026-12-03T15:17:53.168Z",
+  "generatedAt": "2026-12-03T20:16:13.160Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
       "items": [
+        {
+          "title": "Lemba debuts with RNA-silencing platform, plan for series of spinouts",
+          "link": "https://www.fiercebiotech.com/biotech/lemba-debuts-rna-silencing-platform-spinout-plans",
+          "pubDate": "2026-12-03T09:10:00.000Z",
+          "description": "Lemba Therapeutics has emerged from stealth with a platform approach designed to fight \"trained immunity\" and a spinout called Maruva Therapeutics."
+        },
+        {
+          "title": "Novo opens $250M AI-focused R&D facility in Waltham alongside incubator program",
+          "link": "https://www.fiercebiotech.com/biotech/novo-opens-250m-ai-focused-rd-facility-alongside-incubator-program",
+          "pubDate": "2026-12-03T09:59:00.000Z",
+          "description": "Novo has become the latest European pharma to expand its R&amp;D presence in Massachusetts, while also unveiling a global program to nurture new biotechs."
+        },
+        {
+          "title": "Ardelyx cuts 20% of staff in $60M reorg as it doubles down on Ibsrela",
+          "link": "https://www.fiercebiotech.com/pharma/ardelyx-cuts-20-staff-60m-reorg-it-doubles-down-ibsrela",
+          "pubDate": "2026-12-03T10:13:00.000Z",
+          "description": "Just as Ardelyx appeared to be finding its footing after a bruising outlook reset, the biopharma has launched a reorganization that will lay off 20% of its workforce."
+        },
         {
           "title": "Biogen cushions twin phase 3 systemic lupus failures with cutaneous win",
           "link": "https://www.fiercebiotech.com/biotech/biogen-cushions-twin-phase-3-systemic-lupus-failures-cutaneous-win",
@@ -38,7 +56,7 @@
           "title": "VDyne picks up $167M to boost valve replacement tech",
           "link": "https://www.fiercebiotech.com/medtech/vdyne-picks-167m-boost-valve-replacement-tech",
           "pubDate": "2026-12-03T01:50:00.000Z",
-          "description": "VDyne has nabbed $167 million to advance its TriNova Transcatheter Tricuspid Valve Replacement system for the treatment of tricuspid regurgitation, a condition where the heart’s tricuspid valve does not close properly and allows blood to flow backward."
+          "description": "VDyne has nabbed $167 million to advance its TriNova Transcatheter Tricuspid Valve Replacement system to treat tricuspid regurgitation, a condition where the heart’s tricuspid valve does not close properly and allows blood to flow backward."
         },
         {
           "title": "Gilead adds targets to Genesis AI alliance in expanded $1.3B deal",
@@ -75,30 +93,36 @@
           "link": "https://www.fiercebiotech.com/biotech/quantum-focused-biotech-qubit-closes-after-6-years",
           "pubDate": "2026-12-02T05:41:00.000Z",
           "description": "Quantum computing may eventually become the future of drug development, but one biotech won’t be around to see that world come into being."
-        },
-        {
-          "title": "Argenx’s Vyvgart follow-up hits goals in muscular disease phase 3 study",
-          "link": "https://www.fiercebiotech.com/biotech/argenxs-vyvgart-follow-hits-goals-muscular-disease-phase-3-study",
-          "pubDate": "2026-12-02T04:51:00.000Z",
-          "description": "Argenx’s attempts to bring another drug to market in the wake of its blockbuster Vyvgart came one step closer as the biopharma unveiled a phase 3 win for its muscular disease therapy."
-        },
-        {
-          "title": "IQVIA launches AI model to ‘identify and mitigate risk’ for speedier clinical trial outcomes",
-          "link": "https://www.fiercebiotech.com/cro/iqvia-launches-ai-model-identify-and-mitigate-risk-speedier-clinical-trial-outcomes",
-          "pubDate": "2026-12-01T13:38:00.000Z",
-          "description": "IQVIA recently launched a new platform to help predict clinical trial outcomes."
-        },
-        {
-          "title": "Lilly arms itself with multibodies via $1B pact with existing partner Biolojic Design",
-          "link": "https://www.fiercebiotech.com/biotech/eli-lilly-arms-itself-biolojic-designs-multibodies-1b-pact",
-          "pubDate": "2026-12-01T09:10:00.000Z",
-          "description": "Eli Lilly has struck a multispecific antibody discovery and development deal with Biolojic Design, betting more than $1 billion in biobucks to rekindle its relationship with the biotech."
         }
       ]
     },
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "Auchincloss steers away from IRA, proposes four new drug bills",
+          "link": "https://endpoints.news/auchincloss-steers-away-from-ira-proposes-four-new-drug-bills/",
+          "pubDate": "2026-12-03T19:42:45.000Z",
+          "description": "While many Democrats weigh aggressive new measures to rein in the price of drugs, Rep. Jake Auchincloss (D-MA) and five other colleagues are proposing a different, bipartisan route before his party takes over Congress next ..."
+        },
+        {
+          "title": "Ono's Deciphera wins FDA's first approval for rare CNS cancer",
+          "link": "https://endpoints.news/onos-deciphera-wins-fdas-first-approval-for-rare-cns-cancer/",
+          "pubDate": "2026-12-03T18:40:31.000Z",
+          "description": "Patients in the US with a rare brain cancer will now have a specific treatment for their condition thanks to an FDA accelerated approval on Thursday. The agency greenlit Ono Pharma's Velexbru (tirabrutinib) for adults ..."
+        },
+        {
+          "title": "GSK launches Shingrix study on CV events; Ono plans Ph3 despite Alzheimer's miss",
+          "link": "https://endpoints.news/gsk-launches-shingrix-study-on-cv-events-ono-plans-ph3-despite-alzheimers-miss/",
+          "pubDate": "2026-12-03T16:16:44.000Z",
+          "description": "Plus news about Ardelyx, MaaT Pharma, Fairmount Funds and Crescent Biopharma. GSK starts Phase 3 cardiovascular events trial for Shingrix: The UK drugmaker plans to enroll over 16,000 people across more than 25 countries for ..."
+        },
+        {
+          "title": "What NYC’s healthcare pros are talking about",
+          "link": "https://endpoints.news/what-nycs-healthcare-pros-are-talking-about/",
+          "pubDate": "2026-12-03T15:21:52.000Z",
+          "description": "Yesterday, I stopped by the annual Forbes Healthcare Summit in NYC, to find out what’s on people’s minds across health systems and health tech startups. Here are a few things that stood out to me ..."
+        },
         {
           "title": "Shanghai's JeYou, partner to GSK's RAPT, raises $255M for 40-drug pipeline",
           "link": "https://endpoints.news/shanghais-jeyou-partner-to-gsks-rapt-raises-255m-for-40-drug-pipeline/",
@@ -164,30 +188,6 @@
           "link": "https://endpoints.news/catalym-collects-153m-for-cancer-cachexia-competition-with-pfizer/",
           "pubDate": "2026-12-02T12:00:25.000Z",
           "description": "A single-drug German biotech with 70 employees is betting it can keep pace with Pfizer in cancer cachexia — and it just raised €140.8 million ($153 million) to try. CatalYm's Series E marked the industry's second ..."
-        },
-        {
-          "title": "Alterome lines up $140M Series C as KRAS momentum builds",
-          "link": "https://endpoints.news/alterome-lines-up-140m-series-c-as-kras-momentum-builds/",
-          "pubDate": "2026-12-02T12:00:17.000Z",
-          "description": "Alterome Therapeutics is cashing in on momentum from last month's Phase 1/1b cancer data and broader excitement for the RAS and KRAS field generated by Revolution Medicines' landmark therapy Rasonque. New and ..."
-        },
-        {
-          "title": "Argenx reports Phase 3 empasiprubart data in multifocal motor neuropathy",
-          "link": "https://endpoints.news/argenx-reports-phase-3-empasiprubart-data-in-multifocal-motor-neuropathy/",
-          "pubDate": "2026-12-02T11:20:29.000Z",
-          "description": "Vyvgart maker argenx could get its second drug approved after its therapy for a rare neurological condition succeeded in a Phase 3 trial. The drugmaker said in a ..."
-        },
-        {
-          "title": "Lundbeck scores Phase 3 win for epilepsy drug from Longboard",
-          "link": "https://endpoints.news/lundbeck-scores-phase-3-win-for-epilepsy-drug-from-longboard/",
-          "pubDate": "2026-12-01T19:22:14.000Z",
-          "description": "Lundbeck’s 2024 acquisition of Longboard Pharmaceuticals for $2.6 billion, twice as much as initially offered, led to a Phase 3 success on Tuesday in a set of epilepsy conditions. The Danish ..."
-        },
-        {
-          "title": "DEA permanently eases virtual prescribing of controlled substances",
-          "link": "https://endpoints.news/dea-permanently-eases-virtual-prescribing-of-controlled-substances/",
-          "pubDate": "2026-12-01T18:39:55.000Z",
-          "description": "The Drug Enforcement Administration on Monday issued a rule that gives certain healthcare providers a pathway to prescribing controlled medications through telehealth without first seeing a patient in person. But the rule also dropped several ..."
         }
       ]
     },
@@ -290,6 +290,24 @@
       "name": "BioPharma Dive",
       "items": [
         {
+          "title": "Arrowhead details updated data for RNAi obesity drug",
+          "link": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
+          "pubDate": "2026-12-03T16:16:00.000Z",
+          "description": "The company is looking to grab a slice of the booming market for obesity and diabetes drugs by targeting patients seeking higher quality weight loss."
+        },
+        {
+          "title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
+          "link": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
+          "pubDate": "2026-12-03T15:57:00.000Z",
+          "description": "The drug, known as litifilimab, missed in \"systemic lupus erythematosus\" but looked effective against the \"cutaneous\" form of the disease, which analysts still see as a sizable market."
+        },
+        {
+          "title": "5 pharma policy fights to watch in the next Congress",
+          "link": "https://www.biopharmadive.com/news/5-pharma-policy-fights-to-watch-in-the-next-congress/876256/",
+          "pubDate": "2026-12-03T15:39:00.000Z",
+          "description": "Drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. Here&rsquo;s what&rsquo;s ahead for the new majority&rsquo;s legislative efforts."
+        },
+        {
           "title": "Argenx, with new data, unlocks a second major drug franchise",
           "link": "https://www.biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123/",
           "pubDate": "2026-12-02T15:42:00.000Z",
@@ -299,7 +317,7 @@
           "title": "Cancer specialist CatalYm reloads with $153M",
           "link": "https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063/",
           "pubDate": "2026-12-02T14:14:00.000Z",
-          "description": "CatalYm is betting that its lead drug&nbsp;visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting condition called cachexia."
+          "description": "CatalYm is betting that its lead drug&nbsp;visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting disorder called cachexia."
         },
         {
           "title": "Alterome banks $140M in search of a better KRAS drug",
@@ -330,30 +348,30 @@
           "link": "https://www.biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969/",
           "pubDate": "2026-12-01T17:03:00.000Z",
           "description": "The White House policy aide&rsquo;s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump&rsquo;s second term."
-        },
-        {
-          "title": "Biopharma layoffs are easing, but will it last?",
-          "link": "https://www.biopharmadive.com/news/pharma-layoffs-biotech-drug-jobs-newmark/875940/",
-          "pubDate": "2026-12-01T11:48:00.000Z",
-          "description": "Funding challenges, interest rate uncertainty and rising competition from China could impact the sector&rsquo;s layoff picture in the coming months."
-        },
-        {
-          "title": "Summit shares rebound with frontline lung cancer data",
-          "link": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/",
-          "pubDate": "2026-11-30T17:22:00.000Z",
-          "description": "A closely watched global trial showed an ivonescimab-chemotherapy combination delayed disease progression compared with Keytruda and chemo, though a survival benefit still remains in question."
-        },
-        {
-          "title": "Novartis pill posts mixed results against tough-to-treat skin disease",
-          "link": "https://www.biopharmadive.com/news/novartis-remibrutinib-rhapsido-hidradentitis-suppurativa-study-results/875846/",
-          "pubDate": "2026-11-30T17:05:00.000Z",
-          "description": "The findings fueled doubt about a possible approval in hidradenitis suppurativa for Rhapsido, a drug Novartis sees eventually generating $4 billion in peak yearly sales."
         }
       ]
     },
     "gen": {
       "name": "GEN",
       "items": [
+        {
+          "title": "How Cancer Cells Cooperate and Share Resources Required for Growth",
+          "link": "https://www.genengnews.com/topics/cancer/how-cancer-cells-cooperate-and-share-resources-required-for-growth/",
+          "pubDate": "2026-12-03T19:53:57.000Z",
+          "description": "Study showed how cancer cells can share resources required for growth directly through connections between cells, suggesting that a tumour may act as a cooperative ecosystem, and pointing to potential cancer vulnerability. The post How Cancer Cells Cooperate and Share Resources Required for Growth appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
+        {
+          "title": "Talus Bio Raises $14M to Scale Structure-Free AI Drug Discovery",
+          "link": "https://www.genengnews.com/topics/artificial-intelligence/talus-bio-raises-14m-to-scale-structure-free-ai-drug-discovery/",
+          "pubDate": "2026-12-03T19:52:33.000Z",
+          "description": "Talus Bio will use the funding to further develop its Ptarmigan AI models and to scale MARMOT, its proprietary proteomics platform for measuring how compounds interact with proteins. The post Talus Bio Raises $14M to Scale Structure-Free AI Drug Discovery appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
+        {
+          "title": "Doing More with Less: When Constraints Shape Bioprocessing Decisions",
+          "link": "https://www.genengnews.com/resources/ebooks/doing-more-with-less-when-constraints-shape-bioprocessing-decisions/",
+          "pubDate": "2026-12-03T18:31:43.000Z",
+          "description": "This eBook examines how bioprocessing teams are navigating these dynamics. It explores where emerging constraints are emerging, how different intensification strategies are being applied, and what it takes to make decisions that hold under real manufacturing conditions. The post Doing More with Less: When Constraints Shape Bioprocessing Decisions appeared first on GEN - Genetic Engineering and Bio"
+        },
         {
           "title": "How Dopamine Modulates Body Movement in Mice May Provide Insights into Parkinson’s",
           "link": "https://www.genengnews.com/topics/translational-medicine/how-dopamine-modulates-body-movement-in-mice-may-provide-insights-into-parkinsons/",
@@ -395,24 +413,6 @@
           "link": "https://www.genengnews.com/topics/bioprocessing/integration-and-automation-key-for-personalized-med-makers/",
           "pubDate": "2026-12-02T17:00:12.000Z",
           "description": "Cost control is challenging to achieve at small scale, according to tech firm and Moderna partner VERDOT, which says automation, combining unit operations, and process simplification are key to making the economics make sense. The post Integration and Automation Key for Personalized Med Makers appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "AI Uses Whole-Genome Sequencing to Predict DNA Repair Defects in Tumors",
-          "link": "https://www.genengnews.com/topics/cancer/ai-uses-whole-genome-sequencing-to-predict-dna-repair-defects-in-tumors/",
-          "pubDate": "2026-12-01T23:33:55.000Z",
-          "description": "By combining four types of genomic changes, HRD-Fuse captures relationships that conventional tools can miss, offering researchers a broader view of tumor biology and platinum-treatment response. The post AI Uses Whole-Genome Sequencing to Predict DNA Repair Defects in Tumors appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "Lilly, Biolojic Design Launch Up-to-$1B+ Multi-Specific Antibody Collaboration",
-          "link": "https://www.genengnews.com/topics/drug-discovery/lilly-biolojic-design-launch-up-to-1b-multi-specific-antibody-collaboration/",
-          "pubDate": "2026-12-01T20:47:29.000Z",
-          "description": "The partnership will apply Biolojic Design’s AI-based antibody platform, which is designed in part to engineer “multibodies,” standard-format, multi-specific antibodies in which each arm can alternatively bind to one of two targets. The post Lilly, Biolojic Design Launch Up-to-$1B+ Multi-Specific Antibody Collaboration appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "Reduced Axonal Translation May Reveal Ways to Counter Aging Effects in Mice",
-          "link": "https://www.genengnews.com/topics/translational-medicine/reduced-axonal-translation-may-reveal-ways-to-counter-aging-effects-in-mice/",
-          "pubDate": "2026-12-01T20:42:33.000Z",
-          "description": "Studying cultures of neurons from adolescent and older adult mice, researchers discovered a reduction of axonal translation with age, shedding light on its relationship with mitochondrial energy production, and presenting a potential future therapeutic avenue for supporting cellular health and longevity. The post Reduced Axonal Translation May Reveal Ways to Counter Aging Effects in Mice appeared "
         }
       ]
     },
