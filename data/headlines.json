@@ -1,9 +1,45 @@
 {
-  "generatedAt": "2026-12-03T05:03:24.304Z",
+  "generatedAt": "2026-12-03T15:17:53.168Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
       "items": [
+        {
+          "title": "Biogen cushions twin phase 3 systemic lupus failures with cutaneous win",
+          "link": "https://www.fiercebiotech.com/biotech/biogen-cushions-twin-phase-3-systemic-lupus-failures-cutaneous-win",
+          "pubDate": "2026-12-03T08:04:00.000Z",
+          "description": "Biogen’s litifilimab has flunked a pair of phase 3 systemic lupus erythematosus trials. But a positive, earlier-than-expected readout from a pivotal study in another indication softened the blow."
+        },
+        {
+          "title": "Ono Pharma ‘remains committed’ to Alzheimer’s pill despite phase 2 fail",
+          "link": "https://www.fiercebiotech.com/biotech/ono-pharma-remains-committed-alzheimers-pill-despite-phase-2-fail",
+          "pubDate": "2026-12-03T05:12:00.000Z",
+          "description": "Ono Pharmaceuticals’ epigenetic regulator has missed the key goal of a phase 2 study in Alzheimer’s disease, but the company said it “remains committed” to the therapy."
+        },
+        {
+          "title": "US life sciences real estate rebounds due to early-stage biotech, manufacturing: report",
+          "link": "https://www.fiercebiotech.com/biotech/us-life-sciences-real-estate-rebounds-largely-due-early-stage-biotech-manufacturing",
+          "pubDate": "2026-12-02T16:05:00.000Z",
+          "description": "Following years of occupancy decline in the U.S.’ biggest biotech hubs, some of the vigor began to return to the life sciences real estate market in 2026, according to a new report."
+        },
+        {
+          "title": "Illumina nabs FDA green light for companion diagnostic to Eli Lilly's Retevmo",
+          "link": "https://www.fiercebiotech.com/medtech/illumina-nabs-fda-green-light-companion-diagnostic-eli-lillys-retevmo",
+          "pubDate": "2026-12-03T02:48:00.000Z",
+          "description": "Illumina has been handed an FDA approval for its TruSight Oncology Comprehensive technology as a companion diagnostic for Eli Lilly's cancer drug Retevmo."
+        },
+        {
+          "title": "Abbott gets FDA approval for next generation AFib Amulet 360 device",
+          "link": "https://www.fiercebiotech.com/medtech/abbott-gets-fda-approval-next-generation-afib-amulet-360-device",
+          "pubDate": "2026-12-03T01:59:00.000Z",
+          "description": "The FDA has approved Abbott’s Amulet 360 Left Atrial Appendage Occluder. The next-generation device designed to reduce the risk of stroke in patients with atrial fibrillation (AFib) not caused by a heart valve issue."
+        },
+        {
+          "title": "VDyne picks up $167M to boost valve replacement tech",
+          "link": "https://www.fiercebiotech.com/medtech/vdyne-picks-167m-boost-valve-replacement-tech",
+          "pubDate": "2026-12-03T01:50:00.000Z",
+          "description": "VDyne has nabbed $167 million to advance its TriNova Transcatheter Tricuspid Valve Replacement system for the treatment of tricuspid regurgitation, a condition where the heart’s tricuspid valve does not close properly and allows blood to flow backward."
+        },
         {
           "title": "Gilead adds targets to Genesis AI alliance in expanded $1.3B deal",
           "link": "https://www.fiercebiotech.com/biotech/gilead-adds-targets-genesis-ai-alliance-expanded-13b-deal",
@@ -57,48 +93,54 @@
           "link": "https://www.fiercebiotech.com/biotech/eli-lilly-arms-itself-biolojic-designs-multibodies-1b-pact",
           "pubDate": "2026-12-01T09:10:00.000Z",
           "description": "Eli Lilly has struck a multispecific antibody discovery and development deal with Biolojic Design, betting more than $1 billion in biobucks to rekindle its relationship with the biotech."
-        },
-        {
-          "title": "Novartis reshuffles top cancer team",
-          "link": "https://www.fiercebiotech.com/biotech/novartis-reshuffles-top-cancer-team",
-          "pubDate": "2026-12-01T09:25:00.000Z",
-          "description": "Novartis is swapping around some of the roles at the forefront of its cancer R&amp;D work, Fierce has learned."
-        },
-        {
-          "title": "MAHA-backed Sara Brenner tapped to replace Kyle Diamantas as acting FDA commissioner",
-          "link": "https://www.fiercebiotech.com/biotech/secretary-kennedy-taps-sara-brenner-new-acting-fda-commissioner",
-          "pubDate": "2026-12-01T09:24:00.000Z",
-          "description": "Sara Brenner, M.D., a MAHA-backed physician who previously served as acting commissioner at the FDA, has been tapped to return to that role as a replacement for Kyle Diamantas."
-        },
-        {
-          "title": "Epilepsy med from Lundbeck’s $2.5B buyout of Longboard reduces seizures in phase 3",
-          "link": "https://www.fiercebiotech.com/biotech/epilepsy-med-center-lundbecks-225b-buyout-londboard-reduces-seizures-phase-3",
-          "pubDate": "2026-12-01T08:34:00.000Z",
-          "description": "Lundbeck’s epilepsy med has reduced seizures in a phase 3 study, validating the company’s $2.5 billion buyout of Longboard Pharmaceuticals."
-        },
-        {
-          "title": "NeoGenomics secures Medicare coverage for RaDaR ST in colorectal cancer",
-          "link": "https://www.fiercebiotech.com/medtech/neogenomics-secures-medicare-coverage-radar-st-colorectal-cancer",
-          "pubDate": "2026-12-01T08:03:00.000Z",
-          "description": "NeoGenomics has obtained Centers for Medicare &amp; Medicaid Services coverage for its RaDaR ST molecular residual disease (MRD) assay in colorectal cancer (CRC)."
-        },
-        {
-          "title": "Johnson & Johnson gets FDA green light for atrial fibrillation treatment platform",
-          "link": "https://www.fiercebiotech.com/medtech/johnson-johnson-gets-fda-green-light-atrial-fibrillation-treatment-platform",
-          "pubDate": "2026-12-01T06:36:00.000Z",
-          "description": "Johnson &amp; Johnson has picked up FDA approval for its VARIPULSE Pro Platform."
-        },
-        {
-          "title": "Shionogi to buy F2G for $800M upfront, doubling down on late-stage antifungal candidate",
-          "link": "https://www.fiercebiotech.com/biotech/shionogi-buy-f2g-800m-doubling-down-late-stage-antifungal-candidate",
-          "pubDate": "2026-12-01T03:20:00.000Z",
-          "description": "Shionogi has struck a deal to buy its partner F2G for $800 million upfront, securing global rights to an antifungal drug candidate that is approaching filings for approval."
         }
       ]
     },
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "Shanghai's JeYou, partner to GSK's RAPT, raises $255M for 40-drug pipeline",
+          "link": "https://endpoints.news/shanghais-jeyou-partner-to-gsks-rapt-raises-255m-for-40-drug-pipeline/",
+          "pubDate": "2026-12-03T14:53:27.000Z",
+          "description": "JeYou Pharmaceuticals has raised a 1.7 billion Chinese Yuan (about $255 million) Series B to advance its pipeline of more than 40 assets, including at least 10 that are already in the clinic and one ..."
+        },
+        {
+          "title": "Four burning questions after Summit's positive global study",
+          "link": "https://endpoints.news/four-burning-questions-after-summits-positive-global-study/",
+          "pubDate": "2026-12-03T14:15:01.000Z",
+          "description": "Summit Therapeutics is one step closer to finding out whether its much-ballyhooed experimental cancer drug will live up to all the hype. The biotech achieved a positive Phase 3 readout for ivonescimab ..."
+        },
+        {
+          "title": "Resolvd raises $7M to fix hospital supply chains with AI",
+          "link": "https://endpoints.news/resolvd-raises-7m-to-fix-hospital-supply-chains-with-ai/",
+          "pubDate": "2026-12-03T13:00:06.000Z",
+          "description": "Plenty of hospitals are investing in AI tools that can help them drive more revenue. The next step, according to Ananth Manivannan, is to use the technology to tackle their costs. ..."
+        },
+        {
+          "title": "J&J, WuXi AppTec expand US presence as Bayer, WuXi Biologics grow in China",
+          "link": "https://endpoints.news/jj-wuxi-apptec-expand-us-presence-as-bayer-wuxi-biologics-grow-in-china/",
+          "pubDate": "2026-12-03T12:52:43.000Z",
+          "description": "J&J's $850M commitment: The drugmaker said it plans to spend nearly $750 million across three facilities in Puerto Rico and more than $100 million on expanding its electrophysiology R&D capabilities in ..."
+        },
+        {
+          "title": "Flagship's Pioneering Medicines enters clinic with Rhythm-like obesity drug",
+          "link": "https://endpoints.news/flagships-pioneering-medicines-enters-clinic-with-rhythm-like-obesity-drug/",
+          "pubDate": "2026-12-03T12:00:14.000Z",
+          "description": "Flagship Pioneering's internal drug development team is finally entering the clinic, about seven years after the biotech incubator set up Pioneering Medicines. And the group is going into what has become one ..."
+        },
+        {
+          "title": "Biogen reports two Phase 3 failures in systemic lupus, success in skin-targeting lupus",
+          "link": "https://endpoints.news/biogen-reports-two-phase-3-failures-in-systemic-lupus-success-in-skin-targeting-lupus/",
+          "pubDate": "2026-12-03T11:55:17.000Z",
+          "description": "Biogen’s experimental lupus drug litifilimab failed a pair of Phase 3 studies in a systemic version of the disease, the company said Thursday. But the therapy succeeded in a separate Phase 3 trial for lupus ..."
+        },
+        {
+          "title": "Blackbird Health raises $32M Series B for pediatric mental health",
+          "link": "https://endpoints.news/exclusive-blackbird-health-raises-32m-series-b-for-pediatric-mental-health/",
+          "pubDate": "2026-12-03T11:00:31.000Z",
+          "description": "Pediatric mental health startup Blackbird Health has raised new funding, Endpoints News learned exclusively. Blackbird treats a range of mental health and neurodevelopmental conditions both virtually and in person for children ages 2 through young ..."
+        },
         {
           "title": "How Luke Miels is driving dealmaking at GSK",
           "link": "https://endpoints.news/how-luke-miels-is-driving-dealmaking-at-gsk/",
@@ -146,54 +188,30 @@
           "link": "https://endpoints.news/dea-permanently-eases-virtual-prescribing-of-controlled-substances/",
           "pubDate": "2026-12-01T18:39:55.000Z",
           "description": "The Drug Enforcement Administration on Monday issued a rule that gives certain healthcare providers a pathway to prescribing controlled medications through telehealth without first seeing a patient in person. But the rule also dropped several ..."
-        },
-        {
-          "title": "Drug pricing protections are starting to show up in pharma licensing deals",
-          "link": "https://endpoints.news/drug-pricing-protections-are-starting-to-show-up-in-pharma-licensing-deals/",
-          "pubDate": "2026-12-01T18:03:03.000Z",
-          "description": "President Donald Trump’s \"most favored nation\" (MFN) pricing policy, which seeks to lower US drug prices by tying them to prices paid in other countries, including those paid in Europe, is complicating licensing negotiations between ..."
-        },
-        {
-          "title": "Is AI care the new telehealth?",
-          "link": "https://endpoints.news/is-ai-care-the-new-telehealth/",
-          "pubDate": "2026-12-01T17:17:55.000Z",
-          "description": "We’ve talked a lot this year about AI doctors — AI systems that treat patient ailments, in place of (or at least in addition to) human clinicians. But every so often, I catch myself thinking: Are ..."
-        },
-        {
-          "title": "Former BeOne exec builds new cancer biotech in up to $1.2B China deal",
-          "link": "https://endpoints.news/former-beone-exec-builds-new-cancer-biotech-in-up-to-1-2b-china-deal/",
-          "pubDate": "2026-12-01T16:03:30.000Z",
-          "description": "Yet another biotech is taking root with an experimental medicine from the R&D labs of China's burgeoning drug development industry. San Carlos, CA-based Bravera Bio is the latest to form, inking an up to $1.19 ..."
-        },
-        {
-          "title": "Lilly's latest AI biotech deal; J&J's Icotyde performs well against Crohn's",
-          "link": "https://endpoints.news/lillys-latest-ai-biotech-deal-jjs-icotyde-performs-well-against-crohns/",
-          "pubDate": "2026-12-01T15:35:45.000Z",
-          "description": "Plus news about Vaxcyte. Eli Lilly partners with AI-focused biotech: Lilly has entered a “multi-target” discovery and development deal with Biolojic Design, an Israel-based biotech using AI to design multi-specific antibodies ..."
-        },
-        {
-          "title": "Roche bets big on NLRP3 inflammasome inhibitor for Alzheimer’s",
-          "link": "https://endpoints.news/roche-bets-big-on-nlrp3-inflammasome-inhibitor-for-alzheimers/",
-          "pubDate": "2026-12-01T15:26:08.000Z",
-          "description": "Roche is gearing up for the biggest test yet of an intriguing hypothesis that puts rampant inflammation at the center of the fight against Alzheimer’s disease. The company’s new study will examine a daily pill ..."
-        },
-        {
-          "title": "Inside $22B voice AI startup ElevenLabs' push into healthcare",
-          "link": "https://endpoints.news/inside-22b-voice-ai-startup-elevenlabs-push-into-healthcare/",
-          "pubDate": "2026-12-01T14:03:49.000Z",
-          "description": "ElevenLabs, a startup known for supplying humanlike voices for companies to use in their own apps and tools, has shifted to building and running AI voice agents in healthcare. It's selling its technology, built on ..."
-        },
-        {
-          "title": "AbbVie shrugs off psychedelic's mixed results, plans Phase 3 trial",
-          "link": "https://endpoints.news/abbvie-shrugs-off-psychedelics-mixed-results-plans-phase-3-trial/",
-          "pubDate": "2026-12-01T14:01:51.000Z",
-          "description": "AbbVie’s psychedelic compound bretisilocin missed a key endpoint in a mid-stage depression study. But that hasn’t stalled the company’s Phase 3 plans. Patients who got a 10 mg dose of bretisilocin had a larger drop ..."
         }
       ]
     },
     "statnews": {
       "name": "STAT News (Biotech)",
       "items": [
+        {
+          "title": "STAT+: GSK tests Shingrix in heart attack, stroke trial",
+          "link": "https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/?utm_campaign=rss",
+          "pubDate": "2026-12-03T13:15:43.000Z",
+          "description": "GSK said that it had started a Phase 3 study testing whether its blockbuster shingles vaccine Shingrix can also reduce the risk of heart attack and stroke."
+        },
+        {
+          "title": "STAT+: Biogen reports mixed outcomes from trials of lupus drug",
+          "link": "https://www.statnews.com/2026/12/03/biogen-lupus-drug-litifilimab-trial-mixed-results/?utm_campaign=rss",
+          "pubDate": "2026-12-03T11:55:00.000Z",
+          "description": "Biogen reported mixed outcomes from late-stage clinical trials evaluating an experimental immunology drug seen as an important growth driver."
+        },
+        {
+          "title": "STAT+: The fragility of ImmunityBio’s brain tumor survival data",
+          "link": "https://www.statnews.com/2026/12/03/immunitybio-patrick-soon-shiong-cancer-therapy-trial/?utm_campaign=rss",
+          "pubDate": "2026-12-03T11:30:00.000Z",
+          "description": "Billionaire physician Patrick Soon-Shiong, the majority owner of ImmunityBio, has a theory on his company's cancer treatment. A closer look raises questions."
+        },
         {
           "title": "STAT+: CatalYm, whose experimental cancer drug is being closely watched, raises $153 million",
           "link": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/?utm_campaign=rss",
@@ -265,24 +283,6 @@
           "link": "https://www.statnews.com/2026/11/25/biotech-news-fda-approves-cogents-drug-for-rare-stomach-cancer/?utm_campaign=rss",
           "pubDate": "2026-11-25T20:44:15.000Z",
           "description": "Cogent Biosciences won FDA clearance for its stomach cancer treatment, in combination with a much older drug from Pfizer called Sutent."
-        },
-        {
-          "title": "Opinion: Washington and Beijing are building walls around biotechnology. That’s the wrong approach",
-          "link": "https://www.statnews.com/2026/11/25/us-china-biotech-race-policy-data/?utm_campaign=rss",
-          "pubDate": "2026-11-25T09:30:00.000Z",
-          "description": "“Data show that the U.S.-China contest in biotechnology is not one race but several,” writes Michael S. Kinch."
-        },
-        {
-          "title": "STAT+: Roche’s potential breast cancer blockbuster drug wins second FDA nod",
-          "link": "https://www.statnews.com/2026/11/24/biotech-news-roche-potential-breast-cancer-blockbluster-drug-wins-second-fda-nod/?utm_campaign=rss",
-          "pubDate": "2026-11-24T14:26:07.000Z",
-          "description": "Roche's breast cancer pill has picked up its second FDA clearance in a week, this time in early-stage breast cancer for use after surgery."
-        },
-        {
-          "title": "STAT+: Medicare estimates $9.2 billion in savings from third round of negotiated drug prices",
-          "link": "https://www.statnews.com/2026/11/23/medicare-drug-price-negotiations-announcement-third-round/?utm_campaign=rss",
-          "pubDate": "2026-11-24T00:19:48.000Z",
-          "description": "The Trump administration said that the federal government will save $9.2 billion on drugs purchased through Medicare next year as a result of price negotiations."
         }
       ]
     },
@@ -299,7 +299,7 @@
           "title": "Cancer specialist CatalYm reloads with $153M",
           "link": "https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063/",
           "pubDate": "2026-12-02T14:14:00.000Z",
-          "description": "CatalYm is betting that its lead drug&nbsp;visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting disorder called cachexia."
+          "description": "CatalYm is betting that its lead drug&nbsp;visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting condition called cachexia."
         },
         {
           "title": "Alterome banks $140M in search of a better KRAS drug",
