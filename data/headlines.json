@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:44:48.573Z",
+  "generatedAt": "2026-12-03T05:03:24.304Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -15,6 +15,12 @@
           "link": "https://www.fiercebiotech.com/biotech/catalym-raises-153m-race-pfizer-oncology-opportunity",
           "pubDate": "2026-12-02T09:06:00.000Z",
           "description": "CatalYm has raised a 140.8 million euro ($153 million) series E round, securing funding for a late-phase oncology race with Pfizer."
+        },
+        {
+          "title": "Fierce Biotech Layoff Tracker 2026: Novo shrinks Denmark-based strategy team",
+          "link": "https://www.fiercebiotech.com/biotech/fierce-biotech-layoff-tracker-2026",
+          "pubDate": "2025-12-23T10:11:00.000Z",
+          "description": "As always, if you know of layoffs occurring at a biotech, please reach out to the Fierce Biotech editorial team."
         },
         {
           "title": "Fierce Biotech Fundraising Tracker '26: CatalYm raises $153M to race Pfizer; Alterome bags $140M series C",
@@ -87,18 +93,24 @@
           "link": "https://www.fiercebiotech.com/biotech/shionogi-buy-f2g-800m-doubling-down-late-stage-antifungal-candidate",
           "pubDate": "2026-12-01T03:20:00.000Z",
           "description": "Shionogi has struck a deal to buy its partner F2G for $800 million upfront, securing global rights to an antifungal drug candidate that is approaching filings for approval."
-        },
-        {
-          "title": "Biogen follows Lilly’s lead by penning $515M LNP deal with China’s Metis TechBio",
-          "link": "https://www.fiercebiotech.com/biotech/biogen-follows-lillys-lead-penning-515m-lnp-deal-chinas-metis-techbio",
-          "pubDate": "2026-12-01T03:00:00.000Z",
-          "description": "Biogen has followed in the footsteps of Eli Lilly by seeking to access Metis TechBio’s AI drug delivery platform to develop muscle-targeted lipid nanoparticle therapies."
         }
       ]
     },
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "How Luke Miels is driving dealmaking at GSK",
+          "link": "https://endpoints.news/how-luke-miels-is-driving-dealmaking-at-gsk/",
+          "pubDate": "2026-12-02T17:01:21.000Z",
+          "description": "GSK expects to be at least as active in dealmaking next year as it has been in 2026, its business development chief said. That's been driven in large part by CEO Luke Miels, who took ..."
+        },
+        {
+          "title": "BBOT's stock sinks on KRAS info; Boehringer, Gates Ventures lead new consortium",
+          "link": "https://endpoints.news/bbots-stock-sinks-on-kras-info-boehringer-gates-ventures-lead-new-consortium/",
+          "pubDate": "2026-12-02T16:37:35.000Z",
+          "description": "Plus news about Premji Invest, Gilead, Genesis Molecular AI and Novo. BBOT’s RAS data: Analysts and investors weren't impressed with the early data BridgeBio Oncology Therapeutics provided Monday about its oral ..."
+        },
         {
           "title": "Q&A: Chronicle Bio CEO Fidji Simo on tackling POTS, ME/CFS, long Covid",
           "link": "https://endpoints.news/qa-chronicle-bio-ceo-fidji-simo-on-tackling-pots-me-cfs-long-covid/",
@@ -176,18 +188,6 @@
           "link": "https://endpoints.news/abbvie-shrugs-off-psychedelics-mixed-results-plans-phase-3-trial/",
           "pubDate": "2026-12-01T14:01:51.000Z",
           "description": "AbbVie’s psychedelic compound bretisilocin missed a key endpoint in a mid-stage depression study. But that hasn’t stalled the company’s Phase 3 plans. Patients who got a 10 mg dose of bretisilocin had a larger drop ..."
-        },
-        {
-          "title": "Can an mRNA cancer vaccine cure a form of NSCLC? These researchers are putting it to a test",
-          "link": "https://endpoints.news/can-an-mrna-cancer-vaccine-cure-a-form-of-nsclc-these-researchers-are-putting-it-to-a-test/",
-          "pubDate": "2026-12-01T14:00:06.000Z",
-          "description": "A slate of ALK tyrosine kinase inhibitors has prolonged the lives of patients diagnosed with advanced ALK+ non-small cell lung cancer. But they can’t cure metastatic disease. The residual cancer cells adapt and inevitably boomerang ..."
-        },
-        {
-          "title": "Pharming reports positive Phase 2 immunodeficiency trial data, eyes blockbuster potential",
-          "link": "https://endpoints.news/pharming-reports-positive-phase-2-immunodeficiency-trial-data-eyes-blockbuster-potential/",
-          "pubDate": "2026-12-01T12:01:53.000Z",
-          "description": "Pharming said its selective PI3Kδ inhibitor has improved symptoms of common variable immunodeficiency (CVID) in a Phase 2 study, bolstering the company’s plans to pursue approval through a single registrational trial. The Dutch drugmaker’s leniolisib ..."
         }
       ]
     },
@@ -290,10 +290,16 @@
       "name": "BioPharma Dive",
       "items": [
         {
+          "title": "Argenx, with new data, unlocks a second major drug franchise",
+          "link": "https://www.biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123/",
+          "pubDate": "2026-12-02T15:42:00.000Z",
+          "description": "Phase 3 findings surpassed Wall Street&rsquo;s expectations and indicated Argenx&rsquo;s therapy, empasiprubart, could become a new treatment standard for a rare, muscle-weakening condition."
+        },
+        {
           "title": "Cancer specialist CatalYm reloads with $153M",
           "link": "https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063/",
           "pubDate": "2026-12-02T14:14:00.000Z",
-          "description": "CatalYm is betting that its lead drug&nbsp;visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting condition called cachexia."
+          "description": "CatalYm is betting that its lead drug&nbsp;visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting disorder called cachexia."
         },
         {
           "title": "Alterome banks $140M in search of a better KRAS drug",
@@ -342,18 +348,54 @@
           "link": "https://www.biopharmadive.com/news/novartis-remibrutinib-rhapsido-hidradentitis-suppurativa-study-results/875846/",
           "pubDate": "2026-11-30T17:05:00.000Z",
           "description": "The findings fueled doubt about a possible approval in hidradenitis suppurativa for Rhapsido, a drug Novartis sees eventually generating $4 billion in peak yearly sales."
-        },
-        {
-          "title": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
-          "link": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
-          "pubDate": "2026-11-30T15:40:00.000Z",
-          "description": "Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex&rsquo;s IgA nephropathy drug at a commercial disadvantage. Elsewhere, a J&amp;J buyout paid dividends."
         }
       ]
     },
     "gen": {
       "name": "GEN",
       "items": [
+        {
+          "title": "How Dopamine Modulates Body Movement in Mice May Provide Insights into Parkinson’s",
+          "link": "https://www.genengnews.com/topics/translational-medicine/how-dopamine-modulates-body-movement-in-mice-may-provide-insights-into-parkinsons/",
+          "pubDate": "2026-12-02T20:59:04.000Z",
+          "description": "A study in mice found that dopamine can adjust the speed of movement in response to changing circumstances, providing insights that could help better understand movement disorders such as Parkinson’s disease, where changes in dopamine activity can lead to either too much or too little movement. The post How Dopamine Modulates Body Movement in Mice May Provide Insights into Parkinson’s appeared fir"
+        },
+        {
+          "title": "5 Signs the Life Sciences Real Estate Market Is Starting to Turn the Corner",
+          "link": "https://www.genengnews.com/topics/drug-discovery/5-signs-the-life-sciences-real-estate-market-is-starting-to-turn-the-corner/",
+          "pubDate": "2026-12-02T20:35:33.000Z",
+          "description": "Companies were actively seeking approximately 13.3 million square feet of lab/R&D space across the nation’s top 13 life sciences clusters by the end of Q3, representing a nearly 2.8 million-square-foot increase from the prior quarter. The post 5 Signs the Life Sciences Real Estate Market Is Starting to Turn the Corner appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
+        {
+          "title": "Enhancing the Stability of Lactobacillus crispatus for Vaginal Probiotic Therapies",
+          "link": "https://www.genengnews.com/topics/infectious-diseases/enhancing-the-stability-of-lactobacillus-crispatus-for-vaginal-probiotic-therapies/",
+          "pubDate": "2026-12-02T20:20:23.000Z",
+          "description": "Researchers developed an inexpensive, heat-resistant formulation that enables beneficial vaginal bacteria, Lactobacillus crispatus, to survive extreme temperatures without refrigeration, potentially improving accessibility to probiotic therapies for reproductive health. The post Enhancing the Stability of Lactobacillus crispatus for Vaginal Probiotic Therapies appeared first on GEN - Genetic Engin"
+        },
+        {
+          "title": "French Research Center Seeks Greater AAV Production Efficiency",
+          "link": "https://www.genengnews.com/topics/bioprocessing/french-research-center-seeks-greater-aav-production-efficiency/",
+          "pubDate": "2026-12-02T17:00:53.000Z",
+          "description": "Adeno-associated viral vector production is treading the path of older technologies, with a need for efficiency gains, especially in upstream production. French research center Généthon is taking up the challenge. The post French Research Center Seeks Greater AAV Production Efficiency appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
+        {
+          "title": "Bioprocess Impeller Performance Averages Hide Hot Spots",
+          "link": "https://www.genengnews.com/topics/bioprocessing/bioprocess-impeller-performance-averages-hide-hot-spots/",
+          "pubDate": "2026-12-02T17:00:50.000Z",
+          "description": "Bioreactor scale-up affects impeller performance, so bioprocess engineers should consider their types, placements, and configurations. Research reports that the lowest average shear rates may have the highest peak shears, and vice versa. The post Bioprocess Impeller Performance Averages Hide Hot Spots appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
+        {
+          "title": "China’s Cell Therapy Speed Has a Catch",
+          "link": "https://www.genengnews.com/topics/bioprocessing/chinas-cell-therapy-speed-has-a-catch/",
+          "pubDate": "2026-12-02T17:00:40.000Z",
+          "description": "China can accelerate first-in-human cell therapy trials, but the fastest start may complicate manufacturing later. CTMC CEO Jason Bock explains why site transfers, imperfect assays, and lost clinical learning deserve attention before developers commit overseas. The post China’s Cell Therapy Speed Has a Catch appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
+        {
+          "title": "Integration and Automation Key for Personalized Med Makers",
+          "link": "https://www.genengnews.com/topics/bioprocessing/integration-and-automation-key-for-personalized-med-makers/",
+          "pubDate": "2026-12-02T17:00:12.000Z",
+          "description": "Cost control is challenging to achieve at small scale, according to tech firm and Moderna partner VERDOT, which says automation, combining unit operations, and process simplification are key to making the economics make sense. The post Integration and Automation Key for Personalized Med Makers appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
         {
           "title": "AI Uses Whole-Genome Sequencing to Predict DNA Repair Defects in Tumors",
           "link": "https://www.genengnews.com/topics/cancer/ai-uses-whole-genome-sequencing-to-predict-dna-repair-defects-in-tumors/",
@@ -371,48 +413,6 @@
           "link": "https://www.genengnews.com/topics/translational-medicine/reduced-axonal-translation-may-reveal-ways-to-counter-aging-effects-in-mice/",
           "pubDate": "2026-12-01T20:42:33.000Z",
           "description": "Studying cultures of neurons from adolescent and older adult mice, researchers discovered a reduction of axonal translation with age, shedding light on its relationship with mitochondrial energy production, and presenting a potential future therapeutic avenue for supporting cellular health and longevity. The post Reduced Axonal Translation May Reveal Ways to Counter Aging Effects in Mice appeared "
-        },
-        {
-          "title": "What Are the Cells Trying to Tell Us?",
-          "link": "https://www.genengnews.com/multimedia/podcasts/gencast/what-are-the-cells-trying-to-tell-us/",
-          "pubDate": "2026-12-01T16:14:15.000Z",
-          "description": "In episode 2 of our 3-part podcast series, Antia Veal, PhD (Senior Field Application Scientist, Molecular Devices) discusses how researchers translate cellular responses into meaningful biological insights using advanced technology. The post What Are the Cells Trying to Tell Us? appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "New Technology Strategy Opens New Opportunities for MilliporeSigma",
-          "link": "https://www.genengnews.com/topics/bioprocessing/new-technology-strategy-opens-new-opportunities-for-milliporesigma/",
-          "pubDate": "2026-12-01T14:22:40.000Z",
-          "description": "In May, CEO Kai Beckmann led Merck KGaA executives in announcing a four-prong strategy for “creating sustainable value and growth,” based on combining biology, chemistry, and physics, with data and artificial intelligence (AI), and enabled by “enhanced company integration for speed and scale.” The post New Technology Strategy Opens New Opportunities for MilliporeSigma appeared first on GEN - Genet"
-        },
-        {
-          "title": "Drug-Antidote Strategy Could Expand Antibiotic Discovery by Making Toxic Drugs Safer",
-          "link": "https://www.genengnews.com/topics/infectious-diseases/drug-antidote-strategy-could-expand-antibiotic-discovery-by-making-toxic-drugs-safer/",
-          "pubDate": "2026-11-30T19:08:47.000Z",
-          "description": "Researchers developed a two-phase drug conjugate and antidote strategy to improving the safety of existing drugs that are otherwise too toxic to consider as antibiotics candidates. The post Drug-Antidote Strategy Could Expand Antibiotic Discovery by Making Toxic Drugs Safer appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "Joe Beechem’s Next Chapter: Barcodia Aims to Transform Spatial Proteomics",
-          "link": "https://www.genengnews.com/topics/omics/joe-beechems-next-chapter-barcodia-aims-to-transform-spatial-proteomics/",
-          "pubDate": "2026-11-30T19:06:36.000Z",
-          "description": "Spatial biology pioneer Joe Beechem, PhD, launches Barcodia, a startup developing next-generation spatial proteomics tools designed to dramatically expand protein measurement capabilities and uncover new biological insights. The post Joe Beechem’s Next Chapter: Barcodia Aims to Transform Spatial Proteomics appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "Points of Attack: Lilly, Stipple Bio Launch Up-to-$5.9B Cancer Collaboration, Using a Platform That Imitates Art",
-          "link": "https://www.genengnews.com/topics/cancer/points-of-attack-lilly-stipple-bio-launch-up-to-5-9b-cancer-collaboration-using-a-platform-that-imitates-art/",
-          "pubDate": "2026-11-30T14:59:32.000Z",
-          "description": "Stipple has agreed to apply its Pointillist platform and research expertise to discover tumor-specific cell surface epitope binders. Lilly in turn has agreed to combine its own oncology technologies with Stipple’s binders to advance compounds across multiple modalities. The post Points of Attack: Lilly, Stipple Bio Launch Up-to-$5.9B Cancer Collaboration, Using a Platform That Imitates Art appeare"
-        },
-        {
-          "title": "Engineered Medical Gloves Cut Bacterial Transmission by Up to 99%",
-          "link": "https://www.genengnews.com/topics/infectious-diseases/engineered-medical-gloves-cut-bacterial-transmission-by-up-to-99/",
-          "pubDate": "2026-11-25T19:00:47.000Z",
-          "description": "Researchers developed innovative medical gloves with microscopic fluid-repelling surfaces that reduce bacterial attachment and transmission by up to 99%, potentially helping prevent hospital-acquired infections. The post Engineered Medical Gloves Cut Bacterial Transmission by Up to 99% appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "CGT Manufacturing Success in Asia Requires Standardization and Flexibility",
-          "link": "https://www.genengnews.com/topics/bioprocessing/cgt-manufacturing-success-in-asia-requires-standardization-and-flexibility/",
-          "pubDate": "2026-11-25T16:59:23.000Z",
-          "description": "Asia's CGT therapy pipeline is expanding rapidly, but the region's fragmented regulatory, manufacturing, and supply-chain landscape creates a distinctive challenge: how to build processes that are standardized enough to be reproducible. The post CGT Manufacturing Success in Asia Requires Standardization and Flexibility appeared first on GEN - Genetic Engineering and Biotechnology News."
         }
       ]
     },
