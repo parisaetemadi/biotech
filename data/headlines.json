@@ -1,9 +1,63 @@
 {
-  "generatedAt": "2026-12-04T05:58:16.365Z",
+  "generatedAt": "2026-12-04T21:10:31.388Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
       "items": [
+        {
+          "title": "'The Top Line': What went down at London Life Sciences Week?",
+          "link": "https://www.fiercebiotech.com/biotech/top-line-what-went-down-london-life-sciences-week",
+          "pubDate": "2026-12-04T10:28:00.000Z",
+          "description": "The biopharma world descended on London once again in November, and Fierce’s James Waldron and Ben Adams were both there to take the temperature of the industry."
+        },
+        {
+          "title": "BMS cuts ribbon at new $530M cancer R&D facility in San Diego",
+          "link": "https://www.fiercebiotech.com/biotech/bms-cuts-ribbon-new-530m-rd-home-san-diego",
+          "pubDate": "2026-12-04T09:26:00.000Z",
+          "description": "Bristol Myers Squibb has opened the doors to its brand-new $530 million R&amp;D campus in San Diego, which will serve as the pharma giant’s flagship facility for cancer-focused scientific discovery."
+        },
+        {
+          "title": "Chutes & Ladders—Biogen vet tapped to steer Alnylam through market challenges",
+          "link": "https://www.fiercebiotech.com/biotech/chutes-ladders-biogen-vet-tapped-steer-alnylam-through-rough-waters",
+          "pubDate": "2026-12-03T15:53:00.000Z",
+          "description": "Biogen's head of North America will become the commercial lead at Alnylam. Novartis' oncology development chief is transitioning again after just 14 months. GSK's oncology leader of six years is heading for BioNTech. And more."
+        },
+        {
+          "title": "‘Our partners need help’: Why Blackstone is bankrolling Big Pharmas’ R&D budgets",
+          "link": "https://www.fiercebiotech.com/biotech/our-partners-need-help-why-blackstone-bankrolling-big-pharmas-rd-budgets",
+          "pubDate": "2026-11-28T05:18:00.000Z",
+          "description": "It’s been a busy year for Blackstone Life Sciences (BXLS). As the life sciences private investment platform of Blackstone—which touts itself as the world’s leading alternative asset manager—BXLS has financed some of the biggest deals in Big Pharma."
+        },
+        {
+          "title": "FDA approves Boston Scientific’s coronary disease device",
+          "link": "https://www.fiercebiotech.com/medtech/fda-approves-boston-scientifics-coronary-disease-device",
+          "pubDate": "2026-12-04T08:12:00.000Z",
+          "description": "Boston Scientific has received FDA approval for the SEISMIQ 4CE Coronary Intravascular Lithotripsy (IVL) Catheter for patients with severely calcified coronary artery disease (CAD)."
+        },
+        {
+          "title": "‘Altruistic or opportunistic’: Researchers shed light on how cancer cells fuel their survival",
+          "link": "https://www.fiercebiotech.com/research/altruistic-or-opportunistic-how-cancer-cells-use-surrounding-cells-fuel-their-survival",
+          "pubDate": "2026-12-03T11:45:00.000Z",
+          "description": "A recent Nature Cancer study from the University of Southern Denmark challenged a longstanding theory of cancer growth, showing that cancer cells unable to produce dTMP tap surrounding cells to fuel their own proliferation."
+        },
+        {
+          "title": "Verily Health chief executive hits the exit as CTO Scott Burke takes reins",
+          "link": "https://www.fiercebiotech.com/medtech/verily-health-chief-executive-hits-exit-cto-scott-burke-picks-reins",
+          "pubDate": "2026-12-04T02:38:00.000Z",
+          "description": "Verily Health’s CEO Stephen Gillett is stepping down for “another opportunity outside the company.”"
+        },
+        {
+          "title": "China's JeYou raises another megaround via $255M series B to advance 10 clinical-stage programs",
+          "link": "https://www.fiercebiotech.com/biotech/chinas-jeyou-picks-255m-series-b",
+          "pubDate": "2026-12-03T16:19:00.000Z",
+          "description": "JeYou Pharmaceuticals has secured 1.7 billion yuan ($255 million) in a series B financing round, marking the Shanghai biopharma's second raise of the year."
+        },
+        {
+          "title": "Fierce Biotech Layoff Tracker 2026: Ardelyx trims 20% of staff; Novo shrinks Denmark-based team",
+          "link": "https://www.fiercebiotech.com/biotech/fierce-biotech-layoff-tracker-2026",
+          "pubDate": "2025-12-23T10:11:00.000Z",
+          "description": "As always, if you know of layoffs occurring at a biotech, please reach out to the Fierce Biotech editorial team."
+        },
         {
           "title": "Lemba debuts with RNA-silencing platform, plan for series of spinouts",
           "link": "https://www.fiercebiotech.com/biotech/lemba-debuts-rna-silencing-platform-spinout-plans",
@@ -39,66 +93,42 @@
           "link": "https://www.fiercebiotech.com/biotech/us-life-sciences-real-estate-rebounds-largely-due-early-stage-biotech-manufacturing",
           "pubDate": "2026-12-02T16:05:00.000Z",
           "description": "Following years of occupancy decline in the U.S.’ biggest biotech hubs, some of the vigor began to return to the life sciences real estate market in 2026, according to a new report."
-        },
-        {
-          "title": "Illumina nabs FDA green light for companion diagnostic to Eli Lilly's Retevmo",
-          "link": "https://www.fiercebiotech.com/medtech/illumina-nabs-fda-green-light-companion-diagnostic-eli-lillys-retevmo",
-          "pubDate": "2026-12-03T02:48:00.000Z",
-          "description": "Illumina has been handed an FDA approval for its TruSight Oncology Comprehensive technology as a companion diagnostic for Eli Lilly's cancer drug Retevmo."
-        },
-        {
-          "title": "Abbott gets FDA approval for next generation AFib Amulet 360 device",
-          "link": "https://www.fiercebiotech.com/medtech/abbott-gets-fda-approval-next-generation-afib-amulet-360-device",
-          "pubDate": "2026-12-03T01:59:00.000Z",
-          "description": "The FDA has approved Abbott’s Amulet 360 Left Atrial Appendage Occluder. The next-generation device designed to reduce the risk of stroke in patients with atrial fibrillation (AFib) not caused by a heart valve issue."
-        },
-        {
-          "title": "VDyne picks up $167M to boost valve replacement tech",
-          "link": "https://www.fiercebiotech.com/medtech/vdyne-picks-167m-boost-valve-replacement-tech",
-          "pubDate": "2026-12-03T01:50:00.000Z",
-          "description": "VDyne has nabbed $167 million to advance its TriNova Transcatheter Tricuspid Valve Replacement system to treat tricuspid regurgitation, a condition where the heart’s tricuspid valve does not close properly and allows blood to flow backward."
-        },
-        {
-          "title": "Gilead adds targets to Genesis AI alliance in expanded $1.3B deal",
-          "link": "https://www.fiercebiotech.com/biotech/gilead-adds-targets-genesis-ai-alliance-expanded-13b-deal",
-          "pubDate": "2026-12-02T09:32:00.000Z",
-          "description": "Gilead has expanded its collaboration with Genesis Molecular AI, paying $25 million upfront and swelling the milestones up to $1.3 billion to add two targets to the alliance."
-        },
-        {
-          "title": "CatalYm raises $153M to race Pfizer for oncology opportunity",
-          "link": "https://www.fiercebiotech.com/biotech/catalym-raises-153m-race-pfizer-oncology-opportunity",
-          "pubDate": "2026-12-02T09:06:00.000Z",
-          "description": "CatalYm has raised a 140.8 million euro ($153 million) series E round, securing funding for a late-phase oncology race with Pfizer."
-        },
-        {
-          "title": "Fierce Biotech Layoff Tracker 2026: Novo shrinks Denmark-based strategy team",
-          "link": "https://www.fiercebiotech.com/biotech/fierce-biotech-layoff-tracker-2026",
-          "pubDate": "2025-12-23T10:11:00.000Z",
-          "description": "As always, if you know of layoffs occurring at a biotech, please reach out to the Fierce Biotech editorial team."
-        },
-        {
-          "title": "Fierce Biotech Fundraising Tracker '26: CatalYm raises $153M to race Pfizer; Alterome bags $140M series C",
-          "link": "https://www.fiercebiotech.com/biotech/fierce-biotech-fundraising-tracker-26",
-          "pubDate": "2025-12-22T15:30:00.000Z",
-          "description": "The Fierce Biotech Fundraising Tracker records venture capital rounds of $50 million or more secured by biotechs."
-        },
-        {
-          "title": "Alterome picks up $140M series C to advance oral KRAS solid tumor drug through clinic",
-          "link": "https://www.fiercebiotech.com/biotech/alterome-picks-140m-series-c-carry-kras-candidate-past-early-stages",
-          "pubDate": "2026-12-01T14:48:00.000Z",
-          "description": "Precision oncology biotech Alterome Therapeutics has raked in a $140 million series C round to support an early-stage clinical KRAS inhibitor for solid tumors."
-        },
-        {
-          "title": "Quantum-focused biotech Qubit Pharma shuts down after 6 years",
-          "link": "https://www.fiercebiotech.com/biotech/quantum-focused-biotech-qubit-closes-after-6-years",
-          "pubDate": "2026-12-02T05:41:00.000Z",
-          "description": "Quantum computing may eventually become the future of drug development, but one biotech won’t be around to see that world come into being."
         }
       ]
     },
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "FDA plans to revisit oversight, standards for mRNA vaccines",
+          "link": "https://endpoints.news/fda-plans-to-revisit-oversight-standards-for-mrna-vaccines/",
+          "pubDate": "2026-12-04T19:03:05.000Z",
+          "description": "The Food and Drug Administration plans to strengthen oversight and quality control standards for mRNA vaccines and other new technologies, the agency said in a statement released this week. The Wednesday"
+        },
+        {
+          "title": "Jazz says epilepsy drug achieved 'profound' reduction in seizures in early study",
+          "link": "https://endpoints.news/jazz-says-epilepsy-drug-achieved-profound-reduction-in-seizures-in-early-study/",
+          "pubDate": "2026-12-04T16:01:02.000Z",
+          "description": "Jazz Pharmaceuticals said its experimental drug JZP6979 reduced seizure frequency by at least 50% in a small group of patients with a rare form of genetic epilepsy. The results came from the first 11 patients ..."
+        },
+        {
+          "title": "Details about gene therapy death raise questions about brain-targeting approach",
+          "link": "https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/",
+          "pubDate": "2026-12-04T15:00:10.000Z",
+          "description": "Last year, a promising new technology for delivering genes into the brain through a simple blood infusion led to a young child’s death. The therapy, developed by Capsida Biotherapeutics, was the first in a coming ..."
+        },
+        {
+          "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
+          "link": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/",
+          "pubDate": "2026-12-04T14:57:14.000Z",
+          "description": "Plus, news about Johnson & Johnson, Incyte and Heron Therapeutics. Roche's 'potential' cybersecurity incident: The drugmaker activated its incident response protocols as part of its standard processes, a spokesperson told Endpoints News. \"We are actively ..."
+        },
+        {
+          "title": "Biogen exec to lead commercial team at Alnylam; Bristol Myers CFO is leaving for Coca-Cola",
+          "link": "https://endpoints.news/biogen-exec-to-lead-commercial-team-at-alnylam-bristol-myers-cfo-is-leaving-for-coca-cola/",
+          "pubDate": "2026-12-04T12:00:53.000Z",
+          "description": "→ Alnylam’s search for a new commercial lead is over after less than a month: The biotech said Thursday that it has hired Alisha Alaimo as its new chief commercialization ..."
+        },
         {
           "title": "Auchincloss steers away from IRA, proposes four new drug bills",
           "link": "https://endpoints.news/auchincloss-steers-away-from-ira-proposes-four-new-drug-bills/",
@@ -158,42 +188,18 @@
           "link": "https://endpoints.news/biogen-reports-two-phase-3-failures-in-systemic-lupus-success-in-skin-targeting-lupus/",
           "pubDate": "2026-12-03T11:55:17.000Z",
           "description": "Biogen’s experimental lupus drug litifilimab failed a pair of Phase 3 studies in a systemic version of the disease, the company said Thursday. But the therapy succeeded in a separate Phase 3 trial for lupus ..."
-        },
-        {
-          "title": "Blackbird Health raises $32M Series B for pediatric mental health",
-          "link": "https://endpoints.news/exclusive-blackbird-health-raises-32m-series-b-for-pediatric-mental-health/",
-          "pubDate": "2026-12-03T11:00:31.000Z",
-          "description": "Pediatric mental health startup Blackbird Health has raised new funding, Endpoints News learned exclusively. Blackbird treats a range of mental health and neurodevelopmental conditions both virtually and in person for children ages 2 through young ..."
-        },
-        {
-          "title": "How Luke Miels is driving dealmaking at GSK",
-          "link": "https://endpoints.news/how-luke-miels-is-driving-dealmaking-at-gsk/",
-          "pubDate": "2026-12-02T17:01:21.000Z",
-          "description": "GSK expects to be at least as active in dealmaking next year as it has been in 2026, its business development chief said. That's been driven in large part by CEO Luke Miels, who took ..."
-        },
-        {
-          "title": "BBOT's stock sinks on KRAS info; Boehringer, Gates Ventures lead new consortium",
-          "link": "https://endpoints.news/bbots-stock-sinks-on-kras-info-boehringer-gates-ventures-lead-new-consortium/",
-          "pubDate": "2026-12-02T16:37:35.000Z",
-          "description": "Plus news about Premji Invest, Gilead, Genesis Molecular AI and Novo. BBOT’s RAS data: Analysts and investors weren't impressed with the early data BridgeBio Oncology Therapeutics provided Monday about its oral ..."
-        },
-        {
-          "title": "Q&A: Chronicle Bio CEO Fidji Simo on tackling POTS, ME/CFS, long Covid",
-          "link": "https://endpoints.news/qa-chronicle-bio-ceo-fidji-simo-on-tackling-pots-me-cfs-long-covid/",
-          "pubDate": "2026-12-02T14:00:31.000Z",
-          "description": "This summer, Fidji Simo’s tech career took a backseat to her illness. Diagnosed in 2019 with POTS, or postural orthostatic tachycardia syndrome, Simo was able to balance her illness with high-pressure jobs for a time ..."
-        },
-        {
-          "title": "CatalYm collects $153M for cancer cachexia competition with Pfizer",
-          "link": "https://endpoints.news/catalym-collects-153m-for-cancer-cachexia-competition-with-pfizer/",
-          "pubDate": "2026-12-02T12:00:25.000Z",
-          "description": "A single-drug German biotech with 70 employees is betting it can keep pace with Pfizer in cancer cachexia — and it just raised €140.8 million ($153 million) to try. CatalYm's Series E marked the industry's second ..."
         }
       ]
     },
     "statnews": {
       "name": "STAT News (Biotech)",
       "items": [
+        {
+          "title": "STAT+: FDA approves first drug for CNS lymphoma",
+          "link": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/?utm_campaign=rss",
+          "pubDate": "2026-12-04T17:17:37.000Z",
+          "description": "The FDA has approved the first drug specifically used to treat primary central nervous system lymphoma — a rare, aggressive cancer."
+        },
         {
           "title": "STAT+: GSK tests Shingrix in heart attack, stroke trial",
           "link": "https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/?utm_campaign=rss",
@@ -277,18 +283,30 @@
           "link": "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/?utm_campaign=rss",
           "pubDate": "2026-11-27T16:00:54.000Z",
           "description": "The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns."
-        },
-        {
-          "title": "STAT+: FDA approves Cogent’s drug for rare stomach cancer",
-          "link": "https://www.statnews.com/2026/11/25/biotech-news-fda-approves-cogents-drug-for-rare-stomach-cancer/?utm_campaign=rss",
-          "pubDate": "2026-11-25T20:44:15.000Z",
-          "description": "Cogent Biosciences won FDA clearance for its stomach cancer treatment, in combination with a much older drug from Pfizer called Sutent."
         }
       ]
     },
     "biopharmadive": {
       "name": "BioPharma Dive",
       "items": [
+        {
+          "title": "The week in charts: the FDA’s revolving door",
+          "link": "https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410/",
+          "pubDate": "2026-12-04T16:09:00.000Z",
+          "description": "The latest installment in BioPharma Dive&rsquo;s visualization-focused series examines the unprecedented level of turnover within the FDA&rsquo;s highest ranks."
+        },
+        {
+          "title": "Google deepens clinical AI push with new open model for developers",
+          "link": "https://www.biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399/",
+          "pubDate": "2026-12-04T14:10:00.000Z",
+          "description": "Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools."
+        },
+        {
+          "title": "Vaxcyte data sparks investor angst; Ardelyx cuts staff",
+          "link": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/",
+          "pubDate": "2026-12-04T12:41:00.000Z",
+          "description": "New results indicated Pfizer&rsquo;s next-generation pneumococcal vaccine might have an edge over Vaxcyte&rsquo;s in infants. Elsewhere, Incyte is eyeing a label expansion and GSK is testing whether&nbsp;Shingrix might protect heart health."
+        },
         {
           "title": "Arrowhead details updated data for RNAi obesity drug",
           "link": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
@@ -330,24 +348,6 @@
           "link": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
           "pubDate": "2026-12-01T23:15:00.000Z",
           "description": "New study results suggest Icotyde, a pill J&amp;J expects to bank more than $10 billion annually, could be just as effective as injectable biologics for the tough-to-treat autoimmune condition."
-        },
-        {
-          "title": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
-          "link": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
-          "pubDate": "2026-12-01T17:19:00.000Z",
-          "description": "Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies."
-        },
-        {
-          "title": "Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug",
-          "link": "https://www.biopharmadive.com/news/shionogi-acquisition-f2g-olorofim-antifungal-aspergillus/875972/",
-          "pubDate": "2026-12-01T17:13:00.000Z",
-          "description": "The deal hands Shionogi full control of a medication U.S. regulators turned back in 2023 but has since come through in late-stage testing."
-        },
-        {
-          "title": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner",
-          "link": "https://www.biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969/",
-          "pubDate": "2026-12-01T17:03:00.000Z",
-          "description": "The White House policy aide&rsquo;s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump&rsquo;s second term."
         }
       ]
     },
@@ -355,10 +355,16 @@
       "name": "GEN",
       "items": [
         {
+          "title": "AI Combines Histology and Transcriptomics to Uncover Hidden Tumor Features",
+          "link": "https://www.genengnews.com/topics/cancer/ai-combines-histology-and-transcriptomics-to-uncover-hidden-tumor-features/",
+          "pubDate": "2026-12-04T12:18:01.000Z",
+          "description": "Dilated Spatial Context for the Tumor Microenvironment (DiSCoTME) integrates histology images with spatial transcriptomics for an approach that could help researchers investigate how local tissue environments relate to cancer behavior. The post AI Combines Histology and Transcriptomics to Uncover Hidden Tumor Features appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
+        {
           "title": "How Cancer Cells Cooperate and Share Resources Required for Growth",
           "link": "https://www.genengnews.com/topics/cancer/how-cancer-cells-cooperate-and-share-resources-required-for-growth/",
           "pubDate": "2026-12-03T19:53:57.000Z",
-          "description": "Study showed how cancer cells can share resources required for growth directly through connections between cells, suggesting that a tumour may act as a cooperative ecosystem, and pointing to potential cancer vulnerability. The post How Cancer Cells Cooperate and Share Resources Required for Growth appeared first on GEN - Genetic Engineering and Biotechnology News."
+          "description": "Study showed how cancer cells can share resources required for growth directly through connections between cells, suggesting that a tumor may act as a cooperative ecosystem, and pointing to potential cancer vulnerability. The post How Cancer Cells Cooperate and Share Resources Required for Growth appeared first on GEN - Genetic Engineering and Biotechnology News."
         },
         {
           "title": "Talus Bio Raises $14M to Scale Structure-Free AI Drug Discovery",
@@ -407,18 +413,24 @@
           "link": "https://www.genengnews.com/topics/bioprocessing/chinas-cell-therapy-speed-has-a-catch/",
           "pubDate": "2026-12-02T17:00:40.000Z",
           "description": "China can accelerate first-in-human cell therapy trials, but the fastest start may complicate manufacturing later. CTMC CEO Jason Bock explains why site transfers, imperfect assays, and lost clinical learning deserve attention before developers commit overseas. The post China’s Cell Therapy Speed Has a Catch appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "Integration and Automation Key for Personalized Med Makers",
-          "link": "https://www.genengnews.com/topics/bioprocessing/integration-and-automation-key-for-personalized-med-makers/",
-          "pubDate": "2026-12-02T17:00:12.000Z",
-          "description": "Cost control is challenging to achieve at small scale, according to tech firm and Moderna partner VERDOT, which says automation, combining unit operations, and process simplification are key to making the economics make sense. The post Integration and Automation Key for Personalized Med Makers appeared first on GEN - Genetic Engineering and Biotechnology News."
         }
       ]
     },
     "labiotech": {
       "name": "Labiotech",
       "items": [
+        {
+          "title": "Top biotech deals in November 2026",
+          "link": "https://www.labiotech.eu/trends-news/biotech-deals-november-2026/",
+          "pubDate": "2026-12-04T14:00:00.000Z",
+          "description": "November saw fewer deals in the biotech space but also the priciest pharma acquisition, Sanofi’s $41 billion takeover of Insmed. The post Top biotech deals in November 2026 appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly prohibited. Excerpts "
+        },
+        {
+          "title": "Provirex: The German biotech pursuing a first-in-class HIV cure",
+          "link": "https://www.labiotech.eu/podcast/provirex-the-german-biotech-pursuing-a-first-in-class-hiv-cure/",
+          "pubDate": "2026-12-04T09:00:00.000Z",
+          "description": "Our guest is Provirex CEO Dr Jan Claas-von Jachmann. We talk about what a functional cure means, and whether a therapy like this can ever reach the people who need it most. The post Provirex: The German biotech pursuing a first-in-class HIV cure appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permissi"
+        },
         {
           "title": "The biggest biotech funding rounds in November 2026",
           "link": "https://www.labiotech.eu/in-depth/biotech-funding-rounds-november-2026/",
@@ -478,18 +490,6 @@
           "link": "https://www.labiotech.eu/in-depth/obefazimod-leads-new-wave-of-ulcerative-colitis-drugs/",
           "pubDate": "2026-11-23T14:00:00.000Z",
           "description": "Several new drugs for ulcerative colitis are in clinical trials, as Abivax files for obefazimod’s approval before 2026 ends. The post Obefazimod leads a new wave of ulcerative colitis drugs appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly proh"
-        },
-        {
-          "title": "Biotech in Germany: Scarce capital and untapped potential despite strong scientific innovation",
-          "link": "https://www.labiotech.eu/in-depth/germany-biotech-sector/",
-          "pubDate": "2026-11-20T14:08:25.000Z",
-          "description": "Germany's biotech sector has many of the ingredients needed for it to become a global powerhouse, but is struggling to reach its potential. The post Biotech in Germany: Scarce capital and untapped potential despite strong scientific innovation appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission"
-        },
-        {
-          "title": "The ADC patent cliff: a turning point for rare cancer treatment",
-          "link": "https://www.labiotech.eu/podcast/the-adc-patent-cliff-a-turning-point-for-rare-cancer-treatment/",
-          "pubDate": "2026-11-20T09:00:00.000Z",
-          "description": "Our guest today is Robert Andrews, Partner and Patent Attorney at Mewburn Ellis. Robert has spent more than 20 years advising ADC companies on patent strategy. The post The ADC patent cliff: a turning point for rare cancer treatment appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this "
         }
       ]
     }

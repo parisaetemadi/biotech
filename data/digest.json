@@ -1,62 +1,62 @@
 {
-  "generatedAt": "2026-12-04T05:58:17.167Z",
+  "generatedAt": "2026-12-04T21:10:32.225Z",
   "date": "2026-12-04",
   "counts": {
     "headlines": 77,
-    "stories": 71,
+    "stories": 68,
     "sources": 6,
-    "multiOutlet": 4
+    "multiOutlet": 7
   },
   "window": {
-    "from": "2025-12-22T15:30:00.000Z",
-    "to": "2026-12-03T19:53:57.000Z"
+    "from": "2025-12-23T10:11:00.000Z",
+    "to": "2026-12-04T19:03:05.000Z"
   },
   "buckets": [
     {
       "id": "other",
       "label": "Everything else",
-      "count": 21,
-      "share": 30
+      "count": 20,
+      "share": 29
     },
     {
       "id": "regulatory",
       "label": "Regulatory",
-      "count": 11,
-      "share": 15
+      "count": 13,
+      "share": 19
     },
     {
       "id": "readout",
       "label": "Trial data",
-      "count": 11,
-      "share": 15
+      "count": 13,
+      "share": 19
     },
     {
       "id": "funding",
       "label": "Funding & IPOs",
-      "count": 10,
-      "share": 14
-    },
-    {
-      "id": "deal",
-      "label": "Deals & M&A",
-      "count": 6,
-      "share": 8
+      "count": 7,
+      "share": 10
     },
     {
       "id": "people",
       "label": "People & policy",
       "count": 6,
-      "share": 8
+      "share": 9
     },
     {
-      "id": "setback",
-      "label": "Cuts & setbacks",
+      "id": "deal",
+      "label": "Deals & M&A",
       "count": 4,
       "share": 6
     },
     {
       "id": "science",
       "label": "Science & tools",
+      "count": 3,
+      "share": 4
+    },
+    {
+      "id": "setback",
+      "label": "Cuts & setbacks",
       "count": 2,
       "share": 3
     }
@@ -96,6 +96,69 @@
       "score": 11
     },
     {
+      "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
+      "link": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/",
+      "pubDate": "2026-12-04T14:57:14.000Z",
+      "summary": "Plus, news about Johnson & Johnson, Incyte and Heron Therapeutics. Roche's 'potential' cybersecurity incident: The drugmaker activated its incident response protocols as part of its standard processes, a spokesperson told Endpoints News.",
+      "source": "Endpoints News",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Arrowhead",
+        "Incyte",
+        "Johnson & Johnson",
+        "Roche"
+      ],
+      "outlets": [
+        "Endpoints News",
+        "BioPharma Dive"
+      ],
+      "merged": [
+        {
+          "title": "Arrowhead details updated data for RNAi obesity drug",
+          "link": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
+          "source": "BioPharma Dive"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "China's JeYou raises another megaround via $255M series B to advance 10 clinical-stage programs",
+      "link": "https://www.fiercebiotech.com/biotech/chinas-jeyou-picks-255m-series-b",
+      "pubDate": "2026-12-03T16:19:00.000Z",
+      "summary": "JeYou Pharmaceuticals has raised a 1.7 billion Chinese Yuan (about $255 million) Series B to advance its pipeline of more than 40 assets, including at least 10 that are already in the clinic and one ...",
+      "source": "Fierce Biotech",
+      "bucket": "funding",
+      "bucketLabel": "Funding & IPOs",
+      "money": {
+        "raw": "$255M",
+        "currency": "$",
+        "usdM": 255
+      },
+      "titleMoney": {
+        "raw": "$255M",
+        "currency": "$",
+        "usdM": 255
+      },
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Fierce Biotech",
+        "Endpoints News"
+      ],
+      "merged": [
+        {
+          "title": "Shanghai's JeYou, partner to GSK's RAPT, raises $255M for 40-drug pipeline",
+          "link": "https://endpoints.news/shanghais-jeyou-partner-to-gsks-rapt-raises-255m-for-40-drug-pipeline/",
+          "source": "Endpoints News"
+        }
+      ],
+      "score": 8
+    },
+    {
       "title": "GSK launches Shingrix study on CV events; Ono plans Ph3 despite Alzheimer's miss",
       "link": "https://endpoints.news/gsk-launches-shingrix-study-on-cv-events-ono-plans-ph3-despite-alzheimers-miss/",
       "pubDate": "2026-12-03T16:16:44.000Z",
@@ -148,68 +211,6 @@
         }
       ],
       "score": 8
-    },
-    {
-      "title": "Fierce Biotech Fundraising Tracker '26: CatalYm raises $153M to race Pfizer; Alterome bags $140M series C",
-      "link": "https://www.fiercebiotech.com/biotech/fierce-biotech-fundraising-tracker-26",
-      "pubDate": "2026-12-02T12:00:25.000Z",
-      "summary": "A single-drug German biotech with 70 employees is betting it can keep pace with Pfizer in cancer cachexia — and it just raised €140.8 million ($153 million) to try.",
-      "source": "Fierce Biotech",
-      "bucket": "funding",
-      "bucketLabel": "Funding & IPOs",
-      "money": {
-        "raw": "$153M",
-        "currency": "$",
-        "usdM": 153
-      },
-      "titleMoney": {
-        "raw": "$153M",
-        "currency": "$",
-        "usdM": 153
-      },
-      "phase": null,
-      "companies": [
-        "Pfizer"
-      ],
-      "outlets": [
-        "Endpoints News",
-        "Fierce Biotech"
-      ],
-      "merged": [
-        {
-          "title": "CatalYm raises $153M to race Pfizer for oncology opportunity",
-          "link": "https://www.fiercebiotech.com/biotech/catalym-raises-153m-race-pfizer-oncology-opportunity",
-          "source": "Fierce Biotech"
-        },
-        {
-          "title": "CatalYm collects $153M for cancer cachexia competition with Pfizer",
-          "link": "https://endpoints.news/catalym-collects-153m-for-cancer-cachexia-competition-with-pfizer/",
-          "source": "Endpoints News"
-        }
-      ],
-      "score": 8
-    },
-    {
-      "title": "Icotyde, J&J’s blockbuster hopeful, shows ‘compelling’ potential in Crohn’s disease",
-      "link": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
-      "pubDate": "2026-12-01T23:15:00.000Z",
-      "summary": "New study results suggest Icotyde, a pill J&J expects to bank more than $10 billion annually, could be just as effective as injectable biologics for the tough-to-treat autoimmune condition.",
-      "source": "BioPharma Dive",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": {
-        "raw": "$10 billion",
-        "currency": "$",
-        "usdM": 10000
-      },
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 7
     }
   ],
   "stories": [
@@ -247,6 +248,69 @@
       "score": 11
     },
     {
+      "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
+      "link": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/",
+      "pubDate": "2026-12-04T14:57:14.000Z",
+      "summary": "Plus, news about Johnson & Johnson, Incyte and Heron Therapeutics. Roche's 'potential' cybersecurity incident: The drugmaker activated its incident response protocols as part of its standard processes, a spokesperson told Endpoints News.",
+      "source": "Endpoints News",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Arrowhead",
+        "Incyte",
+        "Johnson & Johnson",
+        "Roche"
+      ],
+      "outlets": [
+        "Endpoints News",
+        "BioPharma Dive"
+      ],
+      "merged": [
+        {
+          "title": "Arrowhead details updated data for RNAi obesity drug",
+          "link": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
+          "source": "BioPharma Dive"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "China's JeYou raises another megaround via $255M series B to advance 10 clinical-stage programs",
+      "link": "https://www.fiercebiotech.com/biotech/chinas-jeyou-picks-255m-series-b",
+      "pubDate": "2026-12-03T16:19:00.000Z",
+      "summary": "JeYou Pharmaceuticals has raised a 1.7 billion Chinese Yuan (about $255 million) Series B to advance its pipeline of more than 40 assets, including at least 10 that are already in the clinic and one ...",
+      "source": "Fierce Biotech",
+      "bucket": "funding",
+      "bucketLabel": "Funding & IPOs",
+      "money": {
+        "raw": "$255M",
+        "currency": "$",
+        "usdM": 255
+      },
+      "titleMoney": {
+        "raw": "$255M",
+        "currency": "$",
+        "usdM": 255
+      },
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Fierce Biotech",
+        "Endpoints News"
+      ],
+      "merged": [
+        {
+          "title": "Shanghai's JeYou, partner to GSK's RAPT, raises $255M for 40-drug pipeline",
+          "link": "https://endpoints.news/shanghais-jeyou-partner-to-gsks-rapt-raises-255m-for-40-drug-pipeline/",
+          "source": "Endpoints News"
+        }
+      ],
+      "score": 8
+    },
+    {
       "title": "GSK launches Shingrix study on CV events; Ono plans Ph3 despite Alzheimer's miss",
       "link": "https://endpoints.news/gsk-launches-shingrix-study-on-cv-events-ono-plans-ph3-despite-alzheimers-miss/",
       "pubDate": "2026-12-03T16:16:44.000Z",
@@ -301,46 +365,6 @@
       "score": 8
     },
     {
-      "title": "Fierce Biotech Fundraising Tracker '26: CatalYm raises $153M to race Pfizer; Alterome bags $140M series C",
-      "link": "https://www.fiercebiotech.com/biotech/fierce-biotech-fundraising-tracker-26",
-      "pubDate": "2026-12-02T12:00:25.000Z",
-      "summary": "A single-drug German biotech with 70 employees is betting it can keep pace with Pfizer in cancer cachexia — and it just raised €140.8 million ($153 million) to try.",
-      "source": "Fierce Biotech",
-      "bucket": "funding",
-      "bucketLabel": "Funding & IPOs",
-      "money": {
-        "raw": "$153M",
-        "currency": "$",
-        "usdM": 153
-      },
-      "titleMoney": {
-        "raw": "$153M",
-        "currency": "$",
-        "usdM": 153
-      },
-      "phase": null,
-      "companies": [
-        "Pfizer"
-      ],
-      "outlets": [
-        "Endpoints News",
-        "Fierce Biotech"
-      ],
-      "merged": [
-        {
-          "title": "CatalYm raises $153M to race Pfizer for oncology opportunity",
-          "link": "https://www.fiercebiotech.com/biotech/catalym-raises-153m-race-pfizer-oncology-opportunity",
-          "source": "Fierce Biotech"
-        },
-        {
-          "title": "CatalYm collects $153M for cancer cachexia competition with Pfizer",
-          "link": "https://endpoints.news/catalym-collects-153m-for-cancer-cachexia-competition-with-pfizer/",
-          "source": "Endpoints News"
-        }
-      ],
-      "score": 8
-    },
-    {
       "title": "Icotyde, J&J’s blockbuster hopeful, shows ‘compelling’ potential in Crohn’s disease",
       "link": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
       "pubDate": "2026-12-01T23:15:00.000Z",
@@ -363,66 +387,231 @@
       "score": 7
     },
     {
-      "title": "Gilead adds targets to Genesis AI alliance in expanded $1.3B deal",
-      "link": "https://www.fiercebiotech.com/biotech/gilead-adds-targets-genesis-ai-alliance-expanded-13b-deal",
-      "pubDate": "2026-12-02T09:32:00.000Z",
-      "summary": "Gilead has expanded its collaboration with Genesis Molecular AI, paying $25 million upfront and swelling the milestones up to $1.3 billion to add two targets to the alliance.",
-      "source": "Fierce Biotech",
+      "title": "Top biotech deals in November 2026",
+      "link": "https://www.labiotech.eu/trends-news/biotech-deals-november-2026/",
+      "pubDate": "2026-12-04T14:00:00.000Z",
+      "summary": "November saw fewer deals in the biotech space but also the priciest pharma acquisition, Sanofi’s $41 billion takeover of Insmed. The post Top biotech deals in November 2026 appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu.",
+      "source": "Labiotech",
       "bucket": "deal",
       "bucketLabel": "Deals & M&A",
       "money": {
-        "raw": "$1.3B",
+        "raw": "$41 billion",
         "currency": "$",
-        "usdM": 1300
+        "usdM": 41000
       },
-      "titleMoney": {
-        "raw": "$1.3B",
-        "currency": "$",
-        "usdM": 1300
-      },
+      "titleMoney": null,
       "phase": null,
       "companies": [
-        "Gilead"
+        "Insmed",
+        "Sanofi"
       ],
       "outlets": [
-        "Fierce Biotech"
+        "Labiotech"
       ],
       "merged": [],
       "score": 6
     },
     {
-      "title": "Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug",
-      "link": "https://www.biopharmadive.com/news/shionogi-acquisition-f2g-olorofim-antifungal-aspergillus/875972/",
-      "pubDate": "2026-12-01T17:13:00.000Z",
-      "summary": "The deal hands Shionogi full control of a medication U.S. regulators turned back in 2023 but has since come through in late-stage testing.",
-      "source": "BioPharma Dive",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$1.55B",
-        "currency": "$",
-        "usdM": 1550
-      },
-      "titleMoney": {
-        "raw": "$1.55B",
-        "currency": "$",
-        "usdM": 1550
-      },
+      "title": "Biogen exec to lead commercial team at Alnylam; Bristol Myers CFO is leaving for Coca-Cola",
+      "link": "https://endpoints.news/biogen-exec-to-lead-commercial-team-at-alnylam-bristol-myers-cfo-is-leaving-for-coca-cola/",
+      "pubDate": "2026-12-04T12:00:53.000Z",
+      "summary": "→ Alnylam’s search for a new commercial lead is over after less than a month: The biotech said Thursday that it has hired Alisha Alaimo as its new chief commercialization ...",
+      "source": "Endpoints News",
+      "bucket": "people",
+      "bucketLabel": "People & policy",
+      "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [
-        "Shionogi"
+        "Alnylam",
+        "Biogen"
+      ],
+      "outlets": [
+        "Endpoints News",
+        "Fierce Biotech"
+      ],
+      "merged": [
+        {
+          "title": "Chutes & Ladders—Biogen vet tapped to steer Alnylam through market challenges",
+          "link": "https://www.fiercebiotech.com/biotech/chutes-ladders-biogen-vet-tapped-steer-alnylam-through-rough-waters",
+          "source": "Fierce Biotech"
+        }
+      ],
+      "score": 6
+    },
+    {
+      "title": "5 Signs the Life Sciences Real Estate Market Is Starting to Turn the Corner",
+      "link": "https://www.genengnews.com/topics/drug-discovery/5-signs-the-life-sciences-real-estate-market-is-starting-to-turn-the-corner/",
+      "pubDate": "2026-12-04T10:28:00.000Z",
+      "summary": "Companies were actively seeking approximately 13.3 million square feet of lab/R&D space across the nation’s top 13 life sciences clusters by the end of Q3, representing a nearly 2.8 million-square-foot increase from the prior quarter.",
+      "source": "GEN",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Fierce Biotech",
+        "GEN"
+      ],
+      "merged": [
+        {
+          "title": "'The Top Line': What went down at London Life Sciences Week?",
+          "link": "https://www.fiercebiotech.com/biotech/top-line-what-went-down-london-life-sciences-week",
+          "source": "Fierce Biotech"
+        }
+      ],
+      "score": 6
+    },
+    {
+      "title": "FDA plans to revisit oversight, standards for mRNA vaccines",
+      "link": "https://endpoints.news/fda-plans-to-revisit-oversight-standards-for-mrna-vaccines/",
+      "pubDate": "2026-12-04T19:03:05.000Z",
+      "summary": "The Food and Drug Administration plans to strengthen oversight and quality control standards for mRNA vaccines and other new technologies, the agency said in a statement released this week.",
+      "source": "Endpoints News",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "FDA approves first drug for CNS lymphoma",
+      "link": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/?utm_campaign=rss",
+      "pubDate": "2026-12-04T17:17:37.000Z",
+      "summary": "The FDA has approved the first drug specifically used to treat primary central nervous system lymphoma — a rare, aggressive cancer.",
+      "source": "STAT News (Biotech)",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "STAT News (Biotech)"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "The week in charts: the FDA’s revolving door",
+      "link": "https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410/",
+      "pubDate": "2026-12-04T16:09:00.000Z",
+      "summary": "The latest installment in BioPharma Dive’s visualization-focused series examines the unprecedented level of turnover within the FDA’s highest ranks.",
+      "source": "BioPharma Dive",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "BioPharma Dive"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Jazz says epilepsy drug achieved 'profound' reduction in seizures in early study",
+      "link": "https://endpoints.news/jazz-says-epilepsy-drug-achieved-profound-reduction-in-seizures-in-early-study/",
+      "pubDate": "2026-12-04T16:01:02.000Z",
+      "summary": "Jazz Pharmaceuticals said its experimental drug JZP6979 reduced seizure frequency by at least 50% in a small group of patients with a rare form of genetic epilepsy.",
+      "source": "Endpoints News",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Jazz Pharmaceuticals"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Vaxcyte data sparks investor angst; Ardelyx cuts staff",
+      "link": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/",
+      "pubDate": "2026-12-04T12:41:00.000Z",
+      "summary": "New results indicated Pfizer’s next-generation pneumococcal vaccine might have an edge over Vaxcyte’s in infants. Elsewhere, Incyte is eyeing a label expansion and GSK is testing whether Shingrix might protect heart health.",
+      "source": "BioPharma Dive",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "GSK",
+        "Incyte",
+        "Pfizer",
+        "Vaxcyte"
       ],
       "outlets": [
         "BioPharma Dive"
       ],
       "merged": [],
-      "score": 6
+      "score": 5
+    },
+    {
+      "title": "BMS cuts ribbon at new $530M cancer R&D facility in San Diego",
+      "link": "https://www.fiercebiotech.com/biotech/bms-cuts-ribbon-new-530m-rd-home-san-diego",
+      "pubDate": "2026-12-04T09:26:00.000Z",
+      "summary": "Bristol Myers Squibb has opened the doors to its brand-new $530 million R&D campus in San Diego, which will serve as the pharma giant’s flagship facility for cancer-focused scientific discovery.",
+      "source": "Fierce Biotech",
+      "bucket": "setback",
+      "bucketLabel": "Cuts & setbacks",
+      "money": {
+        "raw": "$530M",
+        "currency": "$",
+        "usdM": 530
+      },
+      "titleMoney": {
+        "raw": "$530M",
+        "currency": "$",
+        "usdM": 530
+      },
+      "phase": null,
+      "companies": [
+        "Bristol Myers Squibb"
+      ],
+      "outlets": [
+        "Fierce Biotech"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "FDA approves Boston Scientific’s coronary disease device",
+      "link": "https://www.fiercebiotech.com/medtech/fda-approves-boston-scientifics-coronary-disease-device",
+      "pubDate": "2026-12-04T08:12:00.000Z",
+      "summary": "Boston Scientific has received FDA approval for the SEISMIQ 4CE Coronary Intravascular Lithotripsy (IVL) Catheter for patients with severely calcified coronary artery disease (CAD).",
+      "source": "Fierce Biotech",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Fierce Biotech"
+      ],
+      "merged": [],
+      "score": 5
     },
     {
       "title": "How Cancer Cells Cooperate and Share Resources Required for Growth",
       "link": "https://www.genengnews.com/topics/cancer/how-cancer-cells-cooperate-and-share-resources-required-for-growth/",
       "pubDate": "2026-12-03T19:53:57.000Z",
-      "summary": "Study showed how cancer cells can share resources required for growth directly through connections between cells, suggesting that a tumour may act as a cooperative ecosystem, and pointing to potential cancer vulnerability.",
+      "summary": "Study showed how cancer cells can share resources required for growth directly through connections between cells, suggesting that a tumor may act as a cooperative ecosystem, and pointing to potential cancer vulnerability.",
       "source": "GEN",
       "bucket": "readout",
       "bucketLabel": "Trial data",
@@ -474,54 +663,6 @@
       "titleMoney": null,
       "phase": null,
       "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Arrowhead details updated data for RNAi obesity drug",
-      "link": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
-      "pubDate": "2026-12-03T16:16:00.000Z",
-      "summary": "The company is looking to grab a slice of the booming market for obesity and diabetes drugs by targeting patients seeking higher quality weight loss.",
-      "source": "BioPharma Dive",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Arrowhead"
-      ],
-      "outlets": [
-        "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Shanghai's JeYou, partner to GSK's RAPT, raises $255M for 40-drug pipeline",
-      "link": "https://endpoints.news/shanghais-jeyou-partner-to-gsks-rapt-raises-255m-for-40-drug-pipeline/",
-      "pubDate": "2026-12-03T14:53:27.000Z",
-      "summary": "JeYou Pharmaceuticals has raised a 1.7 billion Chinese Yuan (about $255 million) Series B to advance its pipeline of more than 40 assets, including at least 10 that are already in the clinic and one ...",
-      "source": "Endpoints News",
-      "bucket": "funding",
-      "bucketLabel": "Funding & IPOs",
-      "money": {
-        "raw": "$255M",
-        "currency": "$",
-        "usdM": 255
-      },
-      "titleMoney": {
-        "raw": "$255M",
-        "currency": "$",
-        "usdM": 255
-      },
-      "phase": null,
-      "companies": [
-        "GSK"
-      ],
       "outlets": [
         "Endpoints News"
       ],
@@ -599,27 +740,19 @@
       "score": 5
     },
     {
-      "title": "Blackbird Health raises $32M Series B for pediatric mental health",
-      "link": "https://endpoints.news/exclusive-blackbird-health-raises-32m-series-b-for-pediatric-mental-health/",
-      "pubDate": "2026-12-03T11:00:31.000Z",
-      "summary": "Pediatric mental health startup Blackbird Health has raised new funding, Endpoints News learned exclusively. Blackbird treats a range of mental health and neurodevelopmental conditions both virtually and in person for children ages 2 through young ...",
-      "source": "Endpoints News",
-      "bucket": "funding",
-      "bucketLabel": "Funding & IPOs",
-      "money": {
-        "raw": "$32M",
-        "currency": "$",
-        "usdM": 32
-      },
-      "titleMoney": {
-        "raw": "$32M",
-        "currency": "$",
-        "usdM": 32
-      },
+      "title": "‘Altruistic or opportunistic’: Researchers shed light on how cancer cells fuel their survival",
+      "link": "https://www.fiercebiotech.com/research/altruistic-or-opportunistic-how-cancer-cells-use-surrounding-cells-fuel-their-survival",
+      "pubDate": "2026-12-03T11:45:00.000Z",
+      "summary": "A recent Nature Cancer study from the University of Southern Denmark challenged a longstanding theory of cancer growth, showing that cancer cells unable to produce dTMP tap surrounding cells to fuel their own proliferation.",
+      "source": "Fierce Biotech",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
-        "Endpoints News"
+        "Fierce Biotech"
       ],
       "merged": [],
       "score": 5
@@ -647,7 +780,13 @@
       "outlets": [
         "Fierce Biotech"
       ],
-      "merged": [],
+      "merged": [
+        {
+          "title": "Fierce Biotech Layoff Tracker 2026: Ardelyx trims 20% of staff; Novo shrinks Denmark-based team",
+          "link": "https://www.fiercebiotech.com/biotech/fierce-biotech-layoff-tracker-2026",
+          "source": "Fierce Biotech"
+        }
+      ],
       "score": 5
     },
     {
@@ -667,71 +806,6 @@
         "raw": "$250M",
         "currency": "$",
         "usdM": 250
-      },
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Fierce Biotech"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Illumina nabs FDA green light for companion diagnostic to Eli Lilly's Retevmo",
-      "link": "https://www.fiercebiotech.com/medtech/illumina-nabs-fda-green-light-companion-diagnostic-eli-lillys-retevmo",
-      "pubDate": "2026-12-03T02:48:00.000Z",
-      "summary": "Illumina has been handed an FDA approval for its TruSight Oncology Comprehensive technology as a companion diagnostic for Eli Lilly's cancer drug Retevmo.",
-      "source": "Fierce Biotech",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Eli Lilly",
-        "Illumina"
-      ],
-      "outlets": [
-        "Fierce Biotech"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Abbott gets FDA approval for next generation AFib Amulet 360 device",
-      "link": "https://www.fiercebiotech.com/medtech/abbott-gets-fda-approval-next-generation-afib-amulet-360-device",
-      "pubDate": "2026-12-03T01:59:00.000Z",
-      "summary": "The FDA has approved Abbott’s Amulet 360 Left Atrial Appendage Occluder. The next-generation device designed to reduce the risk of stroke in patients with atrial fibrillation (AFib) not caused by a heart valve issue.",
-      "source": "Fierce Biotech",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Fierce Biotech"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "VDyne picks up $167M to boost valve replacement tech",
-      "link": "https://www.fiercebiotech.com/medtech/vdyne-picks-167m-boost-valve-replacement-tech",
-      "pubDate": "2026-12-03T01:50:00.000Z",
-      "summary": "VDyne has nabbed $167 million to advance its TriNova Transcatheter Tricuspid Valve Replacement system to treat tricuspid regurgitation, a condition where the heart’s tricuspid valve does not close properly and allows blood to flow backward.",
-      "source": "Fierce Biotech",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": {
-        "raw": "$167M",
-        "currency": "$",
-        "usdM": 167
-      },
-      "titleMoney": {
-        "raw": "$167M",
-        "currency": "$",
-        "usdM": 167
       },
       "phase": null,
       "companies": [],
@@ -914,32 +988,6 @@
       "score": 5
     },
     {
-      "title": "Alterome picks up $140M series C to advance oral KRAS solid tumor drug through clinic",
-      "link": "https://www.fiercebiotech.com/biotech/alterome-picks-140m-series-c-carry-kras-candidate-past-early-stages",
-      "pubDate": "2026-12-01T14:48:00.000Z",
-      "summary": "Precision oncology biotech Alterome Therapeutics has raked in a $140 million series C round to support an early-stage clinical KRAS inhibitor for solid tumors.",
-      "source": "Fierce Biotech",
-      "bucket": "funding",
-      "bucketLabel": "Funding & IPOs",
-      "money": {
-        "raw": "$140M",
-        "currency": "$",
-        "usdM": 140
-      },
-      "titleMoney": {
-        "raw": "$140M",
-        "currency": "$",
-        "usdM": 140
-      },
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Fierce Biotech"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "FDA sees Candel’s prostate cancer data as insufficient",
       "link": "https://www.statnews.com/2026/12/01/biotech-news-fda-sees-candel-prostate-cancer-data-as-insufficient/?utm_campaign=rss",
       "pubDate": "2026-12-01T14:09:06.000Z",
@@ -1032,27 +1080,6 @@
       "score": 5
     },
     {
-      "title": "FDA approves Cogent’s drug for rare stomach cancer",
-      "link": "https://www.statnews.com/2026/11/25/biotech-news-fda-approves-cogents-drug-for-rare-stomach-cancer/?utm_campaign=rss",
-      "pubDate": "2026-11-25T20:44:15.000Z",
-      "summary": "Cogent Biosciences won FDA clearance for its stomach cancer treatment, in combination with a much older drug from Pfizer called Sutent.",
-      "source": "STAT News (Biotech)",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Cogent Biosciences",
-        "Pfizer"
-      ],
-      "outlets": [
-        "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "Obefazimod leads a new wave of ulcerative colitis drugs",
       "link": "https://www.labiotech.eu/in-depth/obefazimod-leads-new-wave-of-ulcerative-colitis-drugs/",
       "pubDate": "2026-11-23T14:00:00.000Z",
@@ -1087,87 +1114,16 @@
       ],
       "merged": [],
       "score": 4
-    },
-    {
-      "title": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
-      "link": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
-      "pubDate": "2026-12-01T17:19:00.000Z",
-      "summary": "Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies.",
-      "source": "BioPharma Dive",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 4
-    },
-    {
-      "title": "The challenge of implementing European innovation in healthcare: AI, women’s health, and funding at EIT Health 2026",
-      "link": "https://www.labiotech.eu/trends-news/eit-health-summit-2026-ai-funding-womens-health/",
-      "pubDate": "2026-11-27T15:27:59.000Z",
-      "summary": "At the EIT Health Summit in Madrid, Spain, conversations around AI, funding, and collaboration took priority.",
-      "source": "Labiotech",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Labiotech"
-      ],
-      "merged": [],
-      "score": 4
     }
   ],
   "deals": [
     {
-      "raw": "$1.55B",
-      "usdM": 1550,
-      "title": "Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug",
-      "link": "https://www.biopharmadive.com/news/shionogi-acquisition-f2g-olorofim-antifungal-aspergillus/875972/",
-      "source": "BioPharma Dive",
-      "companies": [
-        "Shionogi"
-      ],
-      "bucketLabel": "Deals & M&A"
-    },
-    {
-      "raw": "$1.3B",
-      "usdM": 1300,
-      "title": "Gilead adds targets to Genesis AI alliance in expanded $1.3B deal",
-      "link": "https://www.fiercebiotech.com/biotech/gilead-adds-targets-genesis-ai-alliance-expanded-13b-deal",
-      "source": "Fierce Biotech",
-      "companies": [
-        "Gilead"
-      ],
-      "bucketLabel": "Deals & M&A"
-    },
-    {
       "raw": "$255M",
       "usdM": 255,
-      "title": "Shanghai's JeYou, partner to GSK's RAPT, raises $255M for 40-drug pipeline",
-      "link": "https://endpoints.news/shanghais-jeyou-partner-to-gsks-rapt-raises-255m-for-40-drug-pipeline/",
-      "source": "Endpoints News",
-      "companies": [
-        "GSK"
-      ],
-      "bucketLabel": "Funding & IPOs"
-    },
-    {
-      "raw": "$153M",
-      "usdM": 153,
-      "title": "Fierce Biotech Fundraising Tracker '26: CatalYm raises $153M to race Pfizer; Alterome bags $140M series C",
-      "link": "https://www.fiercebiotech.com/biotech/fierce-biotech-fundraising-tracker-26",
+      "title": "China's JeYou raises another megaround via $255M series B to advance 10 clinical-stage programs",
+      "link": "https://www.fiercebiotech.com/biotech/chinas-jeyou-picks-255m-series-b",
       "source": "Fierce Biotech",
-      "companies": [
-        "Pfizer"
-      ],
+      "companies": [],
       "bucketLabel": "Funding & IPOs"
     },
     {
@@ -1180,24 +1136,6 @@
       "bucketLabel": "Funding & IPOs"
     },
     {
-      "raw": "$140M",
-      "usdM": 140,
-      "title": "Alterome picks up $140M series C to advance oral KRAS solid tumor drug through clinic",
-      "link": "https://www.fiercebiotech.com/biotech/alterome-picks-140m-series-c-carry-kras-candidate-past-early-stages",
-      "source": "Fierce Biotech",
-      "companies": [],
-      "bucketLabel": "Funding & IPOs"
-    },
-    {
-      "raw": "$32M",
-      "usdM": 32,
-      "title": "Blackbird Health raises $32M Series B for pediatric mental health",
-      "link": "https://endpoints.news/exclusive-blackbird-health-raises-32m-series-b-for-pediatric-mental-health/",
-      "source": "Endpoints News",
-      "companies": [],
-      "bucketLabel": "Funding & IPOs"
-    },
-    {
       "raw": "$14M",
       "usdM": 14,
       "title": "Talus Bio Raises $14M to Scale Structure-Free AI Drug Discovery",
@@ -1205,19 +1143,39 @@
       "source": "GEN",
       "companies": [],
       "bucketLabel": "Funding & IPOs"
+    },
+    {
+      "raw": "$7M",
+      "usdM": 7,
+      "title": "Resolvd raises $7M to fix hospital supply chains with AI",
+      "link": "https://endpoints.news/resolvd-raises-7m-to-fix-hospital-supply-chains-with-ai/",
+      "source": "Endpoints News",
+      "companies": [],
+      "bucketLabel": "Funding & IPOs"
     }
   ],
   "companies": [
     {
       "name": "GSK",
-      "mentions": 5,
+      "mentions": 4,
       "buckets": [
         "Trial data",
-        "Funding & IPOs",
+        "Regulatory",
         "People & policy"
       ],
       "title": "GSK launches Shingrix study on CV events; Ono plans Ph3 despite Alzheimer's miss",
       "link": "https://endpoints.news/gsk-launches-shingrix-study-on-cv-events-ono-plans-ph3-despite-alzheimers-miss/"
+    },
+    {
+      "name": "Biogen",
+      "mentions": 3,
+      "buckets": [
+        "Trial data",
+        "People & policy",
+        "Everything else"
+      ],
+      "title": "Biogen reports two Phase 3 failures in systemic lupus, success in skin-targeting lupus",
+      "link": "https://endpoints.news/biogen-reports-two-phase-3-failures-in-systemic-lupus-success-in-skin-targeting-lupus/"
     },
     {
       "name": "Argenx",
@@ -1230,34 +1188,23 @@
       "link": "https://www.biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123/"
     },
     {
-      "name": "Biogen",
+      "name": "Incyte",
       "mentions": 2,
       "buckets": [
         "Trial data",
-        "Everything else"
-      ],
-      "title": "Biogen reports two Phase 3 failures in systemic lupus, success in skin-targeting lupus",
-      "link": "https://endpoints.news/biogen-reports-two-phase-3-failures-in-systemic-lupus-success-in-skin-targeting-lupus/"
-    },
-    {
-      "name": "Gilead",
-      "mentions": 2,
-      "buckets": [
-        "Deals & M&A",
-        "Funding & IPOs"
-      ],
-      "title": "Gilead adds targets to Genesis AI alliance in expanded $1.3B deal",
-      "link": "https://www.fiercebiotech.com/biotech/gilead-adds-targets-genesis-ai-alliance-expanded-13b-deal"
-    },
-    {
-      "name": "Pfizer",
-      "mentions": 2,
-      "buckets": [
-        "Funding & IPOs",
         "Regulatory"
       ],
-      "title": "Fierce Biotech Fundraising Tracker '26: CatalYm raises $153M to race Pfizer; Alterome bags $140M series C",
-      "link": "https://www.fiercebiotech.com/biotech/fierce-biotech-fundraising-tracker-26"
+      "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
+      "link": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/"
+    },
+    {
+      "name": "Alnylam",
+      "mentions": 1,
+      "buckets": [
+        "People & policy"
+      ],
+      "title": "Biogen exec to lead commercial team at Alnylam; Bristol Myers CFO is leaving for Coca-Cola",
+      "link": "https://endpoints.news/biogen-exec-to-lead-commercial-team-at-alnylam-bristol-myers-cfo-is-leaving-for-coca-cola/"
     },
     {
       "name": "Arrowhead",
@@ -1265,8 +1212,8 @@
       "buckets": [
         "Trial data"
       ],
-      "title": "Arrowhead details updated data for RNAi obesity drug",
-      "link": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/"
+      "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
+      "link": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/"
     },
     {
       "name": "Bayer",
@@ -1305,22 +1252,22 @@
       "link": "https://www.labiotech.eu/top-pharma-strategy/boehringer-ingelheim-pipeline-2026/"
     },
     {
-      "name": "BridgeBio",
+      "name": "Bristol Myers Squibb",
       "mentions": 1,
       "buckets": [
-        "Funding & IPOs"
+        "Cuts & setbacks"
       ],
-      "title": "BBOT's stock sinks on KRAS info; Boehringer, Gates Ventures lead new consortium",
-      "link": "https://endpoints.news/bbots-stock-sinks-on-kras-info-boehringer-gates-ventures-lead-new-consortium/"
+      "title": "BMS cuts ribbon at new $530M cancer R&D facility in San Diego",
+      "link": "https://www.fiercebiotech.com/biotech/bms-cuts-ribbon-new-530m-rd-home-san-diego"
     },
     {
-      "name": "Cogent Biosciences",
+      "name": "Insmed",
       "mentions": 1,
       "buckets": [
-        "Regulatory"
+        "Deals & M&A"
       ],
-      "title": "FDA approves Cogent’s drug for rare stomach cancer",
-      "link": "https://www.statnews.com/2026/11/25/biotech-news-fda-approves-cogents-drug-for-rare-stomach-cancer/?utm_campaign=rss"
+      "title": "Top biotech deals in November 2026",
+      "link": "https://www.labiotech.eu/trends-news/biotech-deals-november-2026/"
     }
   ],
   "phases": [
@@ -1402,16 +1349,16 @@
     },
     {
       "date": "2026-12-04",
-      "stories": 71,
+      "stories": 68,
       "buckets": {
-        "other": 21,
-        "regulatory": 11,
-        "readout": 11,
-        "funding": 10,
-        "deal": 6,
+        "other": 20,
+        "regulatory": 13,
+        "readout": 13,
+        "funding": 7,
         "people": 6,
-        "setback": 4,
-        "science": 2
+        "deal": 4,
+        "science": 3,
+        "setback": 2
       }
     }
   ]
