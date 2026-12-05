@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T01:59:19.448Z",
+  "generatedAt": "2026-12-05T14:24:07.534Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -100,6 +100,12 @@
       "name": "Endpoints News",
       "items": [
         {
+          "title": "Roche’s big Alzheimer’s bet; Drug pricing protections in licensing deals; and more",
+          "link": "https://endpoints.news/roches-big-alzheimers-bet-drug-pricing-protections-in-licensing-deals-and-more/",
+          "pubDate": "2026-12-05T11:00:43.000Z",
+          "description": "Welcome back to another edition of Endpoints Weekly! We hope your Thanksgiving holiday was restful and just what you needed. For those who celebrate, we also wish you a Happy Hanukkah, which started last night. ..."
+        },
+        {
           "title": "FDA plans to revisit oversight, standards for mRNA vaccines",
           "link": "https://endpoints.news/fda-plans-to-revisit-oversight-standards-for-mrna-vaccines/",
           "pubDate": "2026-12-04T19:03:05.000Z",
@@ -182,12 +188,6 @@
           "link": "https://endpoints.news/flagships-pioneering-medicines-enters-clinic-with-rhythm-like-obesity-drug/",
           "pubDate": "2026-12-03T12:00:14.000Z",
           "description": "Flagship Pioneering's internal drug development team is finally entering the clinic, about seven years after the biotech incubator set up Pioneering Medicines. And the group is going into what has become one ..."
-        },
-        {
-          "title": "Biogen reports two Phase 3 failures in systemic lupus, success in skin-targeting lupus",
-          "link": "https://endpoints.news/biogen-reports-two-phase-3-failures-in-systemic-lupus-success-in-skin-targeting-lupus/",
-          "pubDate": "2026-12-03T11:55:17.000Z",
-          "description": "Biogen’s experimental lupus drug litifilimab failed a pair of Phase 3 studies in a systemic version of the disease, the company said Thursday. But the therapy succeeded in a separate Phase 3 trial for lupus ..."
         }
       ]
     },

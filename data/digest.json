@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-05T01:59:20.788Z",
+  "generatedAt": "2026-12-05T14:24:08.441Z",
   "date": "2026-12-05",
   "counts": {
     "headlines": 77,
-    "stories": 68,
+    "stories": 69,
     "sources": 6,
     "multiOutlet": 7
   },
   "window": {
     "from": "2025-12-23T10:11:00.000Z",
-    "to": "2026-12-04T19:03:05.000Z"
+    "to": "2026-12-05T11:00:43.000Z"
   },
   "buckets": [
     {
@@ -45,8 +45,8 @@
     {
       "id": "deal",
       "label": "Deals & M&A",
-      "count": 4,
-      "share": 6
+      "count": 5,
+      "share": 7
     },
     {
       "id": "science",
@@ -62,39 +62,6 @@
     }
   ],
   "leads": [
-    {
-      "title": "Biogen reports two Phase 3 failures in systemic lupus, success in skin-targeting lupus",
-      "link": "https://endpoints.news/biogen-reports-two-phase-3-failures-in-systemic-lupus-success-in-skin-targeting-lupus/",
-      "pubDate": "2026-12-03T15:57:00.000Z",
-      "summary": "Biogen’s experimental lupus drug litifilimab failed a pair of Phase 3 studies in a systemic version of the disease, the company said Thursday. But the therapy succeeded in a separate Phase 3 trial for lupus ...",
-      "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": "Phase 3",
-      "companies": [
-        "Biogen"
-      ],
-      "outlets": [
-        "BioPharma Dive",
-        "Endpoints News",
-        "Fierce Biotech"
-      ],
-      "merged": [
-        {
-          "title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
-          "link": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
-          "source": "BioPharma Dive"
-        },
-        {
-          "title": "Biogen cushions twin phase 3 systemic lupus failures with cutaneous win",
-          "link": "https://www.fiercebiotech.com/biotech/biogen-cushions-twin-phase-3-systemic-lupus-failures-cutaneous-win",
-          "source": "Fierce Biotech"
-        }
-      ],
-      "score": 11
-    },
     {
       "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
       "link": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/",
@@ -180,6 +147,33 @@
         {
           "title": "Ono Pharma ‘remains committed’ to Alzheimer’s pill despite phase 2 fail",
           "link": "https://www.fiercebiotech.com/biotech/ono-pharma-remains-committed-alzheimers-pill-despite-phase-2-fail",
+          "source": "Fierce Biotech"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
+      "link": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
+      "pubDate": "2026-12-03T15:57:00.000Z",
+      "summary": "Biogen’s litifilimab has flunked a pair of phase 3 systemic lupus erythematosus trials. But a positive, earlier-than-expected readout from a pivotal study in another indication softened the blow.",
+      "source": "BioPharma Dive",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": "Phase 3",
+      "companies": [
+        "Biogen"
+      ],
+      "outlets": [
+        "BioPharma Dive",
+        "Fierce Biotech"
+      ],
+      "merged": [
+        {
+          "title": "Biogen cushions twin phase 3 systemic lupus failures with cutaneous win",
+          "link": "https://www.fiercebiotech.com/biotech/biogen-cushions-twin-phase-3-systemic-lupus-failures-cutaneous-win",
           "source": "Fierce Biotech"
         }
       ],
@@ -215,39 +209,6 @@
   ],
   "stories": [
     {
-      "title": "Biogen reports two Phase 3 failures in systemic lupus, success in skin-targeting lupus",
-      "link": "https://endpoints.news/biogen-reports-two-phase-3-failures-in-systemic-lupus-success-in-skin-targeting-lupus/",
-      "pubDate": "2026-12-03T15:57:00.000Z",
-      "summary": "Biogen’s experimental lupus drug litifilimab failed a pair of Phase 3 studies in a systemic version of the disease, the company said Thursday. But the therapy succeeded in a separate Phase 3 trial for lupus ...",
-      "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": "Phase 3",
-      "companies": [
-        "Biogen"
-      ],
-      "outlets": [
-        "BioPharma Dive",
-        "Endpoints News",
-        "Fierce Biotech"
-      ],
-      "merged": [
-        {
-          "title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
-          "link": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
-          "source": "BioPharma Dive"
-        },
-        {
-          "title": "Biogen cushions twin phase 3 systemic lupus failures with cutaneous win",
-          "link": "https://www.fiercebiotech.com/biotech/biogen-cushions-twin-phase-3-systemic-lupus-failures-cutaneous-win",
-          "source": "Fierce Biotech"
-        }
-      ],
-      "score": 11
-    },
-    {
       "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
       "link": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/",
       "pubDate": "2026-12-04T14:57:14.000Z",
@@ -332,6 +293,33 @@
         {
           "title": "Ono Pharma ‘remains committed’ to Alzheimer’s pill despite phase 2 fail",
           "link": "https://www.fiercebiotech.com/biotech/ono-pharma-remains-committed-alzheimers-pill-despite-phase-2-fail",
+          "source": "Fierce Biotech"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
+      "link": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
+      "pubDate": "2026-12-03T15:57:00.000Z",
+      "summary": "Biogen’s litifilimab has flunked a pair of phase 3 systemic lupus erythematosus trials. But a positive, earlier-than-expected readout from a pivotal study in another indication softened the blow.",
+      "source": "BioPharma Dive",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": "Phase 3",
+      "companies": [
+        "Biogen"
+      ],
+      "outlets": [
+        "BioPharma Dive",
+        "Fierce Biotech"
+      ],
+      "merged": [
+        {
+          "title": "Biogen cushions twin phase 3 systemic lupus failures with cutaneous win",
+          "link": "https://www.fiercebiotech.com/biotech/biogen-cushions-twin-phase-3-systemic-lupus-failures-cutaneous-win",
           "source": "Fierce Biotech"
         }
       ],
@@ -1098,19 +1086,21 @@
       "score": 5
     },
     {
-      "title": "Lemba debuts with RNA-silencing platform, plan for series of spinouts",
-      "link": "https://www.fiercebiotech.com/biotech/lemba-debuts-rna-silencing-platform-spinout-plans",
-      "pubDate": "2026-12-03T09:10:00.000Z",
-      "summary": "Lemba Therapeutics has emerged from stealth with a platform approach designed to fight \"trained immunity\" and a spinout called Maruva Therapeutics.",
-      "source": "Fierce Biotech",
+      "title": "Roche’s big Alzheimer’s bet; Drug pricing protections in licensing deals; and more",
+      "link": "https://endpoints.news/roches-big-alzheimers-bet-drug-pricing-protections-in-licensing-deals-and-more/",
+      "pubDate": "2026-12-05T11:00:43.000Z",
+      "summary": "Welcome back to another edition of Endpoints Weekly! We hope your Thanksgiving holiday was restful and just what you needed. For those who celebrate, we also wish you a Happy Hanukkah, which started last night. ...",
+      "source": "Endpoints News",
       "bucket": "deal",
       "bucketLabel": "Deals & M&A",
       "money": null,
       "titleMoney": null,
       "phase": null,
-      "companies": [],
+      "companies": [
+        "Roche"
+      ],
       "outlets": [
-        "Fierce Biotech"
+        "Endpoints News"
       ],
       "merged": [],
       "score": 4
@@ -1174,8 +1164,8 @@
         "People & policy",
         "Everything else"
       ],
-      "title": "Biogen reports two Phase 3 failures in systemic lupus, success in skin-targeting lupus",
-      "link": "https://endpoints.news/biogen-reports-two-phase-3-failures-in-systemic-lupus-success-in-skin-targeting-lupus/"
+      "title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
+      "link": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/"
     },
     {
       "name": "Argenx",
@@ -1193,6 +1183,16 @@
       "buckets": [
         "Trial data",
         "Regulatory"
+      ],
+      "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
+      "link": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/"
+    },
+    {
+      "name": "Roche",
+      "mentions": 2,
+      "buckets": [
+        "Trial data",
+        "Deals & M&A"
       ],
       "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
       "link": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/"
@@ -1259,15 +1259,6 @@
       ],
       "title": "BMS cuts ribbon at new $530M cancer R&D facility in San Diego",
       "link": "https://www.fiercebiotech.com/biotech/bms-cuts-ribbon-new-530m-rd-home-san-diego"
-    },
-    {
-      "name": "Insmed",
-      "mentions": 1,
-      "buckets": [
-        "Deals & M&A"
-      ],
-      "title": "Top biotech deals in November 2026",
-      "link": "https://www.labiotech.eu/trends-news/biotech-deals-november-2026/"
     }
   ],
   "phases": [
@@ -1363,14 +1354,14 @@
     },
     {
       "date": "2026-12-05",
-      "stories": 68,
+      "stories": 69,
       "buckets": {
         "other": 20,
         "regulatory": 13,
         "readout": 13,
         "funding": 7,
         "people": 6,
-        "deal": 4,
+        "deal": 5,
         "science": 3,
         "setback": 2
       }
