@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T21:10:32.225Z",
-  "date": "2026-12-04",
+  "generatedAt": "2026-12-05T01:59:20.788Z",
+  "date": "2026-12-05",
   "counts": {
     "headlines": 77,
     "stories": 68,
@@ -1349,6 +1349,20 @@
     },
     {
       "date": "2026-12-04",
+      "stories": 68,
+      "buckets": {
+        "other": 20,
+        "regulatory": 13,
+        "readout": 13,
+        "funding": 7,
+        "people": 6,
+        "deal": 4,
+        "science": 3,
+        "setback": 2
+      }
+    },
+    {
+      "date": "2026-12-05",
       "stories": 68,
       "buckets": {
         "other": 20,
