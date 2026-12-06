@@ -1,0 +1,149 @@
+{
+ "_note": "Who actually books the money behind each drug row: the lead seller of that drug, its listing where it has one, and the reason there is no ticker where there is not. Margins are never drug-level \u2014 no company discloses the cost of goods for a single medicine \u2014 so the page shows the seller's company-wide margins, fetched live from the quotes endpoint, and says so.",
+ "AbbVie": {
+  "t": "ABBV"
+ },
+ "Agios": {
+  "t": "AGIO"
+ },
+ "Alnylam": {
+  "t": "ALNY"
+ },
+ "Amgen": {
+  "t": "AMGN"
+ },
+ "Astellas": {
+  "t": "4503.T"
+ },
+ "AstraZeneca": {
+  "t": "AZN"
+ },
+ "Bayer": {
+  "t": "BAYN.DE"
+ },
+ "BeOne (BeiGene)": {
+  "t": "ONC"
+ },
+ "Biogen": {
+  "t": "BIIB"
+ },
+ "Boehringer Ingelheim": {
+  "t": null,
+  "why": "family-owned, unlisted"
+ },
+ "BridgeBio": {
+  "t": "BBIO"
+ },
+ "Bristol Myers Squibb": {
+  "t": "BMY"
+ },
+ "BMS": {
+  "t": "BMY",
+  "n": "Bristol Myers Squibb"
+ },
+ "Daiichi Sankyo": {
+  "t": "4568.T"
+ },
+ "Eisai": {
+  "t": "4523.T"
+ },
+ "Eli Lilly": {
+  "t": "LLY"
+ },
+ "Exelixis": {
+  "t": "EXEL"
+ },
+ "Genmab": {
+  "t": "GMAB"
+ },
+ "Gilead": {
+  "t": "GILD"
+ },
+ "GSK": {
+  "t": "GSK"
+ },
+ "Immunocore": {
+  "t": "IMCR"
+ },
+ "Intellia": {
+  "t": "NTLA"
+ },
+ "Johnson & Johnson": {
+  "t": "JNJ"
+ },
+ "J&J": {
+  "t": "JNJ",
+  "n": "Johnson & Johnson"
+ },
+ "Merck & Co": {
+  "t": "MRK",
+  "n": "Merck & Co"
+ },
+ "Merck KGaA": {
+  "t": "MRK.DE"
+ },
+ "Novartis": {
+  "t": "NVS"
+ },
+ "Novo Nordisk": {
+  "t": "NVO"
+ },
+ "Pfizer": {
+  "t": "PFE"
+ },
+ "Pliant Therapeutics": {
+  "t": "PLRX"
+ },
+ "Regeneron": {
+  "t": "REGN"
+ },
+ "Revolution Medicines": {
+  "t": "RVMD"
+ },
+ "Roche": {
+  "t": "ROG.SW"
+ },
+ "Sanofi": {
+  "t": "SNY"
+ },
+ "Sarepta": {
+  "t": "SRPT"
+ },
+ "Servier": {
+  "t": null,
+  "why": "foundation-owned, unlisted"
+ },
+ "Stemline": {
+  "t": null,
+  "why": "owned by Menarini, which is unlisted"
+ },
+ "Takeda": {
+  "t": "4502.T"
+ },
+ "Transcenta": {
+  "t": "6628.HK"
+ },
+ "Vertex": {
+  "t": "VRTX"
+ },
+ "Verve Therapeutics": {
+  "t": null,
+  "why": "acquired by Eli Lilly in 2025"
+ },
+ "ViiV": {
+  "t": "GSK",
+  "why": "majority-owned by GSK, which books the sales"
+ },
+ "bluebird bio": {
+  "t": null,
+  "why": "taken private in 2025"
+ },
+ "Academic (Penn, MGH)": {
+  "t": null,
+  "why": "not a company"
+ },
+ "generics": {
+  "t": null,
+  "why": "no single seller"
+ }
+}

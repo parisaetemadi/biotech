@@ -1,0 +1,35 @@
+name: Update target map (monthly)
+
+# The map's curated half — which molecule is broken, which drug is aimed at it,
+# what it earned — changes on the timescale of approvals, not days. What does
+# move is the trial counts and the literature, so a monthly rebuild is enough.
+on:
+  schedule:
+    - cron: '0 7 3 * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Rebuild from PubMed and ClinicalTrials.gov
+        run: node scripts/update-targets.mjs
+
+      - name: Commit if anything moved
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add data/targets.json
+          git diff --staged --quiet || git commit -m "Target map: monthly refresh"
+          git push

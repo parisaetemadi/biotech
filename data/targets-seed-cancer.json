@@ -1,0 +1,194 @@
+[
+{"d":"Non-small cell lung cancer","g":"Cancer","note":"The biggest cancer killer worldwide — and the disease where targeted therapy was invented.","t":[
+ {"k":"EGFR","lvl":"Protein","sub":"Receptor tyrosine kinase, activated by mutations in exons 19/21 of the EGFR gene","bio":"Mutant EGFR fires without its growth signal, so the tumour depends on it; blocking the kinase pocket collapses that dependence.","pq":"osimertinib EGFR mutated non-small-cell lung cancer phase 3 randomized","drugs":[
+  {"n":"Osimertinib","b":"Tagrisso","co":"AstraZeneca","mod":"Small-molecule TKI (3rd gen)","st":"Approved 2015","rev":6.6,"ry":2024,"ct":"osimertinib"},
+  {"n":"Amivantamab","b":"Rybrevant","co":"Johnson & Johnson","mod":"EGFR×MET bispecific antibody","st":"Approved 2021","rev":0.6,"ry":2024,"ct":"amivantamab"},
+  {"n":"Lazertinib","b":"Lazcluze","co":"J&J / Yuhan","mod":"Small-molecule TKI","st":"Approved 2024","rev":null,"ry":null,"ct":"lazertinib"},
+  {"n":"Erlotinib","b":"Tarceva","co":"Roche / generics","mod":"Small-molecule TKI (1st gen)","st":"Approved 2004","rev":0.1,"ry":2024,"ct":"erlotinib"}]},
+ {"k":"ALK","lvl":"Gene fusion → protein","sub":"EML4-ALK rearrangement creates a constantly active kinase","bio":"A chromosomal rearrangement fuses ALK to a partner gene; the fusion protein drives the tumour and is druggable.","pq":"alectinib lorlatinib ALK-positive non-small-cell lung cancer randomized","drugs":[
+  {"n":"Alectinib","b":"Alecensa","co":"Roche","mod":"Small-molecule TKI","st":"Approved 2015","rev":1.7,"ry":2024,"ct":"alectinib"},
+  {"n":"Lorlatinib","b":"Lorbrena","co":"Pfizer","mod":"Small-molecule TKI (3rd gen)","st":"Approved 2018","rev":0.8,"ry":2024,"ct":"lorlatinib"},
+  {"n":"Brigatinib","b":"Alunbrig","co":"Takeda","mod":"Small-molecule TKI","st":"Approved 2017","rev":0.2,"ry":2024,"ct":"brigatinib"}]},
+ {"k":"KRAS G12C","lvl":"Protein (mutant)","sub":"A GTPase once called undruggable; the G12C cysteine gave chemistry a handle","bio":"The mutant cysteine lets a drug bond covalently and lock KRAS in its off state — the first direct KRAS inhibitors, 40 years after the gene was found.","pq":"sotorasib adagrasib KRAS G12C non-small-cell lung cancer trial","drugs":[
+  {"n":"Sotorasib","b":"Lumakras","co":"Amgen","mod":"Covalent small molecule","st":"Approved 2021","rev":0.35,"ry":2024,"ct":"sotorasib"},
+  {"n":"Adagrasib","b":"Krazati","co":"Bristol Myers Squibb","mod":"Covalent small molecule","st":"Approved 2022","rev":0.1,"ry":2024,"ct":"adagrasib"},
+  {"n":"Divarasib","b":"—","co":"Roche","mod":"Covalent small molecule","st":"Phase 3","rev":null,"ry":null,"ct":"divarasib"}]},
+ {"k":"PD-1 / PD-L1","lvl":"Protein (immune checkpoint)","sub":"A brake on T cells that tumours press to stay invisible","bio":"The drug does not touch the tumour: it releases the T-cell brake so the immune system attacks. The single most commercially important target in medicine.","pq":"pembrolizumab PD-1 blockade non-small-cell lung cancer KEYNOTE randomized","drugs":[
+  {"n":"Pembrolizumab","b":"Keytruda","co":"Merck & Co","mod":"Anti-PD-1 antibody","st":"Approved 2014","rev":31.7,"ry":2025,"ct":"pembrolizumab"},
+  {"n":"Nivolumab","b":"Opdivo","co":"Bristol Myers Squibb","mod":"Anti-PD-1 antibody","st":"Approved 2014","rev":9.3,"ry":2024,"ct":"nivolumab"},
+  {"n":"Durvalumab","b":"Imfinzi","co":"AstraZeneca","mod":"Anti-PD-L1 antibody","st":"Approved 2017","rev":4.7,"ry":2024,"ct":"durvalumab"},
+  {"n":"Atezolizumab","b":"Tecentriq","co":"Roche","mod":"Anti-PD-L1 antibody","st":"Approved 2016","rev":3.8,"ry":2024,"ct":"atezolizumab"}]},
+ {"k":"TROP2","lvl":"Cell-surface antigen","sub":"A protein on the tumour surface used as a delivery address, not as a switch","bio":"The antibody does not need to block anything: it carries a chemotherapy payload and TROP2 is simply the postcode.","pq":"datopotamab deruxtecan TROP2 antibody-drug conjugate lung cancer","drugs":[
+  {"n":"Datopotamab deruxtecan","b":"Datroway","co":"AstraZeneca / Daiichi Sankyo","mod":"Antibody-drug conjugate","st":"Approved 2025","rev":null,"ry":null,"ct":"datopotamab deruxtecan"},
+  {"n":"Sacituzumab govitecan","b":"Trodelvy","co":"Gilead","mod":"Antibody-drug conjugate","st":"Approved 2020","rev":1.3,"ry":2024,"ct":"sacituzumab govitecan"}]},
+ {"k":"MET exon 14 / RET","lvl":"Gene (splice site & fusion)","sub":"Rarer drivers found only by sequencing the tumour","bio":"Each is a few percent of cases, which is why genomic testing is now standard: the drug exists but only for the patient whose tumour carries the alteration.","pq":"capmatinib MET exon 14 skipping selpercatinib RET fusion lung cancer","drugs":[
+  {"n":"Capmatinib","b":"Tabrecta","co":"Novartis","mod":"Small-molecule TKI","st":"Approved 2020","rev":0.1,"ry":2024,"ct":"capmatinib"},
+  {"n":"Selpercatinib","b":"Retevmo","co":"Eli Lilly","mod":"Small-molecule TKI","st":"Approved 2020","rev":0.3,"ry":2024,"ct":"selpercatinib"},
+  {"n":"Pralsetinib","b":"Gavreto","co":"Roche / Blueprint","mod":"Small-molecule TKI","st":"Approved 2020","rev":null,"ry":null,"ct":"pralsetinib"}]}]},
+
+{"d":"Breast cancer","g":"Cancer","note":"The disease that proved a tumour's receptors, not its organ, decide the treatment.","t":[
+ {"k":"ER / ESR1","lvl":"Protein (nuclear receptor) + gene mutation","sub":"The oestrogen receptor; ESR1 mutations make it self-activating after years of hormone therapy","bio":"Two thirds of breast cancers grow on oestrogen signalling. Newer drugs degrade the receptor instead of blocking it, which also works when ESR1 is mutated.","pq":"elacestrant ESR1 mutation oestrogen receptor degrader breast cancer randomized","drugs":[
+  {"n":"Fulvestrant","b":"Faslodex","co":"AstraZeneca / generics","mod":"Receptor degrader (injection)","st":"Approved 2002","rev":0.4,"ry":2024,"ct":"fulvestrant"},
+  {"n":"Elacestrant","b":"Orserdu","co":"Stemline / Menarini","mod":"Oral receptor degrader","st":"Approved 2023","rev":0.2,"ry":2024,"ct":"elacestrant"},
+  {"n":"Camizestrant","b":"—","co":"AstraZeneca","mod":"Oral receptor degrader","st":"Phase 3","rev":null,"ry":null,"ct":"camizestrant"},
+  {"n":"Tamoxifen","b":"Nolvadex","co":"generics","mod":"Receptor modulator","st":"Approved 1977","rev":null,"ry":null,"ct":"tamoxifen"}]},
+ {"k":"HER2 / ERBB2","lvl":"Protein (amplified gene)","sub":"Extra copies of the ERBB2 gene flood the cell surface with receptor","bio":"HER2 turned the worst-prognosis breast cancer into one of the most treatable, and is now also a delivery address for ADCs — including in tumours with only low HER2.","pq":"trastuzumab deruxtecan HER2 breast cancer DESTINY randomized phase 3","drugs":[
+  {"n":"Trastuzumab deruxtecan","b":"Enhertu","co":"AstraZeneca / Daiichi Sankyo","mod":"Antibody-drug conjugate","st":"Approved 2019","rev":3.8,"ry":2024,"ct":"trastuzumab deruxtecan"},
+  {"n":"Pertuzumab","b":"Perjeta / Phesgo","co":"Roche","mod":"Antibody","st":"Approved 2012","rev":4.0,"ry":2024,"ct":"pertuzumab"},
+  {"n":"Trastuzumab","b":"Herceptin","co":"Roche / biosimilars","mod":"Antibody","st":"Approved 1998","rev":1.4,"ry":2024,"ct":"trastuzumab"},
+  {"n":"Tucatinib","b":"Tukysa","co":"Pfizer (Seagen)","mod":"Small-molecule TKI","st":"Approved 2020","rev":0.4,"ry":2024,"ct":"tucatinib"}]},
+ {"k":"CDK4/6","lvl":"Protein (cell-cycle kinase)","sub":"The switch that lets a cell commit to dividing","bio":"Not a mutation — a normal brake point. Adding a CDK4/6 inhibitor to hormone therapy roughly doubles the time before the cancer grows again.","pq":"palbociclib ribociclib abemaciclib CDK4/6 inhibitor breast cancer overall survival","drugs":[
+  {"n":"Ribociclib","b":"Kisqali","co":"Novartis","mod":"Small molecule","st":"Approved 2017","rev":3.0,"ry":2024,"ct":"ribociclib"},
+  {"n":"Abemaciclib","b":"Verzenio","co":"Eli Lilly","mod":"Small molecule","st":"Approved 2017","rev":5.3,"ry":2024,"ct":"abemaciclib"},
+  {"n":"Palbociclib","b":"Ibrance","co":"Pfizer","mod":"Small molecule","st":"Approved 2015","rev":4.4,"ry":2024,"ct":"palbociclib"}]},
+ {"k":"PIK3CA / AKT","lvl":"Gene mutation → protein","sub":"The PI3K growth pathway, mutated in about 40% of hormone-receptor-positive disease","bio":"A common escape route when hormone therapy stops working; the drugs are effective but the pathway is also how the body controls blood sugar, hence the side effects.","pq":"alpelisib capivasertib PIK3CA AKT breast cancer randomized phase 3","drugs":[
+  {"n":"Capivasertib","b":"Truqap","co":"AstraZeneca","mod":"AKT inhibitor","st":"Approved 2023","rev":0.2,"ry":2024,"ct":"capivasertib"},
+  {"n":"Alpelisib","b":"Piqray","co":"Novartis","mod":"PI3Kα inhibitor","st":"Approved 2019","rev":0.4,"ry":2024,"ct":"alpelisib"},
+  {"n":"Inavolisib","b":"Itovebi","co":"Roche","mod":"PI3Kα inhibitor / degrader","st":"Approved 2024","rev":null,"ry":null,"ct":"inavolisib"}]},
+ {"k":"BRCA1/2 → PARP","lvl":"Gene (inherited DNA-repair defect)","sub":"The drug hits PARP; the target that matters is the broken repair gene","bio":"Synthetic lethality: a cell can survive losing BRCA or losing PARP, but not both. The first drug class aimed at an inherited mutation.","pq":"olaparib BRCA germline mutation breast cancer OlympiAD adjuvant randomized","drugs":[
+  {"n":"Olaparib","b":"Lynparza","co":"AstraZeneca / Merck & Co","mod":"PARP inhibitor","st":"Approved 2014","rev":3.1,"ry":2024,"ct":"olaparib"},
+  {"n":"Talazoparib","b":"Talzenna","co":"Pfizer","mod":"PARP inhibitor","st":"Approved 2018","rev":0.4,"ry":2024,"ct":"talazoparib"}]}]},
+
+{"d":"Prostate cancer","g":"Cancer","note":"Hormone-driven for eighty years; now also one of the first homes for radioactive targeting.","t":[
+ {"k":"Androgen receptor (AR)","lvl":"Protein (nuclear receptor)","sub":"The receptor the tumour cannot grow without","bio":"Castration removes the hormone; these drugs block the receptor itself, which is why they still work once castration fails.","pq":"enzalutamide apalutamide darolutamide androgen receptor prostate cancer survival","drugs":[
+  {"n":"Enzalutamide","b":"Xtandi","co":"Astellas / Pfizer","mod":"AR antagonist","st":"Approved 2012","rev":6.0,"ry":2024,"ct":"enzalutamide"},
+  {"n":"Apalutamide","b":"Erleada","co":"Johnson & Johnson","mod":"AR antagonist","st":"Approved 2018","rev":3.3,"ry":2024,"ct":"apalutamide"},
+  {"n":"Darolutamide","b":"Nubeqa","co":"Bayer","mod":"AR antagonist","st":"Approved 2019","rev":1.6,"ry":2024,"ct":"darolutamide"},
+  {"n":"Abiraterone","b":"Zytiga","co":"J&J / generics","mod":"CYP17 inhibitor (cuts hormone supply)","st":"Approved 2011","rev":0.4,"ry":2024,"ct":"abiraterone"}]},
+ {"k":"PSMA","lvl":"Cell-surface antigen","sub":"A protein found almost only on prostate cells — used to aim radiation","bio":"The same molecule is used to image the tumour and to irradiate it: a small ligand carries lutetium-177 to every deposit in the body.","pq":"lutetium-177 PSMA-617 metastatic castration-resistant prostate cancer VISION randomized","drugs":[
+  {"n":"Lutetium Lu-177 vipivotide","b":"Pluvicto","co":"Novartis","mod":"Radioligand therapy","st":"Approved 2022","rev":1.4,"ry":2024,"ct":"lutetium Lu 177 vipivotide tetraxetan"}]},
+ {"k":"BRCA / HRR genes → PARP","lvl":"Gene (DNA-repair defect)","sub":"Up to one in four advanced prostate cancers carries a repair-gene defect","bio":"Same synthetic-lethality logic as in breast and ovarian cancer, applied where nobody expected inherited repair defects to matter.","pq":"olaparib niraparib HRR mutation metastatic prostate cancer randomized","drugs":[
+  {"n":"Olaparib","b":"Lynparza","co":"AstraZeneca / Merck & Co","mod":"PARP inhibitor","st":"Approved 2020 (prostate)","rev":null,"ry":null,"ct":"olaparib prostate"},
+  {"n":"Niraparib","b":"Akeega","co":"Johnson & Johnson","mod":"PARP inhibitor + abiraterone","st":"Approved 2023","rev":null,"ry":null,"ct":"niraparib abiraterone"}]}]},
+
+{"d":"Colorectal cancer","g":"Cancer","note":"Where a single codon in one gene decides whether an antibody helps or harms.","t":[
+ {"k":"KRAS / NRAS wild-type → EGFR","lvl":"Gene status (a biomarker, not a drug target)","sub":"Anti-EGFR antibodies only work if KRAS and NRAS are unmutated","bio":"One of medicine's clearest negative predictors: in RAS-mutant tumours the same antibody is useless, so the gene test comes before the prescription.","pq":"cetuximab panitumumab RAS wild-type metastatic colorectal cancer randomized","drugs":[
+  {"n":"Cetuximab","b":"Erbitux","co":"Merck KGaA / Lilly","mod":"Anti-EGFR antibody","st":"Approved 2004","rev":1.1,"ry":2024,"ct":"cetuximab colorectal"},
+  {"n":"Panitumumab","b":"Vectibix","co":"Amgen","mod":"Anti-EGFR antibody","st":"Approved 2006","rev":1.0,"ry":2024,"ct":"panitumumab"}]},
+ {"k":"BRAF V600E","lvl":"Protein (point mutation)","sub":"The same mutation as in melanoma, but it behaves differently in the bowel","bio":"BRAF inhibitors alone failed here because the tumour reactivates EGFR; blocking both together is what finally worked.","pq":"encorafenib cetuximab BRAF V600E metastatic colorectal cancer BEACON","drugs":[
+  {"n":"Encorafenib","b":"Braftovi","co":"Pfizer","mod":"BRAF inhibitor","st":"Approved 2020 (CRC)","rev":0.9,"ry":2024,"ct":"encorafenib colorectal"}]},
+ {"k":"VEGF","lvl":"Protein (secreted growth factor)","sub":"The signal tumours use to grow their own blood supply","bio":"Targets the tumour's plumbing rather than the tumour; modest alone, useful added to chemotherapy.","pq":"bevacizumab VEGF metastatic colorectal cancer randomized survival","drugs":[
+  {"n":"Bevacizumab","b":"Avastin","co":"Roche / biosimilars","mod":"Anti-VEGF antibody","st":"Approved 2004","rev":1.0,"ry":2024,"ct":"bevacizumab colorectal"},
+  {"n":"Aflibercept","b":"Zaltrap","co":"Sanofi / Regeneron","mod":"VEGF trap","st":"Approved 2012","rev":null,"ry":null,"ct":"ziv-aflibercept"}]},
+ {"k":"Mismatch repair (MSI-H)","lvl":"Gene (repair-system failure)","sub":"Broken repair fills the tumour with mutations the immune system can see","bio":"The first approval in history granted for a genetic signature regardless of which organ the cancer started in.","pq":"pembrolizumab microsatellite instability-high mismatch repair deficient colorectal KEYNOTE-177","drugs":[
+  {"n":"Pembrolizumab","b":"Keytruda","co":"Merck & Co","mod":"Anti-PD-1 antibody","st":"Approved 2017 (tissue-agnostic)","rev":null,"ry":null,"ct":"pembrolizumab microsatellite instability"},
+  {"n":"Nivolumab + ipilimumab","b":"Opdivo + Yervoy","co":"Bristol Myers Squibb","mod":"Checkpoint antibodies","st":"Approved 2018","rev":null,"ry":null,"ct":"nivolumab ipilimumab colorectal"}]}]},
+
+{"d":"Melanoma","g":"Cancer","note":"The cancer where immunotherapy first turned a death sentence into long-term survival.","t":[
+ {"k":"BRAF V600 / MEK","lvl":"Protein (mutated kinase + its partner)","sub":"Half of melanomas carry one mutation at one amino acid","bio":"Blocking BRAF alone makes tumours shrink fast and come back fast; adding MEK downstream closes the escape route.","pq":"dabrafenib trametinib BRAF V600 melanoma randomized overall survival","drugs":[
+  {"n":"Dabrafenib + trametinib","b":"Tafinlar + Mekinist","co":"Novartis","mod":"BRAF + MEK inhibitors","st":"Approved 2013","rev":1.9,"ry":2024,"ct":"dabrafenib trametinib"},
+  {"n":"Encorafenib + binimetinib","b":"Braftovi + Mektovi","co":"Pfizer","mod":"BRAF + MEK inhibitors","st":"Approved 2018","rev":null,"ry":null,"ct":"encorafenib binimetinib melanoma"},
+  {"n":"Vemurafenib","b":"Zelboraf","co":"Roche","mod":"BRAF inhibitor","st":"Approved 2011","rev":null,"ry":null,"ct":"vemurafenib"}]},
+ {"k":"CTLA-4","lvl":"Protein (immune checkpoint)","sub":"The first checkpoint ever drugged","bio":"Ipilimumab was the first treatment to extend survival in advanced melanoma, and the proof that releasing immune brakes treats cancer.","pq":"ipilimumab CTLA-4 blockade metastatic melanoma survival randomized","drugs":[
+  {"n":"Ipilimumab","b":"Yervoy","co":"Bristol Myers Squibb","mod":"Anti-CTLA-4 antibody","st":"Approved 2011","rev":2.6,"ry":2024,"ct":"ipilimumab"}]},
+ {"k":"LAG-3","lvl":"Protein (immune checkpoint)","sub":"The third checkpoint to reach the clinic, after PD-1 and CTLA-4","bio":"Adding LAG-3 blockade to PD-1 improved outcomes without the toxicity of CTLA-4 — evidence the brakes are several, not one.","pq":"relatlimab nivolumab LAG-3 melanoma RELATIVITY-047 randomized","drugs":[
+  {"n":"Nivolumab + relatlimab","b":"Opdualag","co":"Bristol Myers Squibb","mod":"Anti-PD-1 + anti-LAG-3","st":"Approved 2022","rev":0.9,"ry":2024,"ct":"relatlimab"}]},
+ {"k":"gp100 / HLA-A*02:01","lvl":"Protein fragment on MHC","sub":"A peptide displayed inside the groove of an immune molecule","bio":"The first approved T-cell engager for a solid tumour: one arm grips a peptide-MHC complex, the other drags a T cell to it. It works only in people with the right HLA type.","pq":"tebentafusp uveal melanoma gp100 HLA-A*02:01 randomized survival","drugs":[
+  {"n":"Tebentafusp","b":"Kimmtrak","co":"Immunocore","mod":"TCR × CD3 bispecific (ImmTAC)","st":"Approved 2022","rev":0.3,"ry":2024,"ct":"tebentafusp"}]}]},
+
+{"d":"Multiple myeloma","g":"Cancer","note":"Incurable in 2000, now routinely a decade-long disease — almost entirely through surface antigens.","t":[
+ {"k":"CD38","lvl":"Cell-surface antigen","sub":"A protein carpeting the myeloma plasma cell","bio":"Not a growth driver: an address so specific that an antibody alone kills the cell. The backbone of modern myeloma therapy.","pq":"daratumumab CD38 multiple myeloma randomized phase 3 survival","drugs":[
+  {"n":"Daratumumab","b":"Darzalex","co":"Johnson & Johnson / Genmab","mod":"Anti-CD38 antibody","st":"Approved 2015","rev":14.4,"ry":2025,"ct":"daratumumab"},
+  {"n":"Isatuximab","b":"Sarclisa","co":"Sanofi","mod":"Anti-CD38 antibody","st":"Approved 2020","rev":0.5,"ry":2024,"ct":"isatuximab"}]},
+ {"k":"BCMA","lvl":"Cell-surface antigen","sub":"Present on malignant plasma cells and almost nowhere else","bio":"The most heavily drugged antigen of the last five years — attacked by engineered T cells, by T-cell engagers and by an ADC, all aimed at the same protein.","pq":"ciltacabtagene autoleucel teclistamab BCMA multiple myeloma randomized","drugs":[
+  {"n":"Ciltacabtagene autoleucel","b":"Carvykti","co":"J&J / Legend","mod":"CAR-T cell therapy","st":"Approved 2022","rev":1.0,"ry":2024,"ct":"ciltacabtagene autoleucel"},
+  {"n":"Teclistamab","b":"Tecvayli","co":"Johnson & Johnson","mod":"BCMA × CD3 bispecific","st":"Approved 2022","rev":0.6,"ry":2024,"ct":"teclistamab"},
+  {"n":"Idecabtagene vicleucel","b":"Abecma","co":"BMS / 2seventy","mod":"CAR-T cell therapy","st":"Approved 2021","rev":0.4,"ry":2024,"ct":"idecabtagene vicleucel"},
+  {"n":"Elranatamab","b":"Elrexfio","co":"Pfizer","mod":"BCMA × CD3 bispecific","st":"Approved 2023","rev":0.1,"ry":2024,"ct":"elranatamab"}]},
+ {"k":"GPRC5D","lvl":"Cell-surface antigen (orphan receptor)","sub":"A second myeloma address, for when BCMA stops working","bio":"Its value is precisely that it is not BCMA: tumours that escape one antigen are still carrying the other.","pq":"talquetamab GPRC5D multiple myeloma MonumenTAL phase 2","drugs":[
+  {"n":"Talquetamab","b":"Talvey","co":"Johnson & Johnson","mod":"GPRC5D × CD3 bispecific","st":"Approved 2023","rev":0.3,"ry":2024,"ct":"talquetamab"}]},
+ {"k":"Cereblon (IMiD)","lvl":"Protein (E3 ligase hijacked)","sub":"The drug reprogrammes a cell's own disposal machinery to shred two transcription factors","bio":"Thalidomide's mechanism, understood only decades later: these drugs are molecular glue, and the whole targeted-degradation field grew out of it.","pq":"lenalidomide cereblon degradation Ikaros multiple myeloma mechanism","drugs":[
+  {"n":"Lenalidomide","b":"Revlimid","co":"Bristol Myers Squibb / generics","mod":"Molecular glue degrader","st":"Approved 2005","rev":2.2,"ry":2024,"ct":"lenalidomide"},
+  {"n":"Pomalidomide","b":"Pomalyst","co":"Bristol Myers Squibb","mod":"Molecular glue degrader","st":"Approved 2013","rev":3.0,"ry":2024,"ct":"pomalidomide"},
+  {"n":"Mezigdomide","b":"—","co":"Bristol Myers Squibb","mod":"Next-generation degrader","st":"Phase 3","rev":null,"ry":null,"ct":"mezigdomide"}]}]},
+
+{"d":"Leukaemia (CLL and AML)","g":"Cancer","note":"Two diseases, two lessons: one target can make a cancer chronic, and one enzyme can be bought back from a metabolic mutation.","t":[
+ {"k":"BTK","lvl":"Protein (signalling kinase)","sub":"The relay the B-cell receptor needs to keep a CLL cell alive","bio":"Blocking it turned chemotherapy-dependent CLL into a daily pill; later generations were designed mainly to lower heart side effects.","pq":"ibrutinib acalabrutinib zanubrutinib BTK chronic lymphocytic leukemia randomized","drugs":[
+  {"n":"Acalabrutinib","b":"Calquence","co":"AstraZeneca","mod":"Covalent BTK inhibitor","st":"Approved 2017","rev":3.1,"ry":2024,"ct":"acalabrutinib"},
+  {"n":"Ibrutinib","b":"Imbruvica","co":"AbbVie / J&J","mod":"Covalent BTK inhibitor","st":"Approved 2013","rev":2.9,"ry":2025,"ct":"ibrutinib"},
+  {"n":"Zanubrutinib","b":"Brukinsa","co":"BeOne (BeiGene)","mod":"Covalent BTK inhibitor","st":"Approved 2019","rev":2.6,"ry":2024,"ct":"zanubrutinib"},
+  {"n":"Pirtobrutinib","b":"Jaypirca","co":"Eli Lilly","mod":"Non-covalent BTK inhibitor","st":"Approved 2023","rev":0.2,"ry":2024,"ct":"pirtobrutinib"}]},
+ {"k":"BCL-2","lvl":"Protein (survival/apoptosis)","sub":"The protein that stops a cancer cell from killing itself","bio":"Occupying one groove on BCL-2 releases the cell's own suicide programme — so effective that the first patients risked tumour lysis syndrome.","pq":"venetoclax BCL-2 inhibitor chronic lymphocytic leukemia acute myeloid leukemia randomized","drugs":[
+  {"n":"Venetoclax","b":"Venclexta","co":"AbbVie / Roche","mod":"BH3-mimetic small molecule","st":"Approved 2016","rev":2.6,"ry":2024,"ct":"venetoclax"}]},
+ {"k":"FLT3","lvl":"Gene mutation → kinase","sub":"An internal duplication in the FLT3 gene, found in a third of AML","bio":"A mutation that both drives the leukaemia and predicts relapse; inhibitors added to chemotherapy improve survival.","pq":"midostaurin gilteritinib quizartinib FLT3 acute myeloid leukemia randomized","drugs":[
+  {"n":"Gilteritinib","b":"Xospata","co":"Astellas","mod":"FLT3 inhibitor","st":"Approved 2018","rev":0.5,"ry":2024,"ct":"gilteritinib"},
+  {"n":"Midostaurin","b":"Rydapt","co":"Novartis","mod":"Multi-kinase inhibitor","st":"Approved 2017","rev":0.4,"ry":2024,"ct":"midostaurin"},
+  {"n":"Quizartinib","b":"Vanflyta","co":"Daiichi Sankyo","mod":"FLT3 inhibitor","st":"Approved 2023","rev":null,"ry":null,"ct":"quizartinib"}]},
+ {"k":"IDH1 / IDH2","lvl":"Protein (mutant metabolic enzyme)","sub":"A mutated enzyme that makes an abnormal metabolite which blocks cells from maturing","bio":"The drug does not kill the leukaemia: it restores differentiation, and the blast cells grow up into normal blood cells.","pq":"ivosidenib enasidenib IDH1 IDH2 mutant acute myeloid leukemia differentiation","drugs":[
+  {"n":"Ivosidenib","b":"Tibsovo","co":"Servier","mod":"Mutant IDH1 inhibitor","st":"Approved 2018","rev":0.5,"ry":2024,"ct":"ivosidenib"},
+  {"n":"Enasidenib","b":"Idhifa","co":"Bristol Myers Squibb","mod":"Mutant IDH2 inhibitor","st":"Approved 2017","rev":null,"ry":null,"ct":"enasidenib"}]},
+ {"k":"BCR-ABL","lvl":"Gene fusion → kinase","sub":"The Philadelphia chromosome — the original targeted-therapy success","bio":"Imatinib turned a fatal leukaemia into a normal life expectancy and is the reason every tumour is now sequenced for a driver.","pq":"imatinib BCR-ABL chronic myeloid leukemia long-term survival asciminib","drugs":[
+  {"n":"Imatinib","b":"Gleevec","co":"Novartis / generics","mod":"Small-molecule TKI","st":"Approved 2001","rev":null,"ry":null,"ct":"imatinib chronic myeloid leukemia"},
+  {"n":"Asciminib","b":"Scemblix","co":"Novartis","mod":"Allosteric (myristoyl pocket) inhibitor","st":"Approved 2021","rev":0.8,"ry":2024,"ct":"asciminib"},
+  {"n":"Dasatinib","b":"Sprycel","co":"Bristol Myers Squibb / generics","mod":"Small-molecule TKI","st":"Approved 2006","rev":0.9,"ry":2024,"ct":"dasatinib"}]}]},
+
+{"d":"Lymphoma","g":"Cancer","note":"The first cancer treated with a monoclonal antibody, and the first cured with engineered cells.","t":[
+ {"k":"CD20","lvl":"Cell-surface antigen","sub":"On every mature B cell, healthy or malignant","bio":"Rituximab, approved in 1997, proved antibodies could treat cancer; the price is that normal B cells go too.","pq":"rituximab CD20 diffuse large B-cell lymphoma randomized survival","drugs":[
+  {"n":"Rituximab","b":"Rituxan / MabThera","co":"Roche / biosimilars","mod":"Anti-CD20 antibody","st":"Approved 1997","rev":1.5,"ry":2024,"ct":"rituximab lymphoma"},
+  {"n":"Glofitamab","b":"Columvi","co":"Roche","mod":"CD20 × CD3 bispecific","st":"Approved 2023","rev":0.3,"ry":2024,"ct":"glofitamab"},
+  {"n":"Epcoritamab","b":"Epkinly","co":"Genmab / AbbVie","mod":"CD20 × CD3 bispecific","st":"Approved 2023","rev":0.2,"ry":2024,"ct":"epcoritamab"},
+  {"n":"Mosunetuzumab","b":"Lunsumio","co":"Roche","mod":"CD20 × CD3 bispecific","st":"Approved 2022","rev":0.1,"ry":2024,"ct":"mosunetuzumab"}]},
+ {"k":"CD19","lvl":"Cell-surface antigen","sub":"The address engineered T cells are programmed to recognise","bio":"A patient's own T cells are given a receptor for CD19 and reinfused — the first gene-modified cell therapies ever approved, and now being tried in autoimmune disease.","pq":"axicabtagene ciloleucel CD19 CAR T-cell large B-cell lymphoma randomized","drugs":[
+  {"n":"Axicabtagene ciloleucel","b":"Yescarta","co":"Gilead (Kite)","mod":"CAR-T cell therapy","st":"Approved 2017","rev":1.5,"ry":2024,"ct":"axicabtagene ciloleucel"},
+  {"n":"Lisocabtagene maraleucel","b":"Breyanzi","co":"Bristol Myers Squibb","mod":"CAR-T cell therapy","st":"Approved 2021","rev":0.75,"ry":2024,"ct":"lisocabtagene maraleucel"},
+  {"n":"Tisagenlecleucel","b":"Kymriah","co":"Novartis","mod":"CAR-T cell therapy","st":"Approved 2017","rev":0.3,"ry":2024,"ct":"tisagenlecleucel"}]},
+ {"k":"CD79b","lvl":"Cell-surface antigen","sub":"Part of the B-cell receptor, used as an ADC delivery address","bio":"Adding an ADC to standard chemo-immunotherapy was the first improvement in front-line DLBCL in two decades.","pq":"polatuzumab vedotin CD79b POLARIX diffuse large B-cell lymphoma randomized","drugs":[
+  {"n":"Polatuzumab vedotin","b":"Polivy","co":"Roche","mod":"Antibody-drug conjugate","st":"Approved 2019","rev":1.4,"ry":2024,"ct":"polatuzumab vedotin"}]},
+ {"k":"CD30","lvl":"Cell-surface antigen","sub":"The defining marker of Hodgkin lymphoma cells","bio":"An antibody carrying a microtubule poison; it replaced part of the classic Hodgkin regimen and reduced long-term lung damage.","pq":"brentuximab vedotin CD30 Hodgkin lymphoma randomized ECHELON","drugs":[
+  {"n":"Brentuximab vedotin","b":"Adcetris","co":"Pfizer (Seagen) / Takeda","mod":"Antibody-drug conjugate","st":"Approved 2011","rev":1.0,"ry":2024,"ct":"brentuximab vedotin"}]}]},
+
+{"d":"Pancreatic cancer","g":"Cancer","note":"The hardest common cancer: one gene drives nearly all of it, and only now is that gene druggable.","t":[
+ {"k":"KRAS G12D and pan-KRAS","lvl":"Protein (mutant GTPase)","sub":"Mutated in about 90% of pancreatic tumours, most often at G12D","bio":"G12D has no reactive cysteine, so the covalent trick used in lung cancer does not work; the new molecules bind non-covalently or degrade the protein. This is the field's biggest live bet.","pq":"KRAS G12D inhibitor MRTX1133 RMC-6236 pancreatic ductal adenocarcinoma","drugs":[
+  {"n":"Daraxonrasib (RMC-6236)","b":"—","co":"Revolution Medicines","mod":"RAS(ON) multi-selective inhibitor","st":"Phase 3","rev":null,"ry":null,"ct":"daraxonrasib"},
+  {"n":"Zoldonrasib (RMC-9805)","b":"—","co":"Revolution Medicines","mod":"RAS(ON) G12D inhibitor","st":"Phase 1/2","rev":null,"ry":null,"ct":"zoldonrasib"}]},
+ {"k":"Claudin 18.2","lvl":"Cell-surface antigen","sub":"A tight-junction protein normally hidden, exposed in gastric and pancreatic tumours","bio":"A rare example of a genuinely tumour-restricted surface protein in solid cancers, now chased by antibodies, ADCs and CAR-T.","pq":"zolbetuximab claudin 18.2 gastric pancreatic randomized phase 3","drugs":[
+  {"n":"Zolbetuximab","b":"Vyloy","co":"Astellas","mod":"Anti-CLDN18.2 antibody","st":"Approved 2024","rev":0.1,"ry":2025,"ct":"zolbetuximab"}]},
+ {"k":"BRCA / PARP","lvl":"Gene (inherited repair defect)","sub":"Only 5–7% of pancreatic cancers, but a different disease when present","bio":"A maintenance pill after platinum chemotherapy — the one clearly targeted option in this cancer today.","pq":"olaparib germline BRCA metastatic pancreatic cancer POLO randomized","drugs":[
+  {"n":"Olaparib","b":"Lynparza","co":"AstraZeneca / Merck & Co","mod":"PARP inhibitor","st":"Approved 2019 (pancreatic)","rev":null,"ry":null,"ct":"olaparib pancreatic"}]}]},
+
+{"d":"Ovarian cancer","g":"Cancer","note":"The disease that made DNA repair a drug target.","t":[
+ {"k":"BRCA1/2 and HRD → PARP","lvl":"Gene (DNA-repair defect)","sub":"Half of high-grade serous ovarian cancers cannot repair double-strand breaks properly","bio":"Maintenance PARP inhibition after chemotherapy delays relapse by years in BRCA-mutant disease — the field's proof that an inherited weakness can be attacked.","pq":"olaparib niraparib maintenance BRCA homologous recombination deficiency ovarian cancer randomized","drugs":[
+  {"n":"Niraparib","b":"Zejula","co":"GSK","mod":"PARP inhibitor","st":"Approved 2017","rev":0.6,"ry":2024,"ct":"niraparib ovarian"},
+  {"n":"Olaparib","b":"Lynparza","co":"AstraZeneca / Merck & Co","mod":"PARP inhibitor","st":"Approved 2014","rev":null,"ry":null,"ct":"olaparib ovarian"}]},
+ {"k":"Folate receptor alpha","lvl":"Cell-surface antigen","sub":"A vitamin transporter over-expressed on ovarian tumour cells","bio":"The ADC only works where the receptor is abundant, so a companion immunohistochemistry test decides who receives it.","pq":"mirvetuximab soravtansine folate receptor alpha platinum-resistant ovarian cancer MIRASOL","drugs":[
+  {"n":"Mirvetuximab soravtansine","b":"Elahere","co":"AbbVie (ImmunoGen)","mod":"Antibody-drug conjugate","st":"Approved 2022","rev":0.6,"ry":2024,"ct":"mirvetuximab soravtansine"}]}]},
+
+{"d":"Bladder and urothelial cancer","g":"Cancer","note":"Chemotherapy stood unchallenged for thirty years; an antibody-drug conjugate pair displaced it in three.","t":[
+ {"k":"Nectin-4","lvl":"Cell-surface antigen","sub":"An adhesion protein highly expressed on urothelial tumours","bio":"Enfortumab vedotin plus pembrolizumab beat platinum chemotherapy outright in first-line disease — a rare clean replacement of a standard of care.","pq":"enfortumab vedotin pembrolizumab nectin-4 urothelial carcinoma EV-302 randomized","drugs":[
+  {"n":"Enfortumab vedotin","b":"Padcev","co":"Pfizer (Seagen) / Astellas","mod":"Antibody-drug conjugate","st":"Approved 2019","rev":1.6,"ry":2024,"ct":"enfortumab vedotin"}]},
+ {"k":"FGFR3","lvl":"Gene fusion / mutation → kinase","sub":"Altered in roughly one in five advanced bladder cancers","bio":"A targetable minority within a common cancer; the alteration is found by sequencing, not by how the tumour looks.","pq":"erdafitinib FGFR alteration urothelial carcinoma THOR randomized","drugs":[
+  {"n":"Erdafitinib","b":"Balversa","co":"Johnson & Johnson","mod":"FGFR inhibitor","st":"Approved 2019","rev":0.1,"ry":2024,"ct":"erdafitinib"}]}]},
+
+{"d":"Kidney cancer (renal cell carcinoma)","g":"Cancer","note":"A cancer of oxygen sensing — and the first disease where a transcription factor was successfully drugged.","t":[
+ {"k":"HIF-2α","lvl":"Protein (transcription factor)","sub":"Switched on permanently when the VHL gene is lost","bio":"Transcription factors were considered undruggable; belzutifan wedges into a pocket in HIF-2α and shuts the programme off. A textbook case rewritten.","pq":"belzutifan HIF-2alpha von Hippel-Lindau renal cell carcinoma randomized","drugs":[
+  {"n":"Belzutifan","b":"Welireg","co":"Merck & Co","mod":"HIF-2α inhibitor","st":"Approved 2021","rev":0.5,"ry":2024,"ct":"belzutifan"}]},
+ {"k":"VEGFR / MET / AXL","lvl":"Protein (multiple kinases)","sub":"The blood-vessel programme switched on by VHL loss","bio":"Kidney cancer is unusually dependent on angiogenesis, which is why multi-kinase inhibitors remain a backbone here long after they faded elsewhere.","pq":"cabozantinib lenvatinib nivolumab renal cell carcinoma randomized phase 3","drugs":[
+  {"n":"Cabozantinib","b":"Cabometyx","co":"Exelixis / Ipsen","mod":"Multi-kinase inhibitor","st":"Approved 2016","rev":1.8,"ry":2024,"ct":"cabozantinib"},
+  {"n":"Lenvatinib","b":"Lenvima","co":"Eisai / Merck & Co","mod":"Multi-kinase inhibitor","st":"Approved 2015","rev":1.9,"ry":2024,"ct":"lenvatinib"},
+  {"n":"Axitinib","b":"Inlyta","co":"Pfizer","mod":"VEGFR inhibitor","st":"Approved 2012","rev":0.4,"ry":2024,"ct":"axitinib"}]}]},
+
+{"d":"Gastric and oesophageal cancer","g":"Cancer","note":"Where a surface protein nobody could use became a target twice over.","t":[
+ {"k":"Claudin 18.2","lvl":"Cell-surface antigen","sub":"A tight-junction protein exposed when gastric glands turn malignant","bio":"The first new biomarker-selected target in gastric cancer since HER2, and the current focus of a crowded ADC and CAR-T race.","pq":"zolbetuximab claudin 18.2 gastric adenocarcinoma SPOTLIGHT GLOW randomized","drugs":[
+  {"n":"Zolbetuximab","b":"Vyloy","co":"Astellas","mod":"Anti-CLDN18.2 antibody","st":"Approved 2024","rev":0.1,"ry":2025,"ct":"zolbetuximab gastric"},
+  {"n":"Osemitamab","b":"—","co":"Transcenta","mod":"Anti-CLDN18.2 antibody","st":"Phase 3","rev":null,"ry":null,"ct":"osemitamab"}]},
+ {"k":"HER2","lvl":"Protein (amplified gene)","sub":"Amplified in roughly one gastric cancer in six","bio":"The same target as in breast cancer, in a tumour that responds differently — the ADC works where the plain antibody has stopped.","pq":"trastuzumab deruxtecan HER2 positive gastric cancer DESTINY-Gastric randomized","drugs":[
+  {"n":"Trastuzumab deruxtecan","b":"Enhertu","co":"AstraZeneca / Daiichi Sankyo","mod":"Antibody-drug conjugate","st":"Approved 2021 (gastric)","rev":null,"ry":null,"ct":"trastuzumab deruxtecan gastric"},
+  {"n":"Trastuzumab","b":"Herceptin","co":"Roche / biosimilars","mod":"Antibody","st":"Approved 2010 (gastric)","rev":null,"ry":null,"ct":"trastuzumab gastric"}]}]},
+
+{"d":"Liver cancer (hepatocellular carcinoma)","g":"Cancer","note":"Ten years of failed kinase trials, then immunotherapy plus anti-angiogenics finally moved survival.","t":[
+ {"k":"PD-L1 + VEGF","lvl":"Two proteins, blocked together","sub":"An immune checkpoint and the blood-vessel signal that also suppresses immunity","bio":"VEGF does not only build vessels — it keeps immune cells out. Blocking both at once beat sorafenib, the first such win in a decade.","pq":"atezolizumab bevacizumab hepatocellular carcinoma IMbrave150 randomized survival","drugs":[
+  {"n":"Atezolizumab + bevacizumab","b":"Tecentriq + Avastin","co":"Roche","mod":"Checkpoint antibody + anti-VEGF","st":"Approved 2020","rev":null,"ry":null,"ct":"atezolizumab bevacizumab hepatocellular"},
+  {"n":"Durvalumab + tremelimumab","b":"Imjudo + Imfinzi","co":"AstraZeneca","mod":"Anti-PD-L1 + anti-CTLA-4","st":"Approved 2022","rev":null,"ry":null,"ct":"tremelimumab hepatocellular"}]}]},
+
+{"d":"Cervical and HPV-driven cancer","g":"Cancer","note":"The only major cancer with a vaccine against its cause — and new targets for the cases that still occur.","t":[
+ {"k":"HPV L1 capsid (prevention)","lvl":"Viral protein","sub":"A vaccine against the virus that causes the cancer","bio":"Vaccination in adolescence cuts invasive cervical cancer by about 90%, which is cancer prevention by targeting a virus rather than a tumour.","pq":"HPV vaccination invasive cervical cancer incidence population cohort","drugs":[
+  {"n":"HPV 9-valent vaccine","b":"Gardasil 9","co":"Merck & Co","mod":"Virus-like particle vaccine","st":"Approved 2014","rev":8.6,"ry":2024,"ct":"9-valent human papillomavirus vaccine"}]},
+ {"k":"Tissue factor","lvl":"Cell-surface protein","sub":"A clotting protein over-expressed on cervical tumours","bio":"An unusual delivery address borrowed from the coagulation system, used to carry a cytotoxic payload.","pq":"tisotumab vedotin tissue factor cervical cancer innovaTV randomized","drugs":[
+  {"n":"Tisotumab vedotin","b":"Tivdak","co":"Pfizer (Seagen) / Genmab","mod":"Antibody-drug conjugate","st":"Approved 2021","rev":0.3,"ry":2024,"ct":"tisotumab vedotin"}]}]},
+
+{"d":"Brain cancer (glioma)","g":"Cancer","note":"The honest counter-example: most targets here have failed, and the one success took twelve years.","t":[
+ {"k":"Mutant IDH1/2","lvl":"Protein (mutant enzyme)","sub":"The defining mutation of low-grade glioma","bio":"Vorasidenib was designed to cross the blood-brain barrier, which is why it worked where earlier IDH inhibitors could not reach the tumour.","pq":"vorasidenib IDH1 IDH2 mutant low-grade glioma INDIGO randomized","drugs":[
+  {"n":"Vorasidenib","b":"Voranigo","co":"Servier","mod":"Brain-penetrant IDH inhibitor","st":"Approved 2024","rev":0.2,"ry":2025,"ct":"vorasidenib"}]},
+ {"k":"EGFRvIII and the barrier itself","lvl":"Protein variant","sub":"A truncated EGFR unique to glioblastoma — and a cautionary tale","bio":"Tumours simply stop expressing the antigen under pressure; the vaccine and the ADC against it both failed in phase 3, which is why delivery, not target choice, is now the field's focus.","pq":"rindopepimut EGFRvIII glioblastoma ACT IV randomized failure","drugs":[
+  {"n":"CAR-T against EGFRvIII/IL13Rα2","b":"—","co":"Academic (Penn, MGH)","mod":"Engineered cell therapy","st":"Phase 1","rev":null,"ry":null,"ct":"CAR T glioblastoma EGFRvIII"}]}]}
+]

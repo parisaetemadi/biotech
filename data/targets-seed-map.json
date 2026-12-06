@@ -1,0 +1,248 @@
+{
+"Non-small cell lung cancer":{
+ "loc":{"EGFR":"surface","ALK":"surface","KRAS G12C":"cyto","PD-1 / PD-L1":"immune","TROP2":"surface","MET exon 14 / RET":"surface"},
+ "freq":{"EGFR":"15–40%","ALK":"4%","KRAS G12C":"13%","PD-1 / PD-L1":"all histologies","TROP2":"most tumours","MET exon 14 / RET":"3–4% / 1–2%"},
+ "lesions":[
+  {"k":"TP53","lvl":"Gene (tumour suppressor)","loc":"nucleus","freq":"~50%","why":"Lost, not activated — there is nothing to block. Restoring a deleted guardian is still unsolved."},
+  {"k":"STK11 / LKB1","lvl":"Gene (tumour suppressor)","loc":"cyto","freq":"~17%","why":"Loss predicts that immunotherapy will fail, so it is a biomarker with no drug behind it."},
+  {"k":"KEAP1","lvl":"Gene (stress response)","loc":"cyto","freq":"~15%","why":"Loss switches on an antioxidant programme that makes tumours resistant to almost everything."},
+  {"k":"MYC","lvl":"Gene → transcription factor","loc":"nucleus","freq":"amplified in ~10%","why":"No binding pocket; three decades of attempts have produced no approved drug."}],
+ "edges":[["EGFR","KRAS G12C"],["ALK","KRAS G12C"],["MET exon 14 / RET","KRAS G12C"],["KRAS G12C","MYC"],["TP53","MYC"],["STK11 / LKB1","PD-1 / PD-L1"]]},
+
+"Breast cancer":{
+ "loc":{"ER / ESR1":"nucleus","HER2 / ERBB2":"surface","CDK4/6":"nucleus","PIK3CA / AKT":"cyto","BRCA1/2 → PARP":"nucleus"},
+ "freq":{"ER / ESR1":"70% ER+","HER2 / ERBB2":"15–20% amplified","CDK4/6":"the pathway in ER+ disease","PIK3CA / AKT":"~40% of ER+","BRCA1/2 → PARP":"5–7% germline"},
+ "lesions":[
+  {"k":"TP53","lvl":"Gene (tumour suppressor)","loc":"nucleus","freq":"~30% overall, 80% triple-negative","why":"The dominant lesion in the hardest subtype, and still undruggable."},
+  {"k":"RB1","lvl":"Gene (the brake CDK4/6 releases)","loc":"nucleus","freq":"lost in resistant disease","why":"When RB1 is gone, CDK4/6 inhibitors stop working — resistance by removing the drug's point of action."},
+  {"k":"MYC","lvl":"Gene → transcription factor","loc":"nucleus","freq":"amplified ~15%","why":"Amplified and undruggable."}],
+ "edges":[["HER2 / ERBB2","PIK3CA / AKT"],["PIK3CA / AKT","CDK4/6"],["ER / ESR1","CDK4/6"],["CDK4/6","RB1"],["BRCA1/2 → PARP","TP53"]]},
+
+"Prostate cancer":{
+ "loc":{"Androgen receptor (AR)":"nucleus","PSMA":"surface","BRCA / HRR genes → PARP":"nucleus"},
+ "freq":{"Androgen receptor (AR)":"near-universal dependence","PSMA":"expressed in >80%","BRCA / HRR genes → PARP":"20–25% of advanced"},
+ "lesions":[
+  {"k":"PTEN loss","lvl":"Gene (tumour suppressor)","loc":"cyto","freq":"~40%","why":"Deletion switches on PI3K/AKT; AKT inhibitors help only modestly, so the lesion is still effectively open."},
+  {"k":"AR-V7 splice variant","lvl":"RNA (truncated receptor message)","loc":"nucleus","freq":"resistant disease","why":"The variant lacks the pocket the drugs bind, so every AR antagonist stops working at once."},
+  {"k":"TMPRSS2-ERG fusion","lvl":"Gene fusion → transcription factor","loc":"nucleus","freq":"~50%","why":"The commonest fusion in any cancer, and no drug has ever reached approval against it."}],
+ "edges":[["Androgen receptor (AR)","TMPRSS2-ERG fusion"],["Androgen receptor (AR)","AR-V7 splice variant"],["PTEN loss","Androgen receptor (AR)"]]},
+
+"Colorectal cancer":{
+ "loc":{"KRAS / NRAS wild-type → EGFR":"surface","BRAF V600E":"cyto","VEGF":"immune","Mismatch repair (MSI-H)":"nucleus"},
+ "freq":{"KRAS / NRAS wild-type → EGFR":"~50% RAS wild-type","BRAF V600E":"8–10%","VEGF":"added to most regimens","Mismatch repair (MSI-H)":"~5% of metastatic"},
+ "lesions":[
+  {"k":"KRAS G12D / G12V","lvl":"Gene mutation → protein","loc":"cyto","freq":"~35%","why":"The commonest RAS mutations here are not the G12C form that lung cancer drugs hit; inhibitors are still in trials."},
+  {"k":"APC","lvl":"Gene (the initiating loss)","loc":"cyto","freq":"~80%","why":"The first event in most bowel cancers, deleted rather than activated — nothing to block."},
+  {"k":"SMAD4","lvl":"Gene (TGF-β signalling)","loc":"nucleus","freq":"~20%","why":"Loss marks worse outcomes and resistance; no therapy addresses it."}],
+ "edges":[["KRAS / NRAS wild-type → EGFR","KRAS G12D / G12V"],["KRAS G12D / G12V","BRAF V600E"],["APC","SMAD4"],["Mismatch repair (MSI-H)","VEGF"]]},
+
+"Melanoma":{
+ "loc":{"BRAF V600 / MEK":"cyto","CTLA-4":"immune","LAG-3":"immune","gp100 / HLA-A*02:01":"surface"},
+ "freq":{"BRAF V600 / MEK":"~50%","CTLA-4":"any melanoma","LAG-3":"any melanoma","gp100 / HLA-A*02:01":"uveal, HLA-A2 only"},
+ "lesions":[
+  {"k":"NRAS Q61","lvl":"Gene mutation → protein","loc":"cyto","freq":"~20%","why":"The second commonest driver and the one with no approved inhibitor."},
+  {"k":"CDKN2A","lvl":"Gene (tumour suppressor)","loc":"nucleus","freq":"~50% deleted","why":"A deletion; CDK4/6 inhibitors have not translated here."},
+  {"k":"PTEN loss","lvl":"Gene (tumour suppressor)","loc":"cyto","freq":"~30%","why":"Associated with resistance to checkpoint blockade."}],
+ "edges":[["NRAS Q61","BRAF V600 / MEK"],["BRAF V600 / MEK","CDKN2A"],["CTLA-4","LAG-3"],["PTEN loss","CTLA-4"]]},
+
+"Multiple myeloma":{
+ "loc":{"CD38":"surface","BCMA":"surface","GPRC5D":"surface","Cereblon (IMiD)":"cyto"},
+ "freq":{"CD38":"near-universal","BCMA":"near-universal","GPRC5D":"~65%","Cereblon (IMiD)":"all patients"},
+ "lesions":[
+  {"k":"t(4;14) / MMSET","lvl":"Gene translocation → chromatin enzyme","loc":"nucleus","freq":"~15%","why":"High-risk cytogenetics with no targeted drug; treated with more of the same."},
+  {"k":"del(17p) / TP53","lvl":"Gene deletion","loc":"nucleus","freq":"~10%","why":"The worst prognostic marker in myeloma, and untreatable as such."},
+  {"k":"Antigen loss (BCMA/GPRC5D)","lvl":"Cell-surface antigen, lost","loc":"surface","freq":"at relapse","why":"The tumour deletes the address the therapy was aimed at — the central problem of antigen-directed therapy."}],
+ "edges":[["CD38","BCMA"],["BCMA","Antigen loss (BCMA/GPRC5D)"],["GPRC5D","Antigen loss (BCMA/GPRC5D)"],["del(17p) / TP53","Cereblon (IMiD)"]]},
+
+"Leukaemia (CLL and AML)":{
+ "loc":{"BTK":"cyto","BCL-2":"cyto","FLT3":"surface","IDH1 / IDH2":"cyto","BCR-ABL":"cyto"},
+ "freq":{"BTK":"all CLL","BCL-2":"CLL and AML","FLT3":"~30% of AML","IDH1 / IDH2":"~20% of AML","BCR-ABL":"all CML"},
+ "lesions":[
+  {"k":"BTK C481S","lvl":"Gene mutation at the drug's binding site","loc":"cyto","freq":"commonest cause of relapse","why":"The tumour changes the one amino acid the covalent drug attaches to — answered only by the newer non-covalent inhibitors."},
+  {"k":"TP53 / del(17p)","lvl":"Gene (tumour suppressor)","loc":"nucleus","freq":"~10% CLL","why":"Predicts chemotherapy failure; the reason targeted agents replaced chemo in this group."},
+  {"k":"NPM1 / menin-MLL","lvl":"Protein interaction (newly drugged)","loc":"nucleus","freq":"~30% of AML","why":"Menin inhibitors (revumenib, ziftomenib) reached approval in 2024–25 — one of the few tumour-suppressor-adjacent wins."}],
+ "edges":[["BTK","BTK C481S"],["FLT3","BCL-2"],["IDH1 / IDH2","NPM1 / menin-MLL"],["TP53 / del(17p)","BCL-2"]]},
+
+"Lymphoma":{
+ "loc":{"CD20":"surface","CD19":"surface","CD79b":"surface","CD30":"surface"},
+ "freq":{"CD20":"all B-cell lymphoma","CD19":"all B-cell lymphoma","CD79b":"all B-cell lymphoma","CD30":"Hodgkin and some T-cell"},
+ "lesions":[
+  {"k":"MYC / BCL2 double hit","lvl":"Gene rearrangements","loc":"nucleus","freq":"~8% of DLBCL","why":"The worst-prognosis genotype; neither partner has a direct drug in this disease."},
+  {"k":"CD19 antigen loss","lvl":"Cell-surface antigen, lost","loc":"surface","freq":"~30% of CAR-T relapses","why":"Escape by deleting the target, which is why CD20 and CD22 are being used as back-ups."},
+  {"k":"EZH2 Y646","lvl":"Protein (chromatin enzyme)","loc":"nucleus","freq":"~20% follicular","why":"Drugged by tazemetostat, with modest uptake — the exception in this list."}],
+ "edges":[["CD20","CD19"],["CD19","CD19 antigen loss"],["CD79b","CD20"],["MYC / BCL2 double hit","EZH2 Y646"]]},
+
+"Pancreatic cancer":{
+ "loc":{"KRAS G12D and pan-KRAS":"cyto","Claudin 18.2":"surface","BRCA / PARP":"nucleus"},
+ "freq":{"KRAS G12D and pan-KRAS":"~90%","Claudin 18.2":"~50% express it","BRCA / PARP":"5–7%"},
+ "lesions":[
+  {"k":"CDKN2A","lvl":"Gene (tumour suppressor)","loc":"nucleus","freq":"~90%","why":"Deleted in nearly every tumour, with no way to put it back."},
+  {"k":"TP53","lvl":"Gene (tumour suppressor)","loc":"nucleus","freq":"~70%","why":"Same problem: a loss, not a gain."},
+  {"k":"SMAD4","lvl":"Gene (TGF-β signalling)","loc":"nucleus","freq":"~55%","why":"Loss predicts early spread."},
+  {"k":"Desmoplastic stroma","lvl":"Tissue barrier (not a molecule)","loc":"immune","freq":"universal","why":"A dense scar wall keeps drugs and T cells out; several attempts to break it made outcomes worse."}],
+ "edges":[["KRAS G12D and pan-KRAS","TP53"],["KRAS G12D and pan-KRAS","CDKN2A"],["TP53","SMAD4"],["Desmoplastic stroma","Claudin 18.2"]]},
+
+"Ovarian cancer":{
+ "loc":{"BRCA1/2 and HRD → PARP":"nucleus","Folate receptor alpha":"surface"},
+ "freq":{"BRCA1/2 and HRD → PARP":"~50% HRD","Folate receptor alpha":"~35% high expression"},
+ "lesions":[
+  {"k":"TP53","lvl":"Gene (tumour suppressor)","loc":"nucleus","freq":">95% of high-grade serous","why":"Essentially defines the disease, and is untreatable."},
+  {"k":"CCNE1 amplification","lvl":"Gene → cell-cycle protein","loc":"nucleus","freq":"~20%","why":"Marks PARP-inhibitor resistance; WEE1 and PKMYT1 inhibitors are in trials, none approved."}],
+ "edges":[["TP53","BRCA1/2 and HRD → PARP"],["CCNE1 amplification","BRCA1/2 and HRD → PARP"]]},
+
+"Bladder and urothelial cancer":{
+ "loc":{"Nectin-4":"surface","FGFR3":"surface"},
+ "freq":{"Nectin-4":"~85% express it","FGFR3":"~20% altered"},
+ "lesions":[
+  {"k":"TP53 / RB1","lvl":"Genes (tumour suppressors)","loc":"nucleus","freq":"~50%","why":"The dominant lesions of muscle-invasive disease; neither is druggable."},
+  {"k":"ARID1A / chromatin genes","lvl":"Gene (chromatin remodeller)","loc":"nucleus","freq":"~25%","why":"Bladder cancer is unusually rich in chromatin mutations, a class the industry still cannot target."}],
+ "edges":[["FGFR3","TP53 / RB1"],["Nectin-4","ARID1A / chromatin genes"]]},
+
+"Kidney cancer (renal cell carcinoma)":{
+ "loc":{"HIF-2α":"nucleus","VEGFR / MET / AXL":"surface"},
+ "freq":{"HIF-2α":"driven by VHL loss in ~90%","VEGFR / MET / AXL":"the downstream programme"},
+ "lesions":[
+  {"k":"VHL","lvl":"Gene (tumour suppressor)","loc":"cyto","freq":"~90%","why":"The initiating loss. It cannot be replaced — but drugging HIF-2α downstream of it worked, which is the template everyone now wants to copy."},
+  {"k":"PBRM1 / SETD2 / BAP1","lvl":"Genes (chromatin)","loc":"nucleus","freq":"30–40%","why":"Chromatin losses that shape response to immunotherapy, with no drugs."}],
+ "edges":[["VHL","HIF-2α"],["HIF-2α","VEGFR / MET / AXL"],["PBRM1 / SETD2 / BAP1","HIF-2α"]]},
+
+"Gastric and oesophageal cancer":{
+ "loc":{"Claudin 18.2":"surface","HER2":"surface"},
+ "freq":{"Claudin 18.2":"~38% high expression","HER2":"~15%"},
+ "lesions":[
+  {"k":"FGFR2 amplification","lvl":"Gene amplification → kinase","loc":"surface","freq":"~5–10%","why":"Bemarituzumab reached phase 3 and the data have been mixed; still no approval."},
+  {"k":"TP53","lvl":"Gene (tumour suppressor)","loc":"nucleus","freq":"~50%","why":"Undruggable."}],
+ "edges":[["HER2","FGFR2 amplification"],["Claudin 18.2","TP53"]]},
+
+"Liver cancer (hepatocellular carcinoma)":{
+ "loc":{"PD-L1 + VEGF":"immune"},
+ "freq":{"PD-L1 + VEGF":"first-line standard"},
+ "lesions":[
+  {"k":"TERT promoter","lvl":"DNA (a mutated promoter, not a protein)","loc":"nucleus","freq":"~60%","why":"The commonest mutation in liver cancer sits in non-coding DNA, where conventional drugs have no purchase."},
+  {"k":"CTNNB1 / β-catenin","lvl":"Gene → transcription factor","loc":"nucleus","freq":"~30%","why":"Marks tumours that do not respond to immunotherapy; no approved inhibitor."},
+  {"k":"Cirrhotic liver","lvl":"Organ damage (the setting)","loc":"immune","freq":"~80% of cases","why":"The background disease limits every dose, which is why trials here fail more often than elsewhere."}],
+ "edges":[["TERT promoter","CTNNB1 / β-catenin"],["CTNNB1 / β-catenin","PD-L1 + VEGF"],["Cirrhotic liver","PD-L1 + VEGF"]]},
+
+"Cervical and HPV-driven cancer":{
+ "loc":{"HPV L1 capsid (prevention)":"surface","Tissue factor":"surface"},
+ "freq":{"HPV L1 capsid (prevention)":"prevents ~90%","Tissue factor":"widely expressed"},
+ "lesions":[
+  {"k":"HPV E6 / E7","lvl":"Viral proteins (the actual cause)","loc":"nucleus","freq":"~100% of cases","why":"E6 destroys p53 and E7 disables RB. Both are protein-protein interactions and neither has yielded a drug, despite being the clearest causal target in oncology."}],
+ "edges":[["HPV L1 capsid (prevention)","HPV E6 / E7"],["HPV E6 / E7","Tissue factor"]]},
+
+"Brain cancer (glioma)":{
+ "loc":{"Mutant IDH1/2":"cyto","EGFRvIII and the barrier itself":"surface"},
+ "freq":{"Mutant IDH1/2":"~80% of low-grade glioma","EGFRvIII and the barrier itself":"~25% of glioblastoma"},
+ "lesions":[
+  {"k":"Blood-brain barrier","lvl":"Tissue barrier (not a molecule)","loc":"immune","freq":"every patient","why":"Most drugs simply never reach the tumour, which explains more glioma failures than any single gene."},
+  {"k":"Tumour heterogeneity","lvl":"Mixed cell states","loc":"nucleus","freq":"every tumour","why":"Different cells in one glioblastoma carry different drivers, so a single target can never clear it."},
+  {"k":"CDKN2A / PTEN / TP53","lvl":"Genes (tumour suppressors)","loc":"nucleus","freq":"majority","why":"The core glioblastoma lesions are all losses."}],
+ "edges":[["Mutant IDH1/2","CDKN2A / PTEN / TP53"],["EGFRvIII and the barrier itself","Tumour heterogeneity"],["Blood-brain barrier","EGFRvIII and the barrier itself"]]},
+
+"Alzheimer's disease":{
+ "loc":{"Amyloid-β protofibrils / plaque":"surface","Tau (MAPT)":"cyto","APOE4":"nucleus"},
+ "freq":{"Amyloid-β protofibrils / plaque":"defining lesion","Tau (MAPT)":"tracks symptoms","APOE4":"~25% carry one copy"},
+ "lesions":[
+  {"k":"Neuroinflammation (TREM2 / microglia)","lvl":"Protein (immune receptor)","loc":"immune","freq":"risk variants in ~1%","why":"Genetics points straight at microglia; every antibody aimed at TREM2 so far has failed to move cognition."},
+  {"k":"Synapse and neuron loss","lvl":"Cell damage (end stage)","loc":"cyto","freq":"universal","why":"Once neurons are gone, no target restores them — which is why trials keep moving earlier in the disease."}],
+ "edges":[["APOE4","Amyloid-β protofibrils / plaque"],["Amyloid-β protofibrils / plaque","Tau (MAPT)"],["Tau (MAPT)","Synapse and neuron loss"],["Neuroinflammation (TREM2 / microglia)","Tau (MAPT)"]]},
+
+"Obesity and type 2 diabetes":{
+ "loc":{"GLP-1 receptor":"surface","GIP receptor (with GLP-1)":"surface","SGLT2":"surface"},
+ "freq":{"GLP-1 receptor":"~15% weight loss","GIP receptor (with GLP-1)":">20% weight loss","SGLT2":"heart and kidney benefit"},
+ "lesions":[
+  {"k":"Muscle loss on weight-loss drugs","lvl":"Tissue (side effect)","loc":"cyto","freq":"~25–40% of lost mass","why":"The live problem of the field; activin/myostatin drugs (bimagrumab, enlicitide-class) are in trials to keep the muscle."},
+  {"k":"Leptin resistance","lvl":"Protein signalling (central)","loc":"nucleus","freq":"common obesity","why":"The brain's own weight thermostat, and the reason weight returns when the drug stops."},
+  {"k":"Beta-cell failure","lvl":"Cell loss","loc":"cyto","freq":"progressive in T2D","why":"No approved therapy regrows insulin-producing cells."}],
+ "edges":[["GLP-1 receptor","GIP receptor (with GLP-1)"],["GIP receptor (with GLP-1)","Muscle loss on weight-loss drugs"],["Leptin resistance","GLP-1 receptor"],["Beta-cell failure","SGLT2"]]},
+
+"Cardiovascular disease":{
+ "loc":{"PCSK9":"cyto","Lipoprotein(a)":"nucleus","Transthyretin (TTR)":"cyto","Cardiac myosin":"cyto"},
+ "freq":{"PCSK9":"LDL lowered 50–60%","Lipoprotein(a)":"~20% of people","Transthyretin (TTR)":"underdiagnosed heart failure","Cardiac myosin":"HCM, ~1 in 500"},
+ "lesions":[
+  {"k":"Inflammation (IL-6 / CRP)","lvl":"Protein (cytokine axis)","loc":"immune","freq":"residual risk","why":"Ziltivekimab is in phase 3; today's drugs lower cholesterol but leave the inflammatory half of risk untouched."},
+  {"k":"Lipoprotein(a) outcomes","lvl":"Unproven benefit","loc":"nucleus","freq":"—","why":"Levels fall by 80–98%, but whether that prevents heart attacks is still being read out."},
+  {"k":"Established plaque","lvl":"Tissue damage","loc":"surface","freq":"universal with age","why":"Nothing reverses a calcified artery; every approved drug only slows what comes next."}],
+ "edges":[["PCSK9","Established plaque"],["Lipoprotein(a)","Established plaque"],["Inflammation (IL-6 / CRP)","Established plaque"],["Transthyretin (TTR)","Cardiac myosin"]]},
+
+"Cystic fibrosis":{
+ "loc":{"CFTR":"surface"},
+ "freq":{"CFTR":"~90% of patients eligible"},
+ "lesions":[
+  {"k":"Nonsense and rare mutations","lvl":"Gene (no protein made at all)","loc":"nucleus","freq":"~10%","why":"Modulators need some protein to rescue. For these patients there is nothing — the remaining frontier, aimed at by mRNA and gene editing."},
+  {"k":"Established lung damage","lvl":"Tissue damage","loc":"cyto","freq":"older patients","why":"Bronchiectasis already present does not reverse when the channel is fixed."}],
+ "edges":[["Nonsense and rare mutations","CFTR"],["CFTR","Established lung damage"]]},
+
+"Sickle cell disease":{
+ "loc":{"BCL11A enhancer":"nucleus","HBB (β-globin gene)":"nucleus","Pyruvate kinase (PKR)":"cyto"},
+ "freq":{"BCL11A enhancer":"functional cure in trials","HBB (β-globin gene)":"functional cure in trials","Pyruvate kinase (PKR)":"oral option"},
+ "lesions":[
+  {"k":"Access and cost","lvl":"Not a molecule","loc":"immune","freq":"most patients worldwide","why":"A $2–3M therapy requiring transplant-grade hospital care reaches almost none of the roughly 8 million people with the disease."},
+  {"k":"Organ damage already done","lvl":"Tissue damage","loc":"cyto","freq":"adults","why":"Editing stops new crises; it does not restore a damaged kidney or brain."}],
+ "edges":[["BCL11A enhancer","HBB (β-globin gene)"],["HBB (β-globin gene)","Organ damage already done"],["Access and cost","BCL11A enhancer"]]},
+
+"HIV":{
+ "loc":{"HIV capsid (CA)":"cyto","Integrase":"nucleus"},
+ "freq":{"HIV capsid (CA)":"6-monthly dosing","Integrase":"first-line everywhere"},
+ "lesions":[
+  {"k":"Latent reservoir","lvl":"Integrated viral DNA","loc":"nucleus","freq":"every patient","why":"Silent proviral DNA inside long-lived cells is why treatment is lifelong; no drug clears it."},
+  {"k":"Broadly neutralising antibody escape","lvl":"Viral envelope protein","loc":"surface","freq":"variable","why":"The envelope mutates away from antibodies faster than they can be developed, which is also why there is no vaccine."}],
+ "edges":[["HIV capsid (CA)","Integrase"],["Integrase","Latent reservoir"],["Broadly neutralising antibody escape","HIV capsid (CA)"]]},
+
+"Spinal muscular atrophy and Duchenne":{
+ "loc":{"SMN2 pre-mRNA splicing":"nucleus","Dystrophin (DMD gene)":"nucleus"},
+ "freq":{"SMN2 pre-mRNA splicing":"all SMA patients","Dystrophin (DMD gene)":"exon-dependent"},
+ "lesions":[
+  {"k":"AAV immunity and dosing limits","lvl":"Delivery problem","loc":"immune","freq":"every gene therapy","why":"A patient can be dosed once, must not have pre-existing antibodies, and liver toxicity has caused deaths — the ceiling on the whole field."},
+  {"k":"Motor neurons already lost","lvl":"Cell loss","loc":"cyto","freq":"late treatment","why":"Newborn screening matters more than the drug: treat after the neurons die and the benefit largely disappears."}],
+ "edges":[["SMN2 pre-mRNA splicing","Motor neurons already lost"],["AAV immunity and dosing limits","Dystrophin (DMD gene)"]]},
+
+"Asthma, COPD and atopic disease":{
+ "loc":{"IL-4Rα (IL-4/IL-13)":"surface","TSLP":"surface","IL-5":"immune"},
+ "freq":{"IL-4Rα (IL-4/IL-13)":"type-2 inflammation","TSLP":"above the branch point","IL-5":"eosinophil-high"},
+ "lesions":[
+  {"k":"Neutrophilic / T2-low asthma","lvl":"Different inflammation","loc":"immune","freq":"~30–50% of severe asthma","why":"Every approved biologic targets the type-2 axis; patients without it still have nothing but steroids."},
+  {"k":"Fixed airway remodelling","lvl":"Tissue damage","loc":"cyto","freq":"long-standing disease","why":"Scarred airways do not reopen, whichever cytokine is blocked."}],
+ "edges":[["TSLP","IL-4Rα (IL-4/IL-13)"],["TSLP","IL-5"],["Neutrophilic / T2-low asthma","TSLP"],["IL-4Rα (IL-4/IL-13)","Fixed airway remodelling"]]},
+
+"Autoimmune disease (psoriasis, IBD, arthritis, lupus)":{
+ "loc":{"TNF-α":"immune","IL-23 (p19)":"immune","JAK1 / JAK-STAT":"cyto","α4β7 integrin":"surface","CD19 (B-cell reset)":"surface"},
+ "freq":{"TNF-α":"first biologic class","IL-23 (p19)":"best psoriasis clearance","JAK1 / JAK-STAT":"oral option","α4β7 integrin":"gut-selective","CD19 (B-cell reset)":"experimental"},
+ "lesions":[
+  {"k":"The autoantigen itself","lvl":"Unknown protein","loc":"nucleus","freq":"most diseases","why":"In almost no autoimmune disease do we know what the immune system is actually attacking, so every drug suppresses inflammation rather than correcting the mistake."},
+  {"k":"Loss of response over time","lvl":"Anti-drug antibodies","loc":"immune","freq":"20–40% at 5 years","why":"Patients cycle through classes because the body neutralises the biologic."}],
+ "edges":[["TNF-α","JAK1 / JAK-STAT"],["IL-23 (p19)","JAK1 / JAK-STAT"],["The autoantigen itself","CD19 (B-cell reset)"],["Loss of response over time","TNF-α"]]},
+
+"Multiple sclerosis":{
+ "loc":{"CD20 (B cells)":"surface","BTK (in microglia)":"cyto"},
+ "freq":{"CD20 (B cells)":"relapses nearly abolished","BTK (in microglia)":"aimed at progression"},
+ "lesions":[
+  {"k":"Smouldering progression","lvl":"Chronic inflammation behind the barrier","loc":"immune","freq":"most patients eventually","why":"Antibodies stop relapses but disability still accumulates; this is the field's unmet target."},
+  {"k":"Remyelination","lvl":"Cell repair","loc":"cyto","freq":"never achieved","why":"No approved drug restores myelin — every trial of a remyelinating agent has so far failed."}],
+ "edges":[["CD20 (B cells)","Smouldering progression"],["BTK (in microglia)","Smouldering progression"],["Smouldering progression","Remyelination"]]},
+
+"Idiopathic pulmonary fibrosis":{
+ "loc":{"PDE4B":"cyto","Receptor tyrosine kinases (PDGFR/FGFR/VEGFR)":"surface","αvβ6 integrin / TGF-β":"surface"},
+ "freq":{"PDE4B":"new mechanism","Receptor tyrosine kinases (PDGFR/FGFR/VEGFR)":"slows decline ~50%","αvβ6 integrin / TGF-β":"investigational"},
+ "lesions":[
+  {"k":"MUC5B promoter variant","lvl":"DNA (non-coding risk variant)","loc":"nucleus","freq":"~35% of patients","why":"The strongest genetic risk factor for IPF sits in a promoter, and nothing targets it."},
+  {"k":"Short telomeres","lvl":"DNA (chromosome ends)","loc":"nucleus","freq":"~25%","why":"Marks faster decline and worse response; no therapy exists."},
+  {"k":"Scar already laid down","lvl":"Tissue damage","loc":"cyto","freq":"universal","why":"Every approved drug slows fibrosis. None reverses it, which is why transplant is still the only cure."}],
+ "edges":[["MUC5B promoter variant","αvβ6 integrin / TGF-β"],["Short telomeres","Receptor tyrosine kinases (PDGFR/FGFR/VEGFR)"],["αvβ6 integrin / TGF-β","Scar already laid down"],["PDE4B","Scar already laid down"]]},
+
+"Amyotrophic lateral sclerosis":{
+ "loc":{"SOD1":"cyto","C9orf72 repeat / TDP-43":"nucleus"},
+ "freq":{"SOD1":"~2% of ALS","C9orf72 repeat / TDP-43":"~40% familial; TDP-43 in ~97%"},
+ "lesions":[
+  {"k":"Sporadic ALS (no known gene)","lvl":"Cause unknown","loc":"nucleus","freq":"~90% of cases","why":"The overwhelming majority of patients have no identified target at all."},
+  {"k":"Motor neuron death","lvl":"Cell loss","loc":"cyto","freq":"universal","why":"Irreversible, and fast: the median survival of 3 years leaves little room for a slow-acting drug."}],
+ "edges":[["C9orf72 repeat / TDP-43","Motor neuron death"],["SOD1","Motor neuron death"],["Sporadic ALS (no known gene)","C9orf72 repeat / TDP-43"]]},
+
+"Chronic hepatitis B":{
+ "loc":{"HBV surface antigen (RNA)":"nucleus","HBV polymerase":"cyto"},
+ "freq":{"HBV surface antigen (RNA)":"functional cure attempts","HBV polymerase":"lifelong suppression"},
+ "lesions":[
+  {"k":"cccDNA","lvl":"Viral DNA inside the nucleus","loc":"nucleus","freq":"every infection","why":"A stable mini-chromosome of viral DNA that no approved drug touches — the single reason hepatitis B cannot be cured."},
+  {"k":"Integrated HBV DNA","lvl":"Viral DNA in the human genome","loc":"nucleus","freq":"common in chronic infection","why":"Keeps producing surface antigen and raises liver cancer risk even when the virus is suppressed."}],
+ "edges":[["HBV polymerase","cccDNA"],["cccDNA","HBV surface antigen (RNA)"],["Integrated HBV DNA","HBV surface antigen (RNA)"]]}
+}
