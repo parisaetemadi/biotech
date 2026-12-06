@@ -50,3 +50,18 @@ existing one without a CLAUDE.md? Add it.
   the wide one. A change that drops recall below 0.7, or merges any of the
   labelled different pairs, fails. Do not fix a failure by loosening the
   threshold.
+
+## Answering style
+
+- **Every answer ends with two things: a 2-3 sentence summary, then a graph.** Both, every
+  time, even for a one-line change.
+- The summary is 2-3 sentences and nothing more: what changed, and what it means.
+- The graph is a small text chart of whatever moved. ASCII bars by default; a mermaid
+  diagram when the shape matters more than the numbers. A table is not a graph - draw bars.
+- Nothing numeric moved? Chart what the work touched: files changed, steps run, items
+  found, tests passing.
+
+```
+recall   before  ███████▌            0.75
+         after   █████████▍          0.93
+```
