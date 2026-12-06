@@ -1,9 +1,15 @@
 {
-  "generatedAt": "2026-12-06T01:06:36.730Z",
+  "generatedAt": "2026-12-06T14:26:25.782Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
       "items": [
+        {
+          "title": "New Medicare glucose monitoring coverage proposal spooks Dexcom and Abbott investors",
+          "link": "https://www.fiercebiotech.com/medtech/new-medicare-glucose-monitoring-coverage-proposal-spooks-dexcom-and-abbott-investors",
+          "pubDate": "2026-12-06T04:30:00.000Z",
+          "description": "The US Medicare agency has proposed limiting coverage criteria for continuous glucose monitors (CGMs)—a move that prompted stocks to slide 15% for Dexcom and 4% for Abbott."
+        },
         {
           "title": "'The Top Line': What went down at London Life Sciences Week?",
           "link": "https://www.fiercebiotech.com/biotech/top-line-what-went-down-london-life-sciences-week",
@@ -87,12 +93,6 @@
           "link": "https://www.fiercebiotech.com/biotech/ono-pharma-remains-committed-alzheimers-pill-despite-phase-2-fail",
           "pubDate": "2026-12-03T05:12:00.000Z",
           "description": "Ono Pharmaceuticals’ epigenetic regulator has missed the key goal of a phase 2 study in Alzheimer’s disease, but the company said it “remains committed” to the therapy."
-        },
-        {
-          "title": "US life sciences real estate rebounds due to early-stage biotech, manufacturing: report",
-          "link": "https://www.fiercebiotech.com/biotech/us-life-sciences-real-estate-rebounds-largely-due-early-stage-biotech-manufacturing",
-          "pubDate": "2026-12-02T16:05:00.000Z",
-          "description": "Following years of occupancy decline in the U.S.’ biggest biotech hubs, some of the vigor began to return to the life sciences real estate market in 2026, according to a new report."
         }
       ]
     },
@@ -288,68 +288,8 @@
     },
     "biopharmadive": {
       "name": "BioPharma Dive",
-      "items": [
-        {
-          "title": "The week in charts: the FDA’s revolving door",
-          "link": "https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410/",
-          "pubDate": "2026-12-04T16:09:00.000Z",
-          "description": "The latest installment in BioPharma Dive&rsquo;s visualization-focused series examines the unprecedented level of turnover within the FDA&rsquo;s highest ranks."
-        },
-        {
-          "title": "Google deepens clinical AI push with new open model for developers",
-          "link": "https://www.biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399/",
-          "pubDate": "2026-12-04T14:10:00.000Z",
-          "description": "Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools."
-        },
-        {
-          "title": "Vaxcyte data sparks investor angst; Ardelyx cuts staff",
-          "link": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/",
-          "pubDate": "2026-12-04T12:41:00.000Z",
-          "description": "New results indicated Pfizer&rsquo;s next-generation pneumococcal vaccine might have an edge over Vaxcyte&rsquo;s in infants. Elsewhere, Incyte is eyeing a label expansion and GSK is testing whether&nbsp;Shingrix might protect heart health."
-        },
-        {
-          "title": "Arrowhead details updated data for RNAi obesity drug",
-          "link": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
-          "pubDate": "2026-12-03T16:16:00.000Z",
-          "description": "The company is looking to grab a slice of the booming market for obesity and diabetes drugs by targeting patients seeking higher quality weight loss."
-        },
-        {
-          "title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
-          "link": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
-          "pubDate": "2026-12-03T15:57:00.000Z",
-          "description": "The drug, known as litifilimab, missed in \"systemic lupus erythematosus\" but looked effective against the \"cutaneous\" form of the disease, which analysts still see as a sizable market."
-        },
-        {
-          "title": "5 pharma policy fights to watch in the next Congress",
-          "link": "https://www.biopharmadive.com/news/5-pharma-policy-fights-to-watch-in-the-next-congress/876256/",
-          "pubDate": "2026-12-03T15:39:00.000Z",
-          "description": "Drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. Here&rsquo;s what&rsquo;s ahead for the new majority&rsquo;s legislative efforts."
-        },
-        {
-          "title": "Argenx, with new data, unlocks a second major drug franchise",
-          "link": "https://www.biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123/",
-          "pubDate": "2026-12-02T15:42:00.000Z",
-          "description": "Phase 3 findings surpassed Wall Street&rsquo;s expectations and indicated Argenx&rsquo;s therapy, empasiprubart, could become a new treatment standard for a rare, muscle-weakening condition."
-        },
-        {
-          "title": "Cancer specialist CatalYm reloads with $153M",
-          "link": "https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063/",
-          "pubDate": "2026-12-02T14:14:00.000Z",
-          "description": "CatalYm is betting that its lead drug&nbsp;visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting disorder called cachexia."
-        },
-        {
-          "title": "Alterome banks $140M in search of a better KRAS drug",
-          "link": "https://www.biopharmadive.com/news/alterome-kras-drugs-cancer-series-c-rasonque-revmed/876030/",
-          "pubDate": "2026-12-02T12:00:00.000Z",
-          "description": "The biotech firm is developing a medicine it sees as potentially more precise and broadly effective than existing cancer drugs targeting KRAS mutations."
-        },
-        {
-          "title": "Icotyde, J&J’s blockbuster hopeful, shows ‘compelling’ potential in Crohn’s disease",
-          "link": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
-          "pubDate": "2026-12-01T23:15:00.000Z",
-          "description": "New study results suggest Icotyde, a pill J&amp;J expects to bank more than $10 billion annually, could be just as effective as injectable biologics for the tough-to-treat autoimmune condition."
-        }
-      ]
+      "items": [],
+      "error": "http 504"
     },
     "gen": {
       "name": "GEN",

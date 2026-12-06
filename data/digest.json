@@ -1,98 +1,68 @@
 {
-  "generatedAt": "2026-12-06T01:06:38.086Z",
+  "generatedAt": "2026-12-06T14:27:54.441Z",
   "date": "2026-12-06",
   "counts": {
-    "headlines": 77,
-    "stories": 69,
+    "headlines": 67,
+    "stories": 61,
     "sources": 6,
-    "multiOutlet": 7
+    "multiOutlet": 5
   },
   "window": {
     "from": "2025-12-23T10:11:00.000Z",
-    "to": "2026-12-05T11:00:43.000Z"
+    "to": "2026-12-06T04:30:00.000Z"
   },
   "buckets": [
     {
       "id": "other",
       "label": "Everything else",
-      "count": 20,
-      "share": 29
+      "count": 17,
+      "share": 28
     },
     {
       "id": "regulatory",
       "label": "Regulatory",
-      "count": 13,
-      "share": 19
+      "count": 11,
+      "share": 18
     },
     {
       "id": "readout",
       "label": "Trial data",
-      "count": 13,
-      "share": 19
+      "count": 11,
+      "share": 18
     },
     {
       "id": "funding",
       "label": "Funding & IPOs",
       "count": 7,
-      "share": 10
+      "share": 11
     },
     {
       "id": "people",
       "label": "People & policy",
       "count": 6,
-      "share": 9
+      "share": 10
     },
     {
       "id": "deal",
       "label": "Deals & M&A",
       "count": 5,
-      "share": 7
-    },
-    {
-      "id": "science",
-      "label": "Science & tools",
-      "count": 3,
-      "share": 4
+      "share": 8
     },
     {
       "id": "setback",
       "label": "Cuts & setbacks",
       "count": 2,
       "share": 3
+    },
+    {
+      "id": "science",
+      "label": "Science & tools",
+      "count": 2,
+      "share": 3
     }
   ],
   "leads": [
     {
-      "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
-      "link": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/",
-      "pubDate": "2026-12-04T14:57:14.000Z",
-      "summary": "Plus, news about Johnson & Johnson, Incyte and Heron Therapeutics. Roche's 'potential' cybersecurity incident: The drugmaker activated its incident response protocols as part of its standard processes, a spokesperson told Endpoints News.",
-      "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Arrowhead",
-        "Incyte",
-        "Johnson & Johnson",
-        "Roche"
-      ],
-      "outlets": [
-        "Endpoints News",
-        "BioPharma Dive"
-      ],
-      "merged": [
-        {
-          "title": "Arrowhead details updated data for RNAi obesity drug",
-          "link": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
-          "source": "BioPharma Dive"
-        }
-      ],
-      "score": 8
-    },
-    {
       "title": "China's JeYou raises another megaround via $255M series B to advance 10 clinical-stage programs",
       "link": "https://www.fiercebiotech.com/biotech/chinas-jeyou-picks-255m-series-b",
       "pubDate": "2026-12-03T16:19:00.000Z",
@@ -153,33 +123,6 @@
       "score": 8
     },
     {
-      "title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
-      "link": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
-      "pubDate": "2026-12-03T15:57:00.000Z",
-      "summary": "Biogen’s litifilimab has flunked a pair of phase 3 systemic lupus erythematosus trials. But a positive, earlier-than-expected readout from a pivotal study in another indication softened the blow.",
-      "source": "BioPharma Dive",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": "Phase 3",
-      "companies": [
-        "Biogen"
-      ],
-      "outlets": [
-        "BioPharma Dive",
-        "Fierce Biotech"
-      ],
-      "merged": [
-        {
-          "title": "Biogen cushions twin phase 3 systemic lupus failures with cutaneous win",
-          "link": "https://www.fiercebiotech.com/biotech/biogen-cushions-twin-phase-3-systemic-lupus-failures-cutaneous-win",
-          "source": "Fierce Biotech"
-        }
-      ],
-      "score": 8
-    },
-    {
       "title": "Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
       "link": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
       "pubDate": "2026-12-03T14:15:01.000Z",
@@ -205,40 +148,63 @@
         }
       ],
       "score": 8
+    },
+    {
+      "title": "Top biotech deals in November 2026",
+      "link": "https://www.labiotech.eu/trends-news/biotech-deals-november-2026/",
+      "pubDate": "2026-12-04T14:00:00.000Z",
+      "summary": "November saw fewer deals in the biotech space but also the priciest pharma acquisition, Sanofi’s $41 billion takeover of Insmed. The post Top biotech deals in November 2026 appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu.",
+      "source": "Labiotech",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$41 billion",
+        "currency": "$",
+        "usdM": 41000
+      },
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Insmed",
+        "Sanofi"
+      ],
+      "outlets": [
+        "Labiotech"
+      ],
+      "merged": [],
+      "score": 6
+    },
+    {
+      "title": "Biogen exec to lead commercial team at Alnylam; Bristol Myers CFO is leaving for Coca-Cola",
+      "link": "https://endpoints.news/biogen-exec-to-lead-commercial-team-at-alnylam-bristol-myers-cfo-is-leaving-for-coca-cola/",
+      "pubDate": "2026-12-04T12:00:53.000Z",
+      "summary": "→ Alnylam’s search for a new commercial lead is over after less than a month: The biotech said Thursday that it has hired Alisha Alaimo as its new chief commercialization ...",
+      "source": "Endpoints News",
+      "bucket": "people",
+      "bucketLabel": "People & policy",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Alnylam",
+        "Biogen"
+      ],
+      "outlets": [
+        "Endpoints News",
+        "Fierce Biotech"
+      ],
+      "merged": [
+        {
+          "title": "Chutes & Ladders—Biogen vet tapped to steer Alnylam through market challenges",
+          "link": "https://www.fiercebiotech.com/biotech/chutes-ladders-biogen-vet-tapped-steer-alnylam-through-rough-waters",
+          "source": "Fierce Biotech"
+        }
+      ],
+      "score": 6
     }
   ],
   "stories": [
     {
-      "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
-      "link": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/",
-      "pubDate": "2026-12-04T14:57:14.000Z",
-      "summary": "Plus, news about Johnson & Johnson, Incyte and Heron Therapeutics. Roche's 'potential' cybersecurity incident: The drugmaker activated its incident response protocols as part of its standard processes, a spokesperson told Endpoints News.",
-      "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Arrowhead",
-        "Incyte",
-        "Johnson & Johnson",
-        "Roche"
-      ],
-      "outlets": [
-        "Endpoints News",
-        "BioPharma Dive"
-      ],
-      "merged": [
-        {
-          "title": "Arrowhead details updated data for RNAi obesity drug",
-          "link": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
-          "source": "BioPharma Dive"
-        }
-      ],
-      "score": 8
-    },
-    {
       "title": "China's JeYou raises another megaround via $255M series B to advance 10 clinical-stage programs",
       "link": "https://www.fiercebiotech.com/biotech/chinas-jeyou-picks-255m-series-b",
       "pubDate": "2026-12-03T16:19:00.000Z",
@@ -299,33 +265,6 @@
       "score": 8
     },
     {
-      "title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
-      "link": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
-      "pubDate": "2026-12-03T15:57:00.000Z",
-      "summary": "Biogen’s litifilimab has flunked a pair of phase 3 systemic lupus erythematosus trials. But a positive, earlier-than-expected readout from a pivotal study in another indication softened the blow.",
-      "source": "BioPharma Dive",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": "Phase 3",
-      "companies": [
-        "Biogen"
-      ],
-      "outlets": [
-        "BioPharma Dive",
-        "Fierce Biotech"
-      ],
-      "merged": [
-        {
-          "title": "Biogen cushions twin phase 3 systemic lupus failures with cutaneous win",
-          "link": "https://www.fiercebiotech.com/biotech/biogen-cushions-twin-phase-3-systemic-lupus-failures-cutaneous-win",
-          "source": "Fierce Biotech"
-        }
-      ],
-      "score": 8
-    },
-    {
       "title": "Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
       "link": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
       "pubDate": "2026-12-03T14:15:01.000Z",
@@ -351,28 +290,6 @@
         }
       ],
       "score": 8
-    },
-    {
-      "title": "Icotyde, J&J’s blockbuster hopeful, shows ‘compelling’ potential in Crohn’s disease",
-      "link": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
-      "pubDate": "2026-12-01T23:15:00.000Z",
-      "summary": "New study results suggest Icotyde, a pill J&J expects to bank more than $10 billion annually, could be just as effective as injectable biologics for the tough-to-treat autoimmune condition.",
-      "source": "BioPharma Dive",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": {
-        "raw": "$10 billion",
-        "currency": "$",
-        "usdM": 10000
-      },
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 7
     },
     {
       "title": "Top biotech deals in November 2026",
@@ -489,24 +406,6 @@
       "score": 5
     },
     {
-      "title": "The week in charts: the FDA’s revolving door",
-      "link": "https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410/",
-      "pubDate": "2026-12-04T16:09:00.000Z",
-      "summary": "The latest installment in BioPharma Dive’s visualization-focused series examines the unprecedented level of turnover within the FDA’s highest ranks.",
-      "source": "BioPharma Dive",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "Jazz says epilepsy drug achieved 'profound' reduction in seizures in early study",
       "link": "https://endpoints.news/jazz-says-epilepsy-drug-achieved-profound-reduction-in-seizures-in-early-study/",
       "pubDate": "2026-12-04T16:01:02.000Z",
@@ -527,24 +426,24 @@
       "score": 5
     },
     {
-      "title": "Vaxcyte data sparks investor angst; Ardelyx cuts staff",
-      "link": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/",
-      "pubDate": "2026-12-04T12:41:00.000Z",
-      "summary": "New results indicated Pfizer’s next-generation pneumococcal vaccine might have an edge over Vaxcyte’s in infants. Elsewhere, Incyte is eyeing a label expansion and GSK is testing whether Shingrix might protect heart health.",
-      "source": "BioPharma Dive",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
+      "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
+      "link": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/",
+      "pubDate": "2026-12-04T14:57:14.000Z",
+      "summary": "Plus, news about Johnson & Johnson, Incyte and Heron Therapeutics. Roche's 'potential' cybersecurity incident: The drugmaker activated its incident response protocols as part of its standard processes, a spokesperson told Endpoints News.",
+      "source": "Endpoints News",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
       "money": null,
       "titleMoney": null,
       "phase": null,
       "companies": [
-        "GSK",
+        "Arrowhead",
         "Incyte",
-        "Pfizer",
-        "Vaxcyte"
+        "Johnson & Johnson",
+        "Roche"
       ],
       "outlets": [
-        "BioPharma Dive"
+        "Endpoints News"
       ],
       "merged": [],
       "score": 5
@@ -804,6 +703,26 @@
       "score": 5
     },
     {
+      "title": "Biogen cushions twin phase 3 systemic lupus failures with cutaneous win",
+      "link": "https://www.fiercebiotech.com/biotech/biogen-cushions-twin-phase-3-systemic-lupus-failures-cutaneous-win",
+      "pubDate": "2026-12-03T08:04:00.000Z",
+      "summary": "Biogen’s litifilimab has flunked a pair of phase 3 systemic lupus erythematosus trials. But a positive, earlier-than-expected readout from a pivotal study in another indication softened the blow.",
+      "source": "Fierce Biotech",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": "Phase 3",
+      "companies": [
+        "Biogen"
+      ],
+      "outlets": [
+        "Fierce Biotech"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
       "title": "How Dopamine Modulates Body Movement in Mice May Provide Insights into Parkinson’s",
       "link": "https://www.genengnews.com/topics/translational-medicine/how-dopamine-modulates-body-movement-in-mice-may-provide-insights-into-parkinsons/",
       "pubDate": "2026-12-02T20:59:04.000Z",
@@ -817,52 +736,6 @@
       "companies": [],
       "outlets": [
         "GEN"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Argenx, with new data, unlocks a second major drug franchise",
-      "link": "https://www.biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123/",
-      "pubDate": "2026-12-02T15:42:00.000Z",
-      "summary": "Phase 3 findings surpassed Wall Street’s expectations and indicated Argenx’s therapy, empasiprubart, could become a new treatment standard for a rare, muscle-weakening condition.",
-      "source": "BioPharma Dive",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": "Phase 3",
-      "companies": [
-        "Argenx"
-      ],
-      "outlets": [
-        "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Cancer specialist CatalYm reloads with $153M",
-      "link": "https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063/",
-      "pubDate": "2026-12-02T14:14:00.000Z",
-      "summary": "CatalYm is betting that its lead drug visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting disorder called cachexia.",
-      "source": "BioPharma Dive",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": {
-        "raw": "$153M",
-        "currency": "$",
-        "usdM": 153
-      },
-      "titleMoney": {
-        "raw": "$153M",
-        "currency": "$",
-        "usdM": 153
-      },
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "BioPharma Dive"
       ],
       "merged": [],
       "score": 5
@@ -889,32 +762,6 @@
       "companies": [],
       "outlets": [
         "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Alterome banks $140M in search of a better KRAS drug",
-      "link": "https://www.biopharmadive.com/news/alterome-kras-drugs-cancer-series-c-rasonque-revmed/876030/",
-      "pubDate": "2026-12-02T12:00:00.000Z",
-      "summary": "The biotech firm is developing a medicine it sees as potentially more precise and broadly effective than existing cancer drugs targeting KRAS mutations.",
-      "source": "BioPharma Dive",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": {
-        "raw": "$140M",
-        "currency": "$",
-        "usdM": 140
-      },
-      "titleMoney": {
-        "raw": "$140M",
-        "currency": "$",
-        "usdM": 140
-      },
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "BioPharma Dive"
       ],
       "merged": [],
       "score": 5
@@ -1104,6 +951,114 @@
       ],
       "merged": [],
       "score": 4
+    },
+    {
+      "title": "Lemba debuts with RNA-silencing platform, plan for series of spinouts",
+      "link": "https://www.fiercebiotech.com/biotech/lemba-debuts-rna-silencing-platform-spinout-plans",
+      "pubDate": "2026-12-03T09:10:00.000Z",
+      "summary": "Lemba Therapeutics has emerged from stealth with a platform approach designed to fight \"trained immunity\" and a spinout called Maruva Therapeutics.",
+      "source": "Fierce Biotech",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Fierce Biotech"
+      ],
+      "merged": [],
+      "score": 4
+    },
+    {
+      "title": "The challenge of implementing European innovation in healthcare: AI, women’s health, and funding at EIT Health 2026",
+      "link": "https://www.labiotech.eu/trends-news/eit-health-summit-2026-ai-funding-womens-health/",
+      "pubDate": "2026-11-27T15:27:59.000Z",
+      "summary": "At the EIT Health Summit in Madrid, Spain, conversations around AI, funding, and collaboration took priority.",
+      "source": "Labiotech",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Labiotech"
+      ],
+      "merged": [],
+      "score": 4
+    },
+    {
+      "title": "10 U.S. biotech incubators supporting the next generation of startups",
+      "link": "https://www.labiotech.eu/best-biotech/us-biotech-incubator/",
+      "pubDate": "2026-11-25T14:00:00.000Z",
+      "summary": "Discover 10 biotech incubators in the U.S. and how they support early-stage companies through laboratory space, funding, and partnerships.",
+      "source": "Labiotech",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Labiotech"
+      ],
+      "merged": [],
+      "score": 4
+    },
+    {
+      "title": "New Medicare glucose monitoring coverage proposal spooks Dexcom and Abbott investors",
+      "link": "https://www.fiercebiotech.com/medtech/new-medicare-glucose-monitoring-coverage-proposal-spooks-dexcom-and-abbott-investors",
+      "pubDate": "2026-12-06T04:30:00.000Z",
+      "summary": "The US Medicare agency has proposed limiting coverage criteria for continuous glucose monitors (CGMs)—a move that prompted stocks to slide 15% for Dexcom and 4% for Abbott.",
+      "source": "Fierce Biotech",
+      "bucket": "people",
+      "bucketLabel": "People & policy",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Fierce Biotech"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "Details about gene therapy death raise questions about brain-targeting approach",
+      "link": "https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/",
+      "pubDate": "2026-12-04T15:00:10.000Z",
+      "summary": "Last year, a promising new technology for delivering genes into the brain through a simple blood infusion led to a young child’s death. The therapy, developed by Capsida Biotherapeutics, was the first in a coming ...",
+      "source": "Endpoints News",
+      "bucket": "funding",
+      "bucketLabel": "Funding & IPOs",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "AI Combines Histology and Transcriptomics to Uncover Hidden Tumor Features",
+      "link": "https://www.genengnews.com/topics/cancer/ai-combines-histology-and-transcriptomics-to-uncover-hidden-tumor-features/",
+      "pubDate": "2026-12-04T12:18:01.000Z",
+      "summary": "Dilated Spatial Context for the Tumor Microenvironment (DiSCoTME) integrates histology images with spatial transcriptomics for an approach that could help researchers investigate how local tissue environments relate to cancer behavior.",
+      "source": "GEN",
+      "bucket": "science",
+      "bucketLabel": "Science & tools",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 3
     }
   ],
   "deals": [
@@ -1146,46 +1101,25 @@
   ],
   "companies": [
     {
+      "name": "Biogen",
+      "mentions": 3,
+      "buckets": [
+        "People & policy",
+        "Trial data",
+        "Everything else"
+      ],
+      "title": "Biogen exec to lead commercial team at Alnylam; Bristol Myers CFO is leaving for Coca-Cola",
+      "link": "https://endpoints.news/biogen-exec-to-lead-commercial-team-at-alnylam-bristol-myers-cfo-is-leaving-for-coca-cola/"
+    },
+    {
       "name": "GSK",
-      "mentions": 4,
+      "mentions": 3,
       "buckets": [
         "Trial data",
-        "Regulatory",
         "People & policy"
       ],
       "title": "GSK launches Shingrix study on CV events; Ono plans Ph3 despite Alzheimer's miss",
       "link": "https://endpoints.news/gsk-launches-shingrix-study-on-cv-events-ono-plans-ph3-despite-alzheimers-miss/"
-    },
-    {
-      "name": "Biogen",
-      "mentions": 3,
-      "buckets": [
-        "Trial data",
-        "People & policy",
-        "Everything else"
-      ],
-      "title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
-      "link": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/"
-    },
-    {
-      "name": "Argenx",
-      "mentions": 2,
-      "buckets": [
-        "Trial data",
-        "Regulatory"
-      ],
-      "title": "Argenx, with new data, unlocks a second major drug franchise",
-      "link": "https://www.biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123/"
-    },
-    {
-      "name": "Incyte",
-      "mentions": 2,
-      "buckets": [
-        "Trial data",
-        "Regulatory"
-      ],
-      "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
-      "link": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/"
     },
     {
       "name": "Roche",
@@ -1205,6 +1139,15 @@
       ],
       "title": "Biogen exec to lead commercial team at Alnylam; Bristol Myers CFO is leaving for Coca-Cola",
       "link": "https://endpoints.news/biogen-exec-to-lead-commercial-team-at-alnylam-bristol-myers-cfo-is-leaving-for-coca-cola/"
+    },
+    {
+      "name": "Argenx",
+      "mentions": 1,
+      "buckets": [
+        "Regulatory"
+      ],
+      "title": "Argenx looks to get second drug on the market after positive muscle disease study",
+      "link": "https://www.statnews.com/2026/12/02/argenx-empasiprubart-multifocal-motor-neuropathy-phase-3-study/?utm_campaign=rss"
     },
     {
       "name": "Arrowhead",
@@ -1259,12 +1202,21 @@
       ],
       "title": "BMS cuts ribbon at new $530M cancer R&D facility in San Diego",
       "link": "https://www.fiercebiotech.com/biotech/bms-cuts-ribbon-new-530m-rd-home-san-diego"
+    },
+    {
+      "name": "Incyte",
+      "mentions": 1,
+      "buckets": [
+        "Trial data"
+      ],
+      "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
+      "link": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/"
     }
   ],
   "phases": [
     {
       "phase": "Phase 3",
-      "count": 5
+      "count": 4
     }
   ],
   "history": [
@@ -1368,16 +1320,16 @@
     },
     {
       "date": "2026-12-06",
-      "stories": 69,
+      "stories": 61,
       "buckets": {
-        "other": 20,
-        "regulatory": 13,
-        "readout": 13,
+        "other": 17,
+        "regulatory": 11,
+        "readout": 11,
         "funding": 7,
         "people": 6,
         "deal": 5,
-        "science": 3,
-        "setback": 2
+        "setback": 2,
+        "science": 2
       }
     }
   ]
