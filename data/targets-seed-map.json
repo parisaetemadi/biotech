@@ -71,7 +71,9 @@
     "STK11 / LKB1",
     "PD-1 / PD-L1"
    ]
-  ]
+  ],
+  "cell": "lung adenocarcinoma cell",
+  "cellSub": "transformed alveolar type II pneumocyte, distal airway"
  },
  "Breast cancer": {
   "loc": {
@@ -132,7 +134,9 @@
     "BRCA1/2 → PARP",
     "TP53"
    ]
-  ]
+  ],
+  "cell": "luminal breast carcinoma cell",
+  "cellSub": "transformed luminal mammary epithelial cell, terminal duct lobular unit"
  },
  "Prostate cancer": {
   "loc": {
@@ -181,7 +185,9 @@
     "PTEN loss",
     "Androgen receptor (AR)"
    ]
-  ]
+  ],
+  "cell": "prostate adenocarcinoma cell",
+  "cellSub": "transformed luminal prostatic epithelial cell"
  },
  "Colorectal cancer": {
   "loc": {
@@ -236,7 +242,9 @@
     "Mismatch repair (MSI-H)",
     "VEGF"
    ]
-  ]
+  ],
+  "cell": "colorectal adenocarcinoma cell",
+  "cellSub": "transformed LGR5+ stem cell of the colonic crypt"
  },
  "Melanoma": {
   "loc": {
@@ -291,7 +299,9 @@
     "PTEN loss",
     "CTLA-4"
    ]
-  ]
+  ],
+  "cell": "melanoma cell",
+  "cellSub": "transformed epidermal melanocyte, neural-crest lineage"
  },
  "Multiple myeloma": {
   "loc": {
@@ -346,7 +356,9 @@
     "del(17p) / TP53",
     "Cereblon (IMiD)"
    ]
-  ]
+  ],
+  "cell": "myeloma plasma cell",
+  "cellSub": "clonal post-germinal-centre plasma cell in bone marrow"
  },
  "Leukaemia (CLL and AML)": {
   "loc": {
@@ -403,7 +415,9 @@
     "TP53 / del(17p)",
     "BCL-2"
    ]
-  ]
+  ],
+  "cell": "leukaemic blast / clonal B cell",
+  "cellSub": "CD34+ myeloid progenitor (AML) or mature CD5+ B cell (CLL)"
  },
  "Lymphoma": {
   "loc": {
@@ -458,7 +472,9 @@
     "MYC / BCL2 double hit",
     "EZH2 Y646"
    ]
-  ]
+  ],
+  "cell": "malignant B lymphocyte",
+  "cellSub": "germinal-centre B cell of the lymph node"
  },
  "Pancreatic cancer": {
   "loc": {
@@ -518,7 +534,9 @@
     "Desmoplastic stroma",
     "Claudin 18.2"
    ]
-  ]
+  ],
+  "cell": "pancreatic ductal adenocarcinoma cell",
+  "cellSub": "transformed ductal epithelial cell in dense desmoplastic stroma"
  },
  "Ovarian cancer": {
   "loc": {
@@ -554,7 +572,9 @@
     "CCNE1 amplification",
     "BRCA1/2 and HRD → PARP"
    ]
-  ]
+  ],
+  "cell": "high-grade serous carcinoma cell",
+  "cellSub": "transformed fallopian-tube secretory epithelial cell"
  },
  "Bladder and urothelial cancer": {
   "loc": {
@@ -590,7 +610,9 @@
     "Nectin-4",
     "ARID1A / chromatin genes"
    ]
-  ]
+  ],
+  "cell": "urothelial carcinoma cell",
+  "cellSub": "transformed basal / umbrella cell of the urothelium"
  },
  "Kidney cancer (renal cell carcinoma)": {
   "loc": {
@@ -630,7 +652,9 @@
     "PBRM1 / SETD2 / BAP1",
     "HIF-2α"
    ]
-  ]
+  ],
+  "cell": "clear cell renal carcinoma cell",
+  "cellSub": "VHL-null proximal tubule epithelial cell"
  },
  "Gastric and oesophageal cancer": {
   "loc": {
@@ -666,7 +690,9 @@
     "Claudin 18.2",
     "TP53"
    ]
-  ]
+  ],
+  "cell": "gastro-oesophageal adenocarcinoma cell",
+  "cellSub": "transformed foveolar or Barrett's columnar epithelial cell"
  },
  "Liver cancer (hepatocellular carcinoma)": {
   "loc": {
@@ -711,7 +737,9 @@
     "Cirrhotic liver",
     "PD-L1 + VEGF"
    ]
-  ]
+  ],
+  "cell": "hepatocellular carcinoma cell",
+  "cellSub": "transformed hepatocyte in a cirrhotic liver"
  },
  "Cervical and HPV-driven cancer": {
   "loc": {
@@ -740,7 +768,9 @@
     "HPV E6 / E7",
     "Tissue factor"
    ]
-  ]
+  ],
+  "cell": "cervical squamous carcinoma cell",
+  "cellSub": "HPV16/18-infected basal keratinocyte of the transformation zone"
  },
  "Brain cancer (glioma)": {
   "loc": {
@@ -787,7 +817,9 @@
     "Blood-brain barrier",
     "EGFRvIII and the barrier itself"
    ]
-  ]
+  ],
+  "cell": "glioblastoma cell",
+  "cellSub": "astrocyte- and OPC-like glioma stem cell, infiltrating brain parenchyma"
  },
  "Alzheimer's disease": {
   "loc": {
@@ -833,7 +865,9 @@
     "Neuroinflammation (TREM2 / microglia)",
     "Tau (MAPT)"
    ]
-  ]
+  ],
+  "cell": "cortical pyramidal neuron",
+  "cellSub": "entorhinal and hippocampal neuron, with reactive microglia alongside"
  },
  "Obesity and type 2 diabetes": {
   "loc": {
@@ -886,7 +920,9 @@
     "Beta-cell failure",
     "SGLT2"
    ]
-  ]
+  ],
+  "cell": "islet β cell and adipocyte",
+  "cellSub": "pancreatic β cell, white adipocyte, hypothalamic POMC neuron"
  },
  "Cardiovascular disease": {
   "loc": {
@@ -941,7 +977,9 @@
     "Transthyretin (TTR)",
     "Cardiac myosin"
    ]
-  ]
+  ],
+  "cell": "hepatocyte and plaque macrophage",
+  "cellSub": "LDL-clearing hepatocyte; foam cell in the arterial intima"
  },
  "Cystic fibrosis": {
   "loc": {
@@ -975,7 +1013,9 @@
     "CFTR",
     "Established lung damage"
    ]
-  ]
+  ],
+  "cell": "airway epithelial cell",
+  "cellSub": "ciliated and secretory bronchial epithelium with defective CFTR"
  },
  "Sickle cell disease": {
   "loc": {
@@ -1017,7 +1057,9 @@
     "Access and cost",
     "BCL11A enhancer"
    ]
-  ]
+  ],
+  "cell": "erythroid precursor",
+  "cellSub": "bone-marrow erythroblast making sickle haemoglobin (HbS)"
  },
  "HIV": {
   "loc": {
@@ -1057,7 +1099,9 @@
     "Broadly neutralising antibody escape",
     "HIV capsid (CA)"
    ]
-  ]
+  ],
+  "cell": "CD4+ T lymphocyte",
+  "cellSub": "activated and resting memory CD4+ T cell carrying the provirus"
  },
  "Spinal muscular atrophy and Duchenne": {
   "loc": {
@@ -1093,7 +1137,9 @@
     "AAV immunity and dosing limits",
     "Dystrophin (DMD gene)"
    ]
-  ]
+  ],
+  "cell": "motor neuron and myofibre",
+  "cellSub": "spinal α-motor neuron (SMA); skeletal muscle fibre (DMD)"
  },
  "Asthma, COPD and atopic disease": {
   "loc": {
@@ -1139,7 +1185,9 @@
     "IL-4Rα (IL-4/IL-13)",
     "Fixed airway remodelling"
    ]
-  ]
+  ],
+  "cell": "airway epithelial cell",
+  "cellSub": "bronchial epithelium signalling to eosinophils, mast cells and ILC2s"
  },
  "Autoimmune disease (psoriasis, IBD, arthritis, lupus)": {
   "loc": {
@@ -1189,7 +1237,9 @@
     "Loss of response over time",
     "TNF-α"
    ]
-  ]
+  ],
+  "cell": "autoreactive lymphocyte",
+  "cellSub": "Th17/Th1 cell and plasma cell at inflamed skin, gut or synovium"
  },
  "Multiple sclerosis": {
   "loc": {
@@ -1229,7 +1279,9 @@
     "Smouldering progression",
     "Remyelination"
    ]
-  ]
+  ],
+  "cell": "oligodendrocyte and clonal B cell",
+  "cellSub": "CNS myelinating oligodendrocyte attacked by B and T cells"
  },
  "Idiopathic pulmonary fibrosis": {
   "loc": {
@@ -1282,7 +1334,9 @@
     "PDE4B",
     "Scar already laid down"
    ]
-  ]
+  ],
+  "cell": "alveolar type II cell and myofibroblast",
+  "cellSub": "senescent AT2 cell driving fibroblast-to-myofibroblast transition"
  },
  "Amyotrophic lateral sclerosis": {
   "loc": {
@@ -1322,7 +1376,9 @@
     "Sporadic ALS (no known gene)",
     "C9orf72 repeat / TDP-43"
    ]
-  ]
+  ],
+  "cell": "motor neuron",
+  "cellSub": "cortical and spinal motor neuron with TDP-43 mislocalisation"
  },
  "Chronic hepatitis B": {
   "loc": {
@@ -1362,7 +1418,9 @@
     "Integrated HBV DNA",
     "HBV surface antigen (RNA)"
    ]
-  ]
+  ],
+  "cell": "infected hepatocyte",
+  "cellSub": "hepatocyte harbouring episomal cccDNA and integrated HBV DNA"
  },
  "Major depression": {
   "loc": {
@@ -1411,7 +1469,9 @@
     "The cause of depression",
     "Anhedonia"
    ]
-  ]
+  ],
+  "cell": "monoaminergic and cortical neuron",
+  "cellSub": "serotonergic raphe projection onto a prefrontal glutamatergic synapse"
  },
  "ADHD": {
   "loc": {
@@ -1454,7 +1514,9 @@
     "The genetic architecture",
     "Alpha-2A adrenergic receptor"
    ]
-  ]
+  ],
+  "cell": "catecholaminergic neuron",
+  "cellSub": "prefrontal dopamine and noradrenaline synapse"
  },
  "Schizophrenia": {
   "loc": {
@@ -1501,7 +1563,9 @@
     "Treatment-resistant psychosis",
     "Negative symptoms"
    ]
-  ]
+  ],
+  "cell": "dopaminergic and cortical neuron",
+  "cellSub": "striatal D2 synapse; cortical NMDA-receptor interneuron"
  },
  "Addiction (opioid, alcohol, stimulant)": {
   "loc": {
@@ -1544,6 +1608,8 @@
     "Relapse after withdrawal",
     "Stimulant use disorder"
    ]
-  ]
+  ],
+  "cell": "mesolimbic dopamine neuron",
+  "cellSub": "VTA–nucleus accumbens synapse bearing μ-opioid receptors"
  }
 }

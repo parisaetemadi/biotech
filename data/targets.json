@@ -729,7 +729,9 @@
      "start": "2024-11-18"
     }
    ],
-   "trialTotal": 998
+   "trialTotal": 998,
+   "cell": "lung adenocarcinoma cell",
+   "cellSub": "transformed alveolar type II pneumocyte, distal airway"
   },
   {
    "d": "Breast cancer",
@@ -1223,7 +1225,9 @@
      "start": "2022-12-12"
     }
    ],
-   "trialTotal": 1170
+   "trialTotal": 1170,
+   "cell": "luminal breast carcinoma cell",
+   "cellSub": "transformed luminal mammary epithelial cell, terminal duct lobular unit"
   },
   {
    "d": "Prostate cancer",
@@ -1555,7 +1559,9 @@
      "start": "2025-09-28"
     }
    ],
-   "trialTotal": 525
+   "trialTotal": 525,
+   "cell": "prostate adenocarcinoma cell",
+   "cellSub": "transformed luminal prostatic epithelial cell"
   },
   {
    "d": "Colorectal cancer",
@@ -1922,7 +1928,9 @@
      "start": "2026-11"
     }
    ],
-   "trialTotal": 794
+   "trialTotal": 794,
+   "cell": "colorectal adenocarcinoma cell",
+   "cellSub": "transformed LGR5+ stem cell of the colonic crypt"
   },
   {
    "d": "Melanoma",
@@ -2272,7 +2280,9 @@
      "start": "2024-04-10"
     }
    ],
-   "trialTotal": 245
+   "trialTotal": 245,
+   "cell": "melanoma cell",
+   "cellSub": "transformed epidermal melanocyte, neural-crest lineage"
   },
   {
    "d": "Multiple myeloma",
@@ -2661,7 +2671,9 @@
      "start": "2027-02"
     }
    ],
-   "trialTotal": 306
+   "trialTotal": 306,
+   "cell": "myeloma plasma cell",
+   "cellSub": "clonal post-germinal-centre plasma cell in bone marrow"
   },
   {
    "d": "Leukaemia (CLL and AML)",
@@ -3117,7 +3129,9 @@
      "start": "2025-06-11"
     }
    ],
-   "trialTotal": 493
+   "trialTotal": 493,
+   "cell": "leukaemic blast / clonal B cell",
+   "cellSub": "CD34+ myeloid progenitor (AML) or mature CD5+ B cell (CLL)"
   },
   {
    "d": "Lymphoma",
@@ -3506,7 +3520,9 @@
      "start": "2022-07-22"
     }
    ],
-   "trialTotal": 645
+   "trialTotal": 645,
+   "cell": "malignant B lymphocyte",
+   "cellSub": "germinal-centre B cell of the lymph node"
   },
   {
    "d": "Pancreatic cancer",
@@ -3807,7 +3823,9 @@
      "start": "2022-05-31"
     }
    ],
-   "trialTotal": 430
+   "trialTotal": 430,
+   "cell": "pancreatic ductal adenocarcinoma cell",
+   "cellSub": "transformed ductal epithelial cell in dense desmoplastic stroma"
   },
   {
    "d": "Ovarian cancer",
@@ -4050,7 +4068,9 @@
      "start": "2024-02-26"
     }
    ],
-   "trialTotal": 352
+   "trialTotal": 352,
+   "cell": "high-grade serous carcinoma cell",
+   "cellSub": "transformed fallopian-tube secretory epithelial cell"
   },
   {
    "d": "Bladder and urothelial cancer",
@@ -4282,7 +4302,9 @@
      "start": "2024-04-24"
     }
    ],
-   "trialTotal": 153
+   "trialTotal": 153,
+   "cell": "urothelial carcinoma cell",
+   "cellSub": "transformed basal / umbrella cell of the urothelium"
   },
   {
    "d": "Kidney cancer (renal cell carcinoma)",
@@ -4541,7 +4563,9 @@
      "start": "2017-09-27"
     }
    ],
-   "trialTotal": 199
+   "trialTotal": 199,
+   "cell": "clear cell renal carcinoma cell",
+   "cellSub": "VHL-null proximal tubule epithelial cell"
   },
   {
    "d": "Gastric and oesophageal cancer",
@@ -4783,7 +4807,9 @@
      "start": "2025-03-01"
     }
    ],
-   "trialTotal": 410
+   "trialTotal": 410,
+   "cell": "gastro-oesophageal adenocarcinoma cell",
+   "cellSub": "transformed foveolar or Barrett's columnar epithelial cell"
   },
   {
    "d": "Liver cancer (hepatocellular carcinoma)",
@@ -4997,7 +5023,9 @@
      "start": "2023-09-01"
     }
    ],
-   "trialTotal": 379
+   "trialTotal": 379,
+   "cell": "hepatocellular carcinoma cell",
+   "cellSub": "transformed hepatocyte in a cirrhotic liver"
   },
   {
    "d": "Cervical and HPV-driven cancer",
@@ -5215,7 +5243,9 @@
      "start": "2023-04-17"
     }
    ],
-   "trialTotal": 1048
+   "trialTotal": 1048,
+   "cell": "cervical squamous carcinoma cell",
+   "cellSub": "HPV16/18-infected basal keratinocyte of the transformation zone"
   },
   {
    "d": "Brain cancer (glioma)",
@@ -5446,7 +5476,9 @@
      "start": "2023-10-05"
     }
    ],
-   "trialTotal": 266
+   "trialTotal": 266,
+   "cell": "glioblastoma cell",
+   "cellSub": "astrocyte- and OPC-like glioma stem cell, infiltrating brain parenchyma"
   },
   {
    "d": "Alzheimer's disease",
@@ -5729,7 +5761,9 @@
      "start": "2027-07"
     }
    ],
-   "trialTotal": 165
+   "trialTotal": 165,
+   "cell": "cortical pyramidal neuron",
+   "cellSub": "entorhinal and hippocampal neuron, with reactive microglia alongside"
   },
   {
    "d": "Obesity and type 2 diabetes",
@@ -6070,7 +6104,9 @@
      "start": "2026-07-13"
     }
    ],
-   "trialTotal": 445
+   "trialTotal": 445,
+   "cell": "islet β cell and adipocyte",
+   "cellSub": "pancreatic β cell, white adipocyte, hypothalamic POMC neuron"
   },
   {
    "d": "Cardiovascular disease",
@@ -6486,7 +6522,9 @@
      "start": "2025-10-31"
     }
    ],
-   "trialTotal": 70
+   "trialTotal": 70,
+   "cell": "hepatocyte and plaque macrophage",
+   "cellSub": "LDL-clearing hepatocyte; foam cell in the arterial intima"
   },
   {
    "d": "Cystic fibrosis",
@@ -6692,7 +6730,9 @@
      "start": "2026-10"
     }
    ],
-   "trialTotal": 26
+   "trialTotal": 26,
+   "cell": "airway epithelial cell",
+   "cellSub": "ciliated and secretory bronchial epithelium with defective CFTR"
   },
   {
    "d": "Sickle cell disease",
@@ -6966,7 +7006,9 @@
      "start": "2026-07-21"
     }
    ],
-   "trialTotal": 65
+   "trialTotal": 65,
+   "cell": "erythroid precursor",
+   "cellSub": "bone-marrow erythroblast making sickle haemoglobin (HbS)"
   },
   {
    "d": "HIV",
@@ -7219,7 +7261,9 @@
      "start": "2026-02-11"
     }
    ],
-   "trialTotal": 133
+   "trialTotal": 133,
+   "cell": "CD4+ T lymphocyte",
+   "cellSub": "activated and resting memory CD4+ T cell carrying the provirus"
   },
   {
    "d": "Spinal muscular atrophy and Duchenne",
@@ -7461,7 +7505,9 @@
      "start": "2025-10-22"
     }
    ],
-   "trialTotal": 36
+   "trialTotal": 36,
+   "cell": "motor neuron and myofibre",
+   "cellSub": "spinal α-motor neuron (SMA); skeletal muscle fibre (DMD)"
   },
   {
    "d": "Asthma, COPD and atopic disease",
@@ -7747,7 +7793,9 @@
      "start": "2026-08-20"
     }
    ],
-   "trialTotal": 183
+   "trialTotal": 183,
+   "cell": "airway epithelial cell",
+   "cellSub": "bronchial epithelium signalling to eosinophils, mast cells and ILC2s"
   },
   {
    "d": "Autoimmune disease (psoriasis, IBD, arthritis, lupus)",
@@ -8152,7 +8200,9 @@
      "start": "2026-08-31"
     }
    ],
-   "trialTotal": 326
+   "trialTotal": 326,
+   "cell": "autoreactive lymphocyte",
+   "cellSub": "Th17/Th1 cell and plasma cell at inflamed skin, gut or synovium"
   },
   {
    "d": "Multiple sclerosis",
@@ -8394,7 +8444,9 @@
      "start": "2024-12-13"
     }
    ],
-   "trialTotal": 94
+   "trialTotal": 94,
+   "cell": "oligodendrocyte and clonal B cell",
+   "cellSub": "CNS myelinating oligodendrocyte attacked by B and T cells"
   },
   {
    "d": "Idiopathic pulmonary fibrosis",
@@ -8685,7 +8737,9 @@
      "start": "2026-01-08"
     }
    ],
-   "trialTotal": 44
+   "trialTotal": 44,
+   "cell": "alveolar type II cell and myofibroblast",
+   "cellSub": "senescent AT2 cell driving fibroblast-to-myofibroblast transition"
   },
   {
    "d": "Amyotrophic lateral sclerosis",
@@ -8895,7 +8949,9 @@
      "start": "2026-04-08"
     }
    ],
-   "trialTotal": 41
+   "trialTotal": 41,
+   "cell": "motor neuron",
+   "cellSub": "cortical and spinal motor neuron with TDP-43 mislocalisation"
   },
   {
    "d": "Chronic hepatitis B",
@@ -9139,7 +9195,9 @@
      "start": "2024-06-06"
     }
    ],
-   "trialTotal": 37
+   "trialTotal": 37,
+   "cell": "infected hepatocyte",
+   "cellSub": "hepatocyte harbouring episomal cccDNA and integrated HBV DNA"
   },
   {
    "d": "Major depression",
@@ -9428,7 +9486,9 @@
      "start": "2026-11-16"
     }
    ],
-   "trialTotal": 137
+   "trialTotal": 137,
+   "cell": "monoaminergic and cortical neuron",
+   "cellSub": "serotonergic raphe projection onto a prefrontal glutamatergic synapse"
   },
   {
    "d": "ADHD",
@@ -9689,7 +9749,9 @@
      "start": "2026-07"
     }
    ],
-   "trialTotal": 24
+   "trialTotal": 24,
+   "cell": "catecholaminergic neuron",
+   "cellSub": "prefrontal dopamine and noradrenaline synapse"
   },
   {
    "d": "Schizophrenia",
@@ -9924,7 +9986,9 @@
      "start": "2026-11-04"
     }
    ],
-   "trialTotal": 84
+   "trialTotal": 84,
+   "cell": "dopaminergic and cortical neuron",
+   "cellSub": "striatal D2 synapse; cortical NMDA-receptor interneuron"
   },
   {
    "d": "Addiction (opioid, alcohol, stimulant)",
@@ -10169,7 +10233,9 @@
      "start": "2021-04-19"
     }
    ],
-   "trialTotal": 199
+   "trialTotal": 199,
+   "cell": "mesolimbic dopamine neuron",
+   "cellSub": "VTA–nucleus accumbens synapse bearing μ-opioid receptors"
   }
  ]
 }

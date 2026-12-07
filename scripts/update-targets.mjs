@@ -163,7 +163,7 @@ async function main() {
     const cond = COND[dis.d] ?? dis.d;
     const { rows, total } = await diseaseTrials(cond);
     out.push({
-      d: dis.d, g: dis.g, note: dis.note, targets,
+      d: dis.d, g: dis.g, note: dis.note, cell: m.cell ?? '', cellSub: m.cellSub ?? '', targets,
       lesions: (m.lesions ?? []).map(l => ({ ...l, drugged: false })),
       edges: m.edges ?? [], cond, trials: rows, trialTotal: total,
     });
