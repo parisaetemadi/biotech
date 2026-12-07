@@ -55,16 +55,24 @@ existing one without a CLAUDE.md? Add it.
 - Pipe noisy commands: `cmd 2>&1 | tail -5`. Never let a stack trace print twice.
 - A command that fails the same way twice: stop and change approach, don't retry a third time.
 - Don't `cat` a JSON or data file to inspect it — query one field (`python3 -c`, `jq -r`).
-
-## Verify cheaply
-- Assert on DOM text, exit codes or parsed output, not screenshots. Screenshot only when
-  the owner asks how it looks, and take one, of a selector known to be visible.
 - One scratch script, re-run with an argument. Never `shot2.js` … `shot8.js`.
 
-## Know the data source before editing
-- Before changing a data file, grep for who reads it (`fetch`, a URL, a build script).
-  A page that fetches a remote copy first will not show a local edit: change it where it is
-  built and pushed, then let the consumer pick it up.
+## Changing the target map
+- Three files move together: `data/targets-seed-*.json` (the curation),
+  `scripts/update-targets.mjs` (the shape it is published in) and `data/targets.json`
+  (the artefact the dashboard fetches). Add a field in the seed, pass it through the
+  builder, and patch the artefact in the same commit — the dashboard reads the artefact,
+  so a seed-only change is invisible until the monthly Action runs.
+- Do **not** run `node scripts/update-targets.mjs` to test a field: it makes hundreds of
+  PubMed and ClinicalTrials.gov calls. Patch `data/targets.json` with a short script and
+  let the scheduled Action regenerate it.
+- Edit these files with a script over the parsed JSON, keeping the existing `indent=1`,
+  so the diff is the fields you added and nothing else.
+
+## Before pushing
+- `node scripts/digest.test.mjs` and `node scripts/trials-rank.test.mjs`, output read.
+- A data-only change (no `scripts/` edit) does not need the test run — say so instead of
+  running it.
 
 ## Answering style
 
