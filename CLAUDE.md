@@ -51,6 +51,21 @@ existing one without a CLAUDE.md? Add it.
   labelled different pairs, fails. Do not fix a failure by loosening the
   threshold.
 
+## Tool output discipline
+- Pipe noisy commands: `cmd 2>&1 | tail -5`. Never let a stack trace print twice.
+- A command that fails the same way twice: stop and change approach, don't retry a third time.
+- Don't `cat` a JSON or data file to inspect it — query one field (`python3 -c`, `jq -r`).
+
+## Verify cheaply
+- Assert on DOM text, exit codes or parsed output, not screenshots. Screenshot only when
+  the owner asks how it looks, and take one, of a selector known to be visible.
+- One scratch script, re-run with an argument. Never `shot2.js` … `shot8.js`.
+
+## Know the data source before editing
+- Before changing a data file, grep for who reads it (`fetch`, a URL, a build script).
+  A page that fetches a remote copy first will not show a local edit: change it where it is
+  built and pushed, then let the consumer pick it up.
+
 ## Answering style
 
 - **Max 2-3 sentences. Direct, on point, no fluff.** No preamble, no recap, no restating
