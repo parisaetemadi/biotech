@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-07T01:25:23.546Z",
+  "generatedAt": "2026-12-07T17:02:00.050Z",
   "date": "2026-12-07",
   "counts": {
     "headlines": 77,
-    "stories": 69,
+    "stories": 70,
     "sources": 6,
-    "multiOutlet": 7
+    "multiOutlet": 5
   },
   "window": {
-    "from": "2025-12-23T10:11:00.000Z",
-    "to": "2026-12-06T04:30:00.000Z"
+    "from": "2026-11-11T16:35:00.000Z",
+    "to": "2026-12-07T16:48:21.000Z"
   },
   "buckets": [
     {
@@ -19,28 +19,28 @@
       "share": 29
     },
     {
+      "id": "readout",
+      "label": "Trial data",
+      "count": 16,
+      "share": 23
+    },
+    {
       "id": "regulatory",
       "label": "Regulatory",
       "count": 13,
       "share": 19
     },
     {
-      "id": "readout",
-      "label": "Trial data",
-      "count": 13,
-      "share": 19
-    },
-    {
-      "id": "funding",
-      "label": "Funding & IPOs",
-      "count": 7,
-      "share": 10
-    },
-    {
       "id": "people",
       "label": "People & policy",
       "count": 7,
       "share": 10
+    },
+    {
+      "id": "funding",
+      "label": "Funding & IPOs",
+      "count": 6,
+      "share": 9
     },
     {
       "id": "deal",
@@ -57,12 +57,79 @@
     {
       "id": "science",
       "label": "Science & tools",
-      "count": 2,
-      "share": 3
+      "count": 1,
+      "share": 1
     }
   ],
   "leads": [
     {
+      "title": "Lilly's triple-G agonist retatrutide bests blockbuster Zepbound in phase 3 weight loss head-to-head",
+      "link": "https://www.fiercebiotech.com/biotech/lillys-retatrutide-bests-zepbound-weight-loss-late-stage-head-head",
+      "pubDate": "2026-12-07T16:36:00.000Z",
+      "summary": "Eli Lilly has outdone itself with the latest phase 3 weight loss data showing the triple hormone receptor agonist retatrutide topped its own obesity blockbuster Zepbound in a head-to-head study.",
+      "source": "Fierce Biotech",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": "Phase 3",
+      "companies": [
+        "Eli Lilly"
+      ],
+      "outlets": [
+        "BioPharma Dive",
+        "STAT News (Biotech)",
+        "Endpoints News",
+        "Fierce Biotech"
+      ],
+      "merged": [
+        {
+          "title": "Lilly’s triple-G drug beats Zepbound head-to-head",
+          "link": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss",
+          "source": "STAT News (Biotech)"
+        },
+        {
+          "title": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
+          "link": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
+          "source": "BioPharma Dive"
+        },
+        {
+          "title": "Lilly builds case for obesity drug retatrutide with head-to-head win against Zepbound",
+          "link": "https://endpoints.news/lilly-builds-case-for-obesity-drug-retatrutide-with-head-to-head-win-against-zepbound/",
+          "source": "Endpoints News"
+        }
+      ],
+      "score": 14
+    },
+    {
+      "title": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’",
+      "link": "https://www.biopharmadive.com/news/abbvie-genmab-fda-reassess-epkinly-lymphoma-data/876526/",
+      "pubDate": "2026-12-07T13:23:00.000Z",
+      "summary": "AbbVie and Genmab said Friday they are pushing back a planned filing for Epkinly in a certain type of blood cancer so they can order a new review of registrational data following “feedback” from the ...",
+      "source": "BioPharma Dive",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "AbbVie",
+        "Genmab"
+      ],
+      "outlets": [
+        "BioPharma Dive",
+        "Endpoints News"
+      ],
+      "merged": [
+        {
+          "title": "AbbVie, Genmab seek fresh review of Epkinly lymphoma data, delaying FDA filing",
+          "link": "https://endpoints.news/abbvie-genmab-seek-fresh-review-of-epkinly-lymphoma-data-delaying-fda-filing/",
+          "source": "Endpoints News"
+        }
+      ],
+      "score": 8
+    },
+    {
       "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
       "link": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/",
       "pubDate": "2026-12-04T14:57:14.000Z",
@@ -93,122 +160,125 @@
       "score": 8
     },
     {
-      "title": "China's JeYou raises another megaround via $255M series B to advance 10 clinical-stage programs",
-      "link": "https://www.fiercebiotech.com/biotech/chinas-jeyou-picks-255m-series-b",
-      "pubDate": "2026-12-03T16:19:00.000Z",
-      "summary": "JeYou Pharmaceuticals has raised a 1.7 billion Chinese Yuan (about $255 million) Series B to advance its pipeline of more than 40 assets, including at least 10 that are already in the clinic and one ...",
-      "source": "Fierce Biotech",
-      "bucket": "funding",
-      "bucketLabel": "Funding & IPOs",
+      "title": "AbbVie to collaborate with Halozyme on immunology; Roche gets lupus go-ahead",
+      "link": "https://endpoints.news/abbvie-to-collaborate-with-halozyme-on-immunology-roche-gets-lupus-go-ahead/",
+      "pubDate": "2026-12-07T15:46:39.000Z",
+      "summary": "AbbVie, Halozyme enter immunology deal: AbbVie has signed a collaboration with Halozyme Therapeutics, an $11.3 billion San Diego biotech specializing in drug delivery.",
+      "source": "Endpoints News",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
       "money": {
-        "raw": "$255M",
+        "raw": "$11.3 billion",
         "currency": "$",
-        "usdM": 255
+        "usdM": 11300
       },
-      "titleMoney": {
-        "raw": "$255M",
-        "currency": "$",
-        "usdM": 255
-      },
+      "titleMoney": null,
       "phase": null,
-      "companies": [],
+      "companies": [
+        "AbbVie",
+        "Roche"
+      ],
       "outlets": [
-        "Fierce Biotech",
         "Endpoints News"
       ],
-      "merged": [
-        {
-          "title": "Shanghai's JeYou, partner to GSK's RAPT, raises $255M for 40-drug pipeline",
-          "link": "https://endpoints.news/shanghais-jeyou-partner-to-gsks-rapt-raises-255m-for-40-drug-pipeline/",
-          "source": "Endpoints News"
-        }
-      ],
-      "score": 8
+      "merged": [],
+      "score": 6
     },
     {
-      "title": "GSK launches Shingrix study on CV events; Ono plans Ph3 despite Alzheimer's miss",
-      "link": "https://endpoints.news/gsk-launches-shingrix-study-on-cv-events-ono-plans-ph3-despite-alzheimers-miss/",
-      "pubDate": "2026-12-03T16:16:44.000Z",
-      "summary": "Plus news about Ardelyx, MaaT Pharma, Fairmount Funds and Crescent Biopharma. GSK starts Phase 3 cardiovascular events trial for Shingrix: The UK drugmaker plans to enroll over 16,000 people across more than 25 countries for ...",
-      "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
+      "title": "Top biotech deals in November 2026",
+      "link": "https://www.labiotech.eu/trends-news/biotech-deals-november-2026/",
+      "pubDate": "2026-12-04T14:00:00.000Z",
+      "summary": "November saw fewer deals in the biotech space but also the priciest pharma acquisition, Sanofi’s $41 billion takeover of Insmed. The post Top biotech deals in November 2026 appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu.",
+      "source": "Labiotech",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$41 billion",
+        "currency": "$",
+        "usdM": 41000
+      },
       "titleMoney": null,
-      "phase": "Phase 3",
+      "phase": null,
       "companies": [
-        "GSK"
+        "Insmed",
+        "Sanofi"
       ],
       "outlets": [
-        "Endpoints News",
-        "Fierce Biotech"
+        "Labiotech"
       ],
-      "merged": [
-        {
-          "title": "Ono Pharma ‘remains committed’ to Alzheimer’s pill despite phase 2 fail",
-          "link": "https://www.fiercebiotech.com/biotech/ono-pharma-remains-committed-alzheimers-pill-despite-phase-2-fail",
-          "source": "Fierce Biotech"
-        }
-      ],
-      "score": 8
-    },
-    {
-      "title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
-      "link": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
-      "pubDate": "2026-12-03T15:57:00.000Z",
-      "summary": "Biogen’s litifilimab has flunked a pair of phase 3 systemic lupus erythematosus trials. But a positive, earlier-than-expected readout from a pivotal study in another indication softened the blow.",
-      "source": "BioPharma Dive",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": "Phase 3",
-      "companies": [
-        "Biogen"
-      ],
-      "outlets": [
-        "BioPharma Dive",
-        "Fierce Biotech"
-      ],
-      "merged": [
-        {
-          "title": "Biogen cushions twin phase 3 systemic lupus failures with cutaneous win",
-          "link": "https://www.fiercebiotech.com/biotech/biogen-cushions-twin-phase-3-systemic-lupus-failures-cutaneous-win",
-          "source": "Fierce Biotech"
-        }
-      ],
-      "score": 8
-    },
-    {
-      "title": "Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
-      "link": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
-      "pubDate": "2026-12-03T14:15:01.000Z",
-      "summary": "Summit Therapeutics is one step closer to finding out whether its much-ballyhooed experimental cancer drug will live up to all the hype. The biotech achieved a positive Phase 3 readout for ivonescimab ...",
-      "source": "STAT News (Biotech)",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": "Phase 3",
-      "companies": [
-        "Summit Therapeutics"
-      ],
-      "outlets": [
-        "Endpoints News",
-        "STAT News (Biotech)"
-      ],
-      "merged": [
-        {
-          "title": "Four burning questions after Summit's positive global study",
-          "link": "https://endpoints.news/four-burning-questions-after-summits-positive-global-study/",
-          "source": "Endpoints News"
-        }
-      ],
-      "score": 8
+      "merged": [],
+      "score": 6
     }
   ],
   "stories": [
     {
+      "title": "Lilly's triple-G agonist retatrutide bests blockbuster Zepbound in phase 3 weight loss head-to-head",
+      "link": "https://www.fiercebiotech.com/biotech/lillys-retatrutide-bests-zepbound-weight-loss-late-stage-head-head",
+      "pubDate": "2026-12-07T16:36:00.000Z",
+      "summary": "Eli Lilly has outdone itself with the latest phase 3 weight loss data showing the triple hormone receptor agonist retatrutide topped its own obesity blockbuster Zepbound in a head-to-head study.",
+      "source": "Fierce Biotech",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": "Phase 3",
+      "companies": [
+        "Eli Lilly"
+      ],
+      "outlets": [
+        "BioPharma Dive",
+        "STAT News (Biotech)",
+        "Endpoints News",
+        "Fierce Biotech"
+      ],
+      "merged": [
+        {
+          "title": "Lilly’s triple-G drug beats Zepbound head-to-head",
+          "link": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss",
+          "source": "STAT News (Biotech)"
+        },
+        {
+          "title": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
+          "link": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
+          "source": "BioPharma Dive"
+        },
+        {
+          "title": "Lilly builds case for obesity drug retatrutide with head-to-head win against Zepbound",
+          "link": "https://endpoints.news/lilly-builds-case-for-obesity-drug-retatrutide-with-head-to-head-win-against-zepbound/",
+          "source": "Endpoints News"
+        }
+      ],
+      "score": 14
+    },
+    {
+      "title": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’",
+      "link": "https://www.biopharmadive.com/news/abbvie-genmab-fda-reassess-epkinly-lymphoma-data/876526/",
+      "pubDate": "2026-12-07T13:23:00.000Z",
+      "summary": "AbbVie and Genmab said Friday they are pushing back a planned filing for Epkinly in a certain type of blood cancer so they can order a new review of registrational data following “feedback” from the ...",
+      "source": "BioPharma Dive",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "AbbVie",
+        "Genmab"
+      ],
+      "outlets": [
+        "BioPharma Dive",
+        "Endpoints News"
+      ],
+      "merged": [
+        {
+          "title": "AbbVie, Genmab seek fresh review of Epkinly lymphoma data, delaying FDA filing",
+          "link": "https://endpoints.news/abbvie-genmab-seek-fresh-review-of-epkinly-lymphoma-data-delaying-fda-filing/",
+          "source": "Endpoints News"
+        }
+      ],
+      "score": 8
+    },
+    {
       "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
       "link": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/",
       "pubDate": "2026-12-04T14:57:14.000Z",
@@ -239,140 +309,29 @@
       "score": 8
     },
     {
-      "title": "China's JeYou raises another megaround via $255M series B to advance 10 clinical-stage programs",
-      "link": "https://www.fiercebiotech.com/biotech/chinas-jeyou-picks-255m-series-b",
-      "pubDate": "2026-12-03T16:19:00.000Z",
-      "summary": "JeYou Pharmaceuticals has raised a 1.7 billion Chinese Yuan (about $255 million) Series B to advance its pipeline of more than 40 assets, including at least 10 that are already in the clinic and one ...",
-      "source": "Fierce Biotech",
-      "bucket": "funding",
-      "bucketLabel": "Funding & IPOs",
+      "title": "AbbVie to collaborate with Halozyme on immunology; Roche gets lupus go-ahead",
+      "link": "https://endpoints.news/abbvie-to-collaborate-with-halozyme-on-immunology-roche-gets-lupus-go-ahead/",
+      "pubDate": "2026-12-07T15:46:39.000Z",
+      "summary": "AbbVie, Halozyme enter immunology deal: AbbVie has signed a collaboration with Halozyme Therapeutics, an $11.3 billion San Diego biotech specializing in drug delivery.",
+      "source": "Endpoints News",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
       "money": {
-        "raw": "$255M",
+        "raw": "$11.3 billion",
         "currency": "$",
-        "usdM": 255
+        "usdM": 11300
       },
-      "titleMoney": {
-        "raw": "$255M",
-        "currency": "$",
-        "usdM": 255
-      },
+      "titleMoney": null,
       "phase": null,
-      "companies": [],
+      "companies": [
+        "AbbVie",
+        "Roche"
+      ],
       "outlets": [
-        "Fierce Biotech",
         "Endpoints News"
       ],
-      "merged": [
-        {
-          "title": "Shanghai's JeYou, partner to GSK's RAPT, raises $255M for 40-drug pipeline",
-          "link": "https://endpoints.news/shanghais-jeyou-partner-to-gsks-rapt-raises-255m-for-40-drug-pipeline/",
-          "source": "Endpoints News"
-        }
-      ],
-      "score": 8
-    },
-    {
-      "title": "GSK launches Shingrix study on CV events; Ono plans Ph3 despite Alzheimer's miss",
-      "link": "https://endpoints.news/gsk-launches-shingrix-study-on-cv-events-ono-plans-ph3-despite-alzheimers-miss/",
-      "pubDate": "2026-12-03T16:16:44.000Z",
-      "summary": "Plus news about Ardelyx, MaaT Pharma, Fairmount Funds and Crescent Biopharma. GSK starts Phase 3 cardiovascular events trial for Shingrix: The UK drugmaker plans to enroll over 16,000 people across more than 25 countries for ...",
-      "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": "Phase 3",
-      "companies": [
-        "GSK"
-      ],
-      "outlets": [
-        "Endpoints News",
-        "Fierce Biotech"
-      ],
-      "merged": [
-        {
-          "title": "Ono Pharma ‘remains committed’ to Alzheimer’s pill despite phase 2 fail",
-          "link": "https://www.fiercebiotech.com/biotech/ono-pharma-remains-committed-alzheimers-pill-despite-phase-2-fail",
-          "source": "Fierce Biotech"
-        }
-      ],
-      "score": 8
-    },
-    {
-      "title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
-      "link": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
-      "pubDate": "2026-12-03T15:57:00.000Z",
-      "summary": "Biogen’s litifilimab has flunked a pair of phase 3 systemic lupus erythematosus trials. But a positive, earlier-than-expected readout from a pivotal study in another indication softened the blow.",
-      "source": "BioPharma Dive",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": "Phase 3",
-      "companies": [
-        "Biogen"
-      ],
-      "outlets": [
-        "BioPharma Dive",
-        "Fierce Biotech"
-      ],
-      "merged": [
-        {
-          "title": "Biogen cushions twin phase 3 systemic lupus failures with cutaneous win",
-          "link": "https://www.fiercebiotech.com/biotech/biogen-cushions-twin-phase-3-systemic-lupus-failures-cutaneous-win",
-          "source": "Fierce Biotech"
-        }
-      ],
-      "score": 8
-    },
-    {
-      "title": "Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
-      "link": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
-      "pubDate": "2026-12-03T14:15:01.000Z",
-      "summary": "Summit Therapeutics is one step closer to finding out whether its much-ballyhooed experimental cancer drug will live up to all the hype. The biotech achieved a positive Phase 3 readout for ivonescimab ...",
-      "source": "STAT News (Biotech)",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": "Phase 3",
-      "companies": [
-        "Summit Therapeutics"
-      ],
-      "outlets": [
-        "Endpoints News",
-        "STAT News (Biotech)"
-      ],
-      "merged": [
-        {
-          "title": "Four burning questions after Summit's positive global study",
-          "link": "https://endpoints.news/four-burning-questions-after-summits-positive-global-study/",
-          "source": "Endpoints News"
-        }
-      ],
-      "score": 8
-    },
-    {
-      "title": "Icotyde, J&J’s blockbuster hopeful, shows ‘compelling’ potential in Crohn’s disease",
-      "link": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
-      "pubDate": "2026-12-01T23:15:00.000Z",
-      "summary": "New study results suggest Icotyde, a pill J&J expects to bank more than $10 billion annually, could be just as effective as injectable biologics for the tough-to-treat autoimmune condition.",
-      "source": "BioPharma Dive",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": {
-        "raw": "$10 billion",
-        "currency": "$",
-        "usdM": 10000
-      },
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "BioPharma Dive"
-      ],
       "merged": [],
-      "score": 7
+      "score": 6
     },
     {
       "title": "Top biotech deals in November 2026",
@@ -451,6 +410,123 @@
         }
       ],
       "score": 6
+    },
+    {
+      "title": "StockWatch: After Strong Phase III Results, Analysts Predict Billions in Sales for Argenx’s Empasiprubart",
+      "link": "https://www.genengnews.com/topics/translational-medicine/stockwatch-after-strong-phase-iii-results-analysts-predict-billions-in-sales-for-argenxs-empasiprubart/",
+      "pubDate": "2026-12-07T16:34:32.000Z",
+      "summary": "Argenx has released data from the 154-patient Phase III EMPASSION trial (NCT06742190) showing that empasiprubart met the study’s primary endpoint by demonstrating non-inferiority to intravenous immunoglobulin (IVIg) in grip strength.",
+      "source": "GEN",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": "Phase 3",
+      "companies": [
+        "Argenx"
+      ],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Denali to seek accelerated approval for rare disease drug after Phase 1/2 win",
+      "link": "https://endpoints.news/denali-to-seek-accelerated-approval-for-rare-disease-drug-after-phase-1-2-win/",
+      "pubDate": "2026-12-07T15:32:02.000Z",
+      "summary": "An experimental rare disease drug from Denali Therapeutics succeeded in a small open-label trial, the biotech said Monday morning, setting up a likely FDA submission next year.",
+      "source": "Endpoints News",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": "Phase 1/2",
+      "companies": [
+        "Denali"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Why a trial that is 90% powered can carry close to a 50% probability of success",
+      "link": "https://www.biopharmadive.com/spons/why-a-trial-that-is-90-powered-can-carry-close-to-a-50-probability-of-suc/875817/",
+      "pubDate": "2026-12-07T10:00:00.000Z",
+      "summary": "Checking assurance alongside power is one step in a nine-domain review of any phase 2 or 3 program.",
+      "source": "BioPharma Dive",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": "Phase 2",
+      "companies": [],
+      "outlets": [
+        "BioPharma Dive"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Adherence isn’t just a patient problem. It’s a design problem that can affect therapeutic outcomes.",
+      "link": "https://www.biopharmadive.com/spons/adherence-isnt-just-a-patient-problem-its-a-design-problem-that-can-affe/875813/",
+      "pubDate": "2026-12-07T10:00:00.000Z",
+      "summary": "Missed doses aren't always on the patient. Often the culprit is how the drug is designed.",
+      "source": "BioPharma Dive",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "BioPharma Dive"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Denali's enzyme replacement therapy scales pivotal Sanfilippo test to climb closer to FDA filing",
+      "link": "https://www.fiercebiotech.com/biotech/denali-scales-pivotal-sanfilippo-test-climb-closer-fda-filing",
+      "pubDate": "2026-12-07T09:27:00.000Z",
+      "summary": "A pivotal study of Denali Therapeutics’ Sanfilippo syndrome type A drug candidate has hit its primary endpoint, keeping the biotech on course to seek FDA approval next year.",
+      "source": "Fierce Biotech",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Denali"
+      ],
+      "outlets": [
+        "Fierce Biotech"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "China’s Mabwell racks up pair of phase 3 cancer wins for ADC rival to Pfizer’s Padcev",
+      "link": "https://www.fiercebiotech.com/biotech/mabwell-racks-phase-3-wins-adc-rival-pfizers-padcev",
+      "pubDate": "2026-12-07T03:27:00.000Z",
+      "summary": "Two phase 3 trials of Mabwell’s Nectin-4-directed antibody-drug conjugate have hit their primary endpoints, positioning the Chinese biopharma to advance its challenger to Astellas and Pfizer’s Padcev.",
+      "source": "Fierce Biotech",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": "Phase 3",
+      "companies": [
+        "Astellas",
+        "Pfizer"
+      ],
+      "outlets": [
+        "Fierce Biotech"
+      ],
+      "merged": [],
+      "score": 5
     },
     {
       "title": "FDA plans to revisit oversight, standards for mRNA vaccines",
@@ -578,24 +654,6 @@
       "score": 5
     },
     {
-      "title": "FDA approves Boston Scientific’s coronary disease device",
-      "link": "https://www.fiercebiotech.com/medtech/fda-approves-boston-scientifics-coronary-disease-device",
-      "pubDate": "2026-12-04T08:12:00.000Z",
-      "summary": "Boston Scientific has received FDA approval for the SEISMIQ 4CE Coronary Intravascular Lithotripsy (IVL) Catheter for patients with severely calcified coronary artery disease (CAD).",
-      "source": "Fierce Biotech",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Fierce Biotech"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "How Cancer Cells Cooperate and Share Resources Required for Growth",
       "link": "https://www.genengnews.com/topics/cancer/how-cancer-cells-cooperate-and-share-resources-required-for-growth/",
       "pubDate": "2026-12-03T19:53:57.000Z",
@@ -658,6 +716,74 @@
       "score": 5
     },
     {
+      "title": "GSK launches Shingrix study on CV events; Ono plans Ph3 despite Alzheimer's miss",
+      "link": "https://endpoints.news/gsk-launches-shingrix-study-on-cv-events-ono-plans-ph3-despite-alzheimers-miss/",
+      "pubDate": "2026-12-03T16:16:44.000Z",
+      "summary": "Plus news about Ardelyx, MaaT Pharma, Fairmount Funds and Crescent Biopharma. GSK starts Phase 3 cardiovascular events trial for Shingrix: The UK drugmaker plans to enroll over 16,000 people across more than 25 countries for ...",
+      "source": "Endpoints News",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": "Phase 3",
+      "companies": [
+        "GSK"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
+      "link": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
+      "pubDate": "2026-12-03T15:57:00.000Z",
+      "summary": "The drug, known as litifilimab, missed in \"systemic lupus erythematosus\" but looked effective against the \"cutaneous\" form of the disease, which analysts still see as a sizable market.",
+      "source": "BioPharma Dive",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Biogen"
+      ],
+      "outlets": [
+        "BioPharma Dive"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Shanghai's JeYou, partner to GSK's RAPT, raises $255M for 40-drug pipeline",
+      "link": "https://endpoints.news/shanghais-jeyou-partner-to-gsks-rapt-raises-255m-for-40-drug-pipeline/",
+      "pubDate": "2026-12-03T14:53:27.000Z",
+      "summary": "JeYou Pharmaceuticals has raised a 1.7 billion Chinese Yuan (about $255 million) Series B to advance its pipeline of more than 40 assets, including at least 10 that are already in the clinic and one ...",
+      "source": "Endpoints News",
+      "bucket": "funding",
+      "bucketLabel": "Funding & IPOs",
+      "money": {
+        "raw": "$255M",
+        "currency": "$",
+        "usdM": 255
+      },
+      "titleMoney": {
+        "raw": "$255M",
+        "currency": "$",
+        "usdM": 255
+      },
+      "phase": null,
+      "companies": [
+        "GSK"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
       "title": "GSK tests Shingrix in heart attack, stroke trial",
       "link": "https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/?utm_campaign=rss",
       "pubDate": "2026-12-03T13:15:43.000Z",
@@ -673,132 +799,6 @@
       ],
       "outlets": [
         "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Resolvd raises $7M to fix hospital supply chains with AI",
-      "link": "https://endpoints.news/resolvd-raises-7m-to-fix-hospital-supply-chains-with-ai/",
-      "pubDate": "2026-12-03T13:00:06.000Z",
-      "summary": "Plenty of hospitals are investing in AI tools that can help them drive more revenue. The next step, according to Ananth Manivannan, is to use the technology to tackle their costs. ...",
-      "source": "Endpoints News",
-      "bucket": "funding",
-      "bucketLabel": "Funding & IPOs",
-      "money": {
-        "raw": "$7M",
-        "currency": "$",
-        "usdM": 7
-      },
-      "titleMoney": {
-        "raw": "$7M",
-        "currency": "$",
-        "usdM": 7
-      },
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "J&J, WuXi AppTec expand US presence as Bayer, WuXi Biologics grow in China",
-      "link": "https://endpoints.news/jj-wuxi-apptec-expand-us-presence-as-bayer-wuxi-biologics-grow-in-china/",
-      "pubDate": "2026-12-03T12:52:43.000Z",
-      "summary": "J&J's $850M commitment: The drugmaker said it plans to spend nearly $750 million across three facilities in Puerto Rico and more than $100 million on expanding its electrophysiology R&D capabilities in ...",
-      "source": "Endpoints News",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": {
-        "raw": "$850M",
-        "currency": "$",
-        "usdM": 850
-      },
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Bayer"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "‘Altruistic or opportunistic’: Researchers shed light on how cancer cells fuel their survival",
-      "link": "https://www.fiercebiotech.com/research/altruistic-or-opportunistic-how-cancer-cells-use-surrounding-cells-fuel-their-survival",
-      "pubDate": "2026-12-03T11:45:00.000Z",
-      "summary": "A recent Nature Cancer study from the University of Southern Denmark challenged a longstanding theory of cancer growth, showing that cancer cells unable to produce dTMP tap surrounding cells to fuel their own proliferation.",
-      "source": "Fierce Biotech",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Fierce Biotech"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Ardelyx cuts 20% of staff in $60M reorg as it doubles down on Ibsrela",
-      "link": "https://www.fiercebiotech.com/pharma/ardelyx-cuts-20-staff-60m-reorg-it-doubles-down-ibsrela",
-      "pubDate": "2026-12-03T10:13:00.000Z",
-      "summary": "Just as Ardelyx appeared to be finding its footing after a bruising outlook reset, the biopharma has launched a reorganization that will lay off 20% of its workforce.",
-      "source": "Fierce Biotech",
-      "bucket": "setback",
-      "bucketLabel": "Cuts & setbacks",
-      "money": {
-        "raw": "$60M",
-        "currency": "$",
-        "usdM": 60
-      },
-      "titleMoney": {
-        "raw": "$60M",
-        "currency": "$",
-        "usdM": 60
-      },
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Fierce Biotech"
-      ],
-      "merged": [
-        {
-          "title": "Fierce Biotech Layoff Tracker 2026: Ardelyx trims 20% of staff; Novo shrinks Denmark-based team",
-          "link": "https://www.fiercebiotech.com/biotech/fierce-biotech-layoff-tracker-2026",
-          "source": "Fierce Biotech"
-        }
-      ],
-      "score": 5
-    },
-    {
-      "title": "Novo opens $250M AI-focused R&D facility in Waltham alongside incubator program",
-      "link": "https://www.fiercebiotech.com/biotech/novo-opens-250m-ai-focused-rd-facility-alongside-incubator-program",
-      "pubDate": "2026-12-03T09:59:00.000Z",
-      "summary": "Novo has become the latest European pharma to expand its R&D presence in Massachusetts, while also unveiling a global program to nurture new biotechs.",
-      "source": "Fierce Biotech",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": {
-        "raw": "$250M",
-        "currency": "$",
-        "usdM": 250
-      },
-      "titleMoney": {
-        "raw": "$250M",
-        "currency": "$",
-        "usdM": 250
-      },
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Fierce Biotech"
       ],
       "merged": [],
       "score": 5
@@ -822,47 +822,19 @@
       "score": 5
     },
     {
-      "title": "Argenx, with new data, unlocks a second major drug franchise",
-      "link": "https://www.biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123/",
-      "pubDate": "2026-12-02T15:42:00.000Z",
-      "summary": "Phase 3 findings surpassed Wall Street’s expectations and indicated Argenx’s therapy, empasiprubart, could become a new treatment standard for a rare, muscle-weakening condition.",
-      "source": "BioPharma Dive",
+      "title": "A More Responsive Approach to Clinical Trial Execution",
+      "link": "https://www.fiercebiotech.com/sponsored/rethinking-clinical-trial-execution-more-responsive-connected-approach-emerging-biopharma",
+      "pubDate": "2026-12-02T15:01:00.000Z",
+      "summary": "Emerging biopharma companies need more than scientific expertise. Discover how responsive, connected delivery can help navigate trial complexity.",
+      "source": "Fierce Biotech",
       "bucket": "readout",
       "bucketLabel": "Trial data",
       "money": null,
       "titleMoney": null,
-      "phase": "Phase 3",
-      "companies": [
-        "Argenx"
-      ],
-      "outlets": [
-        "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Cancer specialist CatalYm reloads with $153M",
-      "link": "https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063/",
-      "pubDate": "2026-12-02T14:14:00.000Z",
-      "summary": "CatalYm is betting that its lead drug visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting disorder called cachexia.",
-      "source": "BioPharma Dive",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": {
-        "raw": "$153M",
-        "currency": "$",
-        "usdM": 153
-      },
-      "titleMoney": {
-        "raw": "$153M",
-        "currency": "$",
-        "usdM": 153
-      },
       "phase": null,
       "companies": [],
       "outlets": [
-        "BioPharma Dive"
+        "Fierce Biotech"
       ],
       "merged": [],
       "score": 5
@@ -889,32 +861,6 @@
       "companies": [],
       "outlets": [
         "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Alterome banks $140M in search of a better KRAS drug",
-      "link": "https://www.biopharmadive.com/news/alterome-kras-drugs-cancer-series-c-rasonque-revmed/876030/",
-      "pubDate": "2026-12-02T12:00:00.000Z",
-      "summary": "The biotech firm is developing a medicine it sees as potentially more precise and broadly effective than existing cancer drugs targeting KRAS mutations.",
-      "source": "BioPharma Dive",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": {
-        "raw": "$140M",
-        "currency": "$",
-        "usdM": 140
-      },
-      "titleMoney": {
-        "raw": "$140M",
-        "currency": "$",
-        "usdM": 140
-      },
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "BioPharma Dive"
       ],
       "merged": [],
       "score": 5
@@ -994,17 +940,20 @@
       "score": 5
     },
     {
-      "title": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
-      "link": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss",
-      "pubDate": "2026-11-30T09:30:00.000Z",
-      "summary": "FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya.",
+      "title": "Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
+      "link": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
+      "pubDate": "2026-11-30T13:05:02.000Z",
+      "summary": "Summit Therapeutics said its experimental drug ivonescimab beat Merck’s megablockbuster Keytruda for the first time in a head-to-head lung cancer study conducted outside of China.",
       "source": "STAT News (Biotech)",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
       "money": null,
       "titleMoney": null,
       "phase": null,
-      "companies": [],
+      "companies": [
+        "Merck",
+        "Summit Therapeutics"
+      ],
       "outlets": [
         "STAT News (Biotech)"
       ],
@@ -1030,19 +979,17 @@
       "score": 5
     },
     {
-      "title": "FDA extends assessment of experimental Vertex kidney drug",
-      "link": "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/?utm_campaign=rss",
-      "pubDate": "2026-11-27T16:00:54.000Z",
-      "summary": "The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns.",
+      "title": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
+      "link": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss",
+      "pubDate": "2026-11-30T09:30:00.000Z",
+      "summary": "FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya.",
       "source": "STAT News (Biotech)",
       "bucket": "regulatory",
       "bucketLabel": "Regulatory",
       "money": null,
       "titleMoney": null,
       "phase": null,
-      "companies": [
-        "Vertex"
-      ],
+      "companies": [],
       "outlets": [
         "STAT News (Biotech)"
       ],
@@ -1057,24 +1004,6 @@
       "source": "Labiotech",
       "bucket": "readout",
       "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Labiotech"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Obefazimod leads a new wave of ulcerative colitis drugs",
-      "link": "https://www.labiotech.eu/in-depth/obefazimod-leads-new-wave-of-ulcerative-colitis-drugs/",
-      "pubDate": "2026-11-23T14:00:00.000Z",
-      "summary": "Several new drugs for ulcerative colitis are in clinical trials, as Abivax files for obefazimod’s approval before 2026 ends. The post Obefazimod leads a new wave of ulcerative colitis drugs appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu.",
-      "source": "Labiotech",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
       "money": null,
       "titleMoney": null,
       "phase": null,
@@ -1104,16 +1033,54 @@
       ],
       "merged": [],
       "score": 4
+    },
+    {
+      "title": "The challenge of implementing European innovation in healthcare: AI, women’s health, and funding at EIT Health 2026",
+      "link": "https://www.labiotech.eu/trends-news/eit-health-summit-2026-ai-funding-womens-health/",
+      "pubDate": "2026-11-27T15:27:59.000Z",
+      "summary": "At the EIT Health Summit in Madrid, Spain, conversations around AI, funding, and collaboration took priority.",
+      "source": "Labiotech",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Labiotech"
+      ],
+      "merged": [],
+      "score": 4
+    },
+    {
+      "title": "10 U.S. biotech incubators supporting the next generation of startups",
+      "link": "https://www.labiotech.eu/best-biotech/us-biotech-incubator/",
+      "pubDate": "2026-11-25T14:00:00.000Z",
+      "summary": "Discover 10 biotech incubators in the U.S. and how they support early-stage companies through laboratory space, funding, and partnerships.",
+      "source": "Labiotech",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Labiotech"
+      ],
+      "merged": [],
+      "score": 4
     }
   ],
   "deals": [
     {
       "raw": "$255M",
       "usdM": 255,
-      "title": "China's JeYou raises another megaround via $255M series B to advance 10 clinical-stage programs",
-      "link": "https://www.fiercebiotech.com/biotech/chinas-jeyou-picks-255m-series-b",
-      "source": "Fierce Biotech",
-      "companies": [],
+      "title": "Shanghai's JeYou, partner to GSK's RAPT, raises $255M for 40-drug pipeline",
+      "link": "https://endpoints.news/shanghais-jeyou-partner-to-gsks-rapt-raises-255m-for-40-drug-pipeline/",
+      "source": "Endpoints News",
+      "companies": [
+        "GSK"
+      ],
       "bucketLabel": "Funding & IPOs"
     },
     {
@@ -1133,39 +1100,52 @@
       "source": "GEN",
       "companies": [],
       "bucketLabel": "Funding & IPOs"
-    },
-    {
-      "raw": "$7M",
-      "usdM": 7,
-      "title": "Resolvd raises $7M to fix hospital supply chains with AI",
-      "link": "https://endpoints.news/resolvd-raises-7m-to-fix-hospital-supply-chains-with-ai/",
-      "source": "Endpoints News",
-      "companies": [],
-      "bucketLabel": "Funding & IPOs"
     }
   ],
   "companies": [
     {
       "name": "GSK",
-      "mentions": 4,
+      "mentions": 5,
       "buckets": [
-        "Trial data",
         "Regulatory",
+        "Trial data",
+        "Funding & IPOs",
         "People & policy"
       ],
-      "title": "GSK launches Shingrix study on CV events; Ono plans Ph3 despite Alzheimer's miss",
-      "link": "https://endpoints.news/gsk-launches-shingrix-study-on-cv-events-ono-plans-ph3-despite-alzheimers-miss/"
+      "title": "Vaxcyte data sparks investor angst; Ardelyx cuts staff",
+      "link": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/"
+    },
+    {
+      "name": "AbbVie",
+      "mentions": 3,
+      "buckets": [
+        "Regulatory",
+        "Deals & M&A",
+        "Everything else"
+      ],
+      "title": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’",
+      "link": "https://www.biopharmadive.com/news/abbvie-genmab-fda-reassess-epkinly-lymphoma-data/876526/"
     },
     {
       "name": "Biogen",
       "mentions": 3,
       "buckets": [
-        "Trial data",
         "People & policy",
+        "Trial data",
         "Everything else"
       ],
-      "title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
-      "link": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/"
+      "title": "Biogen exec to lead commercial team at Alnylam; Bristol Myers CFO is leaving for Coca-Cola",
+      "link": "https://endpoints.news/biogen-exec-to-lead-commercial-team-at-alnylam-bristol-myers-cfo-is-leaving-for-coca-cola/"
+    },
+    {
+      "name": "Roche",
+      "mentions": 3,
+      "buckets": [
+        "Trial data",
+        "Deals & M&A"
+      ],
+      "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
+      "link": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/"
     },
     {
       "name": "Argenx",
@@ -1174,8 +1154,27 @@
         "Trial data",
         "Regulatory"
       ],
-      "title": "Argenx, with new data, unlocks a second major drug franchise",
-      "link": "https://www.biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123/"
+      "title": "StockWatch: After Strong Phase III Results, Analysts Predict Billions in Sales for Argenx’s Empasiprubart",
+      "link": "https://www.genengnews.com/topics/translational-medicine/stockwatch-after-strong-phase-iii-results-analysts-predict-billions-in-sales-for-argenxs-empasiprubart/"
+    },
+    {
+      "name": "Denali",
+      "mentions": 2,
+      "buckets": [
+        "Regulatory"
+      ],
+      "title": "Denali to seek accelerated approval for rare disease drug after Phase 1/2 win",
+      "link": "https://endpoints.news/denali-to-seek-accelerated-approval-for-rare-disease-drug-after-phase-1-2-win/"
+    },
+    {
+      "name": "Eli Lilly",
+      "mentions": 2,
+      "buckets": [
+        "Trial data",
+        "People & policy"
+      ],
+      "title": "Lilly's triple-G agonist retatrutide bests blockbuster Zepbound in phase 3 weight loss head-to-head",
+      "link": "https://www.fiercebiotech.com/biotech/lillys-retatrutide-bests-zepbound-weight-loss-late-stage-head-head"
     },
     {
       "name": "Incyte",
@@ -1188,14 +1187,14 @@
       "link": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/"
     },
     {
-      "name": "Roche",
+      "name": "Pfizer",
       "mentions": 2,
       "buckets": [
         "Trial data",
-        "Deals & M&A"
+        "Regulatory"
       ],
-      "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
-      "link": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/"
+      "title": "China’s Mabwell racks up pair of phase 3 cancer wins for ADC rival to Pfizer’s Padcev",
+      "link": "https://www.fiercebiotech.com/biotech/mabwell-racks-phase-3-wins-adc-rival-pfizers-padcev"
     },
     {
       "name": "Alnylam",
@@ -1216,52 +1215,24 @@
       "link": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/"
     },
     {
-      "name": "Bayer",
+      "name": "Astellas",
       "mentions": 1,
       "buckets": [
-        "Everything else"
+        "Trial data"
       ],
-      "title": "J&J, WuXi AppTec expand US presence as Bayer, WuXi Biologics grow in China",
-      "link": "https://endpoints.news/jj-wuxi-apptec-expand-us-presence-as-bayer-wuxi-biologics-grow-in-china/"
-    },
-    {
-      "name": "Beam",
-      "mentions": 1,
-      "buckets": [
-        "Everything else"
-      ],
-      "title": "Particle accelerator sales on the rise",
-      "link": "https://www.statnews.com/2026/11/30/biotech-news-particle-accelerator-sales-on-the-rise/?utm_campaign=rss"
-    },
-    {
-      "name": "BioNTech",
-      "mentions": 1,
-      "buckets": [
-        "People & policy"
-      ],
-      "title": "BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs",
-      "link": "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss"
-    },
-    {
-      "name": "Boehringer Ingelheim",
-      "mentions": 1,
-      "buckets": [
-        "Everything else"
-      ],
-      "title": "Boehringer Ingelheim’s pipeline strategy in 2026: Building on last year’s ambitions",
-      "link": "https://www.labiotech.eu/top-pharma-strategy/boehringer-ingelheim-pipeline-2026/"
-    },
-    {
-      "name": "Bristol Myers Squibb",
-      "mentions": 1,
-      "buckets": [
-        "Cuts & setbacks"
-      ],
-      "title": "BMS cuts ribbon at new $530M cancer R&D facility in San Diego",
-      "link": "https://www.fiercebiotech.com/biotech/bms-cuts-ribbon-new-530m-rd-home-san-diego"
+      "title": "China’s Mabwell racks up pair of phase 3 cancer wins for ADC rival to Pfizer’s Padcev",
+      "link": "https://www.fiercebiotech.com/biotech/mabwell-racks-phase-3-wins-adc-rival-pfizers-padcev"
     }
   ],
   "phases": [
+    {
+      "phase": "Phase 1/2",
+      "count": 1
+    },
+    {
+      "phase": "Phase 2",
+      "count": 1
+    },
     {
       "phase": "Phase 3",
       "count": 5
@@ -1382,16 +1353,16 @@
     },
     {
       "date": "2026-12-07",
-      "stories": 69,
+      "stories": 70,
       "buckets": {
         "other": 20,
+        "readout": 16,
         "regulatory": 13,
-        "readout": 13,
-        "funding": 7,
         "people": 7,
+        "funding": 6,
         "deal": 5,
         "setback": 2,
-        "science": 2
+        "science": 1
       }
     }
   ]
