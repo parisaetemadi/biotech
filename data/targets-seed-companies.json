@@ -1,5 +1,5 @@
 {
- "_note": "Who actually books the money behind each drug row: the lead seller of that drug, its listing where it has one, and the reason there is no ticker where there is not. Margins are never drug-level \u2014 no company discloses the cost of goods for a single medicine \u2014 so the page shows the seller's company-wide margins, fetched live from the quotes endpoint, and says so.",
+ "_note": "Who actually books the money behind each drug row: the lead seller of that drug, its listing where it has one, and the reason there is no ticker where there is not. Margins are never drug-level — no company discloses the cost of goods for a single medicine — so the page shows the seller's company-wide margins, fetched live from the quotes endpoint, and says so.",
  "AbbVie": {
   "t": "ABBV"
  },
@@ -145,5 +145,27 @@
  "generics": {
   "t": null,
   "why": "no single seller"
+ },
+ "Indivior": {
+  "t": "INDV"
+ },
+ "Alkermes": {
+  "t": "ALKS"
+ },
+ "Supernus": {
+  "t": "SUPN"
+ },
+ "Otsuka": {
+  "t": "4578.T"
+ },
+ "Lundbeck": {
+  "t": "LUN.CO"
+ },
+ "Intra-Cellular": {
+  "t": null,
+  "why": "Bought by Johnson & Johnson in 2025; no longer listed on its own."
+ },
+ "Axsome": {
+  "t": "AXSM"
  }
 }

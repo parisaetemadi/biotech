@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T23:36:10+00:00",
+ "generatedAt": "2026-12-07T00:00:19+00:00",
  "companies": {
   "_note": "Who actually books the money behind each drug row: the lead seller of that drug, its listing where it has one, and the reason there is no ticker where there is not. Margins are never drug-level — no company discloses the cost of goods for a single medicine — so the page shows the seller's company-wide margins, fetched live from the quotes endpoint, and says so.",
   "AbbVie": {
@@ -147,6 +147,28 @@
   "generics": {
    "t": null,
    "why": "no single seller"
+  },
+  "Indivior": {
+   "t": "INDV"
+  },
+  "Alkermes": {
+   "t": "ALKS"
+  },
+  "Supernus": {
+   "t": "SUPN"
+  },
+  "Otsuka": {
+   "t": "4578.T"
+  },
+  "Lundbeck": {
+   "t": "LUN.CO"
+  },
+  "Intra-Cellular": {
+   "t": null,
+   "why": "Bought by Johnson & Johnson in 2025; no longer listed on its own."
+  },
+  "Axsome": {
+   "t": "AXSM"
   }
  },
  "diseases": [
@@ -211,16 +233,16 @@
      ],
      "papers": [
       {
-       "pmid": "38924756",
-       "title": "Amivantamab plus Lazertinib in Previously Untreated EGFR-Mutated Advanced NSCLC",
-       "journal": "N Engl J Med",
-       "year": "2024"
-      },
-      {
        "pmid": "29151359",
        "title": "Osimertinib in Untreated EGFR-Mutated Advanced Non-Small-Cell Lung Cancer",
        "journal": "N Engl J Med",
        "year": "2018"
+      },
+      {
+       "pmid": "36720083",
+       "title": "Adjuvant Osimertinib for Resected EGFR-Mutated Stage IB-IIIA Non-Small-Cell Lung Cancer: Updated Results From the Phase III Randomized ADAURA Trial",
+       "journal": "J Clin Oncol",
+       "year": "2023"
       },
       {
        "pmid": "38857463",
@@ -770,22 +792,22 @@
      ],
      "papers": [
       {
-       "pmid": "39087959",
-       "title": "Elacestrant in ER+, HER2- Metastatic Breast Cancer with ESR1-Mutated Tumors: Subgroup Analyses from the Phase III EMERALD Trial by Prior Duration of Endocrine Therapy plus CDK4/6 Inhibitor and in Clinical Subgroups",
-       "journal": "Clin Cancer Res",
-       "year": "2024"
-      },
-      {
        "pmid": "35584336",
        "title": "Elacestrant (oral selective estrogen receptor degrader) Versus Standard Endocrine Therapy for Estrogen Receptor-Positive, Human Epidermal Growth Factor Receptor 2-Negative Advanced Breast Cancer: Results From the Randomized Phase III EMERALD Trial",
        "journal": "J Clin Oncol",
        "year": "2022"
       },
       {
-       "pmid": "37314500",
-       "title": "Pharmacology and pharmacokinetics of elacestrant",
-       "journal": "Cancer Chemother Pharmacol",
-       "year": "2023"
+       "pmid": "39087959",
+       "title": "Elacestrant in ER+, HER2- Metastatic Breast Cancer with ESR1-Mutated Tumors: Subgroup Analyses from the Phase III EMERALD Trial by Prior Duration of Endocrine Therapy plus CDK4/6 Inhibitor and in Clinical Subgroups",
+       "journal": "Clin Cancer Res",
+       "year": "2024"
+      },
+      {
+       "pmid": "38381994",
+       "title": "US Food and Drug Administration Approval Summary: Elacestrant for Estrogen Receptor-Positive, Human Epidermal Growth Factor Receptor 2-Negative, ESR1-Mutated Advanced or Metastatic Breast Cancer",
+       "journal": "J Clin Oncol",
+       "year": "2024"
       }
      ]
     },
@@ -851,16 +873,16 @@
        "year": "2026"
       },
       {
+       "pmid": "36495879",
+       "title": "Trastuzumab deruxtecan versus trastuzumab emtansine in patients with HER2-positive metastatic breast cancer: updated results from DESTINY-Breast03, a randomised, open-label, phase 3 trial",
+       "journal": "Lancet",
+       "year": "2023"
+      },
+      {
        "pmid": "35665782",
        "title": "Trastuzumab Deruxtecan in Previously Treated HER2-Low Advanced Breast Cancer",
        "journal": "N Engl J Med",
        "year": "2022"
-      },
-      {
-       "pmid": "41130363",
-       "title": "Neoadjuvant trastuzumab deruxtecan alone or followed by paclitaxel, trastuzumab, and pertuzumab for high-risk HER2-positive early breast cancer (DESTINY-Breast11): a randomised, open-label, multicentre, phase III trial",
-       "journal": "Ann Oncol",
-       "year": "2026"
       }
      ]
     },
@@ -1616,16 +1638,16 @@
      ],
      "papers": [
       {
+       "pmid": "33503393",
+       "title": "Encorafenib Plus Cetuximab as a New Standard of Care for Previously Treated BRAF V600E-Mutant Metastatic Colorectal Cancer: Updated Survival Results and Subgroup Analyses from the BEACON Study",
+       "journal": "J Clin Oncol",
+       "year": "2021"
+      },
+      {
        "pmid": "31566309",
        "title": "Encorafenib, Binimetinib, and Cetuximab in BRAF V600E-Mutated Colorectal Cancer",
        "journal": "N Engl J Med",
        "year": "2019"
-      },
-      {
-       "pmid": "39863775",
-       "title": "Encorafenib, cetuximab and chemotherapy in BRAF-mutant colorectal cancer: a randomized phase 3 trial",
-       "journal": "Nat Med",
-       "year": "2025"
       },
       {
        "pmid": "39313594",
@@ -1675,16 +1697,16 @@
        "year": "2023"
       },
       {
-       "pmid": "38565886",
-       "title": "XELOX (capecitabine plus oxaliplatin) plus bevacizumab (anti-VEGF-A antibody) with or without adoptive cell immunotherapy in the treatment of patients with previously untreated metastatic colorectal cancer: a multicenter, open-label, randomized, controlled, phase 3 trial",
-       "journal": "Signal Transduct Target Ther",
-       "year": "2024"
-      },
-      {
        "pmid": "38438735",
        "title": "Combined anti-PD-1, HDAC inhibitor and anti-VEGF for MSS/pMMR colorectal cancer: a randomized phase 2 trial",
        "journal": "Nat Med",
        "year": "2024"
+      },
+      {
+       "pmid": "23168366",
+       "title": "Continuation of bevacizumab after first progression in metastatic colorectal cancer (ML18147): a randomised phase 3 trial",
+       "journal": "Lancet Oncol",
+       "year": "2013"
       }
      ]
     },
@@ -2048,10 +2070,10 @@
        "year": "2025"
       },
       {
-       "pmid": "42926136",
-       "title": "Relatlimab plus nivolumab versus nivolumab for advanced melanoma: 5-year survival and biomarker analyses of the phase 3 RELATIVITY-047 trial",
-       "journal": "Nat Med",
-       "year": "2026"
+       "pmid": "37004702",
+       "title": "The Latest Option: Nivolumab and Relatlimab in Advanced Melanoma",
+       "journal": "Curr Oncol Rep",
+       "year": "2023"
       }
      ]
     },
@@ -2084,16 +2106,16 @@
        "year": "2021"
       },
       {
+       "pmid": "37870955",
+       "title": "Three-Year Overall Survival with Tebentafusp in Metastatic Uveal Melanoma",
+       "journal": "N Engl J Med",
+       "year": "2023"
+      },
+      {
        "pmid": "35172589",
        "title": "Tebentafusp for the treatment of metastatic uveal melanoma",
        "journal": "Future Oncol",
        "year": "2022"
-      },
-      {
-       "pmid": "32273508",
-       "title": "Uveal melanoma",
-       "journal": "Nat Rev Dis Primers",
-       "year": "2020"
       }
      ]
     }
@@ -5829,16 +5851,16 @@
        "year": "2025"
       },
       {
+       "pmid": "42747132",
+       "title": "Impact of Semaglutide, Liraglutide and Tirzepatide on Cardiometabolic Outcomes: A Comparative Narrative Review",
+       "journal": "Endocrinol Diabetes Metab",
+       "year": "2026"
+      },
+      {
        "pmid": "38850440",
        "title": "Efficacy and safety of once-weekly tirzepatide for weight management compared to placebo: An updated systematic review and meta-analysis including the latest SURMOUNT-2 trial",
        "journal": "Endocrine",
        "year": "2024"
-      },
-      {
-       "pmid": "40858971",
-       "title": "Tirzepatide leads to weight reduction in people with obesity due to MC4R deficiency",
-       "journal": "Nat Med",
-       "year": "2025"
       }
      ]
     },
@@ -6522,16 +6544,16 @@
        "year": "2019"
       },
       {
-       "pmid": "36980112",
-       "title": "Efficacy and Safety of Elexacaftor-Tezacaftor-Ivacaftor in the Treatment of Cystic Fibrosis: A Systematic Review",
-       "journal": "Children (Basel)",
-       "year": "2023"
-      },
-      {
        "pmid": "39756424",
        "title": "Vanzacaftor-tezacaftor-deutivacaftor versus elexacaftor-tezacaftor-ivacaftor in individuals with cystic fibrosis aged 12 years and older (SKYLINE Trials VX20-121-102 and VX20-121-103): results from two randomised, active-controlled, phase 3 trials",
        "journal": "Lancet Respir Med",
        "year": "2025"
+      },
+      {
+       "pmid": "35816621",
+       "title": "Efficacy and Safety of Elexacaftor/Tezacaftor/Ivacaftor in Children 6 Through 11 Years of Age with Cystic Fibrosis Heterozygous for F508del and a Minimal Function Mutation: A Phase 3b, Randomized, Placebo-controlled Study",
+       "journal": "Am J Respir Crit Care Med",
+       "year": "2022"
       }
      ]
     }
@@ -6706,15 +6728,15 @@
        "year": "2024"
       },
       {
-       "pmid": "42274009",
-       "title": "Exa-cel in Children with Transfusion-Dependent β-Thalassemia or Sickle Cell Disease",
-       "journal": "N Engl J Med",
-       "year": "2026"
-      },
-      {
        "pmid": "42193948",
        "title": "The Journey of Gene Therapy in Sickle Cell Disease: How Molecular Advances Meet Clinical Care",
        "journal": "Cells",
+       "year": "2026"
+      },
+      {
+       "pmid": "42274009",
+       "title": "Exa-cel in Children with Transfusion-Dependent β-Thalassemia or Sickle Cell Disease",
+       "journal": "N Engl J Med",
        "year": "2026"
       }
      ]
@@ -6754,10 +6776,10 @@
        "year": "2024"
       },
       {
-       "pmid": "34898139",
-       "title": "Biologic and Clinical Efficacy of LentiGlobin for Sickle Cell Disease",
-       "journal": "N Engl J Med",
-       "year": "2022"
+       "pmid": "39391326",
+       "title": "Gene Therapies for Sickle Cell Disease",
+       "journal": "J Pharm Technol",
+       "year": "2024"
       }
      ]
     },
@@ -6796,10 +6818,10 @@
        "year": "2023"
       },
       {
-       "pmid": "38066911",
-       "title": "Pyruvate kinase activators: targeting red cell metabolism in thalassemia",
-       "journal": "Hematology Am Soc Hematol Educ Program",
-       "year": "2023"
+       "pmid": "42584024",
+       "title": "2026 Update on Clinical Trials in β-Thalassemia",
+       "journal": "Am J Hematol",
+       "year": "2026"
       }
      ]
     }
@@ -7517,16 +7539,16 @@
        "year": "2023"
       },
       {
-       "pmid": "36470789",
-       "title": "Current summary of clinical studies on anti-TSLP antibody, Tezepelumab, in asthma",
-       "journal": "Allergol Int",
-       "year": "2023"
-      },
-      {
        "pmid": "33087119",
        "title": "DESTINATION: a phase 3, multicentre, randomized, double-blind, placebo-controlled, parallel-group trial to evaluate the long-term safety and tolerability of tezepelumab in adults and adolescents with severe, uncontrolled asthma",
        "journal": "Respir Res",
        "year": "2020"
+      },
+      {
+       "pmid": "36470789",
+       "title": "Current summary of clinical studies on anti-TSLP antibody, Tezepelumab, in asthma",
+       "journal": "Allergol Int",
+       "year": "2023"
       }
      ]
     },
@@ -7883,22 +7905,22 @@
      ],
      "papers": [
       {
-       "pmid": "35919945",
-       "title": "Upadacitinib for the Treatment of Rheumatoid Arthritis: An Extensive Review",
-       "journal": "Ann Pharmacother",
-       "year": "2023"
-      },
-      {
        "pmid": "34820733",
        "title": "[Janus kinase inhibitors]",
        "journal": "Z Rheumatol",
        "year": "2022"
       },
       {
-       "pmid": "31926171",
-       "title": "Safety of Janus Kinase Inhibitors in Patients With Inflammatory Bowel Diseases or Other Immune-mediated Diseases: A Systematic Review and Meta-Analysis",
-       "journal": "Gastroenterology",
-       "year": "2020"
+       "pmid": "31211506",
+       "title": "Comparison of the efficacy and safety of tofacitinib and upadacitinib in patients with active rheumatoid arthritis: A Bayesian network meta-analysis of randomized controlled trials",
+       "journal": "Int J Rheum Dis",
+       "year": "2019"
+      },
+      {
+       "pmid": "35919945",
+       "title": "Upadacitinib for the Treatment of Rheumatoid Arthritis: An Extensive Review",
+       "journal": "Ann Pharmacother",
+       "year": "2023"
       }
      ]
     },
@@ -8408,16 +8430,16 @@
        "year": "2026"
       },
       {
-       "pmid": "41255094",
-       "title": "Nerandomilast, a PDE4B inhibitor, alleviates silica-induced lung inflammation and fibrosis by inhibition of NLRP3 inflammasome and TGF-β/Smad signalling",
-       "journal": "Br J Pharmacol",
-       "year": "2026"
-      },
-      {
        "pmid": "39183442",
        "title": "PDE4B inhibition by nerandomilast: Effects on lung fibrosis and transcriptome in fibrotic rats and on biomarkers in human lung epithelial cells",
        "journal": "Br J Pharmacol",
        "year": "2024"
+      },
+      {
+       "pmid": "40239038",
+       "title": "Insights into the Cellular and Molecular Mechanisms behind the Antifibrotic Effects of Nerandomilast",
+       "journal": "Am J Respir Cell Mol Biol",
+       "year": "2025"
       }
      ]
     },
@@ -9118,6 +9140,1036 @@
     }
    ],
    "trialTotal": 37
+  },
+  {
+   "d": "Major depression",
+   "g": "Psychiatric",
+   "note": "Hundreds of millions treated, almost none of it aimed at a known cause — the targets are the neurotransmitter systems we can reach, not the illness.",
+   "targets": [
+    {
+     "k": "Serotonin transporter (SERT)",
+     "lvl": "Protein (transporter)",
+     "sub": "The pump SSRIs block to leave more serotonin in the synapse",
+     "bio": "Sixty per cent of patients respond to the first or second SSRI, but the effect takes weeks and the serotonin story explains neither the delay nor the illness. The class is almost entirely generic.",
+     "loc": "surface",
+     "freq": "first-line everywhere",
+     "drugged": true,
+     "drugs": [
+      {
+       "n": "Escitalopram",
+       "b": "Lexapro",
+       "co": "generics",
+       "mod": "SSRI",
+       "st": "Approved 2002",
+       "rev": null,
+       "ry": null,
+       "ctq": "escitalopram depression",
+       "live": 32
+      },
+      {
+       "n": "Vortioxetine",
+       "b": "Trintellix",
+       "co": "Lundbeck / Takeda",
+       "mod": "Multimodal serotonergic",
+       "st": "Approved 2013",
+       "rev": null,
+       "ry": null,
+       "ctq": "vortioxetine depression",
+       "live": 8
+      }
+     ],
+     "papers": [
+      {
+       "pmid": "39891526",
+       "title": "The efficacy of vortioxetine in the acute treatment of major depressive disorder: A systematic review and meta-analysis",
+       "journal": "J Psychopharmacol",
+       "year": "2025"
+      },
+      {
+       "pmid": "34945806",
+       "title": "Serotonin Transporter Genetic Variation and Antidepressant Response and Tolerability: A Systematic Review and Meta-Analysis",
+       "journal": "J Pers Med",
+       "year": "2021"
+      },
+      {
+       "pmid": "27474960",
+       "title": "A meta-analysis of the efficacy of vortioxetine in patients with major depressive disorder (MDD) and high levels of anxiety symptoms",
+       "journal": "J Affect Disord",
+       "year": "2016"
+      }
+     ]
+    },
+    {
+     "k": "NMDA receptor (glutamate)",
+     "lvl": "Protein (ion-channel receptor)",
+     "sub": "The glutamate route that lifts mood in hours, not weeks",
+     "bio": "Ketamine and its S-enantiomer work in treatment-resistant depression within a day, which broke the monoamine monopoly. Dosing is in-clinic because of dissociation and abuse risk, which caps who can get it.",
+     "loc": "surface",
+     "freq": "treatment-resistant cases",
+     "drugged": true,
+     "drugs": [
+      {
+       "n": "Esketamine",
+       "b": "Spravato",
+       "co": "Johnson & Johnson",
+       "mod": "NMDA antagonist (nasal)",
+       "st": "Approved 2019",
+       "rev": 1,
+       "ry": 2024,
+       "ctq": "esketamine depression",
+       "live": 32
+      }
+     ],
+     "papers": [
+      {
+       "pmid": "32616205",
+       "title": "Ketamine for depression clinical issues",
+       "journal": "Adv Pharmacol",
+       "year": "2020"
+      },
+      {
+       "pmid": "36049604",
+       "title": "The association between stage of treatment-resistant depression and clinical utility of ketamine/esketamine: A systematic review",
+       "journal": "J Affect Disord",
+       "year": "2022"
+      },
+      {
+       "pmid": "35760879",
+       "title": "Blood-based biomarkers of antidepressant response to ketamine and esketamine: A systematic review and meta-analysis",
+       "journal": "Mol Psychiatry",
+       "year": "2022"
+      }
+     ]
+    },
+    {
+     "k": "GABA-A receptor (neurosteroid site)",
+     "lvl": "Protein (ion-channel receptor)",
+     "sub": "A two-week course aimed at postpartum depression",
+     "bio": "Zuranolone acts on the same receptor as allopregnanolone and works within days, but the FDA approved it only for postpartum depression, not major depression at large.",
+     "loc": "surface",
+     "freq": "postpartum only",
+     "drugged": true,
+     "drugs": [
+      {
+       "n": "Zuranolone",
+       "b": "Zurzuvae",
+       "co": "Biogen / Sage",
+       "mod": "Neuroactive steroid",
+       "st": "Approved 2023",
+       "rev": null,
+       "ry": null,
+       "ctq": "zuranolone depression",
+       "live": 3
+      }
+     ],
+     "papers": [
+      {
+       "pmid": "37491938",
+       "title": "Zuranolone for the Treatment of Postpartum Depression",
+       "journal": "Am J Psychiatry",
+       "year": "2023"
+      },
+      {
+       "pmid": "40562419",
+       "title": "Brexanolone, zuranolone and related neurosteroid GABA(A) receptor positive allosteric modulators for postnatal depression",
+       "journal": "Cochrane Database Syst Rev",
+       "year": "2025"
+      },
+      {
+       "pmid": "37557991",
+       "title": "Clinical efficacy and safety of Zuranolone (SAGE-217) in individuals with major depressive disorder",
+       "journal": "J Affect Disord",
+       "year": "2023"
+      }
+     ]
+    }
+   ],
+   "lesions": [
+    {
+     "k": "The cause of depression",
+     "lvl": "Unknown circuit biology",
+     "loc": "cyto",
+     "freq": "every case",
+     "why": "No molecular lesion has ever been found; every approved drug was discovered by accident and reverse-engineered into a theory.",
+     "drugged": false
+    },
+    {
+     "k": "Treatment-resistant depression",
+     "lvl": "Clinical state, no molecular target",
+     "loc": "cyto",
+     "freq": "~30% of patients",
+     "why": "A third of patients fail two adequate trials, and apart from esketamine and ECT there is nothing aimed at them.",
+     "drugged": false
+    },
+    {
+     "k": "Anhedonia",
+     "lvl": "Symptom with no drug target",
+     "loc": "nucleus",
+     "freq": "most severe cases",
+     "why": "The loss of pleasure responds worst to serotonergic drugs and has no mechanism anyone can drug.",
+     "drugged": false
+    }
+   ],
+   "edges": [
+    [
+     "Serotonin transporter (SERT)",
+     "The cause of depression"
+    ],
+    [
+     "NMDA receptor (glutamate)",
+     "Treatment-resistant depression"
+    ],
+    [
+     "The cause of depression",
+     "Anhedonia"
+    ]
+   ],
+   "cond": "major depressive disorder",
+   "trials": [
+    {
+     "nct": "NCT07280065",
+     "title": "REVEAL Study - Diagnostic Testing for PTSD Using the Senseye Diagnostic Tool",
+     "phase": "Phase 3",
+     "n": 1900,
+     "sponsor": "Senseye, Inc.",
+     "drugs": [],
+     "status": "Recruiting",
+     "start": "2026-02-23"
+    },
+    {
+     "nct": "NCT07412756",
+     "title": "A Study of Brenipatide in Adult Participants With Major Depressive Disorder",
+     "phase": "Phase 3",
+     "n": 1000,
+     "sponsor": "Eli Lilly and Company",
+     "drugs": [
+      "Brenipatide",
+      "Placebo"
+     ],
+     "status": "Recruiting",
+     "start": "2026-02-09"
+    },
+    {
+     "nct": "NCT07775300",
+     "title": "A Study of Brenipatide (LY3537031) in Adult Participants With Major Depressive Disorder",
+     "phase": "Phase 3",
+     "n": 1000,
+     "sponsor": "Eli Lilly and Company",
+     "drugs": [
+      "Brenipatide",
+      "Placebo"
+     ],
+     "status": "Recruiting",
+     "start": "2026-08-14"
+    },
+    {
+     "nct": "NCT06966401",
+     "title": "Long-Term Study to Assess the Safety and Tolerability of NBI-1065845 as an Adjunctive Treatment in Participants With Major Depressive Disorder (MDD)",
+     "phase": "Phase 3",
+     "n": 850,
+     "sponsor": "Neurocrine Biosciences",
+     "drugs": [
+      "NBI-1065845"
+     ],
+     "status": "Recruiting",
+     "start": "2025-04-16"
+    },
+    {
+     "nct": "NCT06559306",
+     "title": "Phase 3 Study of Adjunctive Treatment With Seltorexant in Adult and Elderly Participants With Major Depressive Disorder and Insomnia Symptoms",
+     "phase": "Phase 3",
+     "n": 752,
+     "sponsor": "Janssen Research & Development, LLC",
+     "drugs": [
+      "Seltorexant",
+      "Placebo",
+      "Selective Serotonin Reuptake Inhibitor (SSRI)/Serotonin-Norepinephrine Reuptake Inhibitor (SNRI)"
+     ],
+     "status": "Recruiting",
+     "start": "2024-07-25"
+    },
+    {
+     "nct": "NCT07573176",
+     "title": "A Study of Seltorexant as Monotherapy in Adults and Elderly Participants With Major Depressive Disorder",
+     "phase": "Phase 3",
+     "n": 600,
+     "sponsor": "Janssen Research & Development, LLC",
+     "drugs": [
+      "Seltorexant",
+      "Placebo"
+     ],
+     "status": "Recruiting",
+     "start": "2026-04-30"
+    },
+    {
+     "nct": "NCT04984512",
+     "title": "The Efficacy And Safety Of Mitizodone Phosphate Tablets In The Treatment of Patient With Major Depressive Disorder",
+     "phase": "Phase 2, Phase 3",
+     "n": 600,
+     "sponsor": "Sunshine Lake Pharma Co., Ltd.",
+     "drugs": [
+      "Mitizodone Phosphate tablets",
+      "Placebo-matching tablets"
+     ],
+     "status": "Recruiting",
+     "start": "2021-12-14"
+    },
+    {
+     "nct": "NCT07747389",
+     "title": "A Study of Lumateperone Versus Placebo in Participants With Major Depressive Disorder",
+     "phase": "Phase 3",
+     "n": 585,
+     "sponsor": "Intra-Cellular Therapies, Inc.",
+     "drugs": [
+      "Lumateperone",
+      "Placebo"
+     ],
+     "status": "Recruiting",
+     "start": "2026-11-16"
+    }
+   ],
+   "trialTotal": 137
+  },
+  {
+   "d": "ADHD",
+   "g": "Psychiatric",
+   "note": "The best-working drugs in psychiatry, aimed at a circuit we can modulate but a cause we cannot name.",
+   "targets": [
+    {
+     "k": "Dopamine / noradrenaline transporters (DAT, NET)",
+     "lvl": "Protein (transporters)",
+     "sub": "What every stimulant blocks or reverses",
+     "bio": "Effect sizes are the largest in psychiatry (~0.8 for stimulants), but the benefit is symptomatic, needs daily dosing, and the class is scheduled, which drives shortages and abuse concerns.",
+     "loc": "surface",
+     "freq": "first-line",
+     "drugged": true,
+     "drugs": [
+      {
+       "n": "Lisdexamfetamine",
+       "b": "Vyvanse",
+       "co": "Takeda",
+       "mod": "Prodrug amphetamine",
+       "st": "Approved 2007",
+       "rev": null,
+       "ry": null,
+       "ctq": "lisdexamfetamine ADHD",
+       "live": 1
+      },
+      {
+       "n": "Methylphenidate",
+       "b": "Concerta",
+       "co": "generics",
+       "mod": "Reuptake inhibitor",
+       "st": "Approved 2000",
+       "rev": null,
+       "ry": null,
+       "ctq": "methylphenidate ADHD",
+       "live": 30
+      }
+     ],
+     "papers": [
+      {
+       "pmid": "29428394",
+       "title": "The pharmacology of amphetamine and methylphenidate: Relevance to the neurobiology of attention-deficit/hyperactivity disorder and other psychiatric comorbidities",
+       "journal": "Neurosci Biobehav Rev",
+       "year": "2018"
+      },
+      {
+       "pmid": "39980035",
+       "title": "Comparison of serious adverse effects of methylphenidate, atomoxetine and amphetamine in the treatment of ADHD: an adverse event analysis based on the FAERS database",
+       "journal": "BMC Pharmacol Toxicol",
+       "year": "2025"
+      },
+      {
+       "pmid": "30893533",
+       "title": "Psychosis with Methylphenidate or Amphetamine in Patients with ADHD",
+       "journal": "N Engl J Med",
+       "year": "2019"
+      }
+     ]
+    },
+    {
+     "k": "Alpha-2A adrenergic receptor",
+     "lvl": "Protein (GPCR)",
+     "sub": "The non-stimulant route into prefrontal signalling",
+     "bio": "Guanfacine and viloxazine avoid scheduling and abuse liability but have roughly half the effect size of stimulants, so they are mostly add-ons or second-line.",
+     "loc": "surface",
+     "freq": "second-line / add-on",
+     "drugged": true,
+     "drugs": [
+      {
+       "n": "Viloxazine",
+       "b": "Qelbree",
+       "co": "Supernus",
+       "mod": "Non-stimulant (NET/5-HT)",
+       "st": "Approved 2021",
+       "rev": null,
+       "ry": null,
+       "ctq": "viloxazine ADHD",
+       "live": 4
+      },
+      {
+       "n": "Guanfacine ER",
+       "b": "Intuniv",
+       "co": "generics",
+       "mod": "Alpha-2A agonist",
+       "st": "Approved 2009",
+       "rev": null,
+       "ry": null,
+       "ctq": "guanfacine ADHD",
+       "live": 2
+      }
+     ],
+     "papers": [
+      {
+       "pmid": "38915262",
+       "title": "Current nonstimulant medications for adults with attention-deficit/hyperactivity disorder",
+       "journal": "Expert Rev Neurother",
+       "year": "2024"
+      },
+      {
+       "pmid": "35697393",
+       "title": "Nonstimulant Treatments for ADHD",
+       "journal": "Child Adolesc Psychiatr Clin N Am",
+       "year": "2022"
+      },
+      {
+       "pmid": "38432409",
+       "title": "Attention-deficit/hyperactivity disorder in pregnancy and the postpartum period",
+       "journal": "Am J Obstet Gynecol",
+       "year": "2024"
+      }
+     ]
+    }
+   ],
+   "lesions": [
+    {
+     "k": "The genetic architecture",
+     "lvl": "Hundreds of common variants",
+     "loc": "nucleus",
+     "freq": "~75% heritable",
+     "why": "Highly heritable but polygenic — no single gene to aim at, so nothing in the pipeline targets the cause.",
+     "drugged": false
+    },
+    {
+     "k": "Stimulant shortage and scheduling",
+     "lvl": "Access, not biology",
+     "loc": "immune",
+     "freq": "recurring since 2022",
+     "why": "The drugs work; controlled-substance quotas and supply gaps repeatedly stop people getting them.",
+     "drugged": false
+    },
+    {
+     "k": "Adult and female underdiagnosis",
+     "lvl": "Access, not biology",
+     "loc": "immune",
+     "freq": "majority of adult cases",
+     "why": "Diagnostic criteria were written for boys; most affected adults are never identified, so no drug reaches them.",
+     "drugged": false
+    }
+   ],
+   "edges": [
+    [
+     "Dopamine / noradrenaline transporters (DAT, NET)",
+     "Stimulant shortage and scheduling"
+    ],
+    [
+     "The genetic architecture",
+     "Alpha-2A adrenergic receptor"
+    ]
+   ],
+   "cond": "attention deficit disorder with hyperactivity",
+   "trials": [
+    {
+     "nct": "NCT06931080",
+     "title": "Evaluation of the Efficacy and Safety of EB-1020 in Adult ADHD Patients",
+     "phase": "Phase 2, Phase 3",
+     "n": 630,
+     "sponsor": "Otsuka Pharmaceutical Co., Ltd.",
+     "drugs": [
+      "EB-1020 (Centanafadine) 164.4 mg",
+      "EB-1020 (Centanafadine) 328.8 mg",
+      "Placebo"
+     ],
+     "status": "Recruiting",
+     "start": "2025-04-30"
+    },
+    {
+     "nct": "NCT07717879",
+     "title": "Forward Treatment of Attention Deficit and Hyperactivity Using Solriamfetol (FOCUS-2)",
+     "phase": "Phase 3",
+     "n": 468,
+     "sponsor": "Axsome Therapeutics, Inc.",
+     "drugs": [
+      "Solriamfetol Dose A",
+      "Solriamfetol Dose B",
+      "Placebo"
+     ],
+     "status": "Recruiting",
+     "start": "2026-07-06"
+    },
+    {
+     "nct": "NCT07717892",
+     "title": "Forward Treatment of Attention Deficit and Hyperactivity Using Solriamfetol (FOCUS-3)",
+     "phase": "Phase 3",
+     "n": 468,
+     "sponsor": "Axsome Therapeutics, Inc.",
+     "drugs": [
+      "Solriamfetol Dose A",
+      "Solriamfetol Dose B",
+      "Placebo"
+     ],
+     "status": "Recruiting",
+     "start": "2026-06-25"
+    },
+    {
+     "nct": "NCT07086313",
+     "title": "A Trial to Evaluate the Efficacy and Safety of EB-1020 in Pediatric Patients With ADHD",
+     "phase": "Phase 2, Phase 3",
+     "n": 315,
+     "sponsor": "Otsuka Pharmaceutical Co., Ltd.",
+     "drugs": [
+      "EB-1020 (Centanafadine) low dose",
+      "EB-1020 (Centanafadine) high dose",
+      "Placebo"
+     ],
+     "status": "Recruiting",
+     "start": "2025-09-03"
+    },
+    {
+     "nct": "NCT07755410",
+     "title": "A Study to Evaluate Safety and Efficacy of ALKS 7290 Compared With Placebo in Adult Participants With Attention Deficit Hyperactivity Disorder (ALKS 7290-201)",
+     "phase": "Phase 2",
+     "n": 312,
+     "sponsor": "Alkermes, Inc.",
+     "drugs": [
+      "ALKS 7290",
+      "Placebo"
+     ],
+     "status": "Recruiting",
+     "start": "2026-08-10"
+    },
+    {
+     "nct": "NCT07087327",
+     "title": "A Long-term Trial of EB-1020 in Pediatric Patients With ADHD",
+     "phase": "Phase 3",
+     "n": 180,
+     "sponsor": "Otsuka Pharmaceutical Co., Ltd.",
+     "drugs": [
+      "EB-1020 (Centanafadine) low dose",
+      "EB-1020 (Centanafadine) high dose"
+     ],
+     "status": "Recruiting",
+     "start": "2025-09-16"
+    },
+    {
+     "nct": "NCT06926829",
+     "title": "A Long-term Trial of EB-1020 in Adult Patients With ADHD",
+     "phase": "Phase 3",
+     "n": 180,
+     "sponsor": "Otsuka Pharmaceutical Co., Ltd.",
+     "drugs": [
+      "EB-1020 (Centanafadine) 164.4 mg",
+      "EB-1020 (Centanafadine) 328.8 mg"
+     ],
+     "status": "Recruiting",
+     "start": "2025-06-25"
+    },
+    {
+     "nct": "NCT07678827",
+     "title": "A Phase 3 Study of Viloxazine ER Capsules in Korean Children and Adolescents With ADHD",
+     "phase": "Phase 3",
+     "n": 156,
+     "sponsor": "Alvogen Korea",
+     "drugs": [
+      "AK-D101",
+      "Placebo"
+     ],
+     "status": "Not yet recruiting",
+     "start": "2026-07"
+    }
+   ],
+   "trialTotal": 24
+  },
+  {
+   "d": "Schizophrenia",
+   "g": "Psychiatric",
+   "note": "Seventy years of drugs aimed at one receptor, and the symptoms that disable people most are still untouched.",
+   "targets": [
+    {
+     "k": "Dopamine D2 receptor",
+     "lvl": "Protein (GPCR)",
+     "sub": "The single target every antipsychotic since 1952 has hit",
+     "bio": "D2 blockade reliably clears hallucinations and delusions and long-acting injections cut relapse, but it does nothing for negative or cognitive symptoms and causes weight gain and movement disorders.",
+     "loc": "surface",
+     "freq": "every regimen",
+     "drugged": true,
+     "drugs": [
+      {
+       "n": "Paliperidone palmitate",
+       "b": "Invega Sustenna / Trinza",
+       "co": "Johnson & Johnson",
+       "mod": "Long-acting injectable D2 blocker",
+       "st": "Approved 2009",
+       "rev": 4.2,
+       "ry": 2024,
+       "ctq": "paliperidone palmitate schizophrenia",
+       "live": 5
+      },
+      {
+       "n": "Aripiprazole",
+       "b": "Abilify",
+       "co": "generics",
+       "mod": "D2 partial agonist",
+       "st": "Approved 2002",
+       "rev": null,
+       "ry": null,
+       "ctq": "aripiprazole schizophrenia",
+       "live": 14
+      }
+     ],
+     "papers": [
+      {
+       "pmid": "18303092",
+       "title": "Cortical dopamine D2/D3 receptors are a common site of action for antipsychotic drugs--an original patient data meta-analysis of the SPECT and PET in vivo receptor imaging literature",
+       "journal": "Schizophr Bull",
+       "year": "2009"
+      }
+     ]
+    },
+    {
+     "k": "M1 / M4 muscarinic receptors",
+     "lvl": "Protein (GPCR)",
+     "sub": "The first non-dopamine mechanism approved in seventy years",
+     "bio": "Xanomeline-trospium treats psychosis without touching D2, so it avoids movement side effects and weight gain; whether it helps cognition and negative symptoms is what the current trials are for.",
+     "loc": "surface",
+     "freq": "new, growing",
+     "drugged": true,
+     "drugs": [
+      {
+       "n": "Xanomeline-trospium",
+       "b": "Cobenfy",
+       "co": "Bristol Myers Squibb",
+       "mod": "Muscarinic agonist + peripheral blocker",
+       "st": "Approved 2024",
+       "rev": null,
+       "ry": null,
+       "ctq": "xanomeline trospium schizophrenia",
+       "live": 9
+      }
+     ],
+     "papers": [
+      {
+       "pmid": "38104575",
+       "title": "Efficacy and safety of the muscarinic receptor agonist KarXT (xanomeline-trospium) in schizophrenia (EMERGENT-2) in the USA: results from a randomised, double-blind, placebo-controlled, flexible-dose phase 3 trial",
+       "journal": "Lancet",
+       "year": "2024"
+      },
+      {
+       "pmid": "38691387",
+       "title": "Efficacy and Safety of Xanomeline-Trospium Chloride in Schizophrenia: A Randomized Clinical Trial",
+       "journal": "JAMA Psychiatry",
+       "year": "2024"
+      },
+      {
+       "pmid": "40145363",
+       "title": "Xanomeline-Trospium: A Novel Therapeutic for the Treatment of Schizophrenia",
+       "journal": "Ann Pharmacother",
+       "year": "2025"
+      }
+     ]
+    }
+   ],
+   "lesions": [
+    {
+     "k": "Negative symptoms",
+     "lvl": "Circuit deficit, no drug target",
+     "loc": "cyto",
+     "freq": "most patients",
+     "why": "Flat affect and withdrawal drive most of the disability and no approved drug improves them.",
+     "drugged": false
+    },
+    {
+     "k": "Cognitive impairment",
+     "lvl": "Circuit deficit, no drug target",
+     "loc": "cyto",
+     "freq": "~80% of patients",
+     "why": "The best predictor of whether someone can work or live alone, and the biggest repeated failure in CNS drug development.",
+     "drugged": false
+    },
+    {
+     "k": "Treatment-resistant psychosis",
+     "lvl": "Clinical state, no new target",
+     "loc": "nucleus",
+     "freq": "~30% of patients",
+     "why": "Only clozapine works, and its blood-monitoring requirement means most eligible patients never receive it.",
+     "drugged": false
+    }
+   ],
+   "edges": [
+    [
+     "Dopamine D2 receptor",
+     "Negative symptoms"
+    ],
+    [
+     "M1 / M4 muscarinic receptors",
+     "Cognitive impairment"
+    ],
+    [
+     "Treatment-resistant psychosis",
+     "Negative symptoms"
+    ]
+   ],
+   "cond": "schizophrenia",
+   "trials": [
+    {
+     "nct": "NCT07369154",
+     "title": "52-week Open Label Safety-Tolerability Study",
+     "phase": "Phase 3",
+     "n": 900,
+     "sponsor": "LB Pharmaceuticals Inc.",
+     "drugs": [
+      "LB-102"
+     ],
+     "status": "Recruiting",
+     "start": "2026-04-23"
+    },
+    {
+     "nct": "NCT05184335",
+     "title": "Safety and Efficacy of Brilaroxazine (RP5063) in Schizophrenia",
+     "phase": "Phase 3",
+     "n": 690,
+     "sponsor": "Reviva Pharmaceuticals",
+     "drugs": [
+      "Brilaroxazine"
+     ],
+     "status": "Recruiting",
+     "start": "2022-01-24"
+    },
+    {
+     "nct": "NCT07114874",
+     "title": "NBI-1117568-SCZ3032: Long-Term Evaluation of NBI-1117568 in Adults With Schizophrenia",
+     "phase": "Phase 3",
+     "n": 600,
+     "sponsor": "Neurocrine Biosciences",
+     "drugs": [
+      "NBI-1117568"
+     ],
+     "status": "Recruiting",
+     "start": "2025-07-11"
+    },
+    {
+     "nct": "NCT07227818",
+     "title": "Efficacy of NBI-1117568 in Preventing Relapse in Adults With Schizophrenia",
+     "phase": "Phase 3",
+     "n": 560,
+     "sponsor": "Neurocrine Biosciences",
+     "drugs": [
+      "NBI-1117568",
+      "Placebo"
+     ],
+     "status": "Recruiting",
+     "start": "2025-12-16"
+    },
+    {
+     "nct": "NCT07703956",
+     "title": "Evaluating Safety and Efficacy of VV119 in Acute Schizophrenia Adults",
+     "phase": "Phase 2",
+     "n": 500,
+     "sponsor": "Vigonvita Life Sciences",
+     "drugs": [
+      "VV119 2mg",
+      "VV119 4mg",
+      "VV119 6mg"
+     ],
+     "status": "Recruiting",
+     "start": "2026-08-19"
+    },
+    {
+     "nct": "NCT07459647",
+     "title": "A Long-Term Open-Label Study of ML-007C-MA in Adults With Schizophrenia",
+     "phase": "Phase 2",
+     "n": 500,
+     "sponsor": "MapLight Therapeutics",
+     "drugs": [
+      "ML-007C-MA"
+     ],
+     "status": "Recruiting",
+     "start": "2026-03-31"
+    },
+    {
+     "nct": "NCT07759869",
+     "title": "A Study to Evaluate the Long-term Safety of HS-10380 in Patients With Schizophrenia",
+     "phase": "Phase 3",
+     "n": 500,
+     "sponsor": "Jiangsu Hansoh Pharmaceutical Co., Ltd.",
+     "drugs": [
+      "HS-10380"
+     ],
+     "status": "Not yet recruiting",
+     "start": "2026-09-09"
+    },
+    {
+     "nct": "NCT07911787",
+     "title": "Phase 3 Study of HS-10380 for Acute Schizophrenia in Chinese Adults",
+     "phase": "Phase 3",
+     "n": 476,
+     "sponsor": "Jiangsu Hansoh Pharmaceutical Co., Ltd.",
+     "drugs": [
+      "HS-10380",
+      "Aripiprazole",
+      "Placebo"
+     ],
+     "status": "Not yet recruiting",
+     "start": "2026-11-04"
+    }
+   ],
+   "trialTotal": 84
+  },
+  {
+   "d": "Addiction (opioid, alcohol, stimulant)",
+   "g": "Psychiatric",
+   "note": "Opioid and alcohol use disorder have drugs that cut deaths; stimulant use disorder has none at all.",
+   "targets": [
+    {
+     "k": "Mu-opioid receptor",
+     "lvl": "Protein (GPCR)",
+     "sub": "Occupying the receptor so neither withdrawal nor a hit gets through",
+     "bio": "Buprenorphine and methadone roughly halve all-cause mortality in opioid use disorder — among the largest effects in medicine — yet most people who need them never get a prescription.",
+     "loc": "surface",
+     "freq": "opioid and alcohol use disorder",
+     "drugged": true,
+     "drugs": [
+      {
+       "n": "Buprenorphine ER",
+       "b": "Sublocade",
+       "co": "Indivior",
+       "mod": "Monthly depot partial agonist",
+       "st": "Approved 2017",
+       "rev": 0.756,
+       "ry": 2024,
+       "ctq": "buprenorphine extended-release opioid use disorder",
+       "live": 8
+      },
+      {
+       "n": "Naltrexone ER",
+       "b": "Vivitrol",
+       "co": "Alkermes",
+       "mod": "Monthly depot antagonist",
+       "st": "Approved 2006",
+       "rev": 0.457,
+       "ry": 2024,
+       "ctq": "naltrexone extended-release alcohol opioid",
+       "live": 1
+      }
+     ],
+     "papers": [
+      {
+       "pmid": "28446428",
+       "title": "Mortality risk during and after opioid substitution treatment: systematic review and meta-analysis of cohort studies",
+       "journal": "BMJ",
+       "year": "2017"
+      },
+      {
+       "pmid": "25747921",
+       "title": "Long-term course of opioid addiction",
+       "journal": "Harv Rev Psychiatry",
+       "year": "2015"
+      },
+      {
+       "pmid": "42148195",
+       "title": "Epistemic Barriers to Buprenorphine Access for Adolescents With Opioid Use Disorder",
+       "journal": "Cureus",
+       "year": "2026"
+      }
+     ]
+    },
+    {
+     "k": "Nicotinic alpha-4 beta-2 receptor",
+     "lvl": "Protein (ion-channel receptor)",
+     "sub": "Partial agonism that blunts both craving and reward from smoking",
+     "bio": "Varenicline roughly doubles-to-triples quit rates versus placebo and is now generic, making it the cheapest large win in addiction medicine.",
+     "loc": "surface",
+     "freq": "smoking cessation",
+     "drugged": true,
+     "drugs": [
+      {
+       "n": "Varenicline",
+       "b": "Chantix",
+       "co": "generics",
+       "mod": "Nicotinic partial agonist",
+       "st": "Approved 2006",
+       "rev": null,
+       "ry": null,
+       "ctq": "varenicline smoking cessation",
+       "live": 29
+      }
+     ],
+     "papers": [
+      {
+       "pmid": "23728690",
+       "title": "Pharmacological interventions for smoking cessation: an overview and network meta-analysis",
+       "journal": "Cochrane Database Syst Rev",
+       "year": "2013"
+      },
+      {
+       "pmid": "16908789",
+       "title": "Efficacy and safety of the novel selective nicotinic acetylcholine receptor partial agonist, varenicline, for smoking cessation",
+       "journal": "Arch Intern Med",
+       "year": "2006"
+      },
+      {
+       "pmid": "17438382",
+       "title": "Varenicline: a selective alpha4beta2 nicotinic acetylcholine receptor partial agonist approved for smoking cessation",
+       "journal": "Cardiol Rev",
+       "year": "2007"
+      }
+     ]
+    }
+   ],
+   "lesions": [
+    {
+     "k": "Stimulant use disorder",
+     "lvl": "No approved medicine",
+     "loc": "cyto",
+     "freq": "methamphetamine, cocaine",
+     "why": "Decades of trials have produced no approved drug for methamphetamine or cocaine use disorder, while deaths keep rising.",
+     "drugged": false
+    },
+    {
+     "k": "Treatment access",
+     "lvl": "Access, not biology",
+     "loc": "immune",
+     "freq": "~80% untreated",
+     "why": "Buprenorphine halves mortality but prescribing rules, stigma and clinic deserts keep most people from ever starting it.",
+     "drugged": false
+    },
+    {
+     "k": "Relapse after withdrawal",
+     "lvl": "Learned circuit, no drug target",
+     "loc": "nucleus",
+     "freq": "most attempts",
+     "why": "Cue-driven relapse persists long after the drug is gone and nothing on the market targets the learning itself.",
+     "drugged": false
+    }
+   ],
+   "edges": [
+    [
+     "Mu-opioid receptor",
+     "Treatment access"
+    ],
+    [
+     "Relapse after withdrawal",
+     "Stimulant use disorder"
+    ]
+   ],
+   "cond": "opioid-related disorders OR alcoholism OR substance-related disorders",
+   "trials": [
+    {
+     "nct": "NCT07219953",
+     "title": "A Study of Brenipatide in Participants With Alcohol Use Disorder",
+     "phase": "Phase 3",
+     "n": 1100,
+     "sponsor": "Eli Lilly and Company",
+     "drugs": [
+      "LY3537031",
+      "Placebo"
+     ],
+     "status": "Recruiting",
+     "start": "2025-10-16"
+    },
+    {
+     "nct": "NCT07420283",
+     "title": "A Study of Brenipatide in Participants With Opioid Use Disorder",
+     "phase": "Phase 2",
+     "n": 465,
+     "sponsor": "Eli Lilly and Company",
+     "drugs": [
+      "Brenipatide",
+      "Placebo",
+      "Buprenorphine"
+     ],
+     "status": "Recruiting",
+     "start": "2026-02-13"
+    },
+    {
+     "nct": "NCT07428538",
+     "title": "Study to Evaluate the Safety and Efficacy of Larsucosterol in Participants With Alcohol-associated Hepatitis (AH)",
+     "phase": "Phase 3",
+     "n": 350,
+     "sponsor": "Bausch Health Americas, Inc.",
+     "drugs": [
+      "Larsucosterol",
+      "Placebo"
+     ],
+     "status": "Recruiting",
+     "start": "2026-01-29"
+    },
+    {
+     "nct": "NCT06613698",
+     "title": "A Study to Investigate the Safety and Efficacy of GSK4532990 Compared With Placebo in Adult Participants Aged 18 to 70 Years With Alcohol-related Liver Disease",
+     "phase": "Phase 2",
+     "n": 350,
+     "sponsor": "GlaxoSmithKline",
+     "drugs": [
+      "GSK4532990",
+      "Placebo"
+     ],
+     "status": "Recruiting",
+     "start": "2024-09-27"
+    },
+    {
+     "nct": "NCT07791043",
+     "title": "A Study to Investigate the Safety and Efficacy of Efimosfermin Alfa Compared With Placebo in Adult Participants With Alcohol-related Liver Disease (ALD)",
+     "phase": "Phase 2",
+     "n": 274,
+     "sponsor": "GlaxoSmithKline",
+     "drugs": [
+      "Efimosfermin alfa",
+      "Placebo"
+     ],
+     "status": "Recruiting",
+     "start": "2026-08-31"
+    },
+    {
+     "nct": "NCT05382091",
+     "title": "Evaluation of the O'Neil Long Acting Naltrexone Implant in Opioid Dependent Persons",
+     "phase": "Phase 2",
+     "n": 250,
+     "sponsor": "Go Medical Industries Pty Ltd",
+     "drugs": [
+      "naltrexone implant"
+     ],
+     "status": "Not yet recruiting",
+     "start": "2027-01-01"
+    },
+    {
+     "nct": "NCT07433413",
+     "title": "Evaluate the Efficacy and Safety of Naltrexone Hydrochloride Implant in Patients With Alcohol Use Disorder",
+     "phase": "Phase 3",
+     "n": 240,
+     "sponsor": "Shenzhen Sciencare Medical Industries Co., Ltd.",
+     "drugs": [
+      "Naltrexone",
+      "placebo"
+     ],
+     "status": "Not yet recruiting",
+     "start": "2026-03-15"
+    },
+    {
+     "nct": "NCT04689152",
+     "title": "Clinical Trial to Evaluate the Efficacy and Safety of Cellgram-LC Administration in Patients With Alcoholic Cirrhosis",
+     "phase": "Phase 3",
+     "n": 200,
+     "sponsor": "Pharmicell Co., Ltd.",
+     "drugs": [
+      "Cellgram-LC"
+     ],
+     "status": "Recruiting",
+     "start": "2021-04-19"
+    }
+   ],
+   "trialTotal": 199
   }
  ]
 }

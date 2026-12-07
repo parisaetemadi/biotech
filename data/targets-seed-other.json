@@ -1,127 +1,1305 @@
 [
-{"d":"Alzheimer's disease","g":"Neurodegeneration","note":"Thirty years of one hypothesis, two approved drugs, and a target list that is finally widening.","t":[
- {"k":"Amyloid-β protofibrils / plaque","lvl":"Protein (misfolded aggregate)","sub":"Soluble aggregates and deposited plaque of the Aβ peptide","bio":"Antibodies clear plaque on PET and slow decline by roughly a quarter to a third over 18 months — real, modest, and bought at the cost of brain swelling and bleeding in some patients.","pq":"lecanemab donanemab amyloid early Alzheimer's disease randomized clinical trial","drugs":[
-  {"n":"Lecanemab","b":"Leqembi","co":"Eisai / Biogen","mod":"Anti-amyloid antibody","st":"Approved 2023","rev":0.4,"ry":2025,"ct":"lecanemab"},
-  {"n":"Donanemab","b":"Kisunla","co":"Eli Lilly","mod":"Anti-amyloid antibody","st":"Approved 2024","rev":0.2,"ry":2025,"ct":"donanemab"},
-  {"n":"Remternetug","b":"—","co":"Eli Lilly","mod":"Anti-amyloid antibody (subcutaneous)","st":"Phase 3","rev":null,"ry":null,"ct":"remternetug"}]},
- {"k":"Tau (MAPT)","lvl":"Protein + RNA (antisense)","sub":"The tangle protein, whose spread tracks symptoms far better than plaque does","bio":"Where amyloid correlates loosely with decline, tau spread maps onto it closely — so antibodies and antisense drugs that lower tau production are the field's second bet.","pq":"tau antisense oligonucleotide MAPT Alzheimer's disease trial BIIB080","drugs":[
-  {"n":"BIIB080 (tau ASO)","b":"—","co":"Biogen / Ionis","mod":"Antisense oligonucleotide (lowers tau mRNA)","st":"Phase 2","rev":null,"ry":null,"ct":"BIIB080"},
-  {"n":"E2814","b":"—","co":"Eisai","mod":"Anti-tau antibody","st":"Phase 2/3","rev":null,"ry":null,"ct":"E2814"}]},
- {"k":"APOE4","lvl":"Gene (inherited risk allele)","sub":"The strongest common genetic risk factor; two copies raise risk roughly tenfold","bio":"Not yet druggable, but it decides who gets the disease, who bleeds on anti-amyloid antibodies, and who is enrolled in prevention trials.","pq":"APOE4 allele Alzheimer's disease risk ARIA amyloid-related imaging abnormalities","drugs":[]}]},
-
-{"d":"Obesity and type 2 diabetes","g":"Metabolic","note":"The gut hormone that became the largest drug market on earth.","t":[
- {"k":"GLP-1 receptor","lvl":"Protein (G-protein-coupled receptor)","sub":"A gut hormone receptor in pancreas and brain","bio":"The hormone itself lasts minutes; engineering it to last a week turned a glucose drug into a weight-loss drug that also cuts heart attacks and kidney decline.","pq":"semaglutide GLP-1 receptor agonist obesity cardiovascular outcomes randomized SELECT","drugs":[
-  {"n":"Semaglutide","b":"Ozempic / Wegovy","co":"Novo Nordisk","mod":"GLP-1 receptor agonist (peptide)","st":"Approved 2017","rev":19.6,"ry":2025,"ct":"semaglutide"},
-  {"n":"Dulaglutide","b":"Trulicity","co":"Eli Lilly","mod":"GLP-1 receptor agonist","st":"Approved 2014","rev":5.2,"ry":2024,"ct":"dulaglutide"},
-  {"n":"Orforglipron","b":"—","co":"Eli Lilly","mod":"Oral small-molecule GLP-1 agonist","st":"Phase 3 / filed","rev":null,"ry":null,"ct":"orforglipron"}]},
- {"k":"GIP receptor (with GLP-1)","lvl":"Protein (second gut-hormone receptor)","sub":"Hitting two incretin receptors with one molecule","bio":"Adding GIP to GLP-1 took average weight loss from about 15% to over 20% — the clearest recent demonstration that combining receptors beats maximising one.","pq":"tirzepatide dual GIP GLP-1 receptor agonist obesity SURMOUNT randomized","drugs":[
-  {"n":"Tirzepatide","b":"Mounjaro / Zepbound","co":"Eli Lilly","mod":"GIP/GLP-1 dual agonist","st":"Approved 2022","rev":23.0,"ry":2025,"ct":"tirzepatide"},
-  {"n":"Retatrutide","b":"—","co":"Eli Lilly","mod":"GIP/GLP-1/glucagon triple agonist","st":"Phase 3","rev":null,"ry":null,"ct":"retatrutide"},
-  {"n":"CagriSema","b":"—","co":"Novo Nordisk","mod":"Amylin analogue + GLP-1","st":"Phase 3 / filed","rev":null,"ry":null,"ct":"cagrilintide semaglutide"}]},
- {"k":"SGLT2","lvl":"Protein (kidney glucose transporter)","sub":"A transporter that dumps glucose into the urine","bio":"Designed as a diabetes drug, it turned out to protect failing hearts and kidneys in people without diabetes at all.","pq":"empagliflozin dapagliflozin SGLT2 inhibitor heart failure kidney outcomes randomized","drugs":[
-  {"n":"Empagliflozin","b":"Jardiance","co":"Boehringer Ingelheim / Lilly","mod":"SGLT2 inhibitor","st":"Approved 2014","rev":8.4,"ry":2024,"ct":"empagliflozin"},
-  {"n":"Dapagliflozin","b":"Farxiga","co":"AstraZeneca","mod":"SGLT2 inhibitor","st":"Approved 2014","rev":7.7,"ry":2024,"ct":"dapagliflozin"}]}]},
-
-{"d":"Cardiovascular disease","g":"Cardiometabolic","note":"The field that proved you can edit a gene in a living adult to lower cholesterol.","t":[
- {"k":"PCSK9","lvl":"Protein, RNA and gene — all three are drugged","sub":"A liver protein that destroys LDL receptors; people born without it have low cholesterol and no ill effects","bio":"The clearest demonstration in medicine of one target attacked at three levels: an antibody blocks the protein, an siRNA silences its mRNA twice a year, and base editing switches the gene off once.","pq":"evolocumab inclisiran PCSK9 LDL cholesterol cardiovascular outcomes randomized","drugs":[
-  {"n":"Evolocumab","b":"Repatha","co":"Amgen","mod":"Antibody (blocks the protein)","st":"Approved 2015","rev":2.2,"ry":2024,"ct":"evolocumab"},
-  {"n":"Inclisiran","b":"Leqvio","co":"Novartis","mod":"siRNA (destroys the mRNA)","st":"Approved 2020","rev":0.75,"ry":2024,"ct":"inclisiran"},
-  {"n":"Alirocumab","b":"Praluent","co":"Regeneron / Sanofi","mod":"Antibody","st":"Approved 2015","rev":0.9,"ry":2024,"ct":"alirocumab"},
-  {"n":"VERVE-102","b":"—","co":"Verve Therapeutics (Lilly)","mod":"In-vivo base editing (edits the gene)","st":"Phase 1b","rev":null,"ry":null,"ct":"VERVE-102"}]},
- {"k":"Lipoprotein(a)","lvl":"RNA (the LPA gene's message)","sub":"An inherited cholesterol particle that no diet or statin lowers","bio":"One in five people carries high Lp(a) and until now had nothing to take for it; silencing the mRNA cuts levels by 80–98%, with the outcome trials now reading out.","pq":"pelacarsen olpasiran lipoprotein(a) lowering cardiovascular outcomes randomized","drugs":[
-  {"n":"Pelacarsen","b":"—","co":"Novartis / Ionis","mod":"Antisense oligonucleotide","st":"Phase 3","rev":null,"ry":null,"ct":"pelacarsen"},
-  {"n":"Olpasiran","b":"—","co":"Amgen","mod":"siRNA","st":"Phase 3","rev":null,"ry":null,"ct":"olpasiran"},
-  {"n":"Lepodisiran","b":"—","co":"Eli Lilly","mod":"siRNA","st":"Phase 3","rev":null,"ry":null,"ct":"lepodisiran"}]},
- {"k":"Transthyretin (TTR)","lvl":"Protein + RNA + gene","sub":"A liver protein that misfolds and stiffens the heart","bio":"Stabilise the protein, silence the message, or cut the gene once with CRISPR — three approved or near-approved ways to stop the same amyloid.","pq":"tafamidis vutrisiran transthyretin amyloid cardiomyopathy randomized ATTR","drugs":[
-  {"n":"Tafamidis","b":"Vyndaqel / Vyndamax","co":"Pfizer","mod":"Protein stabiliser (small molecule)","st":"Approved 2019","rev":5.5,"ry":2024,"ct":"tafamidis"},
-  {"n":"Vutrisiran","b":"Amvuttra","co":"Alnylam","mod":"siRNA","st":"Approved 2022","rev":1.3,"ry":2024,"ct":"vutrisiran"},
-  {"n":"Acoramidis","b":"Attruby","co":"BridgeBio","mod":"Protein stabiliser","st":"Approved 2024","rev":0.1,"ry":2025,"ct":"acoramidis"},
-  {"n":"Nexiguran ziclumeran (NTLA-2001)","b":"—","co":"Intellia / Regeneron","mod":"In-vivo CRISPR knockout","st":"Phase 3","rev":null,"ry":null,"ct":"NTLA-2001"}]},
- {"k":"Cardiac myosin","lvl":"Protein (the motor itself)","sub":"The contractile motor, which in hypertrophic cardiomyopathy squeezes too hard","bio":"Rather than blocking a signal, the drug tunes the motor's duty cycle down — the first time a sarcomere protein was drugged directly.","pq":"mavacamten cardiac myosin inhibitor obstructive hypertrophic cardiomyopathy EXPLORER randomized","drugs":[
-  {"n":"Mavacamten","b":"Camzyos","co":"Bristol Myers Squibb","mod":"Myosin inhibitor","st":"Approved 2022","rev":0.6,"ry":2024,"ct":"mavacamten"}]}]},
-
-{"d":"Cystic fibrosis","g":"Rare / genetic","note":"One gene, one protein, and the best case ever made that fixing the defect beats treating the symptoms.","t":[
- {"k":"CFTR","lvl":"Protein (from a mutated gene)","sub":"A chloride channel that misfolds or fails to open, depending on the mutation","bio":"The drugs do not replace the gene: they chaperone the faulty protein to the surface and hold the gate open. Median predicted survival has moved by decades.","pq":"elexacaftor tezacaftor ivacaftor CFTR modulator cystic fibrosis randomized","drugs":[
-  {"n":"Elexacaftor/tezacaftor/ivacaftor","b":"Trikafta / Kaftrio","co":"Vertex","mod":"Corrector + potentiator small molecules","st":"Approved 2019","rev":10.2,"ry":2024,"ct":"elexacaftor tezacaftor ivacaftor"},
-  {"n":"Vanzacaftor triple","b":"Alyftrek","co":"Vertex","mod":"Next-generation modulator","st":"Approved 2024","rev":null,"ry":null,"ct":"vanzacaftor"},
-  {"n":"Ivacaftor","b":"Kalydeco","co":"Vertex","mod":"Channel potentiator","st":"Approved 2012","rev":0.6,"ry":2024,"ct":"ivacaftor"}]}]},
-
-{"d":"Sickle cell disease","g":"Rare / genetic","note":"The first disease ever traced to a single DNA letter — and the first cured by editing one.","t":[
- {"k":"BCL11A enhancer","lvl":"DNA (a regulatory switch, cut deliberately)","sub":"Disabling the switch that silences foetal haemoglobin after birth","bio":"Rather than repair the sickle mutation, CRISPR cuts the off-switch for the foetal gene, so the patient makes healthy haemoglobin they stopped making as a baby.","pq":"exagamglogene autotemcel CRISPR BCL11A sickle cell disease trial","drugs":[
-  {"n":"Exagamglogene autotemcel","b":"Casgevy","co":"Vertex / CRISPR Therapeutics","mod":"Ex-vivo CRISPR gene editing","st":"Approved 2023","rev":0.05,"ry":2025,"ct":"exagamglogene autotemcel"}]},
- {"k":"HBB (β-globin gene)","lvl":"Gene (added back by a virus)","sub":"Delivering a working copy of the globin gene into the patient's own stem cells","bio":"The other half of the 2023 pair: gene addition rather than gene editing, for the same disease, approved the same week.","pq":"lovotibeglogene autotemcel gene therapy sickle cell disease","drugs":[
-  {"n":"Lovotibeglogene autotemcel","b":"Lyfgenia","co":"bluebird bio","mod":"Lentiviral gene therapy","st":"Approved 2023","rev":null,"ry":null,"ct":"lovotibeglogene autotemcel"}]},
- {"k":"Pyruvate kinase (PKR)","lvl":"Protein (metabolic enzyme)","sub":"Activating an enzyme to make red cells less likely to sickle","bio":"A pill rather than a transplant — far less effective than editing, but available to patients who cannot face months in hospital.","pq":"mitapivat etavopivat pyruvate kinase activator sickle cell disease randomized","drugs":[
-  {"n":"Mitapivat","b":"Pyrukynd","co":"Agios","mod":"PK activator","st":"Approved 2022 (PK deficiency)","rev":0.04,"ry":2024,"ct":"mitapivat"}]}]},
-
-{"d":"HIV","g":"Infectious","note":"A virus turned into a chronic condition, and now into something preventable with two injections a year.","t":[
- {"k":"HIV capsid (CA)","lvl":"Viral protein (structural)","sub":"The shell that protects and delivers the viral genome","bio":"The capsid was thought too static to drug; lenacapavir binds it at multiple stages and lasts six months, which in prevention trials gave essentially complete protection.","pq":"lenacapavir capsid inhibitor HIV prevention PURPOSE randomized","drugs":[
-  {"n":"Lenacapavir","b":"Sunlenca / Yeztugo","co":"Gilead","mod":"Capsid inhibitor (6-monthly injection)","st":"Approved 2022; prevention 2025","rev":0.1,"ry":2025,"ct":"lenacapavir"}]},
- {"k":"Integrase","lvl":"Viral enzyme (protein)","sub":"The enzyme that stitches viral DNA into the human genome","bio":"Integrase inhibitors are the backbone of modern therapy: one daily pill, viral load undetectable, transmission effectively zero.","pq":"bictegravir dolutegravir integrase strand transfer inhibitor HIV randomized","drugs":[
-  {"n":"Bictegravir (in Biktarvy)","b":"Biktarvy","co":"Gilead","mod":"Integrase inhibitor combination","st":"Approved 2018","rev":13.4,"ry":2024,"ct":"bictegravir"},
-  {"n":"Dolutegravir","b":"Tivicay / Dovato","co":"ViiV (GSK)","mod":"Integrase inhibitor","st":"Approved 2013","rev":3.0,"ry":2024,"ct":"dolutegravir"},
-  {"n":"Cabotegravir","b":"Apretude / Cabenuva","co":"ViiV (GSK)","mod":"Long-acting injectable","st":"Approved 2021","rev":1.0,"ry":2024,"ct":"cabotegravir"}]}]},
-
-{"d":"Spinal muscular atrophy and Duchenne","g":"Rare / genetic","note":"Where RNA splicing and gene delivery first changed a child's prognosis outright.","t":[
- {"k":"SMN2 pre-mRNA splicing","lvl":"RNA","sub":"Redirecting how a backup gene is spliced so it makes full-length protein","bio":"The patient already has a near-identical spare gene that is mis-spliced; an oligonucleotide or a small molecule forces the correct exon back in.","pq":"nusinersen risdiplam SMN2 splicing spinal muscular atrophy randomized","drugs":[
-  {"n":"Risdiplam","b":"Evrysdi","co":"Roche / PTC","mod":"Oral splicing modifier","st":"Approved 2020","rev":1.6,"ry":2024,"ct":"risdiplam"},
-  {"n":"Nusinersen","b":"Spinraza","co":"Biogen / Ionis","mod":"Antisense oligonucleotide","st":"Approved 2016","rev":1.6,"ry":2024,"ct":"nusinersen"},
-  {"n":"Onasemnogene abeparvovec","b":"Zolgensma","co":"Novartis","mod":"AAV gene replacement","st":"Approved 2019","rev":1.2,"ry":2024,"ct":"onasemnogene abeparvovec"}]},
- {"k":"Dystrophin (DMD gene)","lvl":"Gene / RNA (exon skipping)","sub":"The largest human gene; too big to deliver, so it is shortened or skipped","bio":"Micro-dystrophin gene therapy and exon-skipping oligonucleotides both deliver an abbreviated protein — real benefit is still contested, and safety deaths in 2025 forced label changes.","pq":"delandistrogene moxeparvovec eteplirsen Duchenne muscular dystrophy randomized","drugs":[
-  {"n":"Delandistrogene moxeparvovec","b":"Elevidys","co":"Sarepta / Roche","mod":"AAV micro-dystrophin gene therapy","st":"Approved 2023","rev":0.8,"ry":2024,"ct":"delandistrogene moxeparvovec"},
-  {"n":"Eteplirsen","b":"Exondys 51","co":"Sarepta","mod":"Exon-skipping oligonucleotide","st":"Approved 2016","rev":0.6,"ry":2024,"ct":"eteplirsen"}]}]},
-
-{"d":"Asthma, COPD and atopic disease","g":"Immune / inflammatory","note":"One cytokine axis explained eczema, asthma and nasal polyps at once.","t":[
- {"k":"IL-4Rα (IL-4/IL-13)","lvl":"Protein (cytokine receptor)","sub":"The shared receptor of the two type-2 inflammation signals","bio":"Blocking one receptor shuts down two cytokines, which is why the same antibody works in eczema, asthma, polyps, oesophagitis and now COPD.","pq":"dupilumab IL-4 receptor alpha atopic dermatitis asthma COPD randomized","drugs":[
-  {"n":"Dupilumab","b":"Dupixent","co":"Sanofi / Regeneron","mod":"Anti-IL-4Rα antibody","st":"Approved 2017","rev":18.1,"ry":2025,"ct":"dupilumab"}]},
- {"k":"TSLP","lvl":"Protein (epithelial alarm signal)","sub":"The alarm the airway lining raises before inflammation starts","bio":"Acting above the branch point means it helps asthma patients whose inflammation is not the type-2 kind — the group earlier biologics missed.","pq":"tezepelumab TSLP severe asthma NAVIGATOR randomized","drugs":[
-  {"n":"Tezepelumab","b":"Tezspire","co":"AstraZeneca / Amgen","mod":"Anti-TSLP antibody","st":"Approved 2021","rev":0.9,"ry":2024,"ct":"tezepelumab"}]},
- {"k":"IL-5","lvl":"Protein (cytokine)","sub":"The growth factor for eosinophils","bio":"Count the eosinophils, predict the response: one of the cleanest biomarker-to-biologic matches outside oncology.","pq":"mepolizumab benralizumab IL-5 eosinophilic asthma COPD randomized","drugs":[
-  {"n":"Mepolizumab","b":"Nucala","co":"GSK","mod":"Anti-IL-5 antibody","st":"Approved 2015","rev":1.9,"ry":2024,"ct":"mepolizumab"},
-  {"n":"Benralizumab","b":"Fasenra","co":"AstraZeneca","mod":"Anti-IL-5Rα antibody","st":"Approved 2017","rev":1.6,"ry":2024,"ct":"benralizumab"}]}]},
-
-{"d":"Autoimmune disease (psoriasis, IBD, arthritis, lupus)","g":"Immune / inflammatory","note":"The largest drug market after obesity — and the place CAR-T is being re-aimed.","t":[
- {"k":"TNF-α","lvl":"Protein (cytokine)","sub":"The first inflammatory cytokine successfully blocked","bio":"Adalimumab was the best-selling drug in history before biosimilars; the class made remission a realistic goal in arthritis and Crohn's.","pq":"adalimumab infliximab tumour necrosis factor rheumatoid arthritis Crohn randomized","drugs":[
-  {"n":"Adalimumab","b":"Humira","co":"AbbVie / biosimilars","mod":"Anti-TNF antibody","st":"Approved 2002","rev":9.0,"ry":2024,"ct":"adalimumab"},
-  {"n":"Infliximab","b":"Remicade","co":"J&J / biosimilars","mod":"Anti-TNF antibody","st":"Approved 1998","rev":0.6,"ry":2024,"ct":"infliximab"}]},
- {"k":"IL-23 (p19)","lvl":"Protein (cytokine)","sub":"The signal that maintains the Th17 cells driving psoriasis and Crohn's","bio":"Selective p19 blockade beat broader IL-12/23 blockade and anti-TNF head-to-head — a case where narrowing the target improved the drug.","pq":"risankizumab guselkumab interleukin-23 p19 psoriasis Crohn disease randomized","drugs":[
-  {"n":"Risankizumab","b":"Skyrizi","co":"AbbVie","mod":"Anti-IL-23 p19 antibody","st":"Approved 2019","rev":11.7,"ry":2024,"ct":"risankizumab"},
-  {"n":"Guselkumab","b":"Tremfya","co":"Johnson & Johnson","mod":"Anti-IL-23 p19 antibody","st":"Approved 2017","rev":3.8,"ry":2024,"ct":"guselkumab"},
-  {"n":"Ustekinumab","b":"Stelara","co":"J&J / biosimilars","mod":"Anti-IL-12/23 antibody","st":"Approved 2009","rev":10.4,"ry":2024,"ct":"ustekinumab"}]},
- {"k":"JAK1 / JAK-STAT","lvl":"Protein (intracellular kinase)","sub":"The relay that dozens of cytokine receptors all pass through","bio":"A pill instead of an injection, at the cost of a boxed warning: blocking a shared hub inevitably touches more than the intended signal.","pq":"upadacitinib tofacitinib JAK inhibitor rheumatoid arthritis safety randomized","drugs":[
-  {"n":"Upadacitinib","b":"Rinvoq","co":"AbbVie","mod":"JAK1 inhibitor","st":"Approved 2019","rev":6.0,"ry":2024,"ct":"upadacitinib"},
-  {"n":"Tofacitinib","b":"Xeljanz","co":"Pfizer","mod":"Pan-JAK inhibitor","st":"Approved 2012","rev":0.8,"ry":2024,"ct":"tofacitinib"}]},
- {"k":"α4β7 integrin","lvl":"Protein (gut-homing receptor)","sub":"The address code that sends lymphocytes to the intestine","bio":"Blocking the postcode rather than the cytokine keeps immunosuppression inside the gut.","pq":"vedolizumab alpha4beta7 integrin ulcerative colitis Crohn randomized","drugs":[
-  {"n":"Vedolizumab","b":"Entyvio","co":"Takeda","mod":"Anti-α4β7 antibody","st":"Approved 2014","rev":5.4,"ry":2024,"ct":"vedolizumab"}]},
- {"k":"CD19 (B-cell reset)","lvl":"Cell-surface antigen","sub":"Cancer's CAR-T, aimed at autoimmune B cells","bio":"Deleting B cells deeply enough that they regrow naive has put severe lupus into drug-free remission in small series — the most watched idea in immunology right now.","pq":"CD19 CAR T-cell therapy systemic lupus erythematosus autoimmune remission","drugs":[
-  {"n":"Obecabtagene / investigational CD19 CAR-T","b":"—","co":"Novartis, BMS, Kyverna, Cabaletta","mod":"CAR-T cell therapy","st":"Phase 1/2","rev":null,"ry":null,"ct":"CD19 CAR T lupus"}]}]},
-
-{"d":"Multiple sclerosis","g":"Neuro-immune","note":"B cells, not T cells — a target the field got wrong for thirty years.","t":[
- {"k":"CD20 (B cells)","lvl":"Cell-surface antigen","sub":"Depleting B cells slows both relapses and progression","bio":"The trial that worked in primary progressive MS overturned the assumption that the disease was T-cell driven.","pq":"ocrelizumab ofatumumab CD20 multiple sclerosis randomized progression","drugs":[
-  {"n":"Ocrelizumab","b":"Ocrevus","co":"Roche","mod":"Anti-CD20 antibody","st":"Approved 2017","rev":6.7,"ry":2024,"ct":"ocrelizumab"},
-  {"n":"Ofatumumab","b":"Kesimpta","co":"Novartis","mod":"Anti-CD20 antibody","st":"Approved 2020","rev":3.2,"ry":2024,"ct":"ofatumumab"}]},
- {"k":"BTK (in microglia)","lvl":"Protein (kinase inside the brain)","sub":"The same kinase as in leukaemia, targeted for the inflammation behind the barrier","bio":"The hope is to reach the smouldering inflammation that antibodies cannot; results so far are mixed, with liver toxicity and one clear progression signal.","pq":"tolebrutinib fenebrutinib BTK inhibitor multiple sclerosis randomized","drugs":[
-  {"n":"Tolebrutinib","b":"—","co":"Sanofi","mod":"Brain-penetrant BTK inhibitor","st":"Phase 3 / filed","rev":null,"ry":null,"ct":"tolebrutinib"},
-  {"n":"Fenebrutinib","b":"—","co":"Roche","mod":"Brain-penetrant BTK inhibitor","st":"Phase 3","rev":null,"ry":null,"ct":"fenebrutinib"}]}]},
-
-{"d":"Idiopathic pulmonary fibrosis","g":"Organ fibrosis","note":"Two drugs that slow it, none that stop it — and a target list built from genetics.","t":[
- {"k":"PDE4B","lvl":"Protein (enzyme)","sub":"An anti-inflammatory and anti-fibrotic enzyme target, selective enough to avoid the old side effects","bio":"The first new mechanism in a decade to improve lung function in phase 2; phase 3 read out in 2025.","pq":"nerandomilast PDE4B inhibitor idiopathic pulmonary fibrosis randomized","drugs":[
-  {"n":"Nerandomilast","b":"Jascayd","co":"Boehringer Ingelheim","mod":"PDE4B inhibitor","st":"Approved 2025","rev":null,"ry":null,"ct":"nerandomilast"}]},
- {"k":"Receptor tyrosine kinases (PDGFR/FGFR/VEGFR)","lvl":"Protein (several kinases)","sub":"The growth factors that drive scar-forming fibroblasts","bio":"Nintedanib slows the loss of lung function by about half; it does not reverse scarring and tolerability is poor.","pq":"nintedanib pirfenidone idiopathic pulmonary fibrosis forced vital capacity randomized","drugs":[
-  {"n":"Nintedanib","b":"Ofev","co":"Boehringer Ingelheim","mod":"Multi-kinase inhibitor","st":"Approved 2014","rev":3.8,"ry":2024,"ct":"nintedanib"},
-  {"n":"Pirfenidone","b":"Esbriet","co":"Roche / generics","mod":"Small molecule (mechanism unclear)","st":"Approved 2014","rev":0.2,"ry":2024,"ct":"pirfenidone"}]},
- {"k":"αvβ6 integrin / TGF-β","lvl":"Protein (latent-TGF-β activator)","sub":"The switch that releases the master fibrosis signal in the lung","bio":"Blocking TGF-β everywhere is toxic; blocking the integrin that activates it only in injured lung is the way round that.","pq":"integrin alpha-v beta-6 TGF-beta activation pulmonary fibrosis bexotegrast","drugs":[
-  {"n":"Bexotegrast","b":"—","co":"Pliant Therapeutics","mod":"αvβ6/αvβ1 inhibitor","st":"Phase 2 (paused)","rev":null,"ry":null,"ct":"bexotegrast"}]}]},
-
-{"d":"Amyotrophic lateral sclerosis","g":"Neurodegeneration","note":"The clearest proof that knowing the gene is not the same as having a drug.","t":[
- {"k":"SOD1","lvl":"RNA (the SOD1 message)","sub":"An inherited misfolding protein, in about 2% of ALS","bio":"Tofersen lowers the protein and the neurofilament marker; the clinical effect is small and arrived only after the first trial technically failed — approved on the biomarker.","pq":"tofersen SOD1 ALS antisense oligonucleotide VALOR randomized neurofilament","drugs":[
-  {"n":"Tofersen","b":"Qalsody","co":"Biogen / Ionis","mod":"Antisense oligonucleotide","st":"Approved 2023","rev":0.05,"ry":2024,"ct":"tofersen"}]},
- {"k":"C9orf72 repeat / TDP-43","lvl":"DNA repeat and RNA-binding protein","sub":"The commonest inherited cause, and the protein that mislocalises in nearly every case","bio":"TDP-43 failure lets neurons splice in a cryptic exon; drugs that restore that splicing are the field's most promising new idea, and none is approved.","pq":"TDP-43 cryptic exon stathmin-2 ALS therapeutic C9orf72","drugs":[]}]},
-
-{"d":"Chronic hepatitis B","g":"Infectious","note":"Suppressed in millions, cured in almost none — the target is the viral reservoir itself.","t":[
- {"k":"HBV surface antigen (RNA)","lvl":"RNA (viral transcripts)","sub":"Silencing viral messages to clear the antigen that exhausts the immune system","bio":"Current pills stop replication without clearing the virus; RNAi plus immune stimulation is the main route being tried to a functional cure.","pq":"bepirovirsen siRNA hepatitis B surface antigen functional cure randomized","drugs":[
-  {"n":"Bepirovirsen","b":"—","co":"GSK / Ionis","mod":"Antisense oligonucleotide","st":"Phase 3","rev":null,"ry":null,"ct":"bepirovirsen"},
-  {"n":"Xalnesiran","b":"—","co":"Roche","mod":"siRNA","st":"Phase 2","rev":null,"ry":null,"ct":"xalnesiran"}]},
- {"k":"HBV polymerase","lvl":"Viral enzyme (protein)","sub":"The reverse transcriptase that copies the virus","bio":"A daily pill suppresses the virus indefinitely and cuts liver cancer risk, but it must be taken for life because the covalently closed viral DNA survives untouched.","pq":"tenofovir alafenamide entecavir chronic hepatitis B suppression hepatocellular carcinoma","drugs":[
-  {"n":"Tenofovir alafenamide","b":"Vemlidy","co":"Gilead","mod":"Nucleotide analogue","st":"Approved 2016","rev":1.1,"ry":2024,"ct":"tenofovir alafenamide hepatitis B"}]}]}
+ {
+  "d": "Alzheimer's disease",
+  "g": "Neurodegeneration",
+  "note": "Thirty years of one hypothesis, two approved drugs, and a target list that is finally widening.",
+  "t": [
+   {
+    "k": "Amyloid-β protofibrils / plaque",
+    "lvl": "Protein (misfolded aggregate)",
+    "sub": "Soluble aggregates and deposited plaque of the Aβ peptide",
+    "bio": "Antibodies clear plaque on PET and slow decline by roughly a quarter to a third over 18 months — real, modest, and bought at the cost of brain swelling and bleeding in some patients.",
+    "pq": "lecanemab donanemab amyloid early Alzheimer's disease randomized clinical trial",
+    "drugs": [
+     {
+      "n": "Lecanemab",
+      "b": "Leqembi",
+      "co": "Eisai / Biogen",
+      "mod": "Anti-amyloid antibody",
+      "st": "Approved 2023",
+      "rev": 0.4,
+      "ry": 2025,
+      "ct": "lecanemab"
+     },
+     {
+      "n": "Donanemab",
+      "b": "Kisunla",
+      "co": "Eli Lilly",
+      "mod": "Anti-amyloid antibody",
+      "st": "Approved 2024",
+      "rev": 0.2,
+      "ry": 2025,
+      "ct": "donanemab"
+     },
+     {
+      "n": "Remternetug",
+      "b": "—",
+      "co": "Eli Lilly",
+      "mod": "Anti-amyloid antibody (subcutaneous)",
+      "st": "Phase 3",
+      "rev": null,
+      "ry": null,
+      "ct": "remternetug"
+     }
+    ]
+   },
+   {
+    "k": "Tau (MAPT)",
+    "lvl": "Protein + RNA (antisense)",
+    "sub": "The tangle protein, whose spread tracks symptoms far better than plaque does",
+    "bio": "Where amyloid correlates loosely with decline, tau spread maps onto it closely — so antibodies and antisense drugs that lower tau production are the field's second bet.",
+    "pq": "tau antisense oligonucleotide MAPT Alzheimer's disease trial BIIB080",
+    "drugs": [
+     {
+      "n": "BIIB080 (tau ASO)",
+      "b": "—",
+      "co": "Biogen / Ionis",
+      "mod": "Antisense oligonucleotide (lowers tau mRNA)",
+      "st": "Phase 2",
+      "rev": null,
+      "ry": null,
+      "ct": "BIIB080"
+     },
+     {
+      "n": "E2814",
+      "b": "—",
+      "co": "Eisai",
+      "mod": "Anti-tau antibody",
+      "st": "Phase 2/3",
+      "rev": null,
+      "ry": null,
+      "ct": "E2814"
+     }
+    ]
+   },
+   {
+    "k": "APOE4",
+    "lvl": "Gene (inherited risk allele)",
+    "sub": "The strongest common genetic risk factor; two copies raise risk roughly tenfold",
+    "bio": "Not yet druggable, but it decides who gets the disease, who bleeds on anti-amyloid antibodies, and who is enrolled in prevention trials.",
+    "pq": "APOE4 allele Alzheimer's disease risk ARIA amyloid-related imaging abnormalities",
+    "drugs": []
+   }
+  ]
+ },
+ {
+  "d": "Obesity and type 2 diabetes",
+  "g": "Metabolic",
+  "note": "The gut hormone that became the largest drug market on earth.",
+  "t": [
+   {
+    "k": "GLP-1 receptor",
+    "lvl": "Protein (G-protein-coupled receptor)",
+    "sub": "A gut hormone receptor in pancreas and brain",
+    "bio": "The hormone itself lasts minutes; engineering it to last a week turned a glucose drug into a weight-loss drug that also cuts heart attacks and kidney decline.",
+    "pq": "semaglutide GLP-1 receptor agonist obesity cardiovascular outcomes randomized SELECT",
+    "drugs": [
+     {
+      "n": "Semaglutide",
+      "b": "Ozempic / Wegovy",
+      "co": "Novo Nordisk",
+      "mod": "GLP-1 receptor agonist (peptide)",
+      "st": "Approved 2017",
+      "rev": 19.6,
+      "ry": 2025,
+      "ct": "semaglutide"
+     },
+     {
+      "n": "Dulaglutide",
+      "b": "Trulicity",
+      "co": "Eli Lilly",
+      "mod": "GLP-1 receptor agonist",
+      "st": "Approved 2014",
+      "rev": 5.2,
+      "ry": 2024,
+      "ct": "dulaglutide"
+     },
+     {
+      "n": "Orforglipron",
+      "b": "—",
+      "co": "Eli Lilly",
+      "mod": "Oral small-molecule GLP-1 agonist",
+      "st": "Phase 3 / filed",
+      "rev": null,
+      "ry": null,
+      "ct": "orforglipron"
+     }
+    ]
+   },
+   {
+    "k": "GIP receptor (with GLP-1)",
+    "lvl": "Protein (second gut-hormone receptor)",
+    "sub": "Hitting two incretin receptors with one molecule",
+    "bio": "Adding GIP to GLP-1 took average weight loss from about 15% to over 20% — the clearest recent demonstration that combining receptors beats maximising one.",
+    "pq": "tirzepatide dual GIP GLP-1 receptor agonist obesity SURMOUNT randomized",
+    "drugs": [
+     {
+      "n": "Tirzepatide",
+      "b": "Mounjaro / Zepbound",
+      "co": "Eli Lilly",
+      "mod": "GIP/GLP-1 dual agonist",
+      "st": "Approved 2022",
+      "rev": 23.0,
+      "ry": 2025,
+      "ct": "tirzepatide"
+     },
+     {
+      "n": "Retatrutide",
+      "b": "—",
+      "co": "Eli Lilly",
+      "mod": "GIP/GLP-1/glucagon triple agonist",
+      "st": "Phase 3",
+      "rev": null,
+      "ry": null,
+      "ct": "retatrutide"
+     },
+     {
+      "n": "CagriSema",
+      "b": "—",
+      "co": "Novo Nordisk",
+      "mod": "Amylin analogue + GLP-1",
+      "st": "Phase 3 / filed",
+      "rev": null,
+      "ry": null,
+      "ct": "cagrilintide semaglutide"
+     }
+    ]
+   },
+   {
+    "k": "SGLT2",
+    "lvl": "Protein (kidney glucose transporter)",
+    "sub": "A transporter that dumps glucose into the urine",
+    "bio": "Designed as a diabetes drug, it turned out to protect failing hearts and kidneys in people without diabetes at all.",
+    "pq": "empagliflozin dapagliflozin SGLT2 inhibitor heart failure kidney outcomes randomized",
+    "drugs": [
+     {
+      "n": "Empagliflozin",
+      "b": "Jardiance",
+      "co": "Boehringer Ingelheim / Lilly",
+      "mod": "SGLT2 inhibitor",
+      "st": "Approved 2014",
+      "rev": 8.4,
+      "ry": 2024,
+      "ct": "empagliflozin"
+     },
+     {
+      "n": "Dapagliflozin",
+      "b": "Farxiga",
+      "co": "AstraZeneca",
+      "mod": "SGLT2 inhibitor",
+      "st": "Approved 2014",
+      "rev": 7.7,
+      "ry": 2024,
+      "ct": "dapagliflozin"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "d": "Cardiovascular disease",
+  "g": "Cardiometabolic",
+  "note": "The field that proved you can edit a gene in a living adult to lower cholesterol.",
+  "t": [
+   {
+    "k": "PCSK9",
+    "lvl": "Protein, RNA and gene — all three are drugged",
+    "sub": "A liver protein that destroys LDL receptors; people born without it have low cholesterol and no ill effects",
+    "bio": "The clearest demonstration in medicine of one target attacked at three levels: an antibody blocks the protein, an siRNA silences its mRNA twice a year, and base editing switches the gene off once.",
+    "pq": "evolocumab inclisiran PCSK9 LDL cholesterol cardiovascular outcomes randomized",
+    "drugs": [
+     {
+      "n": "Evolocumab",
+      "b": "Repatha",
+      "co": "Amgen",
+      "mod": "Antibody (blocks the protein)",
+      "st": "Approved 2015",
+      "rev": 2.2,
+      "ry": 2024,
+      "ct": "evolocumab"
+     },
+     {
+      "n": "Inclisiran",
+      "b": "Leqvio",
+      "co": "Novartis",
+      "mod": "siRNA (destroys the mRNA)",
+      "st": "Approved 2020",
+      "rev": 0.75,
+      "ry": 2024,
+      "ct": "inclisiran"
+     },
+     {
+      "n": "Alirocumab",
+      "b": "Praluent",
+      "co": "Regeneron / Sanofi",
+      "mod": "Antibody",
+      "st": "Approved 2015",
+      "rev": 0.9,
+      "ry": 2024,
+      "ct": "alirocumab"
+     },
+     {
+      "n": "VERVE-102",
+      "b": "—",
+      "co": "Verve Therapeutics (Lilly)",
+      "mod": "In-vivo base editing (edits the gene)",
+      "st": "Phase 1b",
+      "rev": null,
+      "ry": null,
+      "ct": "VERVE-102"
+     }
+    ]
+   },
+   {
+    "k": "Lipoprotein(a)",
+    "lvl": "RNA (the LPA gene's message)",
+    "sub": "An inherited cholesterol particle that no diet or statin lowers",
+    "bio": "One in five people carries high Lp(a) and until now had nothing to take for it; silencing the mRNA cuts levels by 80–98%, with the outcome trials now reading out.",
+    "pq": "pelacarsen olpasiran lipoprotein(a) lowering cardiovascular outcomes randomized",
+    "drugs": [
+     {
+      "n": "Pelacarsen",
+      "b": "—",
+      "co": "Novartis / Ionis",
+      "mod": "Antisense oligonucleotide",
+      "st": "Phase 3",
+      "rev": null,
+      "ry": null,
+      "ct": "pelacarsen"
+     },
+     {
+      "n": "Olpasiran",
+      "b": "—",
+      "co": "Amgen",
+      "mod": "siRNA",
+      "st": "Phase 3",
+      "rev": null,
+      "ry": null,
+      "ct": "olpasiran"
+     },
+     {
+      "n": "Lepodisiran",
+      "b": "—",
+      "co": "Eli Lilly",
+      "mod": "siRNA",
+      "st": "Phase 3",
+      "rev": null,
+      "ry": null,
+      "ct": "lepodisiran"
+     }
+    ]
+   },
+   {
+    "k": "Transthyretin (TTR)",
+    "lvl": "Protein + RNA + gene",
+    "sub": "A liver protein that misfolds and stiffens the heart",
+    "bio": "Stabilise the protein, silence the message, or cut the gene once with CRISPR — three approved or near-approved ways to stop the same amyloid.",
+    "pq": "tafamidis vutrisiran transthyretin amyloid cardiomyopathy randomized ATTR",
+    "drugs": [
+     {
+      "n": "Tafamidis",
+      "b": "Vyndaqel / Vyndamax",
+      "co": "Pfizer",
+      "mod": "Protein stabiliser (small molecule)",
+      "st": "Approved 2019",
+      "rev": 5.5,
+      "ry": 2024,
+      "ct": "tafamidis"
+     },
+     {
+      "n": "Vutrisiran",
+      "b": "Amvuttra",
+      "co": "Alnylam",
+      "mod": "siRNA",
+      "st": "Approved 2022",
+      "rev": 1.3,
+      "ry": 2024,
+      "ct": "vutrisiran"
+     },
+     {
+      "n": "Acoramidis",
+      "b": "Attruby",
+      "co": "BridgeBio",
+      "mod": "Protein stabiliser",
+      "st": "Approved 2024",
+      "rev": 0.1,
+      "ry": 2025,
+      "ct": "acoramidis"
+     },
+     {
+      "n": "Nexiguran ziclumeran (NTLA-2001)",
+      "b": "—",
+      "co": "Intellia / Regeneron",
+      "mod": "In-vivo CRISPR knockout",
+      "st": "Phase 3",
+      "rev": null,
+      "ry": null,
+      "ct": "NTLA-2001"
+     }
+    ]
+   },
+   {
+    "k": "Cardiac myosin",
+    "lvl": "Protein (the motor itself)",
+    "sub": "The contractile motor, which in hypertrophic cardiomyopathy squeezes too hard",
+    "bio": "Rather than blocking a signal, the drug tunes the motor's duty cycle down — the first time a sarcomere protein was drugged directly.",
+    "pq": "mavacamten cardiac myosin inhibitor obstructive hypertrophic cardiomyopathy EXPLORER randomized",
+    "drugs": [
+     {
+      "n": "Mavacamten",
+      "b": "Camzyos",
+      "co": "Bristol Myers Squibb",
+      "mod": "Myosin inhibitor",
+      "st": "Approved 2022",
+      "rev": 0.6,
+      "ry": 2024,
+      "ct": "mavacamten"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "d": "Cystic fibrosis",
+  "g": "Rare / genetic",
+  "note": "One gene, one protein, and the best case ever made that fixing the defect beats treating the symptoms.",
+  "t": [
+   {
+    "k": "CFTR",
+    "lvl": "Protein (from a mutated gene)",
+    "sub": "A chloride channel that misfolds or fails to open, depending on the mutation",
+    "bio": "The drugs do not replace the gene: they chaperone the faulty protein to the surface and hold the gate open. Median predicted survival has moved by decades.",
+    "pq": "elexacaftor tezacaftor ivacaftor CFTR modulator cystic fibrosis randomized",
+    "drugs": [
+     {
+      "n": "Elexacaftor/tezacaftor/ivacaftor",
+      "b": "Trikafta / Kaftrio",
+      "co": "Vertex",
+      "mod": "Corrector + potentiator small molecules",
+      "st": "Approved 2019",
+      "rev": 10.2,
+      "ry": 2024,
+      "ct": "elexacaftor tezacaftor ivacaftor"
+     },
+     {
+      "n": "Vanzacaftor triple",
+      "b": "Alyftrek",
+      "co": "Vertex",
+      "mod": "Next-generation modulator",
+      "st": "Approved 2024",
+      "rev": null,
+      "ry": null,
+      "ct": "vanzacaftor"
+     },
+     {
+      "n": "Ivacaftor",
+      "b": "Kalydeco",
+      "co": "Vertex",
+      "mod": "Channel potentiator",
+      "st": "Approved 2012",
+      "rev": 0.6,
+      "ry": 2024,
+      "ct": "ivacaftor"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "d": "Sickle cell disease",
+  "g": "Rare / genetic",
+  "note": "The first disease ever traced to a single DNA letter — and the first cured by editing one.",
+  "t": [
+   {
+    "k": "BCL11A enhancer",
+    "lvl": "DNA (a regulatory switch, cut deliberately)",
+    "sub": "Disabling the switch that silences foetal haemoglobin after birth",
+    "bio": "Rather than repair the sickle mutation, CRISPR cuts the off-switch for the foetal gene, so the patient makes healthy haemoglobin they stopped making as a baby.",
+    "pq": "exagamglogene autotemcel CRISPR BCL11A sickle cell disease trial",
+    "drugs": [
+     {
+      "n": "Exagamglogene autotemcel",
+      "b": "Casgevy",
+      "co": "Vertex / CRISPR Therapeutics",
+      "mod": "Ex-vivo CRISPR gene editing",
+      "st": "Approved 2023",
+      "rev": 0.05,
+      "ry": 2025,
+      "ct": "exagamglogene autotemcel"
+     }
+    ]
+   },
+   {
+    "k": "HBB (β-globin gene)",
+    "lvl": "Gene (added back by a virus)",
+    "sub": "Delivering a working copy of the globin gene into the patient's own stem cells",
+    "bio": "The other half of the 2023 pair: gene addition rather than gene editing, for the same disease, approved the same week.",
+    "pq": "lovotibeglogene autotemcel gene therapy sickle cell disease",
+    "drugs": [
+     {
+      "n": "Lovotibeglogene autotemcel",
+      "b": "Lyfgenia",
+      "co": "bluebird bio",
+      "mod": "Lentiviral gene therapy",
+      "st": "Approved 2023",
+      "rev": null,
+      "ry": null,
+      "ct": "lovotibeglogene autotemcel"
+     }
+    ]
+   },
+   {
+    "k": "Pyruvate kinase (PKR)",
+    "lvl": "Protein (metabolic enzyme)",
+    "sub": "Activating an enzyme to make red cells less likely to sickle",
+    "bio": "A pill rather than a transplant — far less effective than editing, but available to patients who cannot face months in hospital.",
+    "pq": "mitapivat etavopivat pyruvate kinase activator sickle cell disease randomized",
+    "drugs": [
+     {
+      "n": "Mitapivat",
+      "b": "Pyrukynd",
+      "co": "Agios",
+      "mod": "PK activator",
+      "st": "Approved 2022 (PK deficiency)",
+      "rev": 0.04,
+      "ry": 2024,
+      "ct": "mitapivat"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "d": "HIV",
+  "g": "Infectious",
+  "note": "A virus turned into a chronic condition, and now into something preventable with two injections a year.",
+  "t": [
+   {
+    "k": "HIV capsid (CA)",
+    "lvl": "Viral protein (structural)",
+    "sub": "The shell that protects and delivers the viral genome",
+    "bio": "The capsid was thought too static to drug; lenacapavir binds it at multiple stages and lasts six months, which in prevention trials gave essentially complete protection.",
+    "pq": "lenacapavir capsid inhibitor HIV prevention PURPOSE randomized",
+    "drugs": [
+     {
+      "n": "Lenacapavir",
+      "b": "Sunlenca / Yeztugo",
+      "co": "Gilead",
+      "mod": "Capsid inhibitor (6-monthly injection)",
+      "st": "Approved 2022; prevention 2025",
+      "rev": 0.1,
+      "ry": 2025,
+      "ct": "lenacapavir"
+     }
+    ]
+   },
+   {
+    "k": "Integrase",
+    "lvl": "Viral enzyme (protein)",
+    "sub": "The enzyme that stitches viral DNA into the human genome",
+    "bio": "Integrase inhibitors are the backbone of modern therapy: one daily pill, viral load undetectable, transmission effectively zero.",
+    "pq": "bictegravir dolutegravir integrase strand transfer inhibitor HIV randomized",
+    "drugs": [
+     {
+      "n": "Bictegravir (in Biktarvy)",
+      "b": "Biktarvy",
+      "co": "Gilead",
+      "mod": "Integrase inhibitor combination",
+      "st": "Approved 2018",
+      "rev": 13.4,
+      "ry": 2024,
+      "ct": "bictegravir"
+     },
+     {
+      "n": "Dolutegravir",
+      "b": "Tivicay / Dovato",
+      "co": "ViiV (GSK)",
+      "mod": "Integrase inhibitor",
+      "st": "Approved 2013",
+      "rev": 3.0,
+      "ry": 2024,
+      "ct": "dolutegravir"
+     },
+     {
+      "n": "Cabotegravir",
+      "b": "Apretude / Cabenuva",
+      "co": "ViiV (GSK)",
+      "mod": "Long-acting injectable",
+      "st": "Approved 2021",
+      "rev": 1.0,
+      "ry": 2024,
+      "ct": "cabotegravir"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "d": "Spinal muscular atrophy and Duchenne",
+  "g": "Rare / genetic",
+  "note": "Where RNA splicing and gene delivery first changed a child's prognosis outright.",
+  "t": [
+   {
+    "k": "SMN2 pre-mRNA splicing",
+    "lvl": "RNA",
+    "sub": "Redirecting how a backup gene is spliced so it makes full-length protein",
+    "bio": "The patient already has a near-identical spare gene that is mis-spliced; an oligonucleotide or a small molecule forces the correct exon back in.",
+    "pq": "nusinersen risdiplam SMN2 splicing spinal muscular atrophy randomized",
+    "drugs": [
+     {
+      "n": "Risdiplam",
+      "b": "Evrysdi",
+      "co": "Roche / PTC",
+      "mod": "Oral splicing modifier",
+      "st": "Approved 2020",
+      "rev": 1.6,
+      "ry": 2024,
+      "ct": "risdiplam"
+     },
+     {
+      "n": "Nusinersen",
+      "b": "Spinraza",
+      "co": "Biogen / Ionis",
+      "mod": "Antisense oligonucleotide",
+      "st": "Approved 2016",
+      "rev": 1.6,
+      "ry": 2024,
+      "ct": "nusinersen"
+     },
+     {
+      "n": "Onasemnogene abeparvovec",
+      "b": "Zolgensma",
+      "co": "Novartis",
+      "mod": "AAV gene replacement",
+      "st": "Approved 2019",
+      "rev": 1.2,
+      "ry": 2024,
+      "ct": "onasemnogene abeparvovec"
+     }
+    ]
+   },
+   {
+    "k": "Dystrophin (DMD gene)",
+    "lvl": "Gene / RNA (exon skipping)",
+    "sub": "The largest human gene; too big to deliver, so it is shortened or skipped",
+    "bio": "Micro-dystrophin gene therapy and exon-skipping oligonucleotides both deliver an abbreviated protein — real benefit is still contested, and safety deaths in 2025 forced label changes.",
+    "pq": "delandistrogene moxeparvovec eteplirsen Duchenne muscular dystrophy randomized",
+    "drugs": [
+     {
+      "n": "Delandistrogene moxeparvovec",
+      "b": "Elevidys",
+      "co": "Sarepta / Roche",
+      "mod": "AAV micro-dystrophin gene therapy",
+      "st": "Approved 2023",
+      "rev": 0.8,
+      "ry": 2024,
+      "ct": "delandistrogene moxeparvovec"
+     },
+     {
+      "n": "Eteplirsen",
+      "b": "Exondys 51",
+      "co": "Sarepta",
+      "mod": "Exon-skipping oligonucleotide",
+      "st": "Approved 2016",
+      "rev": 0.6,
+      "ry": 2024,
+      "ct": "eteplirsen"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "d": "Asthma, COPD and atopic disease",
+  "g": "Immune / inflammatory",
+  "note": "One cytokine axis explained eczema, asthma and nasal polyps at once.",
+  "t": [
+   {
+    "k": "IL-4Rα (IL-4/IL-13)",
+    "lvl": "Protein (cytokine receptor)",
+    "sub": "The shared receptor of the two type-2 inflammation signals",
+    "bio": "Blocking one receptor shuts down two cytokines, which is why the same antibody works in eczema, asthma, polyps, oesophagitis and now COPD.",
+    "pq": "dupilumab IL-4 receptor alpha atopic dermatitis asthma COPD randomized",
+    "drugs": [
+     {
+      "n": "Dupilumab",
+      "b": "Dupixent",
+      "co": "Sanofi / Regeneron",
+      "mod": "Anti-IL-4Rα antibody",
+      "st": "Approved 2017",
+      "rev": 18.1,
+      "ry": 2025,
+      "ct": "dupilumab"
+     }
+    ]
+   },
+   {
+    "k": "TSLP",
+    "lvl": "Protein (epithelial alarm signal)",
+    "sub": "The alarm the airway lining raises before inflammation starts",
+    "bio": "Acting above the branch point means it helps asthma patients whose inflammation is not the type-2 kind — the group earlier biologics missed.",
+    "pq": "tezepelumab TSLP severe asthma NAVIGATOR randomized",
+    "drugs": [
+     {
+      "n": "Tezepelumab",
+      "b": "Tezspire",
+      "co": "AstraZeneca / Amgen",
+      "mod": "Anti-TSLP antibody",
+      "st": "Approved 2021",
+      "rev": 0.9,
+      "ry": 2024,
+      "ct": "tezepelumab"
+     }
+    ]
+   },
+   {
+    "k": "IL-5",
+    "lvl": "Protein (cytokine)",
+    "sub": "The growth factor for eosinophils",
+    "bio": "Count the eosinophils, predict the response: one of the cleanest biomarker-to-biologic matches outside oncology.",
+    "pq": "mepolizumab benralizumab IL-5 eosinophilic asthma COPD randomized",
+    "drugs": [
+     {
+      "n": "Mepolizumab",
+      "b": "Nucala",
+      "co": "GSK",
+      "mod": "Anti-IL-5 antibody",
+      "st": "Approved 2015",
+      "rev": 1.9,
+      "ry": 2024,
+      "ct": "mepolizumab"
+     },
+     {
+      "n": "Benralizumab",
+      "b": "Fasenra",
+      "co": "AstraZeneca",
+      "mod": "Anti-IL-5Rα antibody",
+      "st": "Approved 2017",
+      "rev": 1.6,
+      "ry": 2024,
+      "ct": "benralizumab"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "d": "Autoimmune disease (psoriasis, IBD, arthritis, lupus)",
+  "g": "Immune / inflammatory",
+  "note": "The largest drug market after obesity — and the place CAR-T is being re-aimed.",
+  "t": [
+   {
+    "k": "TNF-α",
+    "lvl": "Protein (cytokine)",
+    "sub": "The first inflammatory cytokine successfully blocked",
+    "bio": "Adalimumab was the best-selling drug in history before biosimilars; the class made remission a realistic goal in arthritis and Crohn's.",
+    "pq": "adalimumab infliximab tumour necrosis factor rheumatoid arthritis Crohn randomized",
+    "drugs": [
+     {
+      "n": "Adalimumab",
+      "b": "Humira",
+      "co": "AbbVie / biosimilars",
+      "mod": "Anti-TNF antibody",
+      "st": "Approved 2002",
+      "rev": 9.0,
+      "ry": 2024,
+      "ct": "adalimumab"
+     },
+     {
+      "n": "Infliximab",
+      "b": "Remicade",
+      "co": "J&J / biosimilars",
+      "mod": "Anti-TNF antibody",
+      "st": "Approved 1998",
+      "rev": 0.6,
+      "ry": 2024,
+      "ct": "infliximab"
+     }
+    ]
+   },
+   {
+    "k": "IL-23 (p19)",
+    "lvl": "Protein (cytokine)",
+    "sub": "The signal that maintains the Th17 cells driving psoriasis and Crohn's",
+    "bio": "Selective p19 blockade beat broader IL-12/23 blockade and anti-TNF head-to-head — a case where narrowing the target improved the drug.",
+    "pq": "risankizumab guselkumab interleukin-23 p19 psoriasis Crohn disease randomized",
+    "drugs": [
+     {
+      "n": "Risankizumab",
+      "b": "Skyrizi",
+      "co": "AbbVie",
+      "mod": "Anti-IL-23 p19 antibody",
+      "st": "Approved 2019",
+      "rev": 11.7,
+      "ry": 2024,
+      "ct": "risankizumab"
+     },
+     {
+      "n": "Guselkumab",
+      "b": "Tremfya",
+      "co": "Johnson & Johnson",
+      "mod": "Anti-IL-23 p19 antibody",
+      "st": "Approved 2017",
+      "rev": 3.8,
+      "ry": 2024,
+      "ct": "guselkumab"
+     },
+     {
+      "n": "Ustekinumab",
+      "b": "Stelara",
+      "co": "J&J / biosimilars",
+      "mod": "Anti-IL-12/23 antibody",
+      "st": "Approved 2009",
+      "rev": 10.4,
+      "ry": 2024,
+      "ct": "ustekinumab"
+     }
+    ]
+   },
+   {
+    "k": "JAK1 / JAK-STAT",
+    "lvl": "Protein (intracellular kinase)",
+    "sub": "The relay that dozens of cytokine receptors all pass through",
+    "bio": "A pill instead of an injection, at the cost of a boxed warning: blocking a shared hub inevitably touches more than the intended signal.",
+    "pq": "upadacitinib tofacitinib JAK inhibitor rheumatoid arthritis safety randomized",
+    "drugs": [
+     {
+      "n": "Upadacitinib",
+      "b": "Rinvoq",
+      "co": "AbbVie",
+      "mod": "JAK1 inhibitor",
+      "st": "Approved 2019",
+      "rev": 6.0,
+      "ry": 2024,
+      "ct": "upadacitinib"
+     },
+     {
+      "n": "Tofacitinib",
+      "b": "Xeljanz",
+      "co": "Pfizer",
+      "mod": "Pan-JAK inhibitor",
+      "st": "Approved 2012",
+      "rev": 0.8,
+      "ry": 2024,
+      "ct": "tofacitinib"
+     }
+    ]
+   },
+   {
+    "k": "α4β7 integrin",
+    "lvl": "Protein (gut-homing receptor)",
+    "sub": "The address code that sends lymphocytes to the intestine",
+    "bio": "Blocking the postcode rather than the cytokine keeps immunosuppression inside the gut.",
+    "pq": "vedolizumab alpha4beta7 integrin ulcerative colitis Crohn randomized",
+    "drugs": [
+     {
+      "n": "Vedolizumab",
+      "b": "Entyvio",
+      "co": "Takeda",
+      "mod": "Anti-α4β7 antibody",
+      "st": "Approved 2014",
+      "rev": 5.4,
+      "ry": 2024,
+      "ct": "vedolizumab"
+     }
+    ]
+   },
+   {
+    "k": "CD19 (B-cell reset)",
+    "lvl": "Cell-surface antigen",
+    "sub": "Cancer's CAR-T, aimed at autoimmune B cells",
+    "bio": "Deleting B cells deeply enough that they regrow naive has put severe lupus into drug-free remission in small series — the most watched idea in immunology right now.",
+    "pq": "CD19 CAR T-cell therapy systemic lupus erythematosus autoimmune remission",
+    "drugs": [
+     {
+      "n": "Obecabtagene / investigational CD19 CAR-T",
+      "b": "—",
+      "co": "Novartis, BMS, Kyverna, Cabaletta",
+      "mod": "CAR-T cell therapy",
+      "st": "Phase 1/2",
+      "rev": null,
+      "ry": null,
+      "ct": "CD19 CAR T lupus"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "d": "Multiple sclerosis",
+  "g": "Neuro-immune",
+  "note": "B cells, not T cells — a target the field got wrong for thirty years.",
+  "t": [
+   {
+    "k": "CD20 (B cells)",
+    "lvl": "Cell-surface antigen",
+    "sub": "Depleting B cells slows both relapses and progression",
+    "bio": "The trial that worked in primary progressive MS overturned the assumption that the disease was T-cell driven.",
+    "pq": "ocrelizumab ofatumumab CD20 multiple sclerosis randomized progression",
+    "drugs": [
+     {
+      "n": "Ocrelizumab",
+      "b": "Ocrevus",
+      "co": "Roche",
+      "mod": "Anti-CD20 antibody",
+      "st": "Approved 2017",
+      "rev": 6.7,
+      "ry": 2024,
+      "ct": "ocrelizumab"
+     },
+     {
+      "n": "Ofatumumab",
+      "b": "Kesimpta",
+      "co": "Novartis",
+      "mod": "Anti-CD20 antibody",
+      "st": "Approved 2020",
+      "rev": 3.2,
+      "ry": 2024,
+      "ct": "ofatumumab"
+     }
+    ]
+   },
+   {
+    "k": "BTK (in microglia)",
+    "lvl": "Protein (kinase inside the brain)",
+    "sub": "The same kinase as in leukaemia, targeted for the inflammation behind the barrier",
+    "bio": "The hope is to reach the smouldering inflammation that antibodies cannot; results so far are mixed, with liver toxicity and one clear progression signal.",
+    "pq": "tolebrutinib fenebrutinib BTK inhibitor multiple sclerosis randomized",
+    "drugs": [
+     {
+      "n": "Tolebrutinib",
+      "b": "—",
+      "co": "Sanofi",
+      "mod": "Brain-penetrant BTK inhibitor",
+      "st": "Phase 3 / filed",
+      "rev": null,
+      "ry": null,
+      "ct": "tolebrutinib"
+     },
+     {
+      "n": "Fenebrutinib",
+      "b": "—",
+      "co": "Roche",
+      "mod": "Brain-penetrant BTK inhibitor",
+      "st": "Phase 3",
+      "rev": null,
+      "ry": null,
+      "ct": "fenebrutinib"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "d": "Idiopathic pulmonary fibrosis",
+  "g": "Organ fibrosis",
+  "note": "Two drugs that slow it, none that stop it — and a target list built from genetics.",
+  "t": [
+   {
+    "k": "PDE4B",
+    "lvl": "Protein (enzyme)",
+    "sub": "An anti-inflammatory and anti-fibrotic enzyme target, selective enough to avoid the old side effects",
+    "bio": "The first new mechanism in a decade to improve lung function in phase 2; phase 3 read out in 2025.",
+    "pq": "nerandomilast PDE4B inhibitor idiopathic pulmonary fibrosis randomized",
+    "drugs": [
+     {
+      "n": "Nerandomilast",
+      "b": "Jascayd",
+      "co": "Boehringer Ingelheim",
+      "mod": "PDE4B inhibitor",
+      "st": "Approved 2025",
+      "rev": null,
+      "ry": null,
+      "ct": "nerandomilast"
+     }
+    ]
+   },
+   {
+    "k": "Receptor tyrosine kinases (PDGFR/FGFR/VEGFR)",
+    "lvl": "Protein (several kinases)",
+    "sub": "The growth factors that drive scar-forming fibroblasts",
+    "bio": "Nintedanib slows the loss of lung function by about half; it does not reverse scarring and tolerability is poor.",
+    "pq": "nintedanib pirfenidone idiopathic pulmonary fibrosis forced vital capacity randomized",
+    "drugs": [
+     {
+      "n": "Nintedanib",
+      "b": "Ofev",
+      "co": "Boehringer Ingelheim",
+      "mod": "Multi-kinase inhibitor",
+      "st": "Approved 2014",
+      "rev": 3.8,
+      "ry": 2024,
+      "ct": "nintedanib"
+     },
+     {
+      "n": "Pirfenidone",
+      "b": "Esbriet",
+      "co": "Roche / generics",
+      "mod": "Small molecule (mechanism unclear)",
+      "st": "Approved 2014",
+      "rev": 0.2,
+      "ry": 2024,
+      "ct": "pirfenidone"
+     }
+    ]
+   },
+   {
+    "k": "αvβ6 integrin / TGF-β",
+    "lvl": "Protein (latent-TGF-β activator)",
+    "sub": "The switch that releases the master fibrosis signal in the lung",
+    "bio": "Blocking TGF-β everywhere is toxic; blocking the integrin that activates it only in injured lung is the way round that.",
+    "pq": "integrin alpha-v beta-6 TGF-beta activation pulmonary fibrosis bexotegrast",
+    "drugs": [
+     {
+      "n": "Bexotegrast",
+      "b": "—",
+      "co": "Pliant Therapeutics",
+      "mod": "αvβ6/αvβ1 inhibitor",
+      "st": "Phase 2 (paused)",
+      "rev": null,
+      "ry": null,
+      "ct": "bexotegrast"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "d": "Amyotrophic lateral sclerosis",
+  "g": "Neurodegeneration",
+  "note": "The clearest proof that knowing the gene is not the same as having a drug.",
+  "t": [
+   {
+    "k": "SOD1",
+    "lvl": "RNA (the SOD1 message)",
+    "sub": "An inherited misfolding protein, in about 2% of ALS",
+    "bio": "Tofersen lowers the protein and the neurofilament marker; the clinical effect is small and arrived only after the first trial technically failed — approved on the biomarker.",
+    "pq": "tofersen SOD1 ALS antisense oligonucleotide VALOR randomized neurofilament",
+    "drugs": [
+     {
+      "n": "Tofersen",
+      "b": "Qalsody",
+      "co": "Biogen / Ionis",
+      "mod": "Antisense oligonucleotide",
+      "st": "Approved 2023",
+      "rev": 0.05,
+      "ry": 2024,
+      "ct": "tofersen"
+     }
+    ]
+   },
+   {
+    "k": "C9orf72 repeat / TDP-43",
+    "lvl": "DNA repeat and RNA-binding protein",
+    "sub": "The commonest inherited cause, and the protein that mislocalises in nearly every case",
+    "bio": "TDP-43 failure lets neurons splice in a cryptic exon; drugs that restore that splicing are the field's most promising new idea, and none is approved.",
+    "pq": "TDP-43 cryptic exon stathmin-2 ALS therapeutic C9orf72",
+    "drugs": []
+   }
+  ]
+ },
+ {
+  "d": "Chronic hepatitis B",
+  "g": "Infectious",
+  "note": "Suppressed in millions, cured in almost none — the target is the viral reservoir itself.",
+  "t": [
+   {
+    "k": "HBV surface antigen (RNA)",
+    "lvl": "RNA (viral transcripts)",
+    "sub": "Silencing viral messages to clear the antigen that exhausts the immune system",
+    "bio": "Current pills stop replication without clearing the virus; RNAi plus immune stimulation is the main route being tried to a functional cure.",
+    "pq": "bepirovirsen siRNA hepatitis B surface antigen functional cure randomized",
+    "drugs": [
+     {
+      "n": "Bepirovirsen",
+      "b": "—",
+      "co": "GSK / Ionis",
+      "mod": "Antisense oligonucleotide",
+      "st": "Phase 3",
+      "rev": null,
+      "ry": null,
+      "ct": "bepirovirsen"
+     },
+     {
+      "n": "Xalnesiran",
+      "b": "—",
+      "co": "Roche",
+      "mod": "siRNA",
+      "st": "Phase 2",
+      "rev": null,
+      "ry": null,
+      "ct": "xalnesiran"
+     }
+    ]
+   },
+   {
+    "k": "HBV polymerase",
+    "lvl": "Viral enzyme (protein)",
+    "sub": "The reverse transcriptase that copies the virus",
+    "bio": "A daily pill suppresses the virus indefinitely and cuts liver cancer risk, but it must be taken for life because the covalently closed viral DNA survives untouched.",
+    "pq": "tenofovir alafenamide entecavir chronic hepatitis B suppression hepatocellular carcinoma",
+    "drugs": [
+     {
+      "n": "Tenofovir alafenamide",
+      "b": "Vemlidy",
+      "co": "Gilead",
+      "mod": "Nucleotide analogue",
+      "st": "Approved 2016",
+      "rev": 1.1,
+      "ry": 2024,
+      "ct": "tenofovir alafenamide hepatitis B"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "d": "Major depression",
+  "g": "Psychiatric",
+  "note": "Hundreds of millions treated, almost none of it aimed at a known cause — the targets are the neurotransmitter systems we can reach, not the illness.",
+  "t": [
+   {
+    "k": "Serotonin transporter (SERT)",
+    "lvl": "Protein (transporter)",
+    "sub": "The pump SSRIs block to leave more serotonin in the synapse",
+    "bio": "Sixty per cent of patients respond to the first or second SSRI, but the effect takes weeks and the serotonin story explains neither the delay nor the illness. The class is almost entirely generic.",
+    "pq": "SSRI antidepressant efficacy meta-analysis serotonin transporter major depressive disorder",
+    "drugs": [
+     {
+      "n": "Escitalopram",
+      "b": "Lexapro",
+      "co": "generics",
+      "mod": "SSRI",
+      "st": "Approved 2002",
+      "rev": null,
+      "ry": null,
+      "ct": "escitalopram depression"
+     },
+     {
+      "n": "Vortioxetine",
+      "b": "Trintellix",
+      "co": "Lundbeck / Takeda",
+      "mod": "Multimodal serotonergic",
+      "st": "Approved 2013",
+      "rev": null,
+      "ry": null,
+      "ct": "vortioxetine depression"
+     }
+    ]
+   },
+   {
+    "k": "NMDA receptor (glutamate)",
+    "lvl": "Protein (ion-channel receptor)",
+    "sub": "The glutamate route that lifts mood in hours, not weeks",
+    "bio": "Ketamine and its S-enantiomer work in treatment-resistant depression within a day, which broke the monoamine monopoly. Dosing is in-clinic because of dissociation and abuse risk, which caps who can get it.",
+    "pq": "esketamine treatment-resistant depression randomized trial rapid antidepressant NMDA",
+    "drugs": [
+     {
+      "n": "Esketamine",
+      "b": "Spravato",
+      "co": "Johnson & Johnson",
+      "mod": "NMDA antagonist (nasal)",
+      "st": "Approved 2019",
+      "rev": 1.0,
+      "ry": 2024,
+      "ct": "esketamine depression"
+     }
+    ]
+   },
+   {
+    "k": "GABA-A receptor (neurosteroid site)",
+    "lvl": "Protein (ion-channel receptor)",
+    "sub": "A two-week course aimed at postpartum depression",
+    "bio": "Zuranolone acts on the same receptor as allopregnanolone and works within days, but the FDA approved it only for postpartum depression, not major depression at large.",
+    "pq": "zuranolone postpartum depression randomized trial neuroactive steroid GABA-A",
+    "drugs": [
+     {
+      "n": "Zuranolone",
+      "b": "Zurzuvae",
+      "co": "Biogen / Sage",
+      "mod": "Neuroactive steroid",
+      "st": "Approved 2023",
+      "rev": null,
+      "ry": null,
+      "ct": "zuranolone depression"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "d": "ADHD",
+  "g": "Psychiatric",
+  "note": "The best-working drugs in psychiatry, aimed at a circuit we can modulate but a cause we cannot name.",
+  "t": [
+   {
+    "k": "Dopamine / noradrenaline transporters (DAT, NET)",
+    "lvl": "Protein (transporters)",
+    "sub": "What every stimulant blocks or reverses",
+    "bio": "Effect sizes are the largest in psychiatry (~0.8 for stimulants), but the benefit is symptomatic, needs daily dosing, and the class is scheduled, which drives shortages and abuse concerns.",
+    "pq": "methylphenidate amphetamine ADHD efficacy network meta-analysis dopamine transporter",
+    "drugs": [
+     {
+      "n": "Lisdexamfetamine",
+      "b": "Vyvanse",
+      "co": "Takeda",
+      "mod": "Prodrug amphetamine",
+      "st": "Approved 2007",
+      "rev": null,
+      "ry": null,
+      "ct": "lisdexamfetamine ADHD"
+     },
+     {
+      "n": "Methylphenidate",
+      "b": "Concerta",
+      "co": "generics",
+      "mod": "Reuptake inhibitor",
+      "st": "Approved 2000",
+      "rev": null,
+      "ry": null,
+      "ct": "methylphenidate ADHD"
+     }
+    ]
+   },
+   {
+    "k": "Alpha-2A adrenergic receptor",
+    "lvl": "Protein (GPCR)",
+    "sub": "The non-stimulant route into prefrontal signalling",
+    "bio": "Guanfacine and viloxazine avoid scheduling and abuse liability but have roughly half the effect size of stimulants, so they are mostly add-ons or second-line.",
+    "pq": "guanfacine viloxazine ADHD non-stimulant randomized trial alpha-2A prefrontal",
+    "drugs": [
+     {
+      "n": "Viloxazine",
+      "b": "Qelbree",
+      "co": "Supernus",
+      "mod": "Non-stimulant (NET/5-HT)",
+      "st": "Approved 2021",
+      "rev": null,
+      "ry": null,
+      "ct": "viloxazine ADHD"
+     },
+     {
+      "n": "Guanfacine ER",
+      "b": "Intuniv",
+      "co": "generics",
+      "mod": "Alpha-2A agonist",
+      "st": "Approved 2009",
+      "rev": null,
+      "ry": null,
+      "ct": "guanfacine ADHD"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "d": "Schizophrenia",
+  "g": "Psychiatric",
+  "note": "Seventy years of drugs aimed at one receptor, and the symptoms that disable people most are still untouched.",
+  "t": [
+   {
+    "k": "Dopamine D2 receptor",
+    "lvl": "Protein (GPCR)",
+    "sub": "The single target every antipsychotic since 1952 has hit",
+    "bio": "D2 blockade reliably clears hallucinations and delusions and long-acting injections cut relapse, but it does nothing for negative or cognitive symptoms and causes weight gain and movement disorders.",
+    "pq": "antipsychotics schizophrenia dopamine D2 receptor occupancy efficacy meta-analysis",
+    "drugs": [
+     {
+      "n": "Paliperidone palmitate",
+      "b": "Invega Sustenna / Trinza",
+      "co": "Johnson & Johnson",
+      "mod": "Long-acting injectable D2 blocker",
+      "st": "Approved 2009",
+      "rev": 4.2,
+      "ry": 2024,
+      "ct": "paliperidone palmitate schizophrenia"
+     },
+     {
+      "n": "Aripiprazole",
+      "b": "Abilify",
+      "co": "generics",
+      "mod": "D2 partial agonist",
+      "st": "Approved 2002",
+      "rev": null,
+      "ry": null,
+      "ct": "aripiprazole schizophrenia"
+     }
+    ]
+   },
+   {
+    "k": "M1 / M4 muscarinic receptors",
+    "lvl": "Protein (GPCR)",
+    "sub": "The first non-dopamine mechanism approved in seventy years",
+    "bio": "Xanomeline-trospium treats psychosis without touching D2, so it avoids movement side effects and weight gain; whether it helps cognition and negative symptoms is what the current trials are for.",
+    "pq": "xanomeline trospium KarXT schizophrenia muscarinic randomized trial",
+    "drugs": [
+     {
+      "n": "Xanomeline-trospium",
+      "b": "Cobenfy",
+      "co": "Bristol Myers Squibb",
+      "mod": "Muscarinic agonist + peripheral blocker",
+      "st": "Approved 2024",
+      "rev": null,
+      "ry": null,
+      "ct": "xanomeline trospium schizophrenia"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "d": "Addiction (opioid, alcohol, stimulant)",
+  "g": "Psychiatric",
+  "note": "Opioid and alcohol use disorder have drugs that cut deaths; stimulant use disorder has none at all.",
+  "t": [
+   {
+    "k": "Mu-opioid receptor",
+    "lvl": "Protein (GPCR)",
+    "sub": "Occupying the receptor so neither withdrawal nor a hit gets through",
+    "bio": "Buprenorphine and methadone roughly halve all-cause mortality in opioid use disorder — among the largest effects in medicine — yet most people who need them never get a prescription.",
+    "pq": "buprenorphine methadone opioid use disorder mortality cohort retention",
+    "drugs": [
+     {
+      "n": "Buprenorphine ER",
+      "b": "Sublocade",
+      "co": "Indivior",
+      "mod": "Monthly depot partial agonist",
+      "st": "Approved 2017",
+      "rev": 0.756,
+      "ry": 2024,
+      "ct": "buprenorphine extended-release opioid use disorder"
+     },
+     {
+      "n": "Naltrexone ER",
+      "b": "Vivitrol",
+      "co": "Alkermes",
+      "mod": "Monthly depot antagonist",
+      "st": "Approved 2006",
+      "rev": 0.457,
+      "ry": 2024,
+      "ct": "naltrexone extended-release alcohol opioid"
+     }
+    ]
+   },
+   {
+    "k": "Nicotinic alpha-4 beta-2 receptor",
+    "lvl": "Protein (ion-channel receptor)",
+    "sub": "Partial agonism that blunts both craving and reward from smoking",
+    "bio": "Varenicline roughly doubles-to-triples quit rates versus placebo and is now generic, making it the cheapest large win in addiction medicine.",
+    "pq": "varenicline smoking cessation randomized trial nicotinic partial agonist efficacy",
+    "drugs": [
+     {
+      "n": "Varenicline",
+      "b": "Chantix",
+      "co": "generics",
+      "mod": "Nicotinic partial agonist",
+      "st": "Approved 2006",
+      "rev": null,
+      "ry": null,
+      "ct": "varenicline smoking cessation"
+     }
+    ]
+   }
+  ]
+ }
 ]

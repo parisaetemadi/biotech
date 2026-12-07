@@ -42,6 +42,10 @@ const COND = {
   "Alzheimer's disease": 'Alzheimer disease',
   'Amyotrophic lateral sclerosis': 'amyotrophic lateral sclerosis',
   'Chronic hepatitis B': 'hepatitis B, chronic',
+  'Major depression': 'major depressive disorder',
+  'ADHD': 'attention deficit disorder with hyperactivity',
+  'Schizophrenia': 'schizophrenia',
+  'Addiction (opioid, alcohol, stimulant)': 'opioid-related disorders OR alcoholism OR substance-related disorders',
 };
 
 async function getJSON(url, tries = 3) {
