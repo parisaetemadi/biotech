@@ -1,104 +1,20 @@
 {
-  "generatedAt": "2026-12-08T16:45:19.019Z",
+  "generatedAt": "2026-12-08T23:46:33.272Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
-      "items": [
-        {
-          "title": "Fierce Biotech Fundraising Tracker '26: Georgiamune grabs $95M series B",
-          "link": "https://www.fiercebiotech.com/biotech/fierce-biotech-fundraising-tracker-26",
-          "pubDate": "2025-12-22T15:30:00.000Z",
-          "description": "The Fierce Biotech Fundraising Tracker records venture capital rounds of $50 million or more secured by biotechs."
-        },
-        {
-          "title": "Opposition mounts as Treasury weighs sweeping US investment crackdown on China-linked drugs",
-          "link": "https://www.fiercebiotech.com/biotech/opposition-mounts-treasury-weighs-sweeping-us-investment-crackdown-china-linked-drugs",
-          "pubDate": "2026-12-08T00:43:00.000Z",
-          "description": "Lawmakers, patient advocates, venture investors, free-market groups, America’s largest drugmakers and biopharma industry organizations are pushing back against the U.S. Department of the Treasury’s proposal to extend outbound investment bans to pharmaceuticals. They warn that the draft rule threatens to stall the availability of life-saving medicines and weaken America’s life sciences leadership."
-        },
-        {
-          "title": "Jasper polishes terminated trial to plot path to FDA filing",
-          "link": "https://www.fiercebiotech.com/biotech/jasper-polishes-terminated-trial-plot-path-fda-filing",
-          "pubDate": "2026-12-08T09:29:00.000Z",
-          "description": "Jasper Therapeutics has hailed a win based on a phase 1/2 trial that it terminated last year, emboldening the biotech to target a 2027 filing for FDA approval of the stem cell transplant conditioning therapy."
-        },
-        {
-          "title": "Immunic’s Aubagio rival flunks phase 3 trials, sparking rethink and cash preservation",
-          "link": "https://www.fiercebiotech.com/biotech/immunics-aubagio-rival-flunks-phase-3-trials-sparking-rethink-and-cash-preservation",
-          "pubDate": "2026-12-08T08:01:00.000Z",
-          "description": "Two phase 3 trials of Immunic’s vidofludimus calcium have missed their primary endpoints, prompting the biotech to stop development in relapsing multiple sclerosis, review its plans in other indications and assess its strategic direction. Immunic’s stock fell 84% to $1.26 in premarket trading."
-        },
-        {
-          "title": "After ‘dropping a bomb’ in AI drug development space, Chai has Big Pharmas queuing up for deals",
-          "link": "https://www.fiercebiotech.com/biotech/many-didnt-even-believe-it-chai-adds-gilead-tie-long-list-2026-ai-collabs",
-          "pubDate": "2026-12-07T20:38:00.000Z",
-          "description": "What unites Big Pharmas like Eli Lilly, GSK, Bristol Myers Squibb, Novartis, Pfizer and Roche with immunology pioneer argenx? They all took a big sip of Chai Discovery in 2026."
-        },
-        {
-          "title": "Lilly-backed Epana launches with $118M to fuel mission to surpass ‘outdated’ autoimmune treatments",
-          "link": "https://www.fiercebiotech.com/biotech/lilly-backed-autoimmune-biotech-epana-launches-118m",
-          "pubDate": "2026-12-07T14:47:00.000Z",
-          "description": "San Francisco’s Epana, an AI-based immunology biotech, is kicking off with a $118 million investment to develop precision medicines for autoimmune and chronic inflammatory diseases."
-        },
-        {
-          "title": "‘We run this flywheel better than anyone’: Lilly CEO eyes ‘durable growth’ as obesity pipeline shines",
-          "link": "https://www.fiercebiotech.com/biotech/lilly-eyes-durable-growth-obesity-pipeline-builds-mammoth-wins",
-          "pubDate": "2026-12-07T10:17:00.000Z",
-          "description": "Eli Lilly’s exceptional growth over the last five years is just the tip of the iceberg, according to CEO David Ricks."
-        },
-        {
-          "title": "Denali's enzyme replacement therapy scales pivotal Sanfilippo test to climb closer to FDA filing",
-          "link": "https://www.fiercebiotech.com/biotech/denali-scales-pivotal-sanfilippo-test-climb-closer-fda-filing",
-          "pubDate": "2026-12-07T09:27:00.000Z",
-          "description": "A pivotal study of Denali Therapeutics’ Sanfilippo syndrome type A drug candidate has hit its primary endpoint, keeping the biotech on course to seek FDA approval next year."
-        },
-        {
-          "title": "Vistagen rounds off year of clinical failures, layoffs by mulling ‘strategic alternatives’",
-          "link": "https://www.fiercebiotech.com/biotech/vistagen-rounds-year-clinical-failures-layoffs-mulling-strategic-alternatives",
-          "pubDate": "2026-12-07T09:38:00.000Z",
-          "description": "Vistagen entered the year struggling to rebound from the first of a series of clinical setbacks for its nasal spray for social anxiety. Now, the company is ending 2026 asking some hard questions about its own future."
-        },
-        {
-          "title": "A More Responsive Approach to Clinical Trial Execution",
-          "link": "https://www.fiercebiotech.com/sponsored/rethinking-clinical-trial-execution-more-responsive-connected-approach-emerging-biopharma",
-          "pubDate": "2026-12-02T15:01:00.000Z",
-          "description": "Emerging biopharma companies need more than scientific expertise. Discover how responsive, connected delivery can help navigate trial complexity."
-        },
-        {
-          "title": "AbbVie turns to Halozyme to Enhanze the Big Pharma’s immunology pipeline",
-          "link": "https://www.fiercebiotech.com/biotech/abbvie-turns-halozyme-enhanze-big-pharmas-immunology-pipeline",
-          "pubDate": "2026-12-07T08:44:00.000Z",
-          "description": "AbbVie’s efforts to stay on the cutting edge of immunology drug development have seen the Big Pharma partner with Halozyme to develop subcutaneous therapies for a range of targets."
-        },
-        {
-          "title": "More than one answer: a look at the future of blood cancer innovation",
-          "link": "https://www.fiercebiotech.com/sponsored/more-one-answer-look-future-blood-cancer-innovation",
-          "pubDate": "2026-11-11T16:35:00.000Z",
-          "description": "In this episode of The Top Line, Dr Roxanne Ferdinand, Head of Global Medical Affairs, Oncology at Ipsen, explores how researchers turn a deeper understanding of biology into sharper scientific questions."
-        },
-        {
-          "title": "What Turns Model Intelligence Into Scientific Work",
-          "link": "https://www.fiercebiotech.com/sponsored/what-turns-model-intelligence-scientific-work",
-          "pubDate": "2026-11-23T11:02:00.000Z",
-          "description": "The model supplies intelligence. The system around it decides whether that intelligence produces science that R&amp;D can review and use."
-        },
-        {
-          "title": "AI’s Real Value in R&D Is Finishing the Hard Part of Science",
-          "link": "https://www.fiercebiotech.com/sponsored/ais-real-value-rd-finishing-hard-part-science",
-          "pubDate": "2026-11-20T14:06:00.000Z",
-          "description": "The industry has spent two years grading AI on its answers. The work that moves a pipeline asks for something more."
-        },
-        {
-          "title": "Lilly's triple-G agonist retatrutide bests blockbuster Zepbound in phase 3 weight loss head-to-head",
-          "link": "https://www.fiercebiotech.com/biotech/lillys-retatrutide-bests-zepbound-weight-loss-late-stage-head-head",
-          "pubDate": "2026-12-04T15:48:00.000Z",
-          "description": "Eli Lilly has outdone itself with the latest phase 3 weight loss data showing the triple hormone receptor agonist retatrutide topped its own obesity blockbuster Zepbound in a head-to-head study."
-        }
-      ]
+      "items": [],
+      "error": "http 403"
     },
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "Lilly's psychedelic cheek film clears Phase 2 with bigger study set for 2027",
+          "link": "https://endpoints.news/lillys-psychedelic-cheek-film-clears-phase-2-with-bigger-study-set-for-2027/",
+          "pubDate": "2026-12-08T19:27:23.000Z",
+          "description": "An experimental psychedelic drug developed by AtaiBeckley, a company that Eli Lilly acquired for $2.8 billion upfront earlier this year, has succeeded in its Phase 2 study. The treatment, known as VLS-01 ..."
+        },
         {
           "title": "Lilly outlicenses cancer drug to Andrew Lo-backed Khora Therapeutics",
           "link": "https://endpoints.news/lilly-outlicenses-cancer-drug-to-andrew-lo-backed-khora-therapeutics/",
@@ -182,18 +98,24 @@
           "link": "https://endpoints.news/denali-to-seek-accelerated-approval-for-rare-disease-drug-after-phase-1-2-win/",
           "pubDate": "2026-12-07T15:32:02.000Z",
           "description": "An experimental rare disease drug from Denali Therapeutics succeeded in a small open-label trial, the biotech said Monday morning, setting up a likely FDA submission next year. Denali said the program, known as zafinofusp alfa ..."
-        },
-        {
-          "title": "AbbVie, Genmab seek fresh review of Epkinly lymphoma data, delaying FDA filing",
-          "link": "https://endpoints.news/abbvie-genmab-seek-fresh-review-of-epkinly-lymphoma-data-delaying-fda-filing/",
-          "pubDate": "2026-12-07T11:48:44.000Z",
-          "description": "AbbVie and Genmab said Friday they are pushing back a planned filing for Epkinly in a certain type of blood cancer so they can order a new review of registrational data following “feedback” from the ..."
         }
       ]
     },
     "statnews": {
       "name": "STAT News (Biotech)",
       "items": [
+        {
+          "title": "STAT+: French biotech Inventiva says data on closely watched MASH treatment ‘cannot be reliably interpreted’",
+          "link": "https://www.statnews.com/2026/12/08/inventiva-mash-lanifibranor-clinical-trial-failure/?utm_campaign=rss",
+          "pubDate": "2026-12-08T22:12:45.000Z",
+          "description": "The biotech Inventiva said data from a closely watched trial of its liver disease drug “cannot be reliably interpreted,” throwing its plans for the medicine into disarray."
+        },
+        {
+          "title": "STAT+: How a MAHA nonprofit got $1 million from the rural hospital fund",
+          "link": "https://www.statnews.com/2026/12/08/congress-deal-to-avoid-shutdown-maha-nonprofit-dc-diagnosis/?utm_campaign=rss",
+          "pubDate": "2026-12-08T17:08:59.000Z",
+          "description": "Congress is racing to avoid a shutdown, and how a little-known MAHA nonprofit got a piece of the rural health fund."
+        },
         {
           "title": "STAT+: Treeline Biosciences, biotech’s silent unicorn, speaks at last",
           "link": "https://www.statnews.com/2026/12/08/treeline-biosciences-cancer-biotech-merger-interview/?utm_campaign=rss",
@@ -271,24 +193,18 @@
           "link": "https://www.statnews.com/2026/12/01/biotech-news-fda-sees-candel-prostate-cancer-data-as-insufficient/?utm_campaign=rss",
           "pubDate": "2026-12-01T14:09:06.000Z",
           "description": "The FDA told Candel Therapeutics that the company's proposed application for its prostate cancer drug is insufficient. Here's why."
-        },
-        {
-          "title": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs",
-          "link": "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss",
-          "pubDate": "2026-11-30T15:05:28.000Z",
-          "description": "BioNTech has hired GSK’s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer."
-        },
-        {
-          "title": "STAT+: Particle accelerator sales on the rise",
-          "link": "https://www.statnews.com/2026/11/30/biotech-news-particle-accelerator-sales-on-the-rise/?utm_campaign=rss",
-          "pubDate": "2026-11-30T14:41:07.000Z",
-          "description": "Ion Beam Applications is already making money on the radiopharma boom by selling the machines that make the isotopes:"
         }
       ]
     },
     "biopharmadive": {
       "name": "BioPharma Dive",
       "items": [
+        {
+          "title": "J&J, with latest sales forecast, asks investors to think long-term",
+          "link": "https://www.biopharmadive.com/news/johnson-johnson-2027-pharmaceutical-sales-revenue-outlook/876666/",
+          "pubDate": "2026-12-08T17:10:54.000Z",
+          "description": "The pharma giant&rsquo;s 2027 outlook fell short of expectations. But J&amp;J projects faster growth afterwards, fueled by 17 medicines it believes can top $5 billion in annual sales."
+        },
         {
           "title": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds",
           "link": "https://www.biopharmadive.com/news/medicare-glp1-bridge-program-wegovy-zepbound-foundayo/876528/",
@@ -342,18 +258,42 @@
           "link": "https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410/",
           "pubDate": "2026-12-04T16:09:00.000Z",
           "description": "The latest installment in BioPharma Dive&rsquo;s visualization-focused series examines the unprecedented level of turnover within the FDA&rsquo;s highest ranks."
-        },
-        {
-          "title": "Google deepens clinical AI push with new open model for developers",
-          "link": "https://www.biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399/",
-          "pubDate": "2026-12-04T14:10:00.000Z",
-          "description": "Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools."
         }
       ]
     },
     "gen": {
       "name": "GEN",
       "items": [
+        {
+          "title": "Organ Chip Models Human Fallopian Tube for Preclinical Contraceptive Testing",
+          "link": "https://www.genengnews.com/topics/drug-discovery/organ-chip-models-human-fallopian-tube-for-preclinical-contraceptive-testing/",
+          "pubDate": "2026-12-08T22:35:44.000Z",
+          "description": "Wyss Institute researchers built a human fallopian tube chip to study sperm behavior and screen non-hormonal contraceptives for efficacy and tissue safety. The post Organ Chip Models Human Fallopian Tube for Preclinical Contraceptive Testing appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
+        {
+          "title": "Lab-Grown Pericytes Restore Blood-Brain Barrier in Mice, Offering Hope for Alzheimer’s Treatment",
+          "link": "https://www.genengnews.com/topics/translational-medicine/lab-grown-pericytes-restore-blood-brain-barrier-in-mice-offering-hope-for-alzheimers-treatment/",
+          "pubDate": "2026-12-08T21:10:45.000Z",
+          "description": "Researchers demonstrated that iPSC-derived pericytes have similar molecular machinery to cultured primary human brain pericytes, with mouse studies indicating that autologous iPSC-PCs may in the future be developed as cell therapies for neurological disorders conditions involving pericyte loss and BBB dysfunction. The post Lab-Grown Pericytes Restore Blood-Brain Barrier in Mice, Offering Hope for "
+        },
+        {
+          "title": "Protein Proximity Networks Uncover Disease-Specific Targets",
+          "link": "https://www.genengnews.com/multimedia/webinars/protein-proximity-networks-uncover-disease-specific-targets/",
+          "pubDate": "2026-12-08T19:47:49.000Z",
+          "description": "In this GEN webinar, Petter Brodin, MD, PhD (Karolinska Institutet and Imperial College London) will show how spatial protein organization can shed light on immune dysregulation mechanisms in monogenic and common inflammatory diseases. The post Protein Proximity Networks Uncover Disease-Specific Targets appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
+        {
+          "title": "From Complex Experiments to Connected Insight",
+          "link": "https://www.genengnews.com/multimedia/podcasts/gencast/from-complex-experiments-to-connected-insight/",
+          "pubDate": "2026-12-08T18:25:30.000Z",
+          "description": "In this GEN podcast, the third in a series, we are in conversation with Molecular Devices’ Boyd Butler, PhD. He explores what becomes possible when instruments, software, and data work together around scientists. The post From Complex Experiments to Connected Insight appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
+        {
+          "title": "Delivering Wet-Lab Data to Validate AI-Designed Antibodies at Scale with RushDATA",
+          "link": "https://www.genengnews.com/multimedia/webinars/delivering-wet-lab-data-to-validate-ai-designed-antibodies-at-scale-with-rushdata/",
+          "pubDate": "2026-12-08T17:44:19.000Z",
+          "description": "In this GEN webinar, Brady Wu, PhD, will explore how antibody discovery has evolved from hybridoma and single B-cell methods to include AI-driven de novo design. The post Delivering Wet-Lab Data to Validate AI-Designed Antibodies at Scale with RushDATA appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
         {
           "title": "Small Loop Deletions Reprogram Kinase Signaling Without Losing Catalytic Activity",
           "link": "https://www.genengnews.com/topics/drug-discovery/small-loop-deletions-reprogram-kinase-signaling-without-losing-catalytic-activity/",
@@ -383,36 +323,6 @@
           "link": "https://www.genengnews.com/topics/translational-medicine/stockwatch-after-strong-phase-iii-results-analysts-predict-billions-in-sales-for-argenxs-empasiprubart/",
           "pubDate": "2026-12-07T16:34:32.000Z",
           "description": "Argenx has released data from the 154-patient Phase III EMPASSION trial (NCT06742190) showing that empasiprubart met the study’s primary endpoint by demonstrating non-inferiority to intravenous immunoglobulin (IVIg) in grip strength. The post StockWatch: After Strong Phase III Results, Analysts Predict Billions in Sales for Argenx’s Empasiprubart appeared first on GEN - Genetic Engineering and Bio"
-        },
-        {
-          "title": "AI Combines Histology and Transcriptomics to Uncover Hidden Tumor Features",
-          "link": "https://www.genengnews.com/topics/cancer/ai-combines-histology-and-transcriptomics-to-uncover-hidden-tumor-features/",
-          "pubDate": "2026-12-04T12:18:01.000Z",
-          "description": "Dilated Spatial Context for the Tumor Microenvironment (DiSCoTME) integrates histology images with spatial transcriptomics for an approach that could help researchers investigate how local tissue environments relate to cancer behavior. The post AI Combines Histology and Transcriptomics to Uncover Hidden Tumor Features appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "How Cancer Cells Cooperate and Share Resources Required for Growth",
-          "link": "https://www.genengnews.com/topics/cancer/how-cancer-cells-cooperate-and-share-resources-required-for-growth/",
-          "pubDate": "2026-12-03T19:53:57.000Z",
-          "description": "Study showed how cancer cells can share resources required for growth directly through connections between cells, suggesting that a tumor may act as a cooperative ecosystem, and pointing to potential cancer vulnerability. The post How Cancer Cells Cooperate and Share Resources Required for Growth appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "Talus Bio Raises $14M to Scale Structure-Free AI Drug Discovery",
-          "link": "https://www.genengnews.com/topics/artificial-intelligence/talus-bio-raises-14m-to-scale-structure-free-ai-drug-discovery/",
-          "pubDate": "2026-12-03T19:52:33.000Z",
-          "description": "Talus Bio will use the funding to further develop its Ptarmigan AI models and to scale MARMOT, its proprietary proteomics platform for measuring how compounds interact with proteins. The post Talus Bio Raises $14M to Scale Structure-Free AI Drug Discovery appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "Doing More with Less: When Constraints Shape Bioprocessing Decisions",
-          "link": "https://www.genengnews.com/resources/ebooks/doing-more-with-less-when-constraints-shape-bioprocessing-decisions/",
-          "pubDate": "2026-12-03T18:31:43.000Z",
-          "description": "This eBook examines how bioprocessing teams are navigating these dynamics. It explores where emerging constraints are emerging, how different intensification strategies are being applied, and what it takes to make decisions that hold under real manufacturing conditions. The post Doing More with Less: When Constraints Shape Bioprocessing Decisions appeared first on GEN - Genetic Engineering and Bio"
-        },
-        {
-          "title": "How Dopamine Modulates Body Movement in Mice May Provide Insights into Parkinson’s",
-          "link": "https://www.genengnews.com/topics/translational-medicine/how-dopamine-modulates-body-movement-in-mice-may-provide-insights-into-parkinsons/",
-          "pubDate": "2026-12-02T20:59:04.000Z",
-          "description": "A study in mice found that dopamine can adjust the speed of movement in response to changing circumstances, providing insights that could help better understand movement disorders such as Parkinson’s disease, where changes in dopamine activity can lead to either too much or too little movement. The post How Dopamine Modulates Body Movement in Mice May Provide Insights into Parkinson’s appeared fir"
         }
       ]
     },
