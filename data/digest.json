@@ -1,34 +1,40 @@
 {
-  "generatedAt": "2026-12-07T17:02:00.050Z",
-  "date": "2026-12-07",
+  "generatedAt": "2026-12-08T02:32:54.928Z",
+  "date": "2026-12-08",
   "counts": {
     "headlines": 77,
-    "stories": 70,
+    "stories": 71,
     "sources": 6,
     "multiOutlet": 5
   },
   "window": {
     "from": "2026-11-11T16:35:00.000Z",
-    "to": "2026-12-07T16:48:21.000Z"
+    "to": "2026-12-07T23:26:35.000Z"
   },
   "buckets": [
     {
       "id": "other",
       "label": "Everything else",
       "count": 20,
-      "share": 29
+      "share": 28
     },
     {
       "id": "readout",
       "label": "Trial data",
-      "count": 16,
-      "share": 23
+      "count": 17,
+      "share": 24
     },
     {
       "id": "regulatory",
       "label": "Regulatory",
-      "count": 13,
-      "share": 19
+      "count": 12,
+      "share": 17
+    },
+    {
+      "id": "deal",
+      "label": "Deals & M&A",
+      "count": 7,
+      "share": 10
     },
     {
       "id": "people",
@@ -39,12 +45,6 @@
     {
       "id": "funding",
       "label": "Funding & IPOs",
-      "count": 6,
-      "share": 9
-    },
-    {
-      "id": "deal",
-      "label": "Deals & M&A",
       "count": 5,
       "share": 7
     },
@@ -65,7 +65,7 @@
     {
       "title": "Lilly's triple-G agonist retatrutide bests blockbuster Zepbound in phase 3 weight loss head-to-head",
       "link": "https://www.fiercebiotech.com/biotech/lillys-retatrutide-bests-zepbound-weight-loss-late-stage-head-head",
-      "pubDate": "2026-12-07T16:36:00.000Z",
+      "pubDate": "2026-12-07T15:07:50.000Z",
       "summary": "Eli Lilly has outdone itself with the latest phase 3 weight loss data showing the triple hormone receptor agonist retatrutide topped its own obesity blockbuster Zepbound in a head-to-head study.",
       "source": "Fierce Biotech",
       "bucket": "readout",
@@ -77,7 +77,6 @@
         "Eli Lilly"
       ],
       "outlets": [
-        "BioPharma Dive",
         "STAT News (Biotech)",
         "Endpoints News",
         "Fierce Biotech"
@@ -89,17 +88,39 @@
           "source": "STAT News (Biotech)"
         },
         {
-          "title": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
-          "link": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
-          "source": "BioPharma Dive"
-        },
-        {
           "title": "Lilly builds case for obesity drug retatrutide with head-to-head win against Zepbound",
           "link": "https://endpoints.news/lilly-builds-case-for-obesity-drug-retatrutide-with-head-to-head-win-against-zepbound/",
           "source": "Endpoints News"
         }
       ],
-      "score": 14
+      "score": 11
+    },
+    {
+      "title": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
+      "link": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
+      "pubDate": "2026-12-07T19:44:35.000Z",
+      "summary": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing new obesity treatments that have longer-lasting effects.",
+      "source": "BioPharma Dive",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Eli Lilly"
+      ],
+      "outlets": [
+        "STAT News (Biotech)",
+        "BioPharma Dive"
+      ],
+      "merged": [
+        {
+          "title": "Eli Lilly to advance monthly obesity drug to late-stage trials",
+          "link": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/?utm_campaign=rss",
+          "source": "STAT News (Biotech)"
+        }
+      ],
+      "score": 8
     },
     {
       "title": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’",
@@ -183,38 +204,13 @@
       ],
       "merged": [],
       "score": 6
-    },
-    {
-      "title": "Top biotech deals in November 2026",
-      "link": "https://www.labiotech.eu/trends-news/biotech-deals-november-2026/",
-      "pubDate": "2026-12-04T14:00:00.000Z",
-      "summary": "November saw fewer deals in the biotech space but also the priciest pharma acquisition, Sanofi’s $41 billion takeover of Insmed. The post Top biotech deals in November 2026 appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu.",
-      "source": "Labiotech",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$41 billion",
-        "currency": "$",
-        "usdM": 41000
-      },
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Insmed",
-        "Sanofi"
-      ],
-      "outlets": [
-        "Labiotech"
-      ],
-      "merged": [],
-      "score": 6
     }
   ],
   "stories": [
     {
       "title": "Lilly's triple-G agonist retatrutide bests blockbuster Zepbound in phase 3 weight loss head-to-head",
       "link": "https://www.fiercebiotech.com/biotech/lillys-retatrutide-bests-zepbound-weight-loss-late-stage-head-head",
-      "pubDate": "2026-12-07T16:36:00.000Z",
+      "pubDate": "2026-12-07T15:07:50.000Z",
       "summary": "Eli Lilly has outdone itself with the latest phase 3 weight loss data showing the triple hormone receptor agonist retatrutide topped its own obesity blockbuster Zepbound in a head-to-head study.",
       "source": "Fierce Biotech",
       "bucket": "readout",
@@ -226,7 +222,6 @@
         "Eli Lilly"
       ],
       "outlets": [
-        "BioPharma Dive",
         "STAT News (Biotech)",
         "Endpoints News",
         "Fierce Biotech"
@@ -238,17 +233,39 @@
           "source": "STAT News (Biotech)"
         },
         {
-          "title": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
-          "link": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
-          "source": "BioPharma Dive"
-        },
-        {
           "title": "Lilly builds case for obesity drug retatrutide with head-to-head win against Zepbound",
           "link": "https://endpoints.news/lilly-builds-case-for-obesity-drug-retatrutide-with-head-to-head-win-against-zepbound/",
           "source": "Endpoints News"
         }
       ],
-      "score": 14
+      "score": 11
+    },
+    {
+      "title": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
+      "link": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
+      "pubDate": "2026-12-07T19:44:35.000Z",
+      "summary": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing new obesity treatments that have longer-lasting effects.",
+      "source": "BioPharma Dive",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Eli Lilly"
+      ],
+      "outlets": [
+        "STAT News (Biotech)",
+        "BioPharma Dive"
+      ],
+      "merged": [
+        {
+          "title": "Eli Lilly to advance monthly obesity drug to late-stage trials",
+          "link": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/?utm_campaign=rss",
+          "source": "STAT News (Biotech)"
+        }
+      ],
+      "score": 8
     },
     {
       "title": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’",
@@ -387,29 +404,42 @@
       "score": 6
     },
     {
-      "title": "5 Signs the Life Sciences Real Estate Market Is Starting to Turn the Corner",
-      "link": "https://www.genengnews.com/topics/drug-discovery/5-signs-the-life-sciences-real-estate-market-is-starting-to-turn-the-corner/",
-      "pubDate": "2026-12-04T10:28:00.000Z",
-      "summary": "Companies were actively seeking approximately 13.3 million square feet of lab/R&D space across the nation’s top 13 life sciences clusters by the end of Q3, representing a nearly 2.8 million-square-foot increase from the prior quarter.",
-      "source": "GEN",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
+      "title": "FDA's Brenner vows to be 'relentless advocate' for staff",
+      "link": "https://endpoints.news/fdas-brenner-vows-to-be-relentless-advocate-for-staff/",
+      "pubDate": "2026-12-07T18:02:10.000Z",
+      "summary": "New Acting FDA Commissioner Sara Brenner pledged to listen to staff and push for support to help them do their jobs in her first communication to the agency on Monday.",
+      "source": "Endpoints News",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
       "money": null,
       "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
-        "Fierce Biotech",
-        "GEN"
+        "Endpoints News"
       ],
-      "merged": [
-        {
-          "title": "'The Top Line': What went down at London Life Sciences Week?",
-          "link": "https://www.fiercebiotech.com/biotech/top-line-what-went-down-london-life-sciences-week",
-          "source": "Fierce Biotech"
-        }
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "#ASH26: Roche’s lukewarm Lunsumio benefit in lymphoma; Novo’s sickle cell drug stumbles on fatigue",
+      "link": "https://endpoints.news/ash26-roches-lukewarm-lunsumio-benefit-in-lymphoma-novos-sickle-cell-drug-stumbles-on-fatigue/",
+      "pubDate": "2026-12-07T17:42:57.000Z",
+      "summary": "The American Society of Hematology published late-breaking abstracts on Monday ahead of its annual congress later this week in New Orleans. The abstracts included the first numbers from a Phase 3 trial of Lunsumio in ...",
+      "source": "Endpoints News",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": "Phase 3",
+      "companies": [
+        "Roche"
       ],
-      "score": 6
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
     },
     {
       "title": "StockWatch: After Strong Phase III Results, Analysts Predict Billions in Sales for Argenx’s Empasiprubart",
@@ -698,44 +728,6 @@
       "score": 5
     },
     {
-      "title": "Ono's Deciphera wins FDA's first approval for rare CNS cancer",
-      "link": "https://endpoints.news/onos-deciphera-wins-fdas-first-approval-for-rare-cns-cancer/",
-      "pubDate": "2026-12-03T18:40:31.000Z",
-      "summary": "Patients in the US with a rare brain cancer will now have a specific treatment for their condition thanks to an FDA accelerated approval on Thursday. The agency greenlit Ono Pharma's Velexbru (tirabrutinib) for adults ...",
-      "source": "Endpoints News",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "GSK launches Shingrix study on CV events; Ono plans Ph3 despite Alzheimer's miss",
-      "link": "https://endpoints.news/gsk-launches-shingrix-study-on-cv-events-ono-plans-ph3-despite-alzheimers-miss/",
-      "pubDate": "2026-12-03T16:16:44.000Z",
-      "summary": "Plus news about Ardelyx, MaaT Pharma, Fairmount Funds and Crescent Biopharma. GSK starts Phase 3 cardiovascular events trial for Shingrix: The UK drugmaker plans to enroll over 16,000 people across more than 25 countries for ...",
-      "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": "Phase 3",
-      "companies": [
-        "GSK"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
       "link": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
       "pubDate": "2026-12-03T15:57:00.000Z",
@@ -751,34 +743,6 @@
       ],
       "outlets": [
         "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Shanghai's JeYou, partner to GSK's RAPT, raises $255M for 40-drug pipeline",
-      "link": "https://endpoints.news/shanghais-jeyou-partner-to-gsks-rapt-raises-255m-for-40-drug-pipeline/",
-      "pubDate": "2026-12-03T14:53:27.000Z",
-      "summary": "JeYou Pharmaceuticals has raised a 1.7 billion Chinese Yuan (about $255 million) Series B to advance its pipeline of more than 40 assets, including at least 10 that are already in the clinic and one ...",
-      "source": "Endpoints News",
-      "bucket": "funding",
-      "bucketLabel": "Funding & IPOs",
-      "money": {
-        "raw": "$255M",
-        "currency": "$",
-        "usdM": 255
-      },
-      "titleMoney": {
-        "raw": "$255M",
-        "currency": "$",
-        "usdM": 255
-      },
-      "phase": null,
-      "companies": [
-        "GSK"
-      ],
-      "outlets": [
-        "Endpoints News"
       ],
       "merged": [],
       "score": 5
@@ -979,24 +943,6 @@
       "score": 5
     },
     {
-      "title": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
-      "link": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss",
-      "pubDate": "2026-11-30T09:30:00.000Z",
-      "summary": "FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya.",
-      "source": "STAT News (Biotech)",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "PerturbAI and OpenAI turn CRISPR data into drug targets",
       "link": "https://www.labiotech.eu/podcast/perturbai-and-openai-turn-crispr-data-into-drug-targets/",
       "pubDate": "2026-11-27T09:03:36.000Z",
@@ -1013,6 +959,42 @@
       ],
       "merged": [],
       "score": 5
+    },
+    {
+      "title": "New Microscope, Flamingo, Delivers Advanced 3D Microscopy in Portable Form",
+      "link": "https://www.genengnews.com/topics/translational-medicine/new-microscope-flamingo-delivers-advanced-3d-microscopy-in-portable-form/",
+      "pubDate": "2026-12-07T20:18:08.000Z",
+      "summary": "Researchers have developed Flamingo, a portable, affordable, and customizable microscope that makes advanced 3D biological imaging more accessible, enabling global collaboration and new discoveries across diverse fields of biology.",
+      "source": "GEN",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 4
+    },
+    {
+      "title": "Telehealth startup Fabric’s latest acquisition pushes it into new territory",
+      "link": "https://endpoints.news/telehealth-startup-fabrics-latest-acquisition-pushes-it-into-new-territory/",
+      "pubDate": "2026-12-07T18:28:49.000Z",
+      "summary": "Fabric announced last week that it had acquired fellow virtual care company PlushCare. The deal, which closed at the end of July, marks Fabric’s sixth acquisition, and its largest to date by price, Fabric CEO ...",
+      "source": "Endpoints News",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 4
     },
     {
       "title": "Roche’s big Alzheimer’s bet; Drug pricing protections in licensing deals; and more",
@@ -1073,17 +1055,6 @@
   ],
   "deals": [
     {
-      "raw": "$255M",
-      "usdM": 255,
-      "title": "Shanghai's JeYou, partner to GSK's RAPT, raises $255M for 40-drug pipeline",
-      "link": "https://endpoints.news/shanghais-jeyou-partner-to-gsks-rapt-raises-255m-for-40-drug-pipeline/",
-      "source": "Endpoints News",
-      "companies": [
-        "GSK"
-      ],
-      "bucketLabel": "Funding & IPOs"
-    },
-    {
       "raw": "$153 million",
       "usdM": 153,
       "title": "CatalYm, whose experimental cancer drug is being closely watched, raises $153 million",
@@ -1104,16 +1075,14 @@
   ],
   "companies": [
     {
-      "name": "GSK",
-      "mentions": 5,
+      "name": "Roche",
+      "mentions": 4,
       "buckets": [
-        "Regulatory",
         "Trial data",
-        "Funding & IPOs",
-        "People & policy"
+        "Deals & M&A"
       ],
-      "title": "Vaxcyte data sparks investor angst; Ardelyx cuts staff",
-      "link": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/"
+      "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
+      "link": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/"
     },
     {
       "name": "AbbVie",
@@ -1138,14 +1107,25 @@
       "link": "https://endpoints.news/biogen-exec-to-lead-commercial-team-at-alnylam-bristol-myers-cfo-is-leaving-for-coca-cola/"
     },
     {
-      "name": "Roche",
+      "name": "Eli Lilly",
       "mentions": 3,
       "buckets": [
         "Trial data",
-        "Deals & M&A"
+        "People & policy"
       ],
-      "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
-      "link": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/"
+      "title": "Lilly's triple-G agonist retatrutide bests blockbuster Zepbound in phase 3 weight loss head-to-head",
+      "link": "https://www.fiercebiotech.com/biotech/lillys-retatrutide-bests-zepbound-weight-loss-late-stage-head-head"
+    },
+    {
+      "name": "GSK",
+      "mentions": 3,
+      "buckets": [
+        "Regulatory",
+        "Trial data",
+        "People & policy"
+      ],
+      "title": "Vaxcyte data sparks investor angst; Ardelyx cuts staff",
+      "link": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/"
     },
     {
       "name": "Argenx",
@@ -1165,16 +1145,6 @@
       ],
       "title": "Denali to seek accelerated approval for rare disease drug after Phase 1/2 win",
       "link": "https://endpoints.news/denali-to-seek-accelerated-approval-for-rare-disease-drug-after-phase-1-2-win/"
-    },
-    {
-      "name": "Eli Lilly",
-      "mentions": 2,
-      "buckets": [
-        "Trial data",
-        "People & policy"
-      ],
-      "title": "Lilly's triple-G agonist retatrutide bests blockbuster Zepbound in phase 3 weight loss head-to-head",
-      "link": "https://www.fiercebiotech.com/biotech/lillys-retatrutide-bests-zepbound-weight-loss-late-stage-head-head"
     },
     {
       "name": "Incyte",
@@ -1361,6 +1331,20 @@
         "people": 7,
         "funding": 6,
         "deal": 5,
+        "setback": 2,
+        "science": 1
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "stories": 71,
+      "buckets": {
+        "other": 20,
+        "readout": 17,
+        "regulatory": 12,
+        "deal": 7,
+        "people": 7,
+        "funding": 5,
         "setback": 2,
         "science": 1
       }

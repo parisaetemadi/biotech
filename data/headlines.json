@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:01:59.407Z",
+  "generatedAt": "2026-12-08T02:32:53.996Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -100,6 +100,36 @@
       "name": "Endpoints News",
       "items": [
         {
+          "title": "HHS’ new 340B rebate model pilot gets early wins",
+          "link": "https://endpoints.news/hhs-new-340b-rebate-model-pilot-gets-early-wins/",
+          "pubDate": "2026-12-07T20:22:46.000Z",
+          "description": "The pharmaceutical industry has scored two tentative wins in its bid to rein in a federal drug discount program for hospitals. A Maine federal judge on Friday denied a request to stop the government from ..."
+        },
+        {
+          "title": "Telehealth startup Fabric’s latest acquisition pushes it into new territory",
+          "link": "https://endpoints.news/telehealth-startup-fabrics-latest-acquisition-pushes-it-into-new-territory/",
+          "pubDate": "2026-12-07T18:28:49.000Z",
+          "description": "Fabric announced last week that it had acquired fellow virtual care company PlushCare. The deal, which closed at the end of July, marks Fabric’s sixth acquisition, and its largest to date by price, Fabric CEO ..."
+        },
+        {
+          "title": "FDA's Brenner vows to be 'relentless advocate' for staff",
+          "link": "https://endpoints.news/fdas-brenner-vows-to-be-relentless-advocate-for-staff/",
+          "pubDate": "2026-12-07T18:02:10.000Z",
+          "description": "New Acting FDA Commissioner Sara Brenner pledged to listen to staff and push for support to help them do their jobs in her first communication to the agency on Monday. \"I will ..."
+        },
+        {
+          "title": "Drugmakers resist Democrats' call for Trump drug pricing disclosures",
+          "link": "https://endpoints.news/drugmakers-resist-democrats-call-for-trump-drug-pricing-disclosures/",
+          "pubDate": "2026-12-07T17:46:47.000Z",
+          "description": "Multiple pharmaceutical companies are pushing back in meetings with congressional Democrats against requests for unredacted versions of their drug pricing contracts with the Trump administration, according to people familiar with the discussions. The meetings offer ..."
+        },
+        {
+          "title": "#ASH26: Roche’s lukewarm Lunsumio benefit in lymphoma; Novo’s sickle cell drug stumbles on fatigue",
+          "link": "https://endpoints.news/ash26-roches-lukewarm-lunsumio-benefit-in-lymphoma-novos-sickle-cell-drug-stumbles-on-fatigue/",
+          "pubDate": "2026-12-07T17:42:57.000Z",
+          "description": "The American Society of Hematology published late-breaking abstracts on Monday ahead of its annual congress later this week in New Orleans. The abstracts included the first numbers from a Phase 3 trial of Lunsumio in ..."
+        },
+        {
           "title": "AbbVie to collaborate with Halozyme on immunology; Roche gets lupus go-ahead",
           "link": "https://endpoints.news/abbvie-to-collaborate-with-halozyme-on-immunology-roche-gets-lupus-go-ahead/",
           "pubDate": "2026-12-07T15:46:39.000Z",
@@ -158,42 +188,18 @@
           "link": "https://endpoints.news/biogen-exec-to-lead-commercial-team-at-alnylam-bristol-myers-cfo-is-leaving-for-coca-cola/",
           "pubDate": "2026-12-04T12:00:53.000Z",
           "description": "→ Alnylam’s search for a new commercial lead is over after less than a month: The biotech said Thursday that it has hired Alisha Alaimo as its new chief commercialization ..."
-        },
-        {
-          "title": "Auchincloss steers away from IRA, proposes four new drug bills",
-          "link": "https://endpoints.news/auchincloss-steers-away-from-ira-proposes-four-new-drug-bills/",
-          "pubDate": "2026-12-03T19:42:45.000Z",
-          "description": "While many Democrats weigh aggressive new measures to rein in the price of drugs, Rep. Jake Auchincloss (D-MA) and five other colleagues are proposing a different, bipartisan route before his party takes over Congress next ..."
-        },
-        {
-          "title": "Ono's Deciphera wins FDA's first approval for rare CNS cancer",
-          "link": "https://endpoints.news/onos-deciphera-wins-fdas-first-approval-for-rare-cns-cancer/",
-          "pubDate": "2026-12-03T18:40:31.000Z",
-          "description": "Patients in the US with a rare brain cancer will now have a specific treatment for their condition thanks to an FDA accelerated approval on Thursday. The agency greenlit Ono Pharma's Velexbru (tirabrutinib) for adults ..."
-        },
-        {
-          "title": "GSK launches Shingrix study on CV events; Ono plans Ph3 despite Alzheimer's miss",
-          "link": "https://endpoints.news/gsk-launches-shingrix-study-on-cv-events-ono-plans-ph3-despite-alzheimers-miss/",
-          "pubDate": "2026-12-03T16:16:44.000Z",
-          "description": "Plus news about Ardelyx, MaaT Pharma, Fairmount Funds and Crescent Biopharma. GSK starts Phase 3 cardiovascular events trial for Shingrix: The UK drugmaker plans to enroll over 16,000 people across more than 25 countries for ..."
-        },
-        {
-          "title": "What NYC’s healthcare pros are talking about",
-          "link": "https://endpoints.news/what-nycs-healthcare-pros-are-talking-about/",
-          "pubDate": "2026-12-03T15:21:52.000Z",
-          "description": "Yesterday, I stopped by the annual Forbes Healthcare Summit in NYC, to find out what’s on people’s minds across health systems and health tech startups. Here are a few things that stood out to me ..."
-        },
-        {
-          "title": "Shanghai's JeYou, partner to GSK's RAPT, raises $255M for 40-drug pipeline",
-          "link": "https://endpoints.news/shanghais-jeyou-partner-to-gsks-rapt-raises-255m-for-40-drug-pipeline/",
-          "pubDate": "2026-12-03T14:53:27.000Z",
-          "description": "JeYou Pharmaceuticals has raised a 1.7 billion Chinese Yuan (about $255 million) Series B to advance its pipeline of more than 40 assets, including at least 10 that are already in the clinic and one ..."
         }
       ]
     },
     "statnews": {
       "name": "STAT News (Biotech)",
       "items": [
+        {
+          "title": "STAT+: Eli Lilly to advance monthly obesity drug to late-stage trials",
+          "link": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/?utm_campaign=rss",
+          "pubDate": "2026-12-07T19:44:35.000Z",
+          "description": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing new obesity treatments that have longer-lasting effects."
+        },
         {
           "title": "STAT+: Lilly’s triple-G drug beats Zepbound head-to-head",
           "link": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss",
@@ -277,18 +283,18 @@
           "link": "https://www.statnews.com/2026/11/30/faster-clinical-trials-act-operation-trialblazer-increase-patient-trust/?utm_campaign=rss",
           "pubDate": "2026-11-30T09:30:00.000Z",
           "description": "Advocates want to improve the U.S. clinical trial infrastructure. But do Americans trust the U.S. health care system enough to take part?"
-        },
-        {
-          "title": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
-          "link": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss",
-          "pubDate": "2026-11-30T09:30:00.000Z",
-          "description": "FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya."
         }
       ]
     },
     "biopharmadive": {
       "name": "BioPharma Dive",
       "items": [
+        {
+          "title": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup",
+          "link": "https://www.biopharmadive.com/news/Ultragenyx-emil-kakkis-retire-amlogenyx-alzheimers-startup/876537/",
+          "pubDate": "2026-12-07T17:17:00.000Z",
+          "description": "Emil Kakkis, who led Ultragenyx&rsquo;s rise from startup to a drugmaker with multiple marketed gene therapies, is stepping down after a particularly turbulent year for the company.&nbsp;"
+        },
         {
           "title": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
           "link": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
@@ -342,18 +348,30 @@
           "link": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
           "pubDate": "2026-12-03T15:57:00.000Z",
           "description": "The drug, known as litifilimab, missed in \"systemic lupus erythematosus\" but looked effective against the \"cutaneous\" form of the disease, which analysts still see as a sizable market."
-        },
-        {
-          "title": "5 pharma policy fights to watch in the next Congress",
-          "link": "https://www.biopharmadive.com/news/5-pharma-policy-fights-to-watch-in-the-next-congress/876256/",
-          "pubDate": "2026-12-03T15:39:00.000Z",
-          "description": "Drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. Here&rsquo;s what&rsquo;s ahead for the new majority&rsquo;s legislative efforts."
         }
       ]
     },
     "gen": {
       "name": "GEN",
       "items": [
+        {
+          "title": "Small Loop Deletions Reprogram Kinase Signaling Without Losing Catalytic Activity",
+          "link": "https://www.genengnews.com/topics/drug-discovery/small-loop-deletions-reprogram-kinase-signaling-without-losing-catalytic-activity/",
+          "pubDate": "2026-12-07T23:26:35.000Z",
+          "description": "Deleting three amino acids from an activation loop in SRC kinase, along with one substitution, narrowed the proteins it targets in cells while preserving catalytic efficiency. The post Small Loop Deletions Reprogram Kinase Signaling Without Losing Catalytic Activity appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
+        {
+          "title": "New Microscope, Flamingo, Delivers Advanced 3D Microscopy in Portable Form",
+          "link": "https://www.genengnews.com/topics/translational-medicine/new-microscope-flamingo-delivers-advanced-3d-microscopy-in-portable-form/",
+          "pubDate": "2026-12-07T20:18:08.000Z",
+          "description": "Researchers have developed Flamingo, a portable, affordable, and customizable microscope that makes advanced 3D biological imaging more accessible, enabling global collaboration and new discoveries across diverse fields of biology. The post New Microscope, Flamingo, Delivers Advanced 3D Microscopy in Portable Form appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
+        {
+          "title": "Hv1-STING Axis Identified as Potential Therapeutic Target in Glioblastoma",
+          "link": "https://www.genengnews.com/topics/cancer/hv1-sting-axis-identified-as-potential-therapeutic-target-in-glioblastoma/",
+          "pubDate": "2026-12-07T17:07:34.000Z",
+          "description": "Removing a protein, Hv1 proton channel, from immune cells in glioma-bearing mice prolonged survival, and pointed to the Hv1-STING axis as a potential target for central nervous system cancers. The post Hv1-STING Axis Identified as Potential Therapeutic Target in Glioblastoma appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
         {
           "title": "Iguana Protein Found to Suppress Mosquito-Borne Viruses Including Dengue, West Nile",
           "link": "https://www.genengnews.com/topics/infectious-diseases/iguana-protein-found-to-suppress-mosquito-borne-viruses-including-dengue-west-nile/",
@@ -395,24 +413,6 @@
           "link": "https://www.genengnews.com/topics/translational-medicine/how-dopamine-modulates-body-movement-in-mice-may-provide-insights-into-parkinsons/",
           "pubDate": "2026-12-02T20:59:04.000Z",
           "description": "A study in mice found that dopamine can adjust the speed of movement in response to changing circumstances, providing insights that could help better understand movement disorders such as Parkinson’s disease, where changes in dopamine activity can lead to either too much or too little movement. The post How Dopamine Modulates Body Movement in Mice May Provide Insights into Parkinson’s appeared fir"
-        },
-        {
-          "title": "5 Signs the Life Sciences Real Estate Market Is Starting to Turn the Corner",
-          "link": "https://www.genengnews.com/topics/drug-discovery/5-signs-the-life-sciences-real-estate-market-is-starting-to-turn-the-corner/",
-          "pubDate": "2026-12-02T20:35:33.000Z",
-          "description": "Companies were actively seeking approximately 13.3 million square feet of lab/R&D space across the nation’s top 13 life sciences clusters by the end of Q3, representing a nearly 2.8 million-square-foot increase from the prior quarter. The post 5 Signs the Life Sciences Real Estate Market Is Starting to Turn the Corner appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "Enhancing the Stability of Lactobacillus crispatus for Vaginal Probiotic Therapies",
-          "link": "https://www.genengnews.com/topics/infectious-diseases/enhancing-the-stability-of-lactobacillus-crispatus-for-vaginal-probiotic-therapies/",
-          "pubDate": "2026-12-02T20:20:23.000Z",
-          "description": "Researchers developed an inexpensive, heat-resistant formulation that enables beneficial vaginal bacteria, Lactobacillus crispatus, to survive extreme temperatures without refrigeration, potentially improving accessibility to probiotic therapies for reproductive health. The post Enhancing the Stability of Lactobacillus crispatus for Vaginal Probiotic Therapies appeared first on GEN - Genetic Engin"
-        },
-        {
-          "title": "French Research Center Seeks Greater AAV Production Efficiency",
-          "link": "https://www.genengnews.com/topics/bioprocessing/french-research-center-seeks-greater-aav-production-efficiency/",
-          "pubDate": "2026-12-02T17:00:53.000Z",
-          "description": "Adeno-associated viral vector production is treading the path of older technologies, with a need for efficiency gains, especially in upstream production. French research center Généthon is taking up the challenge. The post French Research Center Seeks Greater AAV Production Efficiency appeared first on GEN - Genetic Engineering and Biotechnology News."
         }
       ]
     },
