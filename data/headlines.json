@@ -1,9 +1,45 @@
 {
-  "generatedAt": "2026-12-08T06:31:17.249Z",
+  "generatedAt": "2026-12-08T16:45:19.019Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
       "items": [
+        {
+          "title": "Fierce Biotech Fundraising Tracker '26: Georgiamune grabs $95M series B",
+          "link": "https://www.fiercebiotech.com/biotech/fierce-biotech-fundraising-tracker-26",
+          "pubDate": "2025-12-22T15:30:00.000Z",
+          "description": "The Fierce Biotech Fundraising Tracker records venture capital rounds of $50 million or more secured by biotechs."
+        },
+        {
+          "title": "Opposition mounts as Treasury weighs sweeping US investment crackdown on China-linked drugs",
+          "link": "https://www.fiercebiotech.com/biotech/opposition-mounts-treasury-weighs-sweeping-us-investment-crackdown-china-linked-drugs",
+          "pubDate": "2026-12-08T00:43:00.000Z",
+          "description": "Lawmakers, patient advocates, venture investors, free-market groups, America’s largest drugmakers and biopharma industry organizations are pushing back against the U.S. Department of the Treasury’s proposal to extend outbound investment bans to pharmaceuticals. They warn that the draft rule threatens to stall the availability of life-saving medicines and weaken America’s life sciences leadership."
+        },
+        {
+          "title": "Jasper polishes terminated trial to plot path to FDA filing",
+          "link": "https://www.fiercebiotech.com/biotech/jasper-polishes-terminated-trial-plot-path-fda-filing",
+          "pubDate": "2026-12-08T09:29:00.000Z",
+          "description": "Jasper Therapeutics has hailed a win based on a phase 1/2 trial that it terminated last year, emboldening the biotech to target a 2027 filing for FDA approval of the stem cell transplant conditioning therapy."
+        },
+        {
+          "title": "Immunic’s Aubagio rival flunks phase 3 trials, sparking rethink and cash preservation",
+          "link": "https://www.fiercebiotech.com/biotech/immunics-aubagio-rival-flunks-phase-3-trials-sparking-rethink-and-cash-preservation",
+          "pubDate": "2026-12-08T08:01:00.000Z",
+          "description": "Two phase 3 trials of Immunic’s vidofludimus calcium have missed their primary endpoints, prompting the biotech to stop development in relapsing multiple sclerosis, review its plans in other indications and assess its strategic direction. Immunic’s stock fell 84% to $1.26 in premarket trading."
+        },
+        {
+          "title": "After ‘dropping a bomb’ in AI drug development space, Chai has Big Pharmas queuing up for deals",
+          "link": "https://www.fiercebiotech.com/biotech/many-didnt-even-believe-it-chai-adds-gilead-tie-long-list-2026-ai-collabs",
+          "pubDate": "2026-12-07T20:38:00.000Z",
+          "description": "What unites Big Pharmas like Eli Lilly, GSK, Bristol Myers Squibb, Novartis, Pfizer and Roche with immunology pioneer argenx? They all took a big sip of Chai Discovery in 2026."
+        },
+        {
+          "title": "Lilly-backed Epana launches with $118M to fuel mission to surpass ‘outdated’ autoimmune treatments",
+          "link": "https://www.fiercebiotech.com/biotech/lilly-backed-autoimmune-biotech-epana-launches-118m",
+          "pubDate": "2026-12-07T14:47:00.000Z",
+          "description": "San Francisco’s Epana, an AI-based immunology biotech, is kicking off with a $118 million investment to develop precision medicines for autoimmune and chronic inflammatory diseases."
+        },
         {
           "title": "‘We run this flywheel better than anyone’: Lilly CEO eyes ‘durable growth’ as obesity pipeline shines",
           "link": "https://www.fiercebiotech.com/biotech/lilly-eyes-durable-growth-obesity-pipeline-builds-mammoth-wins",
@@ -35,10 +71,10 @@
           "description": "AbbVie’s efforts to stay on the cutting edge of immunology drug development have seen the Big Pharma partner with Halozyme to develop subcutaneous therapies for a range of targets."
         },
         {
-          "title": "AI’s Real Value in R&D Is Finishing the Hard Part of Science",
-          "link": "https://www.fiercebiotech.com/sponsored/ais-real-value-rd-finishing-hard-part-science",
-          "pubDate": "2026-11-20T14:06:00.000Z",
-          "description": "The industry has spent two years grading AI on its answers. The work that moves a pipeline asks for something more."
+          "title": "More than one answer: a look at the future of blood cancer innovation",
+          "link": "https://www.fiercebiotech.com/sponsored/more-one-answer-look-future-blood-cancer-innovation",
+          "pubDate": "2026-11-11T16:35:00.000Z",
+          "description": "In this episode of The Top Line, Dr Roxanne Ferdinand, Head of Global Medical Affairs, Oncology at Ipsen, explores how researchers turn a deeper understanding of biology into sharper scientific questions."
         },
         {
           "title": "What Turns Model Intelligence Into Scientific Work",
@@ -47,58 +83,58 @@
           "description": "The model supplies intelligence. The system around it decides whether that intelligence produces science that R&amp;D can review and use."
         },
         {
-          "title": "More than one answer: a look at the future of blood cancer innovation",
-          "link": "https://www.fiercebiotech.com/sponsored/more-one-answer-look-future-blood-cancer-innovation",
-          "pubDate": "2026-11-11T16:35:00.000Z",
-          "description": "In this episode of The Top Line, Dr Roxanne Ferdinand, Head of Global Medical Affairs, Oncology at Ipsen, explores how researchers turn a deeper understanding of biology into sharper scientific questions."
+          "title": "AI’s Real Value in R&D Is Finishing the Hard Part of Science",
+          "link": "https://www.fiercebiotech.com/sponsored/ais-real-value-rd-finishing-hard-part-science",
+          "pubDate": "2026-11-20T14:06:00.000Z",
+          "description": "The industry has spent two years grading AI on its answers. The work that moves a pipeline asks for something more."
         },
         {
           "title": "Lilly's triple-G agonist retatrutide bests blockbuster Zepbound in phase 3 weight loss head-to-head",
           "link": "https://www.fiercebiotech.com/biotech/lillys-retatrutide-bests-zepbound-weight-loss-late-stage-head-head",
           "pubDate": "2026-12-04T15:48:00.000Z",
           "description": "Eli Lilly has outdone itself with the latest phase 3 weight loss data showing the triple hormone receptor agonist retatrutide topped its own obesity blockbuster Zepbound in a head-to-head study."
-        },
-        {
-          "title": "China’s Mabwell racks up pair of phase 3 cancer wins for ADC rival to Pfizer’s Padcev",
-          "link": "https://www.fiercebiotech.com/biotech/mabwell-racks-phase-3-wins-adc-rival-pfizers-padcev",
-          "pubDate": "2026-12-07T03:27:00.000Z",
-          "description": "Two phase 3 trials of Mabwell’s Nectin-4-directed antibody-drug conjugate have&nbsp;hit their primary endpoints, positioning the Chinese biopharma to advance its challenger to Astellas and Pfizer’s Padcev."
-        },
-        {
-          "title": "NCI debuts repository of over 2,000 patient-derived tumor models in ‘step up’ for oncology research",
-          "link": "https://www.fiercebiotech.com/research/national-cancer-institute-debuts-repository-over-2000-patient-derived-tumor-models",
-          "pubDate": "2026-12-04T10:05:00.000Z",
-          "description": "The National Cancer Institute has unveiled a repository of more than 2,000 patient-derived cancer models that closely mimic human tumors and could help researchers test experimental therapies ahead of clinical trials."
-        },
-        {
-          "title": "New Medicare glucose monitoring coverage proposal spooks Dexcom and Abbott investors",
-          "link": "https://www.fiercebiotech.com/medtech/new-medicare-glucose-monitoring-coverage-proposal-spooks-dexcom-and-abbott-investors",
-          "pubDate": "2026-12-06T04:30:00.000Z",
-          "description": "The US Medicare agency has proposed limiting coverage criteria for continuous glucose monitors (CGMs)—a move that prompted stocks to slide 15% for Dexcom and 4% for Abbott."
-        },
-        {
-          "title": "'The Top Line': What went down at London Life Sciences Week?",
-          "link": "https://www.fiercebiotech.com/biotech/top-line-what-went-down-london-life-sciences-week",
-          "pubDate": "2026-12-04T10:28:00.000Z",
-          "description": "The biopharma world descended on London once again in November, and Fierce’s James Waldron and Ben Adams were both there to take the temperature of the industry."
-        },
-        {
-          "title": "BMS cuts ribbon at new $530M cancer R&D facility in San Diego",
-          "link": "https://www.fiercebiotech.com/biotech/bms-cuts-ribbon-new-530m-rd-home-san-diego",
-          "pubDate": "2026-12-04T09:26:00.000Z",
-          "description": "Bristol Myers Squibb has opened the doors to its brand-new $530 million R&amp;D campus in San Diego, which will serve as the pharma giant’s flagship facility for cancer-focused scientific discovery."
-        },
-        {
-          "title": "Chutes & Ladders—Biogen vet tapped to steer Alnylam through market challenges",
-          "link": "https://www.fiercebiotech.com/biotech/chutes-ladders-biogen-vet-tapped-steer-alnylam-through-rough-waters",
-          "pubDate": "2026-12-03T15:53:00.000Z",
-          "description": "Biogen's head of North America will become the commercial lead at Alnylam. Novartis' oncology development chief is transitioning again after just 14 months. GSK's oncology leader of six years is heading for BioNTech. And more."
         }
       ]
     },
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "Lilly outlicenses cancer drug to Andrew Lo-backed Khora Therapeutics",
+          "link": "https://endpoints.news/lilly-outlicenses-cancer-drug-to-andrew-lo-backed-khora-therapeutics/",
+          "pubDate": "2026-12-08T16:26:54.000Z",
+          "description": "Eli Lilly has brought a lot into its R&D arsenal this year by virtue of a GLP-1-fueled deal bonanza. But the pharma giant is also willing to give up a few pipeline projects. The drugmaker ..."
+        },
+        {
+          "title": "Immunic's shares plummet on MS drug failure; Georgiamune's $95M raise",
+          "link": "https://endpoints.news/immunics-shares-plummet-on-ms-drug-failure-georgiamunes-95m-raise/",
+          "pubDate": "2026-12-08T16:15:37.000Z",
+          "description": "Plus, news about Cytokinetics, Fortitude Biomedicines, Alltrna and Ipsen. Immunic’s multiple sclerosis drug fails both pivotal studies, shares crash: The biotech’s drug, vidofludimus calcium, missed the primary endpoint in two Phase ..."
+        },
+        {
+          "title": "What’s driving telehealth M&A",
+          "link": "https://endpoints.news/whats-driving-telehealth-ma/",
+          "pubDate": "2026-12-08T14:58:44.000Z",
+          "description": "Period-tracking app Flo is the latest consumer company to set its sights on providing virtual care. Through its purchase, announced on Thursday, of menopause-focused Elektra Health and a partnership with Hello Alpha, Flo is launching ..."
+        },
+        {
+          "title": "Vivace raises $140M to fund late-stage trials of mesothelioma drug",
+          "link": "https://endpoints.news/vivace-raises-140m-to-fund-late-stage-trials-of-mesothelioma-drug/",
+          "pubDate": "2026-12-08T14:00:12.000Z",
+          "description": "Vivace Therapeutics, which is working on a cancer therapy targeting the Hippo pathway, has raised $140 million in a Series E round. The California biotech will use the money to move the candidate into late-stage ..."
+        },
+        {
+          "title": "Epana launches with $118M to develop precision immunology therapies with AI",
+          "link": "https://endpoints.news/epana-launches-with-118m-to-develop-precision-immunology-therapies-with-ai/",
+          "pubDate": "2026-12-08T11:00:29.000Z",
+          "description": "Epana, a startup focused on developing drugs that precisely eliminate or modulate disease-causing immune cells, launched with $118 million on Tuesday. The company is building an AI model that is trained on genetic and molecular ..."
+        },
+        {
+          "title": "Cogent's mast cell drug bezuclastinib will need REMS, shares sink",
+          "link": "https://endpoints.news/cogents-mast-cell-drug-bezuclastinib-will-need-rems-shares-sink/",
+          "pubDate": "2026-12-08T10:44:12.000Z",
+          "description": "The FDA has told Cogent Biosciences that its asset for a rare mast cell disease will require a drug safety program, and the biotech is expecting the candidate's Dec. 30 PDUFA date will be extended ..."
+        },
         {
           "title": "Lilly outlines big plans to beat pharma's patent cliff curse",
           "link": "https://endpoints.news/lilly-outlines-big-plans-to-beat-pharmas-patent-cliff-curse/",
@@ -152,48 +188,24 @@
           "link": "https://endpoints.news/abbvie-genmab-seek-fresh-review-of-epkinly-lymphoma-data-delaying-fda-filing/",
           "pubDate": "2026-12-07T11:48:44.000Z",
           "description": "AbbVie and Genmab said Friday they are pushing back a planned filing for Epkinly in a certain type of blood cancer so they can order a new review of registrational data following “feedback” from the ..."
-        },
-        {
-          "title": "Lilly builds case for obesity drug retatrutide with head-to-head win against Zepbound",
-          "link": "https://endpoints.news/lilly-builds-case-for-obesity-drug-retatrutide-with-head-to-head-win-against-zepbound/",
-          "pubDate": "2026-12-07T11:38:57.000Z",
-          "description": "Eli Lilly’s triple agonist retatrutide already looked better than its established shot Zepbound on a cross-trial basis. Data released Monday put this on an official footing. While Lilly is the biggest name in obesity and ..."
-        },
-        {
-          "title": "Roche’s big Alzheimer’s bet; Drug pricing protections in licensing deals; and more",
-          "link": "https://endpoints.news/roches-big-alzheimers-bet-drug-pricing-protections-in-licensing-deals-and-more/",
-          "pubDate": "2026-12-05T11:00:43.000Z",
-          "description": "Welcome back to another edition of Endpoints Weekly! We hope your Thanksgiving holiday was restful and just what you needed. For those who celebrate, we also wish you a Happy Hanukkah, which started last night. ..."
-        },
-        {
-          "title": "FDA plans to revisit oversight, standards for mRNA vaccines",
-          "link": "https://endpoints.news/fda-plans-to-revisit-oversight-standards-for-mrna-vaccines/",
-          "pubDate": "2026-12-04T19:03:05.000Z",
-          "description": "The Food and Drug Administration plans to strengthen oversight and quality control standards for mRNA vaccines and other new technologies, the agency said in a statement released this week. The Wednesday"
-        },
-        {
-          "title": "Jazz says epilepsy drug achieved 'profound' reduction in seizures in early study",
-          "link": "https://endpoints.news/jazz-says-epilepsy-drug-achieved-profound-reduction-in-seizures-in-early-study/",
-          "pubDate": "2026-12-04T16:01:02.000Z",
-          "description": "Jazz Pharmaceuticals said its experimental drug JZP6979 reduced seizure frequency by at least 50% in a small group of patients with a rare form of genetic epilepsy. The results came from the first 11 patients ..."
-        },
-        {
-          "title": "Details about gene therapy death raise questions about brain-targeting approach",
-          "link": "https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/",
-          "pubDate": "2026-12-04T15:00:10.000Z",
-          "description": "Last year, a promising new technology for delivering genes into the brain through a simple blood infusion led to a young child’s death. The therapy, developed by Capsida Biotherapeutics, was the first in a coming ..."
-        },
-        {
-          "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
-          "link": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/",
-          "pubDate": "2026-12-04T14:57:14.000Z",
-          "description": "Plus, news about Johnson & Johnson, Incyte and Heron Therapeutics. Roche's 'potential' cybersecurity incident: The drugmaker activated its incident response protocols as part of its standard processes, a spokesperson told Endpoints News. \"We are actively ..."
         }
       ]
     },
     "statnews": {
       "name": "STAT News (Biotech)",
       "items": [
+        {
+          "title": "STAT+: Treeline Biosciences, biotech’s silent unicorn, speaks at last",
+          "link": "https://www.statnews.com/2026/12/08/treeline-biosciences-cancer-biotech-merger-interview/?utm_campaign=rss",
+          "pubDate": "2026-12-08T14:52:59.000Z",
+          "description": "For years, Treeline Biosciences has been biotech’s silent startup. Now its co-founders have plenty to say."
+        },
+        {
+          "title": "STAT+: Cytokinetics expands reach of heart drug with international marketing pact",
+          "link": "https://www.statnews.com/2026/12/08/biotech-news-cytokinetics-expands-reach-of-heart-drug/?utm_campaign=rss",
+          "pubDate": "2026-12-08T14:42:15.000Z",
+          "description": "Cytokinetics announced a new partnership with Medison aimed at expanding sales of its heart drug Myqorzo beyond the U.S., Europe, China, and Japan."
+        },
         {
           "title": "STAT+: Eli Lilly to advance monthly obesity drug to late-stage trials",
           "link": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/?utm_campaign=rss",
@@ -271,24 +283,30 @@
           "link": "https://www.statnews.com/2026/11/30/biotech-news-particle-accelerator-sales-on-the-rise/?utm_campaign=rss",
           "pubDate": "2026-11-30T14:41:07.000Z",
           "description": "Ion Beam Applications is already making money on the radiopharma boom by selling the machines that make the isotopes:"
-        },
-        {
-          "title": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
-          "link": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
-          "pubDate": "2026-11-30T13:05:02.000Z",
-          "description": "Summit Therapeutics said its experimental drug ivonescimab beat Merck’s megablockbuster Keytruda for the first time in a head-to-head lung cancer study conducted outside of China."
-        },
-        {
-          "title": "STAT+: The U.S. wants faster clinical trials. But first, it needs more willing patients",
-          "link": "https://www.statnews.com/2026/11/30/faster-clinical-trials-act-operation-trialblazer-increase-patient-trust/?utm_campaign=rss",
-          "pubDate": "2026-11-30T09:30:00.000Z",
-          "description": "Advocates want to improve the U.S. clinical trial infrastructure. But do Americans trust the U.S. health care system enough to take part?"
         }
       ]
     },
     "biopharmadive": {
       "name": "BioPharma Dive",
       "items": [
+        {
+          "title": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds",
+          "link": "https://www.biopharmadive.com/news/medicare-glp1-bridge-program-wegovy-zepbound-foundayo/876528/",
+          "pubDate": "2026-12-08T14:01:00.000Z",
+          "description": "Most seniors want Medicare to cover GLP-1s for weight loss. Yet, nearly three-quarters still don&rsquo;t know Medicare launched a pilot this summer expanding affordable access."
+        },
+        {
+          "title": "FDA demands safeguards before approving Cogent drug for rare disease",
+          "link": "https://www.biopharmadive.com/news/cogent-fda-rems-bezuclastinib-systemic-mastocytosis/876649/",
+          "pubDate": "2026-12-08T13:32:00.000Z",
+          "description": "The surprise requirement of monitoring for liver toxicity gave a rival Sanofi drug a potential competitive advantage and sent shares plunging by around 30%.&nbsp;"
+        },
+        {
+          "title": "An immune drugmaker starts up to take an ‘ambitious moonshot’",
+          "link": "https://www.biopharmadive.com/news/epana-immune-disease-precision-medicine-launch/876584/",
+          "pubDate": "2026-12-08T11:00:00.000Z",
+          "description": "Epana is using an AI-centric approach to unearth precise immune disease treatments with &ldquo;curative&rdquo; potential, rather than leaving patients on therapy for life."
+        },
         {
           "title": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup",
           "link": "https://www.biopharmadive.com/news/Ultragenyx-emil-kakkis-retire-amlogenyx-alzheimers-startup/876537/",
@@ -308,16 +326,16 @@
           "description": "The FDA has called for an &ldquo;independent assessment&rdquo; of recent findings that suggested an Epkinly-based regimen could become a new treatment standard in a common blood cancer.&nbsp;"
         },
         {
-          "title": "Why a trial that is 90% powered can carry close to a 50% probability of success",
-          "link": "https://www.biopharmadive.com/spons/why-a-trial-that-is-90-powered-can-carry-close-to-a-50-probability-of-suc/875817/",
-          "pubDate": "2026-12-07T10:00:00.000Z",
-          "description": "Checking assurance alongside power is one step in a nine-domain review of any phase 2 or 3 program."
-        },
-        {
           "title": "Adherence isn’t just a patient problem. It’s a design problem that can affect therapeutic outcomes.",
           "link": "https://www.biopharmadive.com/spons/adherence-isnt-just-a-patient-problem-its-a-design-problem-that-can-affe/875813/",
           "pubDate": "2026-12-07T10:00:00.000Z",
           "description": "Missed doses aren't always on the patient. Often the culprit is how the drug is designed."
+        },
+        {
+          "title": "Why a trial that is 90% powered can carry close to a 50% probability of success",
+          "link": "https://www.biopharmadive.com/spons/why-a-trial-that-is-90-powered-can-carry-close-to-a-50-probability-of-suc/875817/",
+          "pubDate": "2026-12-07T10:00:00.000Z",
+          "description": "Checking assurance alongside power is one step in a nine-domain review of any phase 2 or 3 program."
         },
         {
           "title": "The week in charts: the FDA’s revolving door",
@@ -330,24 +348,6 @@
           "link": "https://www.biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399/",
           "pubDate": "2026-12-04T14:10:00.000Z",
           "description": "Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools."
-        },
-        {
-          "title": "Vaxcyte data sparks investor angst; Ardelyx cuts staff",
-          "link": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/",
-          "pubDate": "2026-12-04T12:41:00.000Z",
-          "description": "New results indicated Pfizer&rsquo;s next-generation pneumococcal vaccine might have an edge over Vaxcyte&rsquo;s in infants. Elsewhere, Incyte is eyeing a label expansion and GSK is testing whether&nbsp;Shingrix might protect heart health."
-        },
-        {
-          "title": "Arrowhead details updated data for RNAi obesity drug",
-          "link": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
-          "pubDate": "2026-12-03T16:16:00.000Z",
-          "description": "The company is looking to grab a slice of the booming market for obesity and diabetes drugs by targeting patients seeking higher quality weight loss."
-        },
-        {
-          "title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
-          "link": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
-          "pubDate": "2026-12-03T15:57:00.000Z",
-          "description": "The drug, known as litifilimab, missed in \"systemic lupus erythematosus\" but looked effective against the \"cutaneous\" form of the disease, which analysts still see as a sizable market."
         }
       ]
     },
