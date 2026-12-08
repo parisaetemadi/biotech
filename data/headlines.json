@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:32:53.996Z",
+  "generatedAt": "2026-12-08T06:31:17.249Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -100,6 +100,12 @@
       "name": "Endpoints News",
       "items": [
         {
+          "title": "Lilly outlines big plans to beat pharma's patent cliff curse",
+          "link": "https://endpoints.news/lilly-outlines-big-plans-to-beat-pharmas-patent-cliff-curse/",
+          "pubDate": "2026-12-08T03:08:43.000Z",
+          "description": "Eli Lilly’s weight loss drug windfall has catapulted the once-sleepy Indianapolis-based drugmaker into the ranks of the world’s most valuable companies. And it has no plans to slow down. On Monday, the company made its ..."
+        },
+        {
           "title": "HHS’ new 340B rebate model pilot gets early wins",
           "link": "https://endpoints.news/hhs-new-340b-rebate-model-pilot-gets-early-wins/",
           "pubDate": "2026-12-07T20:22:46.000Z",
@@ -182,12 +188,6 @@
           "link": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/",
           "pubDate": "2026-12-04T14:57:14.000Z",
           "description": "Plus, news about Johnson & Johnson, Incyte and Heron Therapeutics. Roche's 'potential' cybersecurity incident: The drugmaker activated its incident response protocols as part of its standard processes, a spokesperson told Endpoints News. \"We are actively ..."
-        },
-        {
-          "title": "Biogen exec to lead commercial team at Alnylam; Bristol Myers CFO is leaving for Coca-Cola",
-          "link": "https://endpoints.news/biogen-exec-to-lead-commercial-team-at-alnylam-bristol-myers-cfo-is-leaving-for-coca-cola/",
-          "pubDate": "2026-12-04T12:00:53.000Z",
-          "description": "→ Alnylam’s search for a new commercial lead is over after less than a month: The biotech said Thursday that it has hired Alisha Alaimo as its new chief commercialization ..."
         }
       ]
     },

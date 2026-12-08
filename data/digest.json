@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-08T02:32:54.928Z",
+  "generatedAt": "2026-12-08T06:31:18.406Z",
   "date": "2026-12-08",
   "counts": {
     "headlines": 77,
-    "stories": 71,
+    "stories": 72,
     "sources": 6,
-    "multiOutlet": 5
+    "multiOutlet": 4
   },
   "window": {
     "from": "2026-11-11T16:35:00.000Z",
-    "to": "2026-12-07T23:26:35.000Z"
+    "to": "2026-12-08T03:08:43.000Z"
   },
   "buckets": [
     {
@@ -51,8 +51,8 @@
     {
       "id": "setback",
       "label": "Cuts & setbacks",
-      "count": 2,
-      "share": 3
+      "count": 3,
+      "share": 4
     },
     {
       "id": "science",
@@ -373,34 +373,6 @@
         "Labiotech"
       ],
       "merged": [],
-      "score": 6
-    },
-    {
-      "title": "Biogen exec to lead commercial team at Alnylam; Bristol Myers CFO is leaving for Coca-Cola",
-      "link": "https://endpoints.news/biogen-exec-to-lead-commercial-team-at-alnylam-bristol-myers-cfo-is-leaving-for-coca-cola/",
-      "pubDate": "2026-12-04T12:00:53.000Z",
-      "summary": "→ Alnylam’s search for a new commercial lead is over after less than a month: The biotech said Thursday that it has hired Alisha Alaimo as its new chief commercialization ...",
-      "source": "Endpoints News",
-      "bucket": "people",
-      "bucketLabel": "People & policy",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Alnylam",
-        "Biogen"
-      ],
-      "outlets": [
-        "Endpoints News",
-        "Fierce Biotech"
-      ],
-      "merged": [
-        {
-          "title": "Chutes & Ladders—Biogen vet tapped to steer Alnylam through market challenges",
-          "link": "https://www.fiercebiotech.com/biotech/chutes-ladders-biogen-vet-tapped-steer-alnylam-through-rough-waters",
-          "source": "Fierce Biotech"
-        }
-      ],
       "score": 6
     },
     {
@@ -1051,6 +1023,26 @@
       ],
       "merged": [],
       "score": 4
+    },
+    {
+      "title": "Lilly outlines big plans to beat pharma's patent cliff curse",
+      "link": "https://endpoints.news/lilly-outlines-big-plans-to-beat-pharmas-patent-cliff-curse/",
+      "pubDate": "2026-12-08T03:08:43.000Z",
+      "summary": "Eli Lilly’s weight loss drug windfall has catapulted the once-sleepy Indianapolis-based drugmaker into the ranks of the world’s most valuable companies.",
+      "source": "Endpoints News",
+      "bucket": "setback",
+      "bucketLabel": "Cuts & setbacks",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Eli Lilly"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 3
     }
   ],
   "deals": [
@@ -1074,6 +1066,17 @@
     }
   ],
   "companies": [
+    {
+      "name": "Eli Lilly",
+      "mentions": 4,
+      "buckets": [
+        "Trial data",
+        "Cuts & setbacks",
+        "People & policy"
+      ],
+      "title": "Lilly's triple-G agonist retatrutide bests blockbuster Zepbound in phase 3 weight loss head-to-head",
+      "link": "https://www.fiercebiotech.com/biotech/lillys-retatrutide-bests-zepbound-weight-loss-late-stage-head-head"
+    },
     {
       "name": "Roche",
       "mentions": 4,
@@ -1099,22 +1102,12 @@
       "name": "Biogen",
       "mentions": 3,
       "buckets": [
-        "People & policy",
         "Trial data",
+        "People & policy",
         "Everything else"
       ],
-      "title": "Biogen exec to lead commercial team at Alnylam; Bristol Myers CFO is leaving for Coca-Cola",
-      "link": "https://endpoints.news/biogen-exec-to-lead-commercial-team-at-alnylam-bristol-myers-cfo-is-leaving-for-coca-cola/"
-    },
-    {
-      "name": "Eli Lilly",
-      "mentions": 3,
-      "buckets": [
-        "Trial data",
-        "People & policy"
-      ],
-      "title": "Lilly's triple-G agonist retatrutide bests blockbuster Zepbound in phase 3 weight loss head-to-head",
-      "link": "https://www.fiercebiotech.com/biotech/lillys-retatrutide-bests-zepbound-weight-loss-late-stage-head-head"
+      "title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
+      "link": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/"
     },
     {
       "name": "GSK",
@@ -1172,8 +1165,8 @@
       "buckets": [
         "People & policy"
       ],
-      "title": "Biogen exec to lead commercial team at Alnylam; Bristol Myers CFO is leaving for Coca-Cola",
-      "link": "https://endpoints.news/biogen-exec-to-lead-commercial-team-at-alnylam-bristol-myers-cfo-is-leaving-for-coca-cola/"
+      "title": "Chutes & Ladders—Biogen vet tapped to steer Alnylam through market challenges",
+      "link": "https://www.fiercebiotech.com/biotech/chutes-ladders-biogen-vet-tapped-steer-alnylam-through-rough-waters"
     },
     {
       "name": "Arrowhead",
@@ -1337,7 +1330,7 @@
     },
     {
       "date": "2026-12-08",
-      "stories": 71,
+      "stories": 72,
       "buckets": {
         "other": 20,
         "readout": 17,
@@ -1345,7 +1338,7 @@
         "deal": 7,
         "people": 7,
         "funding": 5,
-        "setback": 2,
+        "setback": 3,
         "science": 1
       }
     }
