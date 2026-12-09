@@ -23,7 +23,9 @@
     "loc": "nucleus",
     "freq": "~50%",
     "why": "Lost, not activated — there is nothing to block. Restoring a deleted guardian is still unsolved.",
-    "bk": "loss"
+    "bk": "loss",
+    "pq": "TP53 restoration undruggable tumor suppressor lung cancer",
+    "pk": "TP53"
    },
    {
     "k": "STK11 / LKB1",
@@ -31,7 +33,9 @@
     "loc": "cyto",
     "freq": "~17%",
     "why": "Loss predicts that immunotherapy will fail, so it is a biomarker with no drug behind it.",
-    "bk": "loss"
+    "bk": "loss",
+    "pq": "STK11 LKB1 immunotherapy resistance lung adenocarcinoma",
+    "pk": "STK11"
    },
    {
     "k": "KEAP1",
@@ -39,7 +43,9 @@
     "loc": "cyto",
     "freq": "~15%",
     "why": "Loss switches on an antioxidant programme that makes tumours resistant to almost everything.",
-    "bk": "loss"
+    "bk": "loss",
+    "pq": "KEAP1 NRF2 mutation treatment resistance lung cancer",
+    "pk": "KEAP1"
    },
    {
     "k": "MYC",
@@ -47,7 +53,9 @@
     "loc": "nucleus",
     "freq": "amplified in ~10%",
     "why": "No binding pocket; three decades of attempts have produced no approved drug.",
-    "bk": "pocket"
+    "bk": "pocket",
+    "pq": "MYC undruggable transcription factor therapeutic targeting",
+    "pk": "MYC"
    }
   ],
   "edges": [
@@ -101,7 +109,9 @@
     "loc": "nucleus",
     "freq": "~30% overall, 80% triple-negative",
     "why": "The dominant lesion in the hardest subtype, and still undruggable.",
-    "bk": "loss"
+    "bk": "loss",
+    "pq": "TP53 mutation triple negative breast cancer therapy",
+    "pk": "TP53"
    },
    {
     "k": "RB1",
@@ -109,7 +119,9 @@
     "loc": "nucleus",
     "freq": "lost in resistant disease",
     "why": "When RB1 is gone, CDK4/6 inhibitors stop working — resistance by removing the drug's point of action.",
-    "bk": "loss"
+    "bk": "loss",
+    "pq": "RB1 loss CDK4/6 inhibitor resistance breast cancer",
+    "pk": "RB1"
    },
    {
     "k": "MYC",
@@ -117,7 +129,9 @@
     "loc": "nucleus",
     "freq": "amplified ~15%",
     "why": "Amplified and undruggable.",
-    "bk": "pocket"
+    "bk": "pocket",
+    "pq": "MYC amplification breast cancer targeting",
+    "pk": "MYC"
    }
   ],
   "edges": [
@@ -163,7 +177,9 @@
     "loc": "cyto",
     "freq": "~40%",
     "why": "Deletion switches on PI3K/AKT; AKT inhibitors help only modestly, so the lesion is still effectively open.",
-    "bk": "loss"
+    "bk": "loss",
+    "pq": "PTEN loss AKT inhibitor prostate cancer",
+    "pk": "PTEN"
    },
    {
     "k": "AR-V7 splice variant",
@@ -171,7 +187,9 @@
     "loc": "nucleus",
     "freq": "resistant disease",
     "why": "The variant lacks the pocket the drugs bind, so every AR antagonist stops working at once.",
-    "bk": "escape"
+    "bk": "escape",
+    "pq": "AR-V7 splice variant enzalutamide resistance",
+    "pk": "AR-V7"
    },
    {
     "k": "TMPRSS2-ERG fusion",
@@ -179,7 +197,9 @@
     "loc": "nucleus",
     "freq": "~50%",
     "why": "The commonest fusion in any cancer, and no drug has ever reached approval against it.",
-    "bk": "pocket"
+    "bk": "pocket",
+    "pq": "TMPRSS2-ERG fusion targeting prostate cancer",
+    "pk": "TMPRSS2-ERG"
    }
   ],
   "edges": [
@@ -219,7 +239,9 @@
     "loc": "cyto",
     "freq": "~35%",
     "why": "The commonest RAS mutations here are not the G12C form that lung cancer drugs hit; inhibitors are still in trials.",
-    "bk": "trials"
+    "bk": "trials",
+    "pq": "KRAS G12D inhibitor colorectal cancer trial",
+    "pk": "KRAS"
    },
    {
     "k": "APC",
@@ -227,7 +249,9 @@
     "loc": "cyto",
     "freq": "~80%",
     "why": "The first event in most bowel cancers, deleted rather than activated — nothing to block.",
-    "bk": "loss"
+    "bk": "loss",
+    "pq": "APC mutation Wnt colorectal cancer druggability",
+    "pk": "APC"
    },
    {
     "k": "SMAD4",
@@ -235,7 +259,9 @@
     "loc": "nucleus",
     "freq": "~20%",
     "why": "Loss marks worse outcomes and resistance; no therapy addresses it.",
-    "bk": "loss"
+    "bk": "loss",
+    "pq": "SMAD4 loss colorectal cancer prognosis resistance",
+    "pk": "SMAD4"
    }
   ],
   "edges": [
@@ -279,7 +305,9 @@
     "loc": "cyto",
     "freq": "~20%",
     "why": "The second commonest driver and the one with no approved inhibitor.",
-    "bk": "pocket"
+    "bk": "pocket",
+    "pq": "NRAS Q61 mutant melanoma targeted therapy",
+    "pk": "NRAS"
    },
    {
     "k": "CDKN2A",
@@ -287,7 +315,9 @@
     "loc": "nucleus",
     "freq": "~50% deleted",
     "why": "A deletion; CDK4/6 inhibitors have not translated here.",
-    "bk": "loss"
+    "bk": "loss",
+    "pq": "CDKN2A deletion CDK4/6 inhibitor melanoma",
+    "pk": "CDKN2A"
    },
    {
     "k": "PTEN loss",
@@ -295,7 +325,9 @@
     "loc": "cyto",
     "freq": "~30%",
     "why": "Associated with resistance to checkpoint blockade.",
-    "bk": "loss"
+    "bk": "loss",
+    "pq": "PTEN loss checkpoint blockade resistance melanoma",
+    "pk": "PTEN"
    }
   ],
   "edges": [
@@ -339,7 +371,9 @@
     "loc": "nucleus",
     "freq": "~15%",
     "why": "High-risk cytogenetics with no targeted drug; treated with more of the same.",
-    "bk": "pocket"
+    "bk": "pocket",
+    "pq": "t(4;14) MMSET NSD2 multiple myeloma high risk",
+    "pk": "t(4;14) OR NSD2 OR MMSET"
    },
    {
     "k": "del(17p) / TP53",
@@ -347,7 +381,9 @@
     "loc": "nucleus",
     "freq": "~10%",
     "why": "The worst prognostic marker in myeloma, and untreatable as such.",
-    "bk": "loss"
+    "bk": "loss",
+    "pq": "del(17p) TP53 multiple myeloma prognosis",
+    "pk": "del(17p) OR 17p"
    },
    {
     "k": "Antigen loss (BCMA/GPRC5D)",
@@ -355,7 +391,9 @@
     "loc": "surface",
     "freq": "at relapse",
     "why": "The tumour deletes the address the therapy was aimed at — the central problem of antigen-directed therapy.",
-    "bk": "escape"
+    "bk": "escape",
+    "pq": "BCMA GPRC5D antigen loss CAR T relapse myeloma",
+    "pk": "BCMA"
    }
   ],
   "edges": [
@@ -401,7 +439,9 @@
     "loc": "cyto",
     "freq": "commonest cause of relapse",
     "why": "The tumour changes the one amino acid the covalent drug attaches to — answered only by the newer non-covalent inhibitors.",
-    "bk": "escape"
+    "bk": "escape",
+    "pq": "BTK C481S mutation ibrutinib resistance",
+    "pk": "BTK"
    },
    {
     "k": "TP53 / del(17p)",
@@ -409,7 +449,9 @@
     "loc": "nucleus",
     "freq": "~10% CLL",
     "why": "Predicts chemotherapy failure; the reason targeted agents replaced chemo in this group.",
-    "bk": "loss"
+    "bk": "loss",
+    "pq": "TP53 del(17p) chronic lymphocytic leukemia chemotherapy failure",
+    "pk": "TP53"
    },
    {
     "k": "NPM1 / menin-MLL",
@@ -417,7 +459,9 @@
     "loc": "nucleus",
     "freq": "~30% of AML",
     "why": "Menin inhibitors (revumenib, ziftomenib) reached approval in 2024–25 — one of the few tumour-suppressor-adjacent wins.",
-    "bk": "trials"
+    "bk": "trials",
+    "pq": "menin inhibitor revumenib NPM1 KMT2A leukemia",
+    "pk": "menin"
    }
   ],
   "edges": [
@@ -461,7 +505,9 @@
     "loc": "nucleus",
     "freq": "~8% of DLBCL",
     "why": "The worst-prognosis genotype; neither partner has a direct drug in this disease.",
-    "bk": "pocket"
+    "bk": "pocket",
+    "pq": "double hit lymphoma MYC BCL2 prognosis therapy",
+    "pk": "double-hit"
    },
    {
     "k": "CD19 antigen loss",
@@ -469,7 +515,9 @@
     "loc": "surface",
     "freq": "~30% of CAR-T relapses",
     "why": "Escape by deleting the target, which is why CD20 and CD22 are being used as back-ups.",
-    "bk": "escape"
+    "bk": "escape",
+    "pq": "CD19 antigen loss relapse CAR T lymphoma",
+    "pk": "CD19"
    },
    {
     "k": "EZH2 Y646",
@@ -477,7 +525,9 @@
     "loc": "nucleus",
     "freq": "~20% follicular",
     "why": "Drugged by tazemetostat, with modest uptake — the exception in this list.",
-    "bk": "trials"
+    "bk": "trials",
+    "pq": "tazemetostat EZH2 mutation follicular lymphoma",
+    "pk": "EZH2"
    }
   ],
   "edges": [
@@ -519,7 +569,9 @@
     "loc": "nucleus",
     "freq": "~90%",
     "why": "Deleted in nearly every tumour, with no way to put it back.",
-    "bk": "loss"
+    "bk": "loss",
+    "pq": "CDKN2A deletion pancreatic ductal adenocarcinoma",
+    "pk": "CDKN2A"
    },
    {
     "k": "TP53",
@@ -527,7 +579,9 @@
     "loc": "nucleus",
     "freq": "~70%",
     "why": "Same problem: a loss, not a gain.",
-    "bk": "loss"
+    "bk": "loss",
+    "pq": "TP53 mutation pancreatic cancer therapeutic",
+    "pk": "TP53"
    },
    {
     "k": "SMAD4",
@@ -535,7 +589,9 @@
     "loc": "nucleus",
     "freq": "~55%",
     "why": "Loss predicts early spread.",
-    "bk": "loss"
+    "bk": "loss",
+    "pq": "SMAD4 loss pancreatic cancer metastasis",
+    "pk": "SMAD4"
    },
    {
     "k": "Desmoplastic stroma",
@@ -543,7 +599,9 @@
     "loc": "immune",
     "freq": "universal",
     "why": "A dense scar wall keeps drugs and T cells out; several attempts to break it made outcomes worse.",
-    "bk": "barrier"
+    "bk": "barrier",
+    "pq": "desmoplastic stroma drug delivery pancreatic cancer stromal depletion",
+    "pk": "stroma"
    }
   ],
   "edges": [
@@ -583,7 +641,9 @@
     "loc": "nucleus",
     "freq": ">95% of high-grade serous",
     "why": "Essentially defines the disease, and is untreatable.",
-    "bk": "loss"
+    "bk": "loss",
+    "pq": "TP53 mutation high grade serous ovarian carcinoma",
+    "pk": "TP53"
    },
    {
     "k": "CCNE1 amplification",
@@ -591,7 +651,9 @@
     "loc": "nucleus",
     "freq": "~20%",
     "why": "Marks PARP-inhibitor resistance; WEE1 and PKMYT1 inhibitors are in trials, none approved.",
-    "bk": "trials"
+    "bk": "trials",
+    "pq": "CCNE1 amplification PARP resistance WEE1 PKMYT1 inhibitor",
+    "pk": "CCNE1"
    }
   ],
   "edges": [
@@ -623,7 +685,9 @@
     "loc": "nucleus",
     "freq": "~50%",
     "why": "The dominant lesions of muscle-invasive disease; neither is druggable.",
-    "bk": "loss"
+    "bk": "loss",
+    "pq": "TP53 RB1 muscle invasive bladder cancer",
+    "pk": "TP53"
    },
    {
     "k": "ARID1A / chromatin genes",
@@ -631,7 +695,9 @@
     "loc": "nucleus",
     "freq": "~25%",
     "why": "Bladder cancer is unusually rich in chromatin mutations, a class the industry still cannot target.",
-    "bk": "pocket"
+    "bk": "pocket",
+    "pq": "ARID1A chromatin remodeling mutation bladder cancer therapeutic",
+    "pk": "ARID1A"
    }
   ],
   "edges": [
@@ -663,7 +729,9 @@
     "loc": "cyto",
     "freq": "~90%",
     "why": "The initiating loss. It cannot be replaced — but drugging HIF-2α downstream of it worked, which is the template everyone now wants to copy.",
-    "bk": "loss"
+    "bk": "loss",
+    "pq": "VHL loss HIF-2alpha belzutifan renal cell carcinoma",
+    "pk": "VHL"
    },
    {
     "k": "PBRM1 / SETD2 / BAP1",
@@ -671,7 +739,9 @@
     "loc": "nucleus",
     "freq": "30–40%",
     "why": "Chromatin losses that shape response to immunotherapy, with no drugs.",
-    "bk": "pocket"
+    "bk": "pocket",
+    "pq": "PBRM1 BAP1 SETD2 renal cell carcinoma immunotherapy response",
+    "pk": "PBRM1"
    }
   ],
   "edges": [
@@ -707,7 +777,9 @@
     "loc": "surface",
     "freq": "~5–10%",
     "why": "Bemarituzumab reached phase 3 and the data have been mixed; still no approval.",
-    "bk": "trials"
+    "bk": "trials",
+    "pq": "bemarituzumab FGFR2b gastric cancer phase 3",
+    "pk": "FGFR2"
    },
    {
     "k": "TP53",
@@ -715,7 +787,9 @@
     "loc": "nucleus",
     "freq": "~50%",
     "why": "Undruggable.",
-    "bk": "loss"
+    "bk": "loss",
+    "pq": "TP53 mutation gastric oesophageal adenocarcinoma",
+    "pk": "TP53"
    }
   ],
   "edges": [
@@ -745,7 +819,9 @@
     "loc": "nucleus",
     "freq": "~60%",
     "why": "The commonest mutation in liver cancer sits in non-coding DNA, where conventional drugs have no purchase.",
-    "bk": "noncode"
+    "bk": "noncode",
+    "pq": "TERT promoter mutation hepatocellular carcinoma therapeutic",
+    "pk": "TERT"
    },
    {
     "k": "CTNNB1 / β-catenin",
@@ -753,7 +829,9 @@
     "loc": "nucleus",
     "freq": "~30%",
     "why": "Marks tumours that do not respond to immunotherapy; no approved inhibitor.",
-    "bk": "pocket"
+    "bk": "pocket",
+    "pq": "CTNNB1 beta-catenin immunotherapy resistance hepatocellular carcinoma",
+    "pk": "CTNNB1"
    },
    {
     "k": "Cirrhotic liver",
@@ -761,7 +839,9 @@
     "loc": "immune",
     "freq": "~80% of cases",
     "why": "The background disease limits every dose, which is why trials here fail more often than elsewhere.",
-    "bk": "barrier"
+    "bk": "barrier",
+    "pq": "cirrhosis liver function trial eligibility hepatocellular carcinoma treatment",
+    "pk": "cirrhosis"
    }
   ],
   "edges": [
@@ -797,7 +877,9 @@
     "loc": "nucleus",
     "freq": "~100% of cases",
     "why": "E6 destroys p53 and E7 disables RB. Both are protein-protein interactions and neither has yielded a drug, despite being the clearest causal target in oncology.",
-    "bk": "pocket"
+    "bk": "pocket",
+    "pq": "HPV E6 E7 oncoprotein therapeutic targeting",
+    "pk": "HPV"
    }
   ],
   "edges": [
@@ -829,7 +911,9 @@
     "loc": "immune",
     "freq": "every patient",
     "why": "Most drugs simply never reach the tumour, which explains more glioma failures than any single gene.",
-    "bk": "barrier"
+    "bk": "barrier",
+    "pq": "blood-brain barrier drug delivery glioblastoma failure",
+    "pk": "blood-brain barrier"
    },
    {
     "k": "Tumour heterogeneity",
@@ -837,7 +921,9 @@
     "loc": "nucleus",
     "freq": "every tumour",
     "why": "Different cells in one glioblastoma carry different drivers, so a single target can never clear it.",
-    "bk": "escape"
+    "bk": "escape",
+    "pq": "intratumoral heterogeneity glioblastoma targeted therapy failure",
+    "pk": "heterogeneity"
    },
    {
     "k": "CDKN2A / PTEN / TP53",
@@ -845,7 +931,9 @@
     "loc": "nucleus",
     "freq": "majority",
     "why": "The core glioblastoma lesions are all losses.",
-    "bk": "loss"
+    "bk": "loss",
+    "pq": "CDKN2A PTEN TP53 glioblastoma genomic alterations",
+    "pk": "CDKN2A"
    }
   ],
   "edges": [
@@ -883,7 +971,9 @@
     "loc": "immune",
     "freq": "risk variants in ~1%",
     "why": "Genetics points straight at microglia; every antibody aimed at TREM2 so far has failed to move cognition.",
-    "bk": "trials"
+    "bk": "trials",
+    "pq": "TREM2 microglia antibody Alzheimer trial",
+    "pk": "TREM2"
    },
    {
     "k": "Synapse and neuron loss",
@@ -891,7 +981,9 @@
     "loc": "cyto",
     "freq": "universal",
     "why": "Once neurons are gone, no target restores them — which is why trials keep moving earlier in the disease.",
-    "bk": "damage"
+    "bk": "damage",
+    "pq": "synapse loss neurodegeneration Alzheimer early intervention",
+    "pk": "synapse OR synaptic"
    }
   ],
   "edges": [
@@ -933,7 +1025,9 @@
     "loc": "cyto",
     "freq": "~25–40% of lost mass",
     "why": "The live problem of the field; activin/myostatin drugs (bimagrumab, enlicitide-class) are in trials to keep the muscle.",
-    "bk": "trials"
+    "bk": "trials",
+    "pq": "lean mass loss GLP-1 weight loss bimagrumab muscle preservation",
+    "pk": "muscle"
    },
    {
     "k": "Leptin resistance",
@@ -941,7 +1035,9 @@
     "loc": "nucleus",
     "freq": "common obesity",
     "why": "The brain's own weight thermostat, and the reason weight returns when the drug stops.",
-    "bk": "unknown"
+    "bk": "unknown",
+    "pq": "leptin resistance weight regain hypothalamus obesity",
+    "pk": "leptin"
    },
    {
     "k": "Beta-cell failure",
@@ -949,7 +1045,9 @@
     "loc": "cyto",
     "freq": "progressive in T2D",
     "why": "No approved therapy regrows insulin-producing cells.",
-    "bk": "damage"
+    "bk": "damage",
+    "pq": "beta cell regeneration type 2 diabetes failure",
+    "pk": "beta-cell"
    }
   ],
   "edges": [
@@ -993,7 +1091,9 @@
     "loc": "immune",
     "freq": "residual risk",
     "why": "Ziltivekimab is in phase 3; today's drugs lower cholesterol but leave the inflammatory half of risk untouched.",
-    "bk": "trials"
+    "bk": "trials",
+    "pq": "ziltivekimab interleukin-6 residual inflammatory risk cardiovascular",
+    "pk": "interleukin-6"
    },
    {
     "k": "Lipoprotein(a) outcomes",
@@ -1001,7 +1101,9 @@
     "loc": "nucleus",
     "freq": "—",
     "why": "Levels fall by 80–98%, but whether that prevents heart attacks is still being read out.",
-    "bk": "trials"
+    "bk": "trials",
+    "pq": "lipoprotein(a) lowering pelacarsen olpasiran outcomes trial",
+    "pk": "lipoprotein(a)"
    },
    {
     "k": "Established plaque",
@@ -1009,7 +1111,9 @@
     "loc": "surface",
     "freq": "universal with age",
     "why": "Nothing reverses a calcified artery; every approved drug only slows what comes next.",
-    "bk": "damage"
+    "bk": "damage",
+    "pq": "coronary plaque regression calcification statin imaging",
+    "pk": "plaque"
    }
   ],
   "edges": [
@@ -1047,7 +1151,9 @@
     "loc": "nucleus",
     "freq": "~10%",
     "why": "Modulators need some protein to rescue. For these patients there is nothing — the remaining frontier, aimed at by mRNA and gene editing.",
-    "bk": "loss"
+    "bk": "loss",
+    "pq": "cystic fibrosis nonsense mutation modulator ineligible mRNA gene therapy",
+    "pk": "nonsense"
    },
    {
     "k": "Established lung damage",
@@ -1055,7 +1161,9 @@
     "loc": "cyto",
     "freq": "older patients",
     "why": "Bronchiectasis already present does not reverse when the channel is fixed.",
-    "bk": "damage"
+    "bk": "damage",
+    "pq": "bronchiectasis structural lung damage elexacaftor cystic fibrosis",
+    "pk": "bronchiectasis"
    }
   ],
   "edges": [
@@ -1089,7 +1197,9 @@
     "loc": "immune",
     "freq": "most patients worldwide",
     "why": "A $2–3M therapy requiring transplant-grade hospital care reaches almost none of the roughly 8 million people with the disease.",
-    "bk": "access"
+    "bk": "access",
+    "pq": "gene therapy sickle cell disease cost access global",
+    "pk": "sickle"
    },
    {
     "k": "Organ damage already done",
@@ -1097,7 +1207,9 @@
     "loc": "cyto",
     "freq": "adults",
     "why": "Editing stops new crises; it does not restore a damaged kidney or brain.",
-    "bk": "damage"
+    "bk": "damage",
+    "pq": "sickle cell disease chronic organ damage nephropathy stroke",
+    "pk": "sickle"
    }
   ],
   "edges": [
@@ -1133,7 +1245,9 @@
     "loc": "nucleus",
     "freq": "every patient",
     "why": "Silent proviral DNA inside long-lived cells is why treatment is lifelong; no drug clears it.",
-    "bk": "escape"
+    "bk": "escape",
+    "pq": "HIV latent reservoir cure shock and kill",
+    "pk": "reservoir"
    },
    {
     "k": "Broadly neutralising antibody escape",
@@ -1141,7 +1255,9 @@
     "loc": "surface",
     "freq": "variable",
     "why": "The envelope mutates away from antibodies faster than they can be developed, which is also why there is no vaccine.",
-    "bk": "escape"
+    "bk": "escape",
+    "pq": "HIV broadly neutralizing antibody escape envelope vaccine",
+    "pk": "neutralizing"
    }
   ],
   "edges": [
@@ -1177,7 +1293,9 @@
     "loc": "immune",
     "freq": "every gene therapy",
     "why": "A patient can be dosed once, must not have pre-existing antibodies, and liver toxicity has caused deaths — the ceiling on the whole field.",
-    "bk": "barrier"
+    "bk": "barrier",
+    "pq": "AAV gene therapy pre-existing immunity liver toxicity redosing",
+    "pk": "AAV"
    },
    {
     "k": "Motor neurons already lost",
@@ -1185,7 +1303,9 @@
     "loc": "cyto",
     "freq": "late treatment",
     "why": "Newborn screening matters more than the drug: treat after the neurons die and the benefit largely disappears.",
-    "bk": "damage"
+    "bk": "damage",
+    "pq": "newborn screening presymptomatic nusinersen onasemnogene spinal muscular atrophy outcome",
+    "pk": "presymptomatic"
    }
   ],
   "edges": [
@@ -1219,7 +1339,9 @@
     "loc": "immune",
     "freq": "~30–50% of severe asthma",
     "why": "Every approved biologic targets the type-2 axis; patients without it still have nothing but steroids.",
-    "bk": "unknown"
+    "bk": "unknown",
+    "pq": "T2-low neutrophilic asthma biologic unmet need",
+    "pk": "neutrophilic"
    },
    {
     "k": "Fixed airway remodelling",
@@ -1227,7 +1349,9 @@
     "loc": "cyto",
     "freq": "long-standing disease",
     "why": "Scarred airways do not reopen, whichever cytokine is blocked.",
-    "bk": "damage"
+    "bk": "damage",
+    "pq": "airway remodelling fixed obstruction asthma COPD irreversible",
+    "pk": "remodeling"
    }
   ],
   "edges": [
@@ -1273,7 +1397,9 @@
     "loc": "nucleus",
     "freq": "most diseases",
     "why": "In almost no autoimmune disease do we know what the immune system is actually attacking, so every drug suppresses inflammation rather than correcting the mistake.",
-    "bk": "unknown"
+    "bk": "unknown",
+    "pq": "unknown autoantigen autoimmune disease antigen specific tolerance",
+    "pk": "autoantigen"
    },
    {
     "k": "Loss of response over time",
@@ -1281,7 +1407,9 @@
     "loc": "immune",
     "freq": "20–40% at 5 years",
     "why": "Patients cycle through classes because the body neutralises the biologic.",
-    "bk": "escape"
+    "bk": "escape",
+    "pq": "anti-drug antibodies immunogenicity loss of response biologic",
+    "pk": "immunogenicity"
    }
   ],
   "edges": [
@@ -1321,7 +1449,9 @@
     "loc": "immune",
     "freq": "most patients eventually",
     "why": "Antibodies stop relapses but disability still accumulates; this is the field's unmet target.",
-    "bk": "barrier"
+    "bk": "barrier",
+    "pq": "smouldering progression PIRA chronic active lesions multiple sclerosis",
+    "pk": "smouldering OR smoldering"
    },
    {
     "k": "Remyelination",
@@ -1329,7 +1459,9 @@
     "loc": "cyto",
     "freq": "never achieved",
     "why": "No approved drug restores myelin — every trial of a remyelinating agent has so far failed.",
-    "bk": "damage"
+    "bk": "damage",
+    "pq": "remyelination clinical trial failure multiple sclerosis",
+    "pk": "remyelination"
    }
   ],
   "edges": [
@@ -1367,7 +1499,9 @@
     "loc": "nucleus",
     "freq": "~35% of patients",
     "why": "The strongest genetic risk factor for IPF sits in a promoter, and nothing targets it.",
-    "bk": "noncode"
+    "bk": "noncode",
+    "pq": "MUC5B promoter variant idiopathic pulmonary fibrosis risk",
+    "pk": "MUC5B"
    },
    {
     "k": "Short telomeres",
@@ -1375,7 +1509,9 @@
     "loc": "nucleus",
     "freq": "~25%",
     "why": "Marks faster decline and worse response; no therapy exists.",
-    "bk": "noncode"
+    "bk": "noncode",
+    "pq": "short telomere length idiopathic pulmonary fibrosis outcome",
+    "pk": "telomere"
    },
    {
     "k": "Scar already laid down",
@@ -1383,7 +1519,9 @@
     "loc": "cyto",
     "freq": "universal",
     "why": "Every approved drug slows fibrosis. None reverses it, which is why transplant is still the only cure.",
-    "bk": "damage"
+    "bk": "damage",
+    "pq": "pulmonary fibrosis reversal antifibrotic nintedanib pirfenidone lung transplant",
+    "pk": "antifibrotic"
    }
   ],
   "edges": [
@@ -1423,7 +1561,9 @@
     "loc": "nucleus",
     "freq": "~90% of cases",
     "why": "The overwhelming majority of patients have no identified target at all.",
-    "bk": "unknown"
+    "bk": "unknown",
+    "pq": "sporadic amyotrophic lateral sclerosis genetics unknown etiology",
+    "pk": "sporadic"
    },
    {
     "k": "Motor neuron death",
@@ -1431,7 +1571,9 @@
     "loc": "cyto",
     "freq": "universal",
     "why": "Irreversible, and fast: the median survival of 3 years leaves little room for a slow-acting drug.",
-    "bk": "damage"
+    "bk": "damage",
+    "pq": "motor neuron degeneration ALS survival disease progression",
+    "pk": "motor neuron"
    }
   ],
   "edges": [
@@ -1467,7 +1609,9 @@
     "loc": "nucleus",
     "freq": "every infection",
     "why": "A stable mini-chromosome of viral DNA that no approved drug touches — the single reason hepatitis B cannot be cured.",
-    "bk": "escape"
+    "bk": "escape",
+    "pq": "hepatitis B cccDNA persistence cure",
+    "pk": "cccDNA"
    },
    {
     "k": "Integrated HBV DNA",
@@ -1475,7 +1619,9 @@
     "loc": "nucleus",
     "freq": "common in chronic infection",
     "why": "Keeps producing surface antigen and raises liver cancer risk even when the virus is suppressed.",
-    "bk": "escape"
+    "bk": "escape",
+    "pq": "integrated HBV DNA HBsAg hepatocellular carcinoma risk",
+    "pk": "integration"
    }
   ],
   "edges": [
@@ -1513,7 +1659,9 @@
     "loc": "cyto",
     "freq": "every case",
     "why": "No molecular lesion has ever been found; every approved drug was discovered by accident and reverse-engineered into a theory.",
-    "bk": "unknown"
+    "bk": "unknown",
+    "pq": "serotonin hypothesis depression etiology mechanism antidepressant",
+    "pk": "serotonin"
    },
    {
     "k": "Treatment-resistant depression",
@@ -1521,7 +1669,9 @@
     "loc": "cyto",
     "freq": "~30% of patients",
     "why": "A third of patients fail two adequate trials, and apart from esketamine and ECT there is nothing aimed at them.",
-    "bk": "unknown"
+    "bk": "unknown",
+    "pq": "treatment-resistant depression esketamine electroconvulsive therapy",
+    "pk": "treatment-resistant"
    },
    {
     "k": "Anhedonia",
@@ -1529,7 +1679,9 @@
     "loc": "nucleus",
     "freq": "most severe cases",
     "why": "The loss of pleasure responds worst to serotonergic drugs and has no mechanism anyone can drug.",
-    "bk": "unknown"
+    "bk": "unknown",
+    "pq": "anhedonia reward circuit antidepressant response",
+    "pk": "anhedonia"
    }
   ],
   "edges": [
@@ -1565,7 +1717,9 @@
     "loc": "nucleus",
     "freq": "~75% heritable",
     "why": "Highly heritable but polygenic — no single gene to aim at, so nothing in the pipeline targets the cause.",
-    "bk": "noncode"
+    "bk": "noncode",
+    "pq": "ADHD genome-wide association polygenic architecture",
+    "pk": "polygenic"
    },
    {
     "k": "Stimulant shortage and scheduling",
@@ -1573,7 +1727,9 @@
     "loc": "immune",
     "freq": "recurring since 2022",
     "why": "The drugs work; controlled-substance quotas and supply gaps repeatedly stop people getting them.",
-    "bk": "access"
+    "bk": "access",
+    "pq": "stimulant shortage ADHD medication supply access",
+    "pk": "shortage"
    },
    {
     "k": "Adult and female underdiagnosis",
@@ -1581,7 +1737,9 @@
     "loc": "immune",
     "freq": "majority of adult cases",
     "why": "Diagnostic criteria were written for boys; most affected adults are never identified, so no drug reaches them.",
-    "bk": "access"
+    "bk": "access",
+    "pq": "ADHD underdiagnosis adults women sex differences",
+    "pk": "ADHD"
    }
   ],
   "edges": [
@@ -1613,7 +1771,9 @@
     "loc": "cyto",
     "freq": "most patients",
     "why": "Flat affect and withdrawal drive most of the disability and no approved drug improves them.",
-    "bk": "unknown"
+    "bk": "unknown",
+    "pq": "negative symptoms schizophrenia treatment unmet need",
+    "pk": "negative symptoms"
    },
    {
     "k": "Cognitive impairment",
@@ -1621,7 +1781,9 @@
     "loc": "cyto",
     "freq": "~80% of patients",
     "why": "The best predictor of whether someone can work or live alone, and the biggest repeated failure in CNS drug development.",
-    "bk": "unknown"
+    "bk": "unknown",
+    "pq": "cognitive impairment associated with schizophrenia drug development failure",
+    "pk": "cognitive"
    },
    {
     "k": "Treatment-resistant psychosis",
@@ -1629,7 +1791,9 @@
     "loc": "nucleus",
     "freq": "~30% of patients",
     "why": "Only clozapine works, and its blood-monitoring requirement means most eligible patients never receive it.",
-    "bk": "access"
+    "bk": "access",
+    "pq": "clozapine treatment-resistant schizophrenia underutilization monitoring",
+    "pk": "clozapine"
    }
   ],
   "edges": [
@@ -1665,7 +1829,9 @@
     "loc": "cyto",
     "freq": "methamphetamine, cocaine",
     "why": "Decades of trials have produced no approved drug for methamphetamine or cocaine use disorder, while deaths keep rising.",
-    "bk": "unknown"
+    "bk": "unknown",
+    "pq": "methamphetamine cocaine use disorder pharmacotherapy trial",
+    "pk": "methamphetamine"
    },
    {
     "k": "Treatment access",
@@ -1673,7 +1839,9 @@
     "loc": "immune",
     "freq": "~80% untreated",
     "why": "Buprenorphine halves mortality but prescribing rules, stigma and clinic deserts keep most people from ever starting it.",
-    "bk": "access"
+    "bk": "access",
+    "pq": "buprenorphine access mortality opioid use disorder treatment gap",
+    "pk": "buprenorphine"
    },
    {
     "k": "Relapse after withdrawal",
@@ -1681,7 +1849,9 @@
     "loc": "nucleus",
     "freq": "most attempts",
     "why": "Cue-driven relapse persists long after the drug is gone and nothing on the market targets the learning itself.",
-    "bk": "unknown"
+    "bk": "unknown",
+    "pq": "cue-induced relapse incubation craving addiction",
+    "pk": "craving"
    }
   ],
   "edges": [

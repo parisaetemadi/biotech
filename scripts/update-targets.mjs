@@ -6,8 +6,8 @@
      or a surface antigen, which drugs are aimed at it, who sells them and what
      they earned. That half is judgement and has to be written by a person.
    - The checkable half is fetched here, so no claim on the page rests only on
-     that curation: PubMed supplies the real papers behind each target (PMID,
-     title, journal, year) and ClinicalTrials.gov supplies the live trial count
+     that curation: PubMed supplies the real papers behind each target and each
+     undrugged lesion (PMID, title, journal, year) and ClinicalTrials.gov supplies the live trial count
      for every drug plus the largest ongoing studies in each disease.
    - Anything a source will not confirm is written as null. The page prints a
      dash; it never fills a gap with a guess.
@@ -18,7 +18,8 @@ import { writeFile, readFile } from 'node:fs/promises';
 const EUT = 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils';
 const CTG = 'https://clinicaltrials.gov/api/v2/studies';
 const UA = { 'User-Agent': 'parisaetemadi-biotech-targets/1.0' };
-const PAUSE_PUBMED = 400;   // NCBI asks for no more than 3 requests a second
+const TOOL = '&tool=parisaetemadi-biotech-targets';   // NCBI asks callers to identify themselves
+const PAUSE_PUBMED = 700;   // NCBI allows 3 a second; a long run gets throttled well before that
 const PAUSE_CTG = 150;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -48,7 +49,7 @@ const COND = {
   'Addiction (opioid, alcohol, stimulant)': 'opioid-related disorders OR alcoholism OR substance-related disorders',
 };
 
-async function getJSON(url, tries = 3) {
+async function getJSON(url, tries = 4) {
   for (let i = 0; i < tries; i++) {
     try {
       const res = await fetch(url, { headers: UA });
@@ -56,7 +57,7 @@ async function getJSON(url, tries = 3) {
       return await res.json();
     } catch (err) {
       if (i === tries - 1) { console.error('  !', url.slice(0, 80), String(err)); return null; }
-      await sleep(2000 * (i + 1));
+      await sleep(3000 * (i + 1));
     }
   }
 }
@@ -64,15 +65,15 @@ async function getJSON(url, tries = 3) {
 /* Real references for a target. A query naming every trial can come back empty,
    so it falls back to the first few words — the drug and the target — rather
    than leaving the claim uncited. */
-async function papers(query, n = 3) {
-  const s = await getJSON(`${EUT}/esearch.fcgi?db=pubmed&retmode=json&sort=relevance&retmax=${n}&term=${encodeURIComponent(query)}`);
+async function search(term, n) {
+  const s = await getJSON(`${EUT}/esearch.fcgi?db=pubmed&retmode=json&sort=relevance&retmax=${n}`
+    + `&term=${encodeURIComponent(term)}${TOOL}`);
   await sleep(PAUSE_PUBMED);
-  const ids = s?.esearchresult?.idlist ?? [];
-  if (!ids.length) {
-    const words = query.split(' ');
-    return words.length > 3 ? papers(words.slice(0, 3).join(' '), n) : [];
-  }
-  const d = await getJSON(`${EUT}/esummary.fcgi?db=pubmed&retmode=json&id=${ids.join(',')}`);
+  return s?.esearchresult?.idlist ?? [];
+}
+
+async function summaries(ids) {
+  const d = await getJSON(`${EUT}/esummary.fcgi?db=pubmed&retmode=json&id=${ids.join(',')}${TOOL}`);
   await sleep(PAUSE_PUBMED);
   const r = d?.result ?? {};
   return (r.uids ?? []).map(id => ({
@@ -81,6 +82,39 @@ async function papers(query, n = 3) {
     journal: r[id].source ?? '',
     year: (r[id].pubdate ?? '').slice(0, 4),
   }));
+}
+
+async function papers(query, n = 3) {
+  let ids = await search(query, n);
+  if (!ids.length) {
+    const words = query.split(' ');
+    if (words.length > 3) ids = await search(words.slice(0, 3).join(' '), n);
+  }
+  return ids.length ? summaries(ids) : [];
+}
+
+/* A lesion's own references. `pk` is the term the paper must actually contain —
+   PubMed's relevance sort on a bare AND query will happily return a paper about
+   a different gene in the same disease, which is worse than no citation.
+   `"term"[Title/Abstract]` makes that impossible; the ladder then loosens the
+   rest of the query, never the key term, so a thin topic still gets a paper. */
+export async function lesionPapers(pq, pk, n = 2) {
+  const alias = pk.split(' OR ').map(x => x.trim());
+  const tiab = alias.length > 1
+    ? '(' + alias.map(x => `"${x}"[Title/Abstract]`).join(' OR ') + ')'
+    : `"${pk}"[Title/Abstract]`;
+  const rest = pq.split(' ').filter(w => !pk.toLowerCase().includes(w.toLowerCase()));
+  for (const term of [`${tiab} AND (${pq})`, `${tiab} AND (${rest.slice(0, 3).join(' ')})`, tiab]) {
+    // More candidates than are kept, so the ones that name the lesion in their
+    // title can be preferred: PubMed's relevance order puts a paper that only
+    // mentions it in the abstract first often enough to matter.
+    const ids = await search(term, n * 3);
+    if (!ids.length) continue;
+    const all = await summaries(ids);
+    const named = all.filter(p => alias.some(a => p.title.toLowerCase().includes(a.toLowerCase())));
+    return [...named, ...all.filter(p => !named.includes(p))].slice(0, n);
+  }
+  return [];
 }
 
 async function liveCount(drug) {
@@ -138,6 +172,21 @@ async function diseaseTrials(cond, n = 8) {
 
 const read = async f => JSON.parse(await readFile(new URL(`../data/${f}`, import.meta.url), 'utf8'));
 
+/* The undrugged lesions carry their own references. The bottleneck claim on the
+   page — a deleted gene with nothing to block, a flat protein, a scar that does
+   not reverse — is the part a reader is most likely to doubt, so each lesion
+   gets two papers from its own `pq` rather than inheriting the disease's. */
+async function lesionRefs(lesions) {
+  const out = [];
+  for (const l of lesions) {
+    const { pq, pk, ...rest } = l;
+    const refs = pq && pk ? await lesionPapers(pq, pk) : [];
+    if (!refs.length) console.error('  ! no papers for lesion', rest.k);
+    out.push({ ...rest, drugged: false, papers: refs });
+  }
+  return out;
+}
+
 async function main() {
   const seeds = [...await read('targets-seed-cancer.json'), ...await read('targets-seed-other.json')];
   const maps = await read('targets-seed-map.json');
@@ -164,7 +213,7 @@ async function main() {
     const { rows, total } = await diseaseTrials(cond);
     out.push({
       d: dis.d, g: dis.g, note: dis.note, cell: m.cell ?? '', cellSub: m.cellSub ?? '', targets,
-      lesions: (m.lesions ?? []).map(l => ({ ...l, drugged: false })),
+      lesions: await lesionRefs(m.lesions ?? []),
       edges: m.edges ?? [], cond, trials: rows, trialTotal: total,
     });
   }
@@ -175,8 +224,10 @@ async function main() {
   const n = (f) => out.reduce((s, d) => s + f(d), 0);
   console.log(`wrote ${out.length} diseases, ${n(d => d.targets.length)} targets, `
     + `${n(d => d.targets.reduce((a, t) => a + t.drugs.length, 0))} drugs, `
-    + `${n(d => d.targets.reduce((a, t) => a + t.papers.length, 0))} papers, `
+    + `${n(d => d.targets.reduce((a, t) => a + t.papers.length, 0))} target papers, `
+    + `${n(d => d.lesions.reduce((a, l) => a + l.papers.length, 0))} lesion papers, `
     + `${n(d => d.trials.length)} trial records`);
 }
 
-main();
+// imported by the reference harness, which calls lesionPapers on its own
+if (process.argv[1]?.endsWith('update-targets.mjs')) main();

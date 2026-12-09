@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T00:00:19+00:00",
+ "generatedAt": "2026-12-09T02:06:30+00:00",
  "companies": {
   "_note": "Who actually books the money behind each drug row: the lead seller of that drug, its listing where it has one, and the reason there is no ticker where there is not. Margins are never drug-level — no company discloses the cost of goods for a single medicine — so the page shows the seller's company-wide margins, fetched live from the quotes endpoint, and says so.",
   "AbbVie": {
@@ -176,6 +176,8 @@
    "d": "Non-small cell lung cancer",
    "g": "Cancer",
    "note": "The biggest cancer killer worldwide — and the disease where targeted therapy was invented.",
+   "cell": "lung adenocarcinoma cell",
+   "cellSub": "transformed alveolar type II pneumocyte, distal airway",
    "targets": [
     {
      "k": "EGFR",
@@ -467,7 +469,7 @@
        "rev": null,
        "ry": null,
        "ctq": "datopotamab deruxtecan",
-       "live": 49
+       "live": 48
       },
       {
        "n": "Sacituzumab govitecan",
@@ -489,15 +491,15 @@
        "year": "2023"
       },
       {
-       "pmid": "38502995",
-       "title": "Clinical management, monitoring, and prophylaxis of adverse events of special interest associated with datopotamab deruxtecan",
-       "journal": "Cancer Treat Rev",
-       "year": "2024"
-      },
-      {
        "pmid": "41258931",
        "title": "Inhibiting TROP2 in advanced non-small-cell lung cancer with sacituzumab govitecan, datopotamab deruxtecan, and sacituzumab tirumotecan: similarities and differences",
        "journal": "Cancer Chemother Pharmacol",
+       "year": "2025"
+      },
+      {
+       "pmid": "39786401",
+       "title": "OBI-992, a Novel TROP2-Targeted Antibody-Drug Conjugate, Demonstrates Antitumor Activity in Multiple Cancer Models",
+       "journal": "Mol Cancer Ther",
        "year": "2025"
       }
      ]
@@ -562,8 +564,22 @@
      "loc": "nucleus",
      "freq": "~50%",
      "why": "Lost, not activated — there is nothing to block. Restoring a deleted guardian is still unsolved.",
+     "bk": "loss",
      "drugged": false,
-     "bk": "loss"
+     "papers": [
+      {
+       "pmid": "38171240",
+       "title": "Unveiling the role of KRAS in tumor immune microenvironment",
+       "journal": "Biomed Pharmacother",
+       "year": "2024"
+      },
+      {
+       "pmid": "25455730",
+       "title": "p53 as a target for the treatment of cancer",
+       "journal": "Cancer Treat Rev",
+       "year": "2014"
+      }
+     ]
     },
     {
      "k": "STK11 / LKB1",
@@ -571,8 +587,22 @@
      "loc": "cyto",
      "freq": "~17%",
      "why": "Loss predicts that immunotherapy will fail, so it is a biomarker with no drug behind it.",
+     "bk": "loss",
      "drugged": false,
-     "bk": "loss"
+     "papers": [
+      {
+       "pmid": "29773717",
+       "title": "STK11/LKB1 Mutations and PD-1 Inhibitor Resistance in KRAS-Mutant Lung Adenocarcinoma",
+       "journal": "Cancer Discov",
+       "year": "2018"
+      },
+      {
+       "pmid": "34740862",
+       "title": "Diminished Efficacy of Programmed Death-(Ligand)1 Inhibition in STK11- and KEAP1-Mutant Lung Adenocarcinoma Is Affected by KRAS Mutation Status",
+       "journal": "J Thorac Oncol",
+       "year": "2022"
+      }
+     ]
     },
     {
      "k": "KEAP1",
@@ -580,8 +610,22 @@
      "loc": "cyto",
      "freq": "~15%",
      "why": "Loss switches on an antioxidant programme that makes tumours resistant to almost everything.",
+     "bk": "loss",
      "drugged": false,
-     "bk": "loss"
+     "papers": [
+      {
+       "pmid": "37889752",
+       "title": "KEAP1 mutation in lung adenocarcinoma promotes immune evasion and immunotherapy resistance",
+       "journal": "Cell Rep",
+       "year": "2023"
+      },
+      {
+       "pmid": "27552339",
+       "title": "Small Molecule Inhibitor of NRF2 Selectively Intervenes Therapeutic Resistance in KEAP1-Deficient NSCLC Tumors",
+       "journal": "ACS Chem Biol",
+       "year": "2016"
+      }
+     ]
     },
     {
      "k": "MYC",
@@ -589,8 +633,22 @@
      "loc": "nucleus",
      "freq": "amplified in ~10%",
      "why": "No binding pocket; three decades of attempts have produced no approved drug.",
+     "bk": "pocket",
      "drugged": false,
-     "bk": "pocket"
+     "papers": [
+      {
+       "pmid": "34942444",
+       "title": "Therapeutic targeting of \"undruggable\" MYC",
+       "journal": "EBioMedicine",
+       "year": "2022"
+      },
+      {
+       "pmid": "39972241",
+       "title": "MYC in cancer: from undruggable target to clinical trials",
+       "journal": "Nat Rev Drug Discov",
+       "year": "2025"
+      }
+     ]
     }
    ],
    "edges": [
@@ -636,20 +694,6 @@
      "start": "2025-01-07"
     },
     {
-     "nct": "NCT07070232",
-     "title": "A Clinical Study to Test if an Investigational Treatment Called BNT326 is Safe and Potentially Beneficial When Used Alone or in Combination With Other Investigational Treatments Such as BNT327, for People With Advanced Malignant Tumors",
-     "phase": "Phase 1, Phase 2",
-     "n": 1438,
-     "sponsor": "BioNTech SE",
-     "drugs": [
-      "BNT326",
-      "Pumitamig",
-      "Itraconazole"
-     ],
-     "status": "Recruiting",
-     "start": "2025-08-12"
-    },
-    {
      "nct": "NCT07865910",
      "title": "A Study to Learn the Safety and Efficacy of HLX37 in Combination With Chemotherapy for First-line Treatment in Adult Participants With Locally Advanced or Metastatic Non-Small Cell Lung Cancer",
      "phase": "Phase 2, Phase 3",
@@ -662,6 +706,20 @@
      ],
      "status": "Not yet recruiting",
      "start": "2026-11-30"
+    },
+    {
+     "nct": "NCT07070232",
+     "title": "A Clinical Study to Test if an Investigational Treatment Called BNT326 is Safe and Potentially Beneficial When Used Alone or in Combination With Other Investigational Treatments Such as BNT327, for People With Advanced Malignant Tumors",
+     "phase": "Phase 1, Phase 2",
+     "n": 1438,
+     "sponsor": "BioNTech SE",
+     "drugs": [
+      "BNT326",
+      "Pumitamig",
+      "Itraconazole"
+     ],
+     "status": "Recruiting",
+     "start": "2025-08-12"
     },
     {
      "nct": "NCT07222566",
@@ -733,14 +791,14 @@
      "start": "2024-11-18"
     }
    ],
-   "trialTotal": 998,
-   "cell": "lung adenocarcinoma cell",
-   "cellSub": "transformed alveolar type II pneumocyte, distal airway"
+   "trialTotal": 998
   },
   {
    "d": "Breast cancer",
    "g": "Cancer",
    "note": "The disease that proved a tumour's receptors, not its organ, decide the treatment.",
+   "cell": "luminal breast carcinoma cell",
+   "cellSub": "transformed luminal mammary epithelial cell, terminal duct lobular unit",
    "targets": [
     {
      "k": "ER / ESR1",
@@ -857,7 +915,7 @@
        "rev": 1.4,
        "ry": 2024,
        "ctq": "trastuzumab",
-       "live": 609
+       "live": 610
       },
       {
        "n": "Tucatinib",
@@ -932,7 +990,7 @@
        "rev": 4.4,
        "ry": 2024,
        "ctq": "palbociclib",
-       "live": 160
+       "live": 159
       }
      ],
      "papers": [
@@ -1075,8 +1133,22 @@
      "loc": "nucleus",
      "freq": "~30% overall, 80% triple-negative",
      "why": "The dominant lesion in the hardest subtype, and still undruggable.",
+     "bk": "loss",
      "drugged": false,
-     "bk": "loss"
+     "papers": [
+      {
+       "pmid": "37044296",
+       "title": "Triple-negative breast cancer: epidemiology, molecular mechanisms, and modern vaccine-based treatment strategies",
+       "journal": "Biochem Pharmacol",
+       "year": "2023"
+      },
+      {
+       "pmid": "33198517",
+       "title": "Triple-negative breast cancer: promising prognostic biomarkers currently in development",
+       "journal": "Expert Rev Anticancer Ther",
+       "year": "2021"
+      }
+     ]
     },
     {
      "k": "RB1",
@@ -1084,8 +1156,22 @@
      "loc": "nucleus",
      "freq": "lost in resistant disease",
      "why": "When RB1 is gone, CDK4/6 inhibitors stop working — resistance by removing the drug's point of action.",
+     "bk": "loss",
      "drugged": false,
-     "bk": "loss"
+     "papers": [
+      {
+       "pmid": "36376284",
+       "title": "Author Correction: High p16 expression and heterozygous RB1 loss are biomarkers for CDK4/6 inhibitor resistance in ER(+) breast cancer",
+       "journal": "Nat Commun",
+       "year": "2022"
+      },
+      {
+       "pmid": "36071033",
+       "title": "High p16 expression and heterozygous RB1 loss are biomarkers for CDK4/6 inhibitor resistance in ER(+) breast cancer",
+       "journal": "Nat Commun",
+       "year": "2022"
+      }
+     ]
     },
     {
      "k": "MYC",
@@ -1093,8 +1179,22 @@
      "loc": "nucleus",
      "freq": "amplified ~15%",
      "why": "Amplified and undruggable.",
+     "bk": "pocket",
      "drugged": false,
-     "bk": "pocket"
+     "papers": [
+      {
+       "pmid": "21779462",
+       "title": "MYC and Breast Cancer",
+       "journal": "Genes Cancer",
+       "year": "2010"
+      },
+      {
+       "pmid": "39586491",
+       "title": "Breakthrough in RAS targeting with pan-RAS(ON) inhibitors RMC-7977 and RMC-6236",
+       "journal": "Drug Discov Today",
+       "year": "2025"
+      }
+     ]
     }
    ],
    "edges": [
@@ -1232,14 +1332,14 @@
      "start": "2022-12-12"
     }
    ],
-   "trialTotal": 1170,
-   "cell": "luminal breast carcinoma cell",
-   "cellSub": "transformed luminal mammary epithelial cell, terminal duct lobular unit"
+   "trialTotal": 1169
   },
   {
    "d": "Prostate cancer",
    "g": "Cancer",
    "note": "Hormone-driven for eighty years; now also one of the first homes for radioactive targeting.",
+   "cell": "prostate adenocarcinoma cell",
+   "cellSub": "transformed luminal prostatic epithelial cell",
    "targets": [
     {
      "k": "Androgen receptor (AR)",
@@ -1259,7 +1359,7 @@
        "rev": 6,
        "ry": 2024,
        "ctq": "enzalutamide",
-       "live": 168
+       "live": 167
       },
       {
        "n": "Apalutamide",
@@ -1309,10 +1409,10 @@
        "year": "2024"
       },
       {
-       "pmid": "41044801",
-       "title": "Androgen Receptor Signaling Inhibitors in Non-Metastatic Castration-Resistant Prostate Cancer in Japan: The ARASHI Study",
-       "journal": "Int J Urol",
-       "year": "2025"
+       "pmid": "35406564",
+       "title": "Apalutamide, Darolutamide and Enzalutamide for Nonmetastatic Castration-Resistant Prostate Cancer (nmCRPC): A Critical Review",
+       "journal": "Cancers (Basel)",
+       "year": "2022"
       }
      ]
     },
@@ -1334,16 +1434,10 @@
        "rev": 1.4,
        "ry": 2024,
        "ctq": "lutetium Lu 177 vipivotide tetraxetan",
-       "live": 37
+       "live": 36
       }
      ],
      "papers": [
-      {
-       "pmid": "34161051",
-       "title": "Lutetium-177-PSMA-617 for Metastatic Castration-Resistant Prostate Cancer",
-       "journal": "N Engl J Med",
-       "year": "2021"
-      },
       {
        "pmid": "39162634",
        "title": "Quantitative (68)Ga-PSMA-11 PET and Clinical Outcomes in Metastatic Castration-resistant Prostate Cancer Following (177)Lu-PSMA-617 (VISION Trial)",
@@ -1355,6 +1449,12 @@
        "title": "Association of Declining Prostate-specific Antigen Levels with Clinical Outcomes in Patients with Metastatic Castration-resistant Prostate Cancer Receiving [(177)Lu]Lu-PSMA-617 in the Phase 3 VISION Trial",
        "journal": "Eur Urol",
        "year": "2024"
+      },
+      {
+       "pmid": "40876952",
+       "title": "Randomized Phase 2 Trial of an Extended and Flexible Dosing Schedule of (177)Lu-PSMA Molecular Radiotherapy in Patients with Metastatic Castration-Resistant Prostate Cancer (FLEX-MRT): Study Protocol",
+       "journal": "J Nucl Med",
+       "year": "2025"
       }
      ]
     },
@@ -1419,8 +1519,22 @@
      "loc": "cyto",
      "freq": "~40%",
      "why": "Deletion switches on PI3K/AKT; AKT inhibitors help only modestly, so the lesion is still effectively open.",
+     "bk": "loss",
      "drugged": false,
-     "bk": "loss"
+     "papers": [
+      {
+       "pmid": "41120017",
+       "title": "Capivasertib plus abiraterone in PTEN-deficient metastatic hormone-sensitive prostate cancer: CAPItello-281 phase III study",
+       "journal": "Ann Oncol",
+       "year": "2026"
+      },
+      {
+       "pmid": "36862086",
+       "title": "Reversal of Lactate and PD-1-mediated Macrophage Immunosuppression Controls Growth of PTEN/p53-deficient Prostate Cancer",
+       "journal": "Clin Cancer Res",
+       "year": "2023"
+      }
+     ]
     },
     {
      "k": "AR-V7 splice variant",
@@ -1428,8 +1542,22 @@
      "loc": "nucleus",
      "freq": "resistant disease",
      "why": "The variant lacks the pocket the drugs bind, so every AR antagonist stops working at once.",
+     "bk": "escape",
      "drugged": false,
-     "bk": "escape"
+     "papers": [
+      {
+       "pmid": "39531508",
+       "title": "An Autophagy-Targeting Chimera Induces Degradation of Androgen Receptor Mutants and AR-v7 in Castration-Resistant Prostate Cancer",
+       "journal": "Cancer Res",
+       "year": "2025"
+      },
+      {
+       "pmid": "39253786",
+       "title": "MED12 and CDK8/19 Modulate Androgen Receptor Activity and Enzalutamide Response in Prostate Cancer",
+       "journal": "Endocrinology",
+       "year": "2024"
+      }
+     ]
     },
     {
      "k": "TMPRSS2-ERG fusion",
@@ -1437,8 +1565,22 @@
      "loc": "nucleus",
      "freq": "~50%",
      "why": "The commonest fusion in any cancer, and no drug has ever reached approval against it.",
+     "bk": "pocket",
      "drugged": false,
-     "bk": "pocket"
+     "papers": [
+      {
+       "pmid": "33301988",
+       "title": "Covid-19 pathogenesis in prostatic cancer and TMPRSS2-ERG regulatory genetic pathway",
+       "journal": "Infect Genet Evol",
+       "year": "2021"
+      },
+      {
+       "pmid": "25485532",
+       "title": "TMPRSS2-ERG gene fusion in prostate cancer",
+       "journal": "Biomed Pap Med Fac Univ Palacky Olomouc Czech Repub",
+       "year": "2014"
+      }
+     ]
     }
    ],
    "edges": [
@@ -1541,20 +1683,6 @@
      "start": "2026-10-31"
     },
     {
-     "nct": "NCT05785741",
-     "title": "A Study of DB-1310 in Advanced/Metastatic Solid Tumors",
-     "phase": "Phase 1, Phase 2",
-     "n": 1000,
-     "sponsor": "DualityBio Inc.",
-     "drugs": [
-      "DB-1310",
-      "Trastuzumab",
-      "Osimertinib"
-     ],
-     "status": "Recruiting",
-     "start": "2023-08-17"
-    },
-    {
      "nct": "NCT07028853",
      "title": "This Study Will Explore Whether a Combination of the Investigational Drug Mevrometostat (PF-06821497) and Enzalutamide Will Work Better Than Taking Enzalutamide Alone in Participants With mCSPC Who Are ARPI naïve.",
      "phase": "Phase 3",
@@ -1567,16 +1695,30 @@
      ],
      "status": "Recruiting",
      "start": "2025-09-28"
+    },
+    {
+     "nct": "NCT05785741",
+     "title": "A Study of DB-1310 in Advanced/Metastatic Solid Tumors",
+     "phase": "Phase 1, Phase 2",
+     "n": 1000,
+     "sponsor": "DualityBio Inc.",
+     "drugs": [
+      "DB-1310",
+      "Trastuzumab",
+      "Osimertinib"
+     ],
+     "status": "Recruiting",
+     "start": "2023-08-17"
     }
    ],
-   "trialTotal": 525,
-   "cell": "prostate adenocarcinoma cell",
-   "cellSub": "transformed luminal prostatic epithelial cell"
+   "trialTotal": 526
   },
   {
    "d": "Colorectal cancer",
    "g": "Cancer",
    "note": "Where a single codon in one gene decides whether an antibody helps or harms.",
+   "cell": "colorectal adenocarcinoma cell",
+   "cellSub": "transformed LGR5+ stem cell of the colonic crypt",
    "targets": [
     {
      "k": "KRAS / NRAS wild-type → EGFR",
@@ -1691,7 +1833,7 @@
        "rev": 1,
        "ry": 2024,
        "ctq": "bevacizumab colorectal",
-       "live": 262
+       "live": 263
       },
       {
        "n": "Aflibercept",
@@ -1702,7 +1844,7 @@
        "rev": null,
        "ry": null,
        "ctq": "ziv-aflibercept",
-       "live": 97
+       "live": 96
       }
      ],
      "papers": [
@@ -1760,12 +1902,6 @@
      ],
      "papers": [
       {
-       "pmid": "35427471",
-       "title": "Pembrolizumab versus chemotherapy for microsatellite instability-high or mismatch repair-deficient metastatic colorectal cancer (KEYNOTE-177): final analysis of a randomised, open-label, phase 3 study",
-       "journal": "Lancet Oncol",
-       "year": "2022"
-      },
-      {
        "pmid": "39631622",
        "title": "Pembrolizumab versus chemotherapy in microsatellite instability-high or mismatch repair-deficient metastatic colorectal cancer: 5-year follow-up from the randomized phase III KEYNOTE-177 study",
        "journal": "Ann Oncol",
@@ -1776,6 +1912,12 @@
        "title": "Pembrolizumab in Microsatellite-Instability-High Advanced Colorectal Cancer",
        "journal": "N Engl J Med",
        "year": "2020"
+      },
+      {
+       "pmid": "37701986",
+       "title": "KEYSTEP-008: phase II trial of pembrolizumab-based combination in MSI-H/dMMR metastatic colorectal cancer",
+       "journal": "Future Oncol",
+       "year": "2023"
       }
      ]
     }
@@ -1787,8 +1929,22 @@
      "loc": "cyto",
      "freq": "~35%",
      "why": "The commonest RAS mutations here are not the G12C form that lung cancer drugs hit; inhibitors are still in trials.",
+     "bk": "trials",
      "drugged": false,
-     "bk": "trials"
+     "papers": [
+      {
+       "pmid": "34161704",
+       "title": "Acquired Resistance to KRAS(G12C) Inhibition in Cancer",
+       "journal": "N Engl J Med",
+       "year": "2021"
+      },
+      {
+       "pmid": "41423807",
+       "title": "Targeting KRAS G12D: Advances in Inhibitor Design",
+       "journal": "Thorac Cancer",
+       "year": "2025"
+      }
+     ]
     },
     {
      "k": "APC",
@@ -1796,8 +1952,22 @@
      "loc": "cyto",
      "freq": "~80%",
      "why": "The first event in most bowel cancers, deleted rather than activated — nothing to block.",
+     "bk": "loss",
      "drugged": false,
-     "bk": "loss"
+     "papers": [
+      {
+       "pmid": "35537038",
+       "title": "Synthetic Essentiality of Tryptophan 2,3-Dioxygenase 2 in APC-Mutated Colorectal Cancer",
+       "journal": "Cancer Discov",
+       "year": "2022"
+      },
+      {
+       "pmid": "36866106",
+       "title": "Whole genome sequencing of Malaysian colorectal cancer patients reveals specific druggable somatic mutations",
+       "journal": "Front Mol Biosci",
+       "year": "2022"
+      }
+     ]
     },
     {
      "k": "SMAD4",
@@ -1805,8 +1975,22 @@
      "loc": "nucleus",
      "freq": "~20%",
      "why": "Loss marks worse outcomes and resistance; no therapy addresses it.",
+     "bk": "loss",
      "drugged": false,
-     "bk": "loss"
+     "papers": [
+      {
+       "pmid": "30587545",
+       "title": "SMAD4 Loss in Colorectal Cancer Patients Correlates with Recurrence, Loss of Immune Infiltrate, and Chemoresistance",
+       "journal": "Clin Cancer Res",
+       "year": "2019"
+      },
+      {
+       "pmid": "30979374",
+       "title": "TRIM47 is up-regulated in colorectal cancer, promoting ubiquitination and degradation of SMAD4",
+       "journal": "J Exp Clin Cancer Res",
+       "year": "2019"
+      }
+     ]
     }
    ],
    "edges": [
@@ -1886,20 +2070,6 @@
      "start": "2024-10-18"
     },
     {
-     "nct": "NCT07525206",
-     "title": "A Study to Access Intravenous (IV) Telisotuzumab Adizutecan in Combination With IV Bevacizumab Compared to Standard of Care IV Bevacizumabin Combination With Oral Trifluridine and Tipiracil in Adult Participants With Refractory Metastatic Colorectal Cancer",
-     "phase": "Phase 3",
-     "n": 990,
-     "sponsor": "AbbVie",
-     "drugs": [
-      "Telisotuzumab adizutecan",
-      "Bevacizumab",
-      "Trifluridine/Tipiracil"
-     ],
-     "status": "Recruiting",
-     "start": "2026-05-22"
-    },
-    {
      "nct": "NCT07221357",
      "title": "A Study to Evaluate the Safety and Efficacy of Pumitamig in Combination With Chemotherapy Versus Bevacizumab in Combination With Chemotherapy in Participants With Previously Untreated, Unresectable, or Metastatic Colorectal Cancer",
      "phase": "Phase 2, Phase 3",
@@ -1912,6 +2082,20 @@
      ],
      "status": "Recruiting",
      "start": "2025-12-31"
+    },
+    {
+     "nct": "NCT07525206",
+     "title": "A Study to Access Intravenous (IV) Telisotuzumab Adizutecan in Combination With IV Bevacizumab Compared to Standard of Care IV Bevacizumabin Combination With Oral Trifluridine and Tipiracil in Adult Participants With Refractory Metastatic Colorectal Cancer",
+     "phase": "Phase 3",
+     "n": 990,
+     "sponsor": "AbbVie",
+     "drugs": [
+      "Telisotuzumab adizutecan",
+      "Bevacizumab",
+      "Trifluridine/Tipiracil"
+     ],
+     "status": "Recruiting",
+     "start": "2026-05-22"
     },
     {
      "nct": "NCT07702032",
@@ -1941,14 +2125,14 @@
      "start": "2026-11"
     }
    ],
-   "trialTotal": 794,
-   "cell": "colorectal adenocarcinoma cell",
-   "cellSub": "transformed LGR5+ stem cell of the colonic crypt"
+   "trialTotal": 800
   },
   {
    "d": "Melanoma",
    "g": "Cancer",
    "note": "The cancer where immunotherapy first turned a death sentence into long-term survival.",
+   "cell": "melanoma cell",
+   "cellSub": "transformed epidermal melanocyte, neural-crest lineage",
    "targets": [
     {
      "k": "BRAF V600 / MEK",
@@ -2032,7 +2216,7 @@
        "rev": 2.6,
        "ry": 2024,
        "ctq": "ipilimumab",
-       "live": 326
+       "live": 325
       }
      ],
      "papers": [
@@ -2091,10 +2275,10 @@
        "year": "2025"
       },
       {
-       "pmid": "37004702",
-       "title": "The Latest Option: Nivolumab and Relatlimab in Advanced Melanoma",
-       "journal": "Curr Oncol Rep",
-       "year": "2023"
+       "pmid": "42926136",
+       "title": "Relatlimab plus nivolumab versus nivolumab for advanced melanoma: 5-year survival and biomarker analyses of the phase 3 RELATIVITY-047 trial",
+       "journal": "Nat Med",
+       "year": "2026"
       }
      ]
     },
@@ -2148,8 +2332,22 @@
      "loc": "cyto",
      "freq": "~20%",
      "why": "The second commonest driver and the one with no approved inhibitor.",
+     "bk": "pocket",
      "drugged": false,
-     "bk": "pocket"
+     "papers": [
+      {
+       "pmid": "36402789",
+       "title": "BRAF activation by metabolic stress promotes glycolysis sensitizing NRAS(Q61)-mutated melanomas to targeted therapy",
+       "journal": "Nat Commun",
+       "year": "2022"
+      },
+      {
+       "pmid": "38479118",
+       "title": "A phase II study of efficacy and safety of the MEK inhibitor tunlametinib in patients with advanced NRAS-mutant melanoma",
+       "journal": "Eur J Cancer",
+       "year": "2024"
+      }
+     ]
     },
     {
      "k": "CDKN2A",
@@ -2157,8 +2355,22 @@
      "loc": "nucleus",
      "freq": "~50% deleted",
      "why": "A deletion; CDK4/6 inhibitors have not translated here.",
+     "bk": "loss",
      "drugged": false,
-     "bk": "loss"
+     "papers": [
+      {
+       "pmid": "36123181",
+       "title": "Therapeutic Strategies for Targeting CDKN2A Loss in Melanoma",
+       "journal": "J Invest Dermatol",
+       "year": "2023"
+      },
+      {
+       "pmid": "35693093",
+       "title": "MDM2/MDM4 amplification and CDKN2A deletion in metastatic melanoma and glioblastoma multiforme may have implications for targeted therapeutics and immunotherapy",
+       "journal": "Am J Cancer Res",
+       "year": "2022"
+      }
+     ]
     },
     {
      "k": "PTEN loss",
@@ -2166,8 +2378,22 @@
      "loc": "cyto",
      "freq": "~30%",
      "why": "Associated with resistance to checkpoint blockade.",
+     "bk": "loss",
      "drugged": false,
-     "bk": "loss"
+     "papers": [
+      {
+       "pmid": "32245160",
+       "title": "The Role of PTEN Loss in Immune Escape, Melanoma Prognosis and Therapy Response",
+       "journal": "Cancers (Basel)",
+       "year": "2020"
+      },
+      {
+       "pmid": "31703593",
+       "title": "Secondary resistance to immunotherapy associated with β-catenin pathway activation or PTEN loss in metastatic melanoma",
+       "journal": "J Immunother Cancer",
+       "year": "2019"
+      }
+     ]
     }
    ],
    "edges": [
@@ -2284,26 +2510,28 @@
      "start": "2025-05-22"
     },
     {
-     "nct": "NCT06330064",
-     "title": "A Study to Evaluate the Efficacy and Safety of Ifinatamab Deruxtecan (I-DXd) in Subjects With Recurrent or Metastatic Solid Tumors (IDeate-PanTumor02)",
-     "phase": "Phase 1, Phase 2",
+     "nct": "NCT06112314",
+     "title": "IMC-F106C Regimen Versus Nivolumab Regimens in Previously Untreated Advanced Melanoma (PRISM-MEL-301)",
+     "phase": "Phase 3",
      "n": 680,
-     "sponsor": "Daiichi Sankyo",
+     "sponsor": "Immunocore Ltd",
      "drugs": [
-      "Ifinatamab deruxtecan"
+      "Brenetafusp",
+      "Nivolumab",
+      "Nivolumab + Relatlimab"
      ],
      "status": "Recruiting",
-     "start": "2024-04-10"
+     "start": "2024-06-05"
     }
    ],
-   "trialTotal": 245,
-   "cell": "melanoma cell",
-   "cellSub": "transformed epidermal melanocyte, neural-crest lineage"
+   "trialTotal": 246
   },
   {
    "d": "Multiple myeloma",
    "g": "Cancer",
    "note": "Incurable in 2000, now routinely a decade-long disease — almost entirely through surface antigens.",
+   "cell": "myeloma plasma cell",
+   "cellSub": "clonal post-germinal-centre plasma cell in bone marrow",
    "targets": [
     {
      "k": "CD38",
@@ -2387,7 +2615,7 @@
        "rev": 0.6,
        "ry": 2024,
        "ctq": "teclistamab",
-       "live": 68
+       "live": 69
       },
       {
        "n": "Idecabtagene vicleucel",
@@ -2481,7 +2709,7 @@
        "rev": 2.2,
        "ry": 2024,
        "ctq": "lenalidomide",
-       "live": 382
+       "live": 383
       },
       {
        "n": "Pomalidomide",
@@ -2535,8 +2763,22 @@
      "loc": "nucleus",
      "freq": "~15%",
      "why": "High-risk cytogenetics with no targeted drug; treated with more of the same.",
+     "bk": "pocket",
      "drugged": false,
-     "bk": "pocket"
+     "papers": [
+      {
+       "pmid": "38943315",
+       "title": "Multiple myeloma: 2024 update on diagnosis, risk-stratification, and management",
+       "journal": "Am J Hematol",
+       "year": "2024"
+      },
+      {
+       "pmid": "40489728",
+       "title": "International Myeloma Society/International Myeloma Working Group Consensus Recommendations on the Definition of High-Risk Multiple Myeloma",
+       "journal": "J Clin Oncol",
+       "year": "2025"
+      }
+     ]
     },
     {
      "k": "del(17p) / TP53",
@@ -2544,8 +2786,22 @@
      "loc": "nucleus",
      "freq": "~10%",
      "why": "The worst prognostic marker in myeloma, and untreatable as such.",
+     "bk": "loss",
      "drugged": false,
-     "bk": "loss"
+     "papers": [
+      {
+       "pmid": "40489728",
+       "title": "International Myeloma Society/International Myeloma Working Group Consensus Recommendations on the Definition of High-Risk Multiple Myeloma",
+       "journal": "J Clin Oncol",
+       "year": "2025"
+      },
+      {
+       "pmid": "39316666",
+       "title": "Sustained benefit of zanubrutinib vs ibrutinib in patients with R/R CLL/SLL: final comparative analysis of ALPINE",
+       "journal": "Blood",
+       "year": "2024"
+      }
+     ]
     },
     {
      "k": "Antigen loss (BCMA/GPRC5D)",
@@ -2553,8 +2809,22 @@
      "loc": "surface",
      "freq": "at relapse",
      "why": "The tumour deletes the address the therapy was aimed at — the central problem of antigen-directed therapy.",
+     "bk": "escape",
      "drugged": false,
-     "bk": "escape"
+     "papers": [
+      {
+       "pmid": "41100731",
+       "title": "Ramantamig (JNJ-79635322), a novel T-cell-engaging trispecific antibody targeting BCMA, GPRC5D, and CD3, in multiple myeloma models",
+       "journal": "Blood",
+       "year": "2026"
+      },
+      {
+       "pmid": "41306326",
+       "title": "Sequencing BCMA- and GPRC5D-targeting immunotherapies in multiple myeloma: Practical guidance from the European Myeloma Network",
+       "journal": "Hemasphere",
+       "year": "2025"
+      }
+     ]
     }
    ],
    "edges": [
@@ -2690,14 +2960,14 @@
      "start": "2027-02"
     }
    ],
-   "trialTotal": 306,
-   "cell": "myeloma plasma cell",
-   "cellSub": "clonal post-germinal-centre plasma cell in bone marrow"
+   "trialTotal": 306
   },
   {
    "d": "Leukaemia (CLL and AML)",
    "g": "Cancer",
    "note": "Two diseases, two lessons: one target can make a cancer chronic, and one enzyme can be bought back from a metabolic mutation.",
+   "cell": "leukaemic blast / clonal B cell",
+   "cellSub": "CD34+ myeloid progenitor (AML) or mature CD5+ B cell (CLL)",
    "targets": [
     {
      "k": "BTK",
@@ -2755,22 +3025,22 @@
      ],
      "papers": [
       {
-       "pmid": "38478390",
-       "title": "BTK inhibitors in CLL: second-generation drugs and beyond",
-       "journal": "Blood Adv",
-       "year": "2024"
-      },
-      {
-       "pmid": "34599723",
-       "title": "BTK Inhibitors in Chronic Lymphocytic Leukemia",
-       "journal": "Curr Hematol Malig Rep",
-       "year": "2021"
-      },
-      {
        "pmid": "31028669",
        "title": "Targeting BTK in CLL: Beyond Ibrutinib",
        "journal": "Curr Hematol Malig Rep",
        "year": "2019"
+      },
+      {
+       "pmid": "36326285",
+       "title": "Novel combination approaches with targeted agents in frontline chronic lymphocytic leukemia",
+       "journal": "Cancer",
+       "year": "2023"
+      },
+      {
+       "pmid": "38848511",
+       "title": "Current Approaches and Novel Agents in the Treatment of Chronic Lymphocytic Leukemia",
+       "journal": "JCO Oncol Pract",
+       "year": "2024"
       }
      ]
     },
@@ -2792,21 +3062,21 @@
        "rev": 2.6,
        "ry": 2024,
        "ctq": "venetoclax",
-       "live": 537
+       "live": 536
       }
      ],
      "papers": [
-      {
-       "pmid": "40190562",
-       "title": "The potential role of BCL-2 inhibition in amyloidosis and plasma cell leukemia",
-       "journal": "Front Oncol",
-       "year": "2025"
-      },
       {
        "pmid": "38154071",
        "title": "Risk of infectious adverse events of venetoclax therapy for hematologic malignancies: a systematic review and meta-analysis of RCTs",
        "journal": "Blood Adv",
        "year": "2024"
+      },
+      {
+       "pmid": "40190562",
+       "title": "The potential role of BCL-2 inhibition in amyloidosis and plasma cell leukemia",
+       "journal": "Front Oncol",
+       "year": "2025"
       }
      ]
     },
@@ -2861,16 +3131,16 @@
        "year": "2020"
       },
       {
-       "pmid": "41729312",
-       "title": "Safety profile of FLT3 inhibitors in acute myeloid leukemia: a systematic review and meta-analysis of adverse events",
-       "journal": "Clin Exp Med",
-       "year": "2026"
-      },
-      {
        "pmid": "28000291",
        "title": "The role of FLT3 inhibitors in the treatment of FLT3-mutated acute myeloid leukemia",
        "journal": "Eur J Haematol",
        "year": "2017"
+      },
+      {
+       "pmid": "42200022",
+       "title": "Efficacy and safety of FLT3 inhibitors for acute myeloid leukemia: a network meta-analysis",
+       "journal": "Front Oncol",
+       "year": "2026"
       }
      ]
     },
@@ -2999,8 +3269,22 @@
      "loc": "cyto",
      "freq": "commonest cause of relapse",
      "why": "The tumour changes the one amino acid the covalent drug attaches to — answered only by the newer non-covalent inhibitors.",
+     "bk": "escape",
      "drugged": false,
-     "bk": "escape"
+     "papers": [
+      {
+       "pmid": "36287227",
+       "title": "Pirtobrutinib targets BTK C481S in ibrutinib-resistant CLL but second-site BTK mutations lead to resistance",
+       "journal": "Blood Adv",
+       "year": "2023"
+      },
+      {
+       "pmid": "35927919",
+       "title": "Next-generation Bruton's Tyrosine Kinase (BTK) Inhibitors Potentially Targeting BTK C481S Mutation- Recent Developments and Perspectives",
+       "journal": "Curr Top Med Chem",
+       "year": "2022"
+      }
+     ]
     },
     {
      "k": "TP53 / del(17p)",
@@ -3008,8 +3292,22 @@
      "loc": "nucleus",
      "freq": "~10% CLL",
      "why": "Predicts chemotherapy failure; the reason targeted agents replaced chemo in this group.",
+     "bk": "loss",
      "drugged": false,
-     "bk": "loss"
+     "papers": [
+      {
+       "pmid": "38049834",
+       "title": "Ibrutinib versus bendamustine plus rituximab for first-line treatment of 65 or older patients with untreated chronic lymphocytic leukemia without del(17p)/TP53 mutation in China: a lifetime economic research study",
+       "journal": "BMC Health Serv Res",
+       "year": "2023"
+      },
+      {
+       "pmid": "36433773",
+       "title": "Richter transformation in Chronic Lymphocytic Leukemia",
+       "journal": "Hematol Oncol",
+       "year": "2023"
+      }
+     ]
     },
     {
      "k": "NPM1 / menin-MLL",
@@ -3017,8 +3315,22 @@
      "loc": "nucleus",
      "freq": "~30% of AML",
      "why": "Menin inhibitors (revumenib, ziftomenib) reached approval in 2024–25 — one of the few tumour-suppressor-adjacent wins.",
+     "bk": "trials",
      "drugged": false,
-     "bk": "trials"
+     "papers": [
+      {
+       "pmid": "36922593",
+       "title": "The menin inhibitor revumenib in KMT2A-rearranged or NPM1-mutant leukaemia",
+       "journal": "Nature",
+       "year": "2023"
+      },
+      {
+       "pmid": "40332046",
+       "title": "Menin inhibition with revumenib for NPM1-mutated relapsed or refractory acute myeloid leukemia: the AUGMENT-101 study",
+       "journal": "Blood",
+       "year": "2025"
+      }
+     ]
     }
    ],
    "edges": [
@@ -3151,14 +3463,14 @@
      "start": "2025-06-11"
     }
    ],
-   "trialTotal": 493,
-   "cell": "leukaemic blast / clonal B cell",
-   "cellSub": "CD34+ myeloid progenitor (AML) or mature CD5+ B cell (CLL)"
+   "trialTotal": 492
   },
   {
    "d": "Lymphoma",
    "g": "Cancer",
    "note": "The first cancer treated with a monoclonal antibody, and the first cured with engineered cells.",
+   "cell": "malignant B lymphocyte",
+   "cellSub": "germinal-centre B cell of the lymph node",
    "targets": [
     {
      "k": "CD20",
@@ -3178,7 +3490,7 @@
        "rev": 1.5,
        "ry": 2024,
        "ctq": "rituximab lymphoma",
-       "live": 423
+       "live": 424
       },
       {
        "n": "Glofitamab",
@@ -3189,7 +3501,7 @@
        "rev": 0.3,
        "ry": 2024,
        "ctq": "glofitamab",
-       "live": 89
+       "live": 90
       },
       {
        "n": "Epcoritamab",
@@ -3391,8 +3703,22 @@
      "loc": "nucleus",
      "freq": "~8% of DLBCL",
      "why": "The worst-prognosis genotype; neither partner has a direct drug in this disease.",
+     "bk": "pocket",
      "drugged": false,
-     "bk": "pocket"
+     "papers": [
+      {
+       "pmid": "25993209",
+       "title": "ABC, GCB, and Double-Hit Diffuse Large B-Cell Lymphoma: Does Subtype Make a Difference in Therapy Selection?",
+       "journal": "Am Soc Clin Oncol Educ Book",
+       "year": "2015"
+      },
+      {
+       "pmid": "30523716",
+       "title": "Double-Hit Gene Expression Signature Defines a Distinct Subgroup of Germinal Center B-Cell-Like Diffuse Large B-Cell Lymphoma",
+       "journal": "J Clin Oncol",
+       "year": "2019"
+      }
+     ]
     },
     {
      "k": "CD19 antigen loss",
@@ -3400,8 +3726,22 @@
      "loc": "surface",
      "freq": "~30% of CAR-T relapses",
      "why": "Escape by deleting the target, which is why CD20 and CD22 are being used as back-ups.",
+     "bk": "escape",
      "drugged": false,
-     "bk": "escape"
+     "papers": [
+      {
+       "pmid": "36138187",
+       "title": "NUDT21 limits CD19 levels through alternative mRNA polyadenylation in B cell acute lymphoblastic leukemia",
+       "journal": "Nat Immunol",
+       "year": "2022"
+      },
+      {
+       "pmid": "30915277",
+       "title": "Multi Targeted CAR-T Cell Therapies for B-Cell Malignancies",
+       "journal": "Front Oncol",
+       "year": "2019"
+      }
+     ]
     },
     {
      "k": "EZH2 Y646",
@@ -3409,8 +3749,22 @@
      "loc": "nucleus",
      "freq": "~20% follicular",
      "why": "Drugged by tazemetostat, with modest uptake — the exception in this list.",
+     "bk": "trials",
      "drugged": false,
-     "bk": "trials"
+     "papers": [
+      {
+       "pmid": "34655667",
+       "title": "EZH2 inhibition confers PIK3CA-driven lung tumors enhanced sensitivity to PI3K inhibition",
+       "journal": "Cancer Lett",
+       "year": "2022"
+      },
+      {
+       "pmid": "33035457",
+       "title": "Tazemetostat for patients with relapsed or refractory follicular lymphoma: an open-label, single-arm, multicentre, phase 2 trial",
+       "journal": "Lancet Oncol",
+       "year": "2020"
+      }
+     ]
     }
    ],
    "edges": [
@@ -3545,14 +3899,14 @@
      "start": "2022-07-22"
     }
    ],
-   "trialTotal": 645,
-   "cell": "malignant B lymphocyte",
-   "cellSub": "germinal-centre B cell of the lymph node"
+   "trialTotal": 645
   },
   {
    "d": "Pancreatic cancer",
    "g": "Cancer",
    "note": "The hardest common cancer: one gene drives nearly all of it, and only now is that gene druggable.",
+   "cell": "pancreatic ductal adenocarcinoma cell",
+   "cellSub": "transformed ductal epithelial cell in dense desmoplastic stroma",
    "targets": [
     {
      "k": "KRAS G12D and pan-KRAS",
@@ -3693,8 +4047,22 @@
      "loc": "nucleus",
      "freq": "~90%",
      "why": "Deleted in nearly every tumour, with no way to put it back.",
+     "bk": "loss",
      "drugged": false,
-     "bk": "loss"
+     "papers": [
+      {
+       "pmid": "33322698",
+       "title": "CDKN2A-Inactivated Pancreatic Ductal Adenocarcinoma Exhibits Therapeutic Sensitivity to Paclitaxel: A Bioinformatics Study",
+       "journal": "J Clin Med",
+       "year": "2020"
+      },
+      {
+       "pmid": "35064215",
+       "title": "Genomic alterations drive metastases formation in pancreatic ductal adenocarcinoma cancer: deciphering the role of CDKN2A and CDKN2B in mediating liver tropism",
+       "journal": "Oncogene",
+       "year": "2022"
+      }
+     ]
     },
     {
      "k": "TP53",
@@ -3702,8 +4070,22 @@
      "loc": "nucleus",
      "freq": "~70%",
      "why": "Same problem: a loss, not a gain.",
+     "bk": "loss",
      "drugged": false,
-     "bk": "loss"
+     "papers": [
+      {
+       "pmid": "33649166",
+       "title": "Targeting a neoantigen derived from a common TP53 mutation",
+       "journal": "Science",
+       "year": "2021"
+      },
+      {
+       "pmid": "27158978",
+       "title": "Pancreatic cancer",
+       "journal": "Nat Rev Dis Primers",
+       "year": "2016"
+      }
+     ]
     },
     {
      "k": "SMAD4",
@@ -3711,8 +4093,22 @@
      "loc": "nucleus",
      "freq": "~55%",
      "why": "Loss predicts early spread.",
+     "bk": "loss",
      "drugged": false,
-     "bk": "loss"
+     "papers": [
+      {
+       "pmid": "34320363",
+       "title": "SMAD4 represses FOSL1 expression and pancreatic cancer metastatic colonization",
+       "journal": "Cell Rep",
+       "year": "2021"
+      },
+      {
+       "pmid": "28053288",
+       "title": "Clinicopathological significance of SMAD4 loss in pancreatic ductal adenocarcinomas: a systematic review and meta-analysis",
+       "journal": "Oncotarget",
+       "year": "2017"
+      }
+     ]
     },
     {
      "k": "Desmoplastic stroma",
@@ -3720,8 +4116,22 @@
      "loc": "immune",
      "freq": "universal",
      "why": "A dense scar wall keeps drugs and T cells out; several attempts to break it made outcomes worse.",
+     "bk": "barrier",
      "drugged": false,
-     "bk": "barrier"
+     "papers": [
+      {
+       "pmid": "33500719",
+       "title": "Silencing PCBP2 normalizes desmoplastic stroma and improves the antitumor activity of chemotherapy in pancreatic cancer",
+       "journal": "Theranostics",
+       "year": "2021"
+      },
+      {
+       "pmid": "31927946",
+       "title": "Stromal Modulation and Treatment of Metastatic Pancreatic Cancer with Local Intraperitoneal Triple miRNA/siRNA Nanotherapy",
+       "journal": "ACS Nano",
+       "year": "2020"
+      }
+     ]
     }
    ],
    "edges": [
@@ -3852,14 +4262,14 @@
      "start": "2022-05-31"
     }
    ],
-   "trialTotal": 430,
-   "cell": "pancreatic ductal adenocarcinoma cell",
-   "cellSub": "transformed ductal epithelial cell in dense desmoplastic stroma"
+   "trialTotal": 429
   },
   {
    "d": "Ovarian cancer",
    "g": "Cancer",
    "note": "The disease that made DNA repair a drug target.",
+   "cell": "high-grade serous carcinoma cell",
+   "cellSub": "transformed fallopian-tube secretory epithelial cell",
    "targets": [
     {
      "k": "BRCA1/2 and HRD → PARP",
@@ -3879,7 +4289,7 @@
        "rev": 0.6,
        "ry": 2024,
        "ctq": "niraparib ovarian",
-       "live": 26
+       "live": 27
       },
       {
        "n": "Olaparib",
@@ -3949,10 +4359,10 @@
        "year": "2025"
       },
       {
-       "pmid": "40126684",
-       "title": "A review of mirvetuximab soravtansine-gynx in folate receptor alpha-expressing platinum-resistant ovarian cancer",
-       "journal": "Am J Health Syst Pharm",
-       "year": "2025"
+       "pmid": "39461270",
+       "title": "Safety and tolerability of mirvetuximab soravtansine monotherapy for folate receptor alpha-expressing recurrent ovarian cancer: An integrated safety summary",
+       "journal": "Gynecol Oncol",
+       "year": "2024"
       }
      ]
     }
@@ -3964,8 +4374,22 @@
      "loc": "nucleus",
      "freq": ">95% of high-grade serous",
      "why": "Essentially defines the disease, and is untreatable.",
+     "bk": "loss",
      "drugged": false,
-     "bk": "loss"
+     "papers": [
+      {
+       "pmid": "23636398",
+       "title": "Integrated genomic characterization of endometrial carcinoma",
+       "journal": "Nature",
+       "year": "2013"
+      },
+      {
+       "pmid": "21720365",
+       "title": "Integrated genomic analyses of ovarian carcinoma",
+       "journal": "Nature",
+       "year": "2011"
+      }
+     ]
     },
     {
      "k": "CCNE1 amplification",
@@ -3973,8 +4397,22 @@
      "loc": "nucleus",
      "freq": "~20%",
      "why": "Marks PARP-inhibitor resistance; WEE1 and PKMYT1 inhibitors are in trials, none approved.",
+     "bk": "trials",
      "drugged": false,
-     "bk": "trials"
+     "papers": [
+      {
+       "pmid": "40842600",
+       "title": "Genomic instability and CCNE1 amplification as emerging biomarkers for stratifying high-grade serous ovarian cancer",
+       "journal": "Front Oncol",
+       "year": "2025"
+      },
+      {
+       "pmid": "39021796",
+       "title": "CHK1 inhibitor SRA737 is active in PARP inhibitor resistant and CCNE1 amplified ovarian cancer",
+       "journal": "iScience",
+       "year": "2024"
+      }
+     ]
     }
    ],
    "edges": [
@@ -4087,26 +4525,28 @@
      "start": "2026-02-16"
     },
     {
-     "nct": "NCT06172478",
-     "title": "A Study of HER3-DXd in Subjects With Locally Advanced or Metastatic Solid Tumors",
-     "phase": "Phase 2",
+     "nct": "NCT03564340",
+     "title": "Study of REGN4018 (Ubamatamab) Administered Alone or in Combination With Cemiplimab in Adult Patients With Recurrent Ovarian Cancer or Other Recurrent Mucin-16 Expressing (MUC16+) Cancers",
+     "phase": "Phase 1, Phase 2",
      "n": 890,
-     "sponsor": "Daiichi Sankyo",
+     "sponsor": "Regeneron Pharmaceuticals",
      "drugs": [
-      "HER3-DXd"
+      "Ubamatamab",
+      "Cemiplimab",
+      "Sarilumab"
      ],
      "status": "Recruiting",
-     "start": "2024-02-26"
+     "start": "2018-05-21"
     }
    ],
-   "trialTotal": 352,
-   "cell": "high-grade serous carcinoma cell",
-   "cellSub": "transformed fallopian-tube secretory epithelial cell"
+   "trialTotal": 354
   },
   {
    "d": "Bladder and urothelial cancer",
    "g": "Cancer",
    "note": "Chemotherapy stood unchallenged for thirty years; an antibody-drug conjugate pair displaced it in three.",
+   "cell": "urothelial carcinoma cell",
+   "cellSub": "transformed basal / umbrella cell of the urothelium",
    "targets": [
     {
      "k": "Nectin-4",
@@ -4131,12 +4571,6 @@
      ],
      "papers": [
       {
-       "pmid": "38446675",
-       "title": "Enfortumab Vedotin and Pembrolizumab in Untreated Advanced Urothelial Cancer",
-       "journal": "N Engl J Med",
-       "year": "2024"
-      },
-      {
        "pmid": "41707170",
        "title": "Perioperative Enfortumab Vedotin and Pembrolizumab in Bladder Cancer",
        "journal": "N Engl J Med",
@@ -4147,6 +4581,12 @@
        "title": "Enfortumab Vedotin Plus Pembrolizumab in Previously Untreated Advanced Urothelial Cancer",
        "journal": "J Clin Oncol",
        "year": "2023"
+      },
+      {
+       "pmid": "40460988",
+       "title": "Enfortumab vedotin plus pembrolizumab in untreated locally advanced or metastatic urothelial carcinoma: 2.5-year median follow-up of the phase III EV-302/KEYNOTE-A39 trial",
+       "journal": "Ann Oncol",
+       "year": "2025"
       }
      ]
     },
@@ -4200,8 +4640,22 @@
      "loc": "nucleus",
      "freq": "~50%",
      "why": "The dominant lesions of muscle-invasive disease; neither is druggable.",
+     "bk": "loss",
      "drugged": false,
-     "bk": "loss"
+     "papers": [
+      {
+       "pmid": "31942831",
+       "title": "Bladder cancer genomics",
+       "journal": "Urologia",
+       "year": "2020"
+      },
+      {
+       "pmid": "39536791",
+       "title": "FGFR Inhibitors in Urothelial Cancer: From Scientific Rationale to Clinical Development",
+       "journal": "J Korean Med Sci",
+       "year": "2024"
+      }
+     ]
     },
     {
      "k": "ARID1A / chromatin genes",
@@ -4209,8 +4663,22 @@
      "loc": "nucleus",
      "freq": "~25%",
      "why": "Bladder cancer is unusually rich in chromatin mutations, a class the industry still cannot target.",
+     "bk": "pocket",
      "drugged": false,
-     "bk": "pocket"
+     "papers": [
+      {
+       "pmid": "35750014",
+       "title": "Therapeutic significance of ARID1A mutation in bladder cancer",
+       "journal": "Neoplasia",
+       "year": "2022"
+      },
+      {
+       "pmid": "38833522",
+       "title": "Comprehensive Target Engagement by the EZH2 Inhibitor Tulmimetostat Allows for Targeting of ARID1A Mutant Cancers",
+       "journal": "Cancer Res",
+       "year": "2024"
+      }
+     ]
     }
    ],
    "edges": [
@@ -4335,14 +4803,14 @@
      "start": "2024-04-24"
     }
    ],
-   "trialTotal": 153,
-   "cell": "urothelial carcinoma cell",
-   "cellSub": "transformed basal / umbrella cell of the urothelium"
+   "trialTotal": 153
   },
   {
    "d": "Kidney cancer (renal cell carcinoma)",
    "g": "Cancer",
    "note": "A cancer of oxygen sensing — and the first disease where a transcription factor was successfully drugged.",
+   "cell": "clear cell renal carcinoma cell",
+   "cellSub": "VHL-null proximal tubule epithelial cell",
    "targets": [
     {
      "k": "HIF-2α",
@@ -4415,7 +4883,7 @@
        "rev": 1.9,
        "ry": 2024,
        "ctq": "lenvatinib",
-       "live": 319
+       "live": 318
       },
       {
        "n": "Axitinib",
@@ -4458,8 +4926,22 @@
      "loc": "cyto",
      "freq": "~90%",
      "why": "The initiating loss. It cannot be replaced — but drugging HIF-2α downstream of it worked, which is the template everyone now wants to copy.",
+     "bk": "loss",
      "drugged": false,
-     "bk": "loss"
+     "papers": [
+      {
+       "pmid": "41874563",
+       "title": "Genome-wide CRISPR screen identifies a cytokine-enhancer circuit driving HIF-2α activation in renal cancer",
+       "journal": "J Clin Invest",
+       "year": "2026"
+      },
+      {
+       "pmid": "38339352",
+       "title": "Novel Approaches with HIF-2α Targeted Therapies in Metastatic Renal Cell Carcinoma",
+       "journal": "Cancers (Basel)",
+       "year": "2024"
+      }
+     ]
     },
     {
      "k": "PBRM1 / SETD2 / BAP1",
@@ -4467,8 +4949,22 @@
      "loc": "nucleus",
      "freq": "30–40%",
      "why": "Chromatin losses that shape response to immunotherapy, with no drugs.",
+     "bk": "pocket",
      "drugged": false,
-     "bk": "pocket"
+     "papers": [
+      {
+       "pmid": "30478013",
+       "title": "Mutations in renal cell carcinoma",
+       "journal": "Urol Oncol",
+       "year": "2020"
+      },
+      {
+       "pmid": "33178553",
+       "title": "Adrenal Metastases as Sanctuary Sites in Advanced Renal Cancer",
+       "journal": "J Kidney Cancer VHL",
+       "year": "2020"
+      }
+     ]
     }
    ],
    "edges": [
@@ -4598,14 +5094,14 @@
      "start": "2017-09-27"
     }
    ],
-   "trialTotal": 199,
-   "cell": "clear cell renal carcinoma cell",
-   "cellSub": "VHL-null proximal tubule epithelial cell"
+   "trialTotal": 200
   },
   {
    "d": "Gastric and oesophageal cancer",
    "g": "Cancer",
    "note": "Where a surface protein nobody could use became a target twice over.",
+   "cell": "gastro-oesophageal adenocarcinoma cell",
+   "cellSub": "transformed foveolar or Barrett's columnar epithelial cell",
    "targets": [
     {
      "k": "Claudin 18.2",
@@ -4709,8 +5205,22 @@
      "loc": "surface",
      "freq": "~5–10%",
      "why": "Bemarituzumab reached phase 3 and the data have been mixed; still no approval.",
+     "bk": "trials",
      "drugged": false,
-     "bk": "trials"
+     "papers": [
+      {
+       "pmid": "42931855",
+       "title": "FGFR2b as a Therapeutic Biomarker in Gastric Cancer: Lessons from Bemarituzumab and Implications for Next-Generation Targeted Therapy",
+       "journal": "Curr Oncol Rep",
+       "year": "2026"
+      },
+      {
+       "pmid": "42857022",
+       "title": "CLDN18 and FGFR2 splicing variants are emerging tumor-associated antigens for cancer therapy",
+       "journal": "Front Mol Med",
+       "year": "2026"
+      }
+     ]
     },
     {
      "k": "TP53",
@@ -4718,8 +5228,22 @@
      "loc": "nucleus",
      "freq": "~50%",
      "why": "Undruggable.",
+     "bk": "loss",
      "drugged": false,
-     "bk": "loss"
+     "papers": [
+      {
+       "pmid": "38717153",
+       "title": "Molecular Landscape and Clinical Implication of CCNE1-amplified Esophagogastric Cancer",
+       "journal": "Cancer Res Commun",
+       "year": "2024"
+      },
+      {
+       "pmid": "32691711",
+       "title": "Molecular Dynamics in Esophageal Adenocarcinoma: Who's in Control?",
+       "journal": "Curr Cancer Drug Targets",
+       "year": "2020"
+      }
+     ]
     }
    ],
    "edges": [
@@ -4830,28 +5354,28 @@
      "start": "2026-05-07"
     },
     {
-     "nct": "NCT06764875",
-     "title": "A Phase Ⅲ Study of Rilvegostomig in Combination With Fluoropyrimidine and Trastuzumab Deruxtecan as the First-line Treatment for HER2-positive Gastric Cancer",
-     "phase": "Phase 3",
+     "nct": "NCT07392892",
+     "title": "Symbiotic-GI-16: A Study to Learn About the Study Medicine Called PF-08634404 in Combination With Chemotherapy in Gastroesophageal Cancer",
+     "phase": "Phase 2, Phase 3",
      "n": 840,
-     "sponsor": "AstraZeneca",
+     "sponsor": "Pfizer",
      "drugs": [
-      "Rilvegostomig",
-      "Trastuzumab deruxtecan",
-      "Trastuzumab"
+      "PF-08634404",
+      "Chemotherapy",
+      "Nivolumab"
      ],
      "status": "Recruiting",
-     "start": "2025-03-01"
+     "start": "2026-05-14"
     }
    ],
-   "trialTotal": 410,
-   "cell": "gastro-oesophageal adenocarcinoma cell",
-   "cellSub": "transformed foveolar or Barrett's columnar epithelial cell"
+   "trialTotal": 411
   },
   {
    "d": "Liver cancer (hepatocellular carcinoma)",
    "g": "Cancer",
    "note": "Ten years of failed kinase trials, then immunotherapy plus anti-angiogenics finally moved survival.",
+   "cell": "hepatocellular carcinoma cell",
+   "cellSub": "transformed hepatocyte in a cirrhotic liver",
    "targets": [
     {
      "k": "PD-L1 + VEGF",
@@ -4914,8 +5438,22 @@
      "loc": "nucleus",
      "freq": "~60%",
      "why": "The commonest mutation in liver cancer sits in non-coding DNA, where conventional drugs have no purchase.",
+     "bk": "noncode",
      "drugged": false,
-     "bk": "noncode"
+     "papers": [
+      {
+       "pmid": "38769666",
+       "title": "Therapeutic targeting of PLK1 in TERT promoter-mutant hepatocellular carcinoma",
+       "journal": "Clin Transl Med",
+       "year": "2024"
+      },
+      {
+       "pmid": "28622513",
+       "title": "Comprehensive and Integrative Genomic Characterization of Hepatocellular Carcinoma",
+       "journal": "Cell",
+       "year": "2017"
+      }
+     ]
     },
     {
      "k": "CTNNB1 / β-catenin",
@@ -4923,8 +5461,22 @@
      "loc": "nucleus",
      "freq": "~30%",
      "why": "Marks tumours that do not respond to immunotherapy; no approved inhibitor.",
+     "bk": "pocket",
      "drugged": false,
-     "bk": "pocket"
+     "papers": [
+      {
+       "pmid": "35681776",
+       "title": "Emerging Therapies for Hepatocellular Carcinoma (HCC)",
+       "journal": "Cancers (Basel)",
+       "year": "2022"
+      },
+      {
+       "pmid": "33553649",
+       "title": "Beta-catenin activation and immunotherapy resistance in hepatocellular carcinoma: mechanisms and biomarkers",
+       "journal": "Hepatoma Res",
+       "year": "2021"
+      }
+     ]
     },
     {
      "k": "Cirrhotic liver",
@@ -4932,8 +5484,22 @@
      "loc": "immune",
      "freq": "~80% of cases",
      "why": "The background disease limits every dose, which is why trials here fail more often than elsewhere.",
+     "bk": "barrier",
      "drugged": false,
-     "bk": "barrier"
+     "papers": [
+      {
+       "pmid": "40301119",
+       "title": "Systemic treatment in patients with hepatocellular carcinoma and advanced liver dysfunction",
+       "journal": "Gut",
+       "year": "2025"
+      },
+      {
+       "pmid": "38253482",
+       "title": "Glucagon-like peptide-1 receptor agonists and risk of major adverse liver outcomes in patients with chronic liver disease and type 2 diabetes",
+       "journal": "Gut",
+       "year": "2024"
+      }
+     ]
     }
    ],
    "edges": [
@@ -5023,18 +5589,6 @@
      "start": "2026-11"
     },
     {
-     "nct": "NCT06330064",
-     "title": "A Study to Evaluate the Efficacy and Safety of Ifinatamab Deruxtecan (I-DXd) in Subjects With Recurrent or Metastatic Solid Tumors (IDeate-PanTumor02)",
-     "phase": "Phase 1, Phase 2",
-     "n": 680,
-     "sponsor": "Daiichi Sankyo",
-     "drugs": [
-      "Ifinatamab deruxtecan"
-     ],
-     "status": "Recruiting",
-     "start": "2024-04-10"
-    },
-    {
      "nct": "NCT07490262",
      "title": "A Study to Evaluate the Efficacy and Safety of IBI310 and Sintilimab Combination Therapy in Patients With Hepatocellular Carcinoma as First-line Treatment.",
      "phase": "Phase 2, Phase 3",
@@ -5047,6 +5601,18 @@
      ],
      "status": "Recruiting",
      "start": "2026-03-27"
+    },
+    {
+     "nct": "NCT06330064",
+     "title": "A Study to Evaluate the Efficacy and Safety of Ifinatamab Deruxtecan (I-DXd) in Subjects With Recurrent or Metastatic Solid Tumors (IDeate-PanTumor02)",
+     "phase": "Phase 1, Phase 2",
+     "n": 680,
+     "sponsor": "Daiichi Sankyo",
+     "drugs": [
+      "Ifinatamab deruxtecan"
+     ],
+     "status": "Recruiting",
+     "start": "2024-04-10"
     },
     {
      "nct": "NCT05976568",
@@ -5063,14 +5629,14 @@
      "start": "2023-09-01"
     }
    ],
-   "trialTotal": 379,
-   "cell": "hepatocellular carcinoma cell",
-   "cellSub": "transformed hepatocyte in a cirrhotic liver"
+   "trialTotal": 379
   },
   {
    "d": "Cervical and HPV-driven cancer",
    "g": "Cancer",
    "note": "The only major cancer with a vaccine against its cause — and new targets for the cases that still occur.",
+   "cell": "cervical squamous carcinoma cell",
+   "cellSub": "HPV16/18-infected basal keratinocyte of the transformation zone",
    "targets": [
     {
      "k": "HPV L1 capsid (prevention)",
@@ -5132,7 +5698,7 @@
        "rev": 0.3,
        "ry": 2024,
        "ctq": "tisotumab vedotin",
-       "live": 4
+       "live": 3
       }
      ],
      "papers": [
@@ -5158,8 +5724,22 @@
      "loc": "nucleus",
      "freq": "~100% of cases",
      "why": "E6 destroys p53 and E7 disables RB. Both are protein-protein interactions and neither has yielded a drug, despite being the clearest causal target in oncology.",
+     "bk": "pocket",
      "drugged": false,
-     "bk": "pocket"
+     "papers": [
+      {
+       "pmid": "28823569",
+       "title": "The HPV E6/E7 Oncogenes: Key Factors for Viral Carcinogenesis and Therapeutic Targets",
+       "journal": "Trends Microbiol",
+       "year": "2018"
+      },
+      {
+       "pmid": "40301924",
+       "title": "Human papilloma virus (HPV) mediated cancers: an insightful update",
+       "journal": "J Transl Med",
+       "year": "2025"
+      }
+     ]
     }
    ],
    "edges": [
@@ -5284,14 +5864,14 @@
      "start": "2023-04-17"
     }
    ],
-   "trialTotal": 1048,
-   "cell": "cervical squamous carcinoma cell",
-   "cellSub": "HPV16/18-infected basal keratinocyte of the transformation zone"
+   "trialTotal": 1047
   },
   {
    "d": "Brain cancer (glioma)",
    "g": "Cancer",
    "note": "The honest counter-example: most targets here have failed, and the one success took twelve years.",
+   "cell": "glioblastoma cell",
+   "cellSub": "astrocyte- and OPC-like glioma stem cell, infiltrating brain parenchyma",
    "targets": [
     {
      "k": "Mutant IDH1/2",
@@ -5379,8 +5959,22 @@
      "loc": "immune",
      "freq": "every patient",
      "why": "Most drugs simply never reach the tumour, which explains more glioma failures than any single gene.",
+     "bk": "barrier",
      "drugged": false,
-     "bk": "barrier"
+     "papers": [
+      {
+       "pmid": "37305160",
+       "title": "Regulation of pathological blood-brain barrier for intracranial enhanced drug delivery and anti-glioblastoma therapeutics",
+       "journal": "Oncol Res",
+       "year": "2021"
+      },
+      {
+       "pmid": "42120978",
+       "title": "Modeling blood-brain barrier-glioblastoma interactions: implications for chemoresistance and therapeutic targeting",
+       "journal": "Fluids Barriers CNS",
+       "year": "2026"
+      }
+     ]
     },
     {
      "k": "Tumour heterogeneity",
@@ -5388,8 +5982,22 @@
      "loc": "nucleus",
      "freq": "every tumour",
      "why": "Different cells in one glioblastoma carry different drivers, so a single target can never clear it.",
+     "bk": "escape",
      "drugged": false,
-     "bk": "escape"
+     "papers": [
+      {
+       "pmid": "33640445",
+       "title": "Cancer cell heterogeneity & plasticity in glioblastoma and brain tumors",
+       "journal": "Semin Cancer Biol",
+       "year": "2022"
+      },
+      {
+       "pmid": "36995369",
+       "title": "Untargeted Metabolomic Characterization of Glioblastoma Intra-Tumor Heterogeneity Using OrbiSIMS",
+       "journal": "Anal Chem",
+       "year": "2023"
+      }
+     ]
     },
     {
      "k": "CDKN2A / PTEN / TP53",
@@ -5397,8 +6005,22 @@
      "loc": "nucleus",
      "freq": "majority",
      "why": "The core glioblastoma lesions are all losses.",
+     "bk": "loss",
      "drugged": false,
-     "bk": "loss"
+     "papers": [
+      {
+       "pmid": "24445767",
+       "title": "Molecular genetics of gliomas",
+       "journal": "Cancer J",
+       "year": "2014"
+      },
+      {
+       "pmid": "26004297",
+       "title": "Biomarker-driven diagnosis of diffuse gliomas",
+       "journal": "Mol Aspects Med",
+       "year": "2015"
+      }
+     ]
     }
    ],
    "edges": [
@@ -5520,14 +6142,14 @@
      "start": "2023-10-05"
     }
    ],
-   "trialTotal": 266,
-   "cell": "glioblastoma cell",
-   "cellSub": "astrocyte- and OPC-like glioma stem cell, infiltrating brain parenchyma"
+   "trialTotal": 266
   },
   {
    "d": "Alzheimer's disease",
    "g": "Neurodegeneration",
    "note": "Thirty years of one hypothesis, two approved drugs, and a target list that is finally widening.",
+   "cell": "cortical pyramidal neuron",
+   "cellSub": "entorhinal and hippocampal neuron, with reactive microglia alongside",
    "targets": [
     {
      "k": "Amyloid-β protofibrils / plaque",
@@ -5678,8 +6300,22 @@
      "loc": "immune",
      "freq": "risk variants in ~1%",
      "why": "Genetics points straight at microglia; every antibody aimed at TREM2 so far has failed to move cognition.",
+     "bk": "trials",
      "drugged": false,
-     "bk": "trials"
+     "papers": [
+      {
+       "pmid": "39444037",
+       "title": "Preclinical and first-in-human evaluation of AL002, a novel TREM2 agonistic antibody for Alzheimer's disease",
+       "journal": "Alzheimers Res Ther",
+       "year": "2024"
+      },
+      {
+       "pmid": "32579671",
+       "title": "Anti-human TREM2 induces microglia proliferation and reduces pathology in an Alzheimer's disease model",
+       "journal": "J Exp Med",
+       "year": "2020"
+      }
+     ]
     },
     {
      "k": "Synapse and neuron loss",
@@ -5687,8 +6323,22 @@
      "loc": "cyto",
      "freq": "universal",
      "why": "Once neurons are gone, no target restores them — which is why trials keep moving earlier in the disease.",
+     "bk": "damage",
      "drugged": false,
-     "bk": "damage"
+     "papers": [
+      {
+       "pmid": "33345400",
+       "title": "RAPGEF2 mediates oligomeric Aβ-induced synaptic loss and cognitive dysfunction in the 3xTg-AD mouse model of Alzheimer's disease",
+       "journal": "Neuropathol Appl Neurobiol",
+       "year": "2021"
+      },
+      {
+       "pmid": "42432341",
+       "title": "Microglial synaptic pruning in early Alzheimer's disease: emerging roles of the IL-1β-NLRP3 axis",
+       "journal": "Inflammopharmacology",
+       "year": "2026"
+      }
+     ]
     }
    ],
    "edges": [
@@ -5807,14 +6457,14 @@
      "start": "2027-07"
     }
    ],
-   "trialTotal": 165,
-   "cell": "cortical pyramidal neuron",
-   "cellSub": "entorhinal and hippocampal neuron, with reactive microglia alongside"
+   "trialTotal": 164
   },
   {
    "d": "Obesity and type 2 diabetes",
    "g": "Metabolic",
    "note": "The gut hormone that became the largest drug market on earth.",
+   "cell": "islet β cell and adipocyte",
+   "cellSub": "pancreatic β cell, white adipocyte, hypothalamic POMC neuron",
    "targets": [
     {
      "k": "GLP-1 receptor",
@@ -5834,7 +6484,7 @@
        "rev": 19.6,
        "ry": 2025,
        "ctq": "semaglutide",
-       "live": 363
+       "live": 365
       },
       {
        "n": "Dulaglutide",
@@ -5861,12 +6511,6 @@
      ],
      "papers": [
       {
-       "pmid": "37952131",
-       "title": "Semaglutide and Cardiovascular Outcomes in Obesity without Diabetes",
-       "journal": "N Engl J Med",
-       "year": "2023"
-      },
-      {
        "pmid": "38796653",
        "title": "Long-term kidney outcomes of semaglutide in obesity and cardiovascular disease in the SELECT trial",
        "journal": "Nat Med",
@@ -5877,6 +6521,12 @@
        "title": "Semaglutide and cardiovascular outcomes in patients with obesity and prevalent heart failure: a prespecified analysis of the SELECT trial",
        "journal": "Lancet",
        "year": "2024"
+      },
+      {
+       "pmid": "40196933",
+       "title": "Real-world evidence on the utilization, clinical and comparative effectiveness, and adverse effects of newer GLP-1RA-based weight-loss therapies",
+       "journal": "Diabetes Obes Metab",
+       "year": "2025"
       }
      ]
     },
@@ -5898,7 +6548,7 @@
        "rev": 23,
        "ry": 2025,
        "ctq": "tirzepatide",
-       "live": 212
+       "live": 213
       },
       {
        "n": "Retatrutide",
@@ -5931,16 +6581,16 @@
        "year": "2025"
       },
       {
-       "pmid": "42747132",
-       "title": "Impact of Semaglutide, Liraglutide and Tirzepatide on Cardiometabolic Outcomes: A Comparative Narrative Review",
-       "journal": "Endocrinol Diabetes Metab",
-       "year": "2026"
-      },
-      {
        "pmid": "38850440",
        "title": "Efficacy and safety of once-weekly tirzepatide for weight management compared to placebo: An updated systematic review and meta-analysis including the latest SURMOUNT-2 trial",
        "journal": "Endocrine",
        "year": "2024"
+      },
+      {
+       "pmid": "40858971",
+       "title": "Tirzepatide leads to weight reduction in people with obesity due to MC4R deficiency",
+       "journal": "Nat Med",
+       "year": "2025"
       }
      ]
     },
@@ -6005,8 +6655,22 @@
      "loc": "cyto",
      "freq": "~25–40% of lost mass",
      "why": "The live problem of the field; activin/myostatin drugs (bimagrumab, enlicitide-class) are in trials to keep the muscle.",
+     "bk": "trials",
      "drugged": false,
-     "bk": "trials"
+     "papers": [
+      {
+       "pmid": "38218536",
+       "title": "Antibody blockade of activin type II receptors preserves skeletal muscle mass and enhances fat loss during GLP-1 receptor agonism",
+       "journal": "Mol Metab",
+       "year": "2024"
+      },
+      {
+       "pmid": "39481534",
+       "title": "The impact of weight loss on fat-free mass, muscle, bone and hematopoiesis health: Implications for emerging pharmacotherapies aiming at fat reduction and lean mass preservation",
+       "journal": "Metabolism",
+       "year": "2024"
+      }
+     ]
     },
     {
      "k": "Leptin resistance",
@@ -6014,8 +6678,22 @@
      "loc": "nucleus",
      "freq": "common obesity",
      "why": "The brain's own weight thermostat, and the reason weight returns when the drug stops.",
+     "bk": "unknown",
      "drugged": false,
-     "bk": "unknown"
+     "papers": [
+      {
+       "pmid": "27689000",
+       "title": "Reprogramming the body weight set point by a reciprocal interaction of hypothalamic leptin sensitivity and Pomc gene expression reverts extreme obesity",
+       "journal": "Mol Metab",
+       "year": "2016"
+      },
+      {
+       "pmid": "12228064",
+       "title": "Reduced central leptin sensitivity in rats with diet-induced obesity",
+       "journal": "Am J Physiol Regul Integr Comp Physiol",
+       "year": "2002"
+      }
+     ]
     },
     {
      "k": "Beta-cell failure",
@@ -6023,8 +6701,22 @@
      "loc": "cyto",
      "freq": "progressive in T2D",
      "why": "No approved therapy regrows insulin-producing cells.",
+     "bk": "damage",
      "drugged": false,
-     "bk": "damage"
+     "papers": [
+      {
+       "pmid": "17353295",
+       "title": "beta-cell failure in diabetes and preservation by clinical treatment",
+       "journal": "Endocr Rev",
+       "year": "2007"
+      },
+      {
+       "pmid": "38479993",
+       "title": "Pancreatic β-cell failure, clinical implications, and therapeutic strategies in type 2 diabetes",
+       "journal": "Chin Med J (Engl)",
+       "year": "2024"
+      }
+     ]
     }
    ],
    "edges": [
@@ -6153,14 +6845,14 @@
      "start": "2026-07-13"
     }
    ],
-   "trialTotal": 445,
-   "cell": "islet β cell and adipocyte",
-   "cellSub": "pancreatic β cell, white adipocyte, hypothalamic POMC neuron"
+   "trialTotal": 446
   },
   {
    "d": "Cardiovascular disease",
    "g": "Cardiometabolic",
    "note": "The field that proved you can edit a gene in a living adult to lower cholesterol.",
+   "cell": "hepatocyte and plaque macrophage",
+   "cellSub": "LDL-clearing hepatocyte; foam cell in the arterial intima",
    "targets": [
     {
      "k": "PCSK9",
@@ -6218,15 +6910,15 @@
      ],
      "papers": [
       {
-       "pmid": "37486464",
-       "title": "Established and Emerging Lipid-Lowering Drugs for Primary and Secondary Cardiovascular Prevention",
-       "journal": "Am J Cardiovasc Drugs",
-       "year": "2023"
-      },
-      {
        "pmid": "39679827",
        "title": "Current and emerging PCSK9-directed therapies to reduce LDL-C and ASCVD risk: A state-of-the-art review",
        "journal": "Pharmacotherapy",
+       "year": "2025"
+      },
+      {
+       "pmid": "40841123",
+       "title": "PCSK9 targeting therapies for familial hypercholesterolaemia: a meta-analysis of efficacy on lipid biomarkers and safety in adults and children across 23 RCTs",
+       "journal": "Open Heart",
        "year": "2025"
       },
       {
@@ -6282,21 +6974,21 @@
      ],
      "papers": [
       {
-       "pmid": "41532416",
-       "title": "Dyslipidemia management in stroke prevention: An individualized approach",
-       "journal": "Int J Stroke",
-       "year": "2026"
-      },
-      {
        "pmid": "39322524",
        "title": "Early health technology assessment of gene silencing therapies for lowering lipoprotein(a) in the secondary prevention of coronary heart disease",
        "journal": "J Clin Lipidol",
        "year": "2024"
       },
       {
-       "pmid": "42675370",
-       "title": "Lipoprotein(a): Cardiovascular Risk and Emerging Targeted Therapies",
-       "journal": "Am J Cardiovasc Drugs",
+       "pmid": "41532416",
+       "title": "Dyslipidemia management in stroke prevention: An individualized approach",
+       "journal": "Int J Stroke",
+       "year": "2026"
+      },
+      {
+       "pmid": "42853682",
+       "title": "Targeting Lipoprotein(a) in Cardiovascular Disease: Emerging Therapies and Clinical Implications",
+       "journal": "J Cardiovasc Pharmacol",
        "year": "2026"
       }
      ]
@@ -6369,10 +7061,10 @@
        "year": "2025"
       },
       {
-       "pmid": "40099776",
-       "title": "Impact of Heart Failure Severity on Vutrisiran Efficacy in Transthyretin Amyloidosis With Cardiomyopathy",
-       "journal": "J Am Coll Cardiol",
-       "year": "2025"
+       "pmid": "41212997",
+       "title": "Coramitug, a Humanized Monoclonal Antibody for the Treatment of Transthyretin Amyloid Cardiomyopathy: A Phase 2, Randomized, Multicenter, Double-Blind, Placebo-Controlled Trial",
+       "journal": "Circulation",
+       "year": "2026"
       }
      ]
     },
@@ -6426,8 +7118,22 @@
      "loc": "immune",
      "freq": "residual risk",
      "why": "Ziltivekimab is in phase 3; today's drugs lower cholesterol but leave the inflammatory half of risk untouched.",
+     "bk": "trials",
      "drugged": false,
-     "bk": "trials"
+     "papers": [
+      {
+       "pmid": "37211246",
+       "title": "Efficacy and safety of interleukin-6 inhibition with ziltivekimab in patients at high risk of atherosclerotic events in Japan (RESCUE-2): A randomized, double-blind, placebo-controlled, phase 2 trial",
+       "journal": "J Cardiol",
+       "year": "2023"
+      },
+      {
+       "pmid": "33998272",
+       "title": "Interleukin-6 Signaling and Anti-Interleukin-6 Therapeutics in Cardiovascular Disease",
+       "journal": "Circ Res",
+       "year": "2021"
+      }
+     ]
     },
     {
      "k": "Lipoprotein(a) outcomes",
@@ -6435,8 +7141,22 @@
      "loc": "nucleus",
      "freq": "—",
      "why": "Levels fall by 80–98%, but whether that prevents heart attacks is still being read out.",
+     "bk": "trials",
      "drugged": false,
-     "bk": "trials"
+     "papers": [
+      {
+       "pmid": "35583875",
+       "title": "Lipoprotein(a) and its Significance in Cardiovascular Disease: A Review",
+       "journal": "JAMA Cardiol",
+       "year": "2022"
+      },
+      {
+       "pmid": "37464942",
+       "title": "Role of lipoprotein(a) in atherosclerotic cardiovascular disease: A review of current and emerging therapies",
+       "journal": "Pharmacotherapy",
+       "year": "2023"
+      }
+     ]
     },
     {
      "k": "Established plaque",
@@ -6444,8 +7164,22 @@
      "loc": "surface",
      "freq": "universal with age",
      "why": "Nothing reverses a calcified artery; every approved drug only slows what comes next.",
+     "bk": "damage",
      "drugged": false,
-     "bk": "damage"
+     "papers": [
+      {
+       "pmid": "41671677",
+       "title": "Imaging plaques or imaging fat",
+       "journal": "Atherosclerosis",
+       "year": "2026"
+      },
+      {
+       "pmid": "35366378",
+       "title": "Inflammation, coronary plaque progression, and statin use: A secondary analysis of the Risk Stratification with Image Guidance of HMG CoA Reductase Inhibitor Therapy (RIGHT) study",
+       "journal": "Clin Cardiol",
+       "year": "2022"
+      }
+     ]
     }
    ],
    "edges": [
@@ -6574,14 +7308,14 @@
      "start": "2025-10-31"
     }
    ],
-   "trialTotal": 70,
-   "cell": "hepatocyte and plaque macrophage",
-   "cellSub": "LDL-clearing hepatocyte; foam cell in the arterial intima"
+   "trialTotal": 70
   },
   {
    "d": "Cystic fibrosis",
    "g": "Rare / genetic",
    "note": "One gene, one protein, and the best case ever made that fixing the defect beats treating the symptoms.",
+   "cell": "airway epithelial cell",
+   "cellSub": "ciliated and secretory bronchial epithelium with defective CFTR",
    "targets": [
     {
      "k": "CFTR",
@@ -6634,16 +7368,16 @@
        "year": "2019"
       },
       {
+       "pmid": "34437784",
+       "title": "Triple Therapy for Cystic Fibrosis Phe508del-Gating and -Residual Function Genotypes",
+       "journal": "N Engl J Med",
+       "year": "2021"
+      },
+      {
        "pmid": "39756424",
        "title": "Vanzacaftor-tezacaftor-deutivacaftor versus elexacaftor-tezacaftor-ivacaftor in individuals with cystic fibrosis aged 12 years and older (SKYLINE Trials VX20-121-102 and VX20-121-103): results from two randomised, active-controlled, phase 3 trials",
        "journal": "Lancet Respir Med",
        "year": "2025"
-      },
-      {
-       "pmid": "35816621",
-       "title": "Efficacy and Safety of Elexacaftor/Tezacaftor/Ivacaftor in Children 6 Through 11 Years of Age with Cystic Fibrosis Heterozygous for F508del and a Minimal Function Mutation: A Phase 3b, Randomized, Placebo-controlled Study",
-       "journal": "Am J Respir Crit Care Med",
-       "year": "2022"
       }
      ]
     }
@@ -6655,8 +7389,22 @@
      "loc": "nucleus",
      "freq": "~10%",
      "why": "Modulators need some protein to rescue. For these patients there is nothing — the remaining frontier, aimed at by mRNA and gene editing.",
+     "bk": "loss",
      "drugged": false,
-     "bk": "loss"
+     "papers": [
+      {
+       "pmid": "37258671",
+       "title": "Engineered tRNAs suppress nonsense mutations in cells and in vivo",
+       "journal": "Nature",
+       "year": "2023"
+      },
+      {
+       "pmid": "34934215",
+       "title": "Cystic fibrosis: current concepts",
+       "journal": "Bol Med Hosp Infant Mex",
+       "year": "2021"
+      }
+     ]
     },
     {
      "k": "Established lung damage",
@@ -6664,8 +7412,16 @@
      "loc": "cyto",
      "freq": "older patients",
      "why": "Bronchiectasis already present does not reverse when the channel is fixed.",
+     "bk": "damage",
      "drugged": false,
-     "bk": "damage"
+     "papers": [
+      {
+       "pmid": "42177100",
+       "title": "Lung mucus burden and treatment response assessed by MRI in the post-modulator era",
+       "journal": "J Cyst Fibros",
+       "year": "2026"
+      }
+     ]
     }
    ],
    "edges": [
@@ -6681,6 +7437,18 @@
    "cond": "Cystic fibrosis",
    "trials": [
     {
+     "nct": "NCT07616375",
+     "title": "A Study to Assess the Safety of HSK31858 in Participants With Non-Cystic Fibrosis Bronchiectasis",
+     "phase": "Phase 3",
+     "n": 669,
+     "sponsor": "Haisco Pharmaceutical Group Co., Ltd.",
+     "drugs": [
+      "HSK31858, tablet"
+     ],
+     "status": "Recruiting",
+     "start": "2025-09-28"
+    },
+    {
      "nct": "NCT06660992",
      "title": "A Study to Assess the Efficacy and Safety of HSK31858 in Participants With Non-Cystic Fibrosis Bronchiectasis",
      "phase": "Phase 3",
@@ -6692,18 +7460,6 @@
      ],
      "status": "Recruiting",
      "start": "2024-09-30"
-    },
-    {
-     "nct": "NCT07616375",
-     "title": "A Study to Assess the Safety of HSK31858 in Participants With Non-Cystic Fibrosis Bronchiectasis",
-     "phase": "Phase 3",
-     "n": 669,
-     "sponsor": "Haisco Pharmaceutical Group Co., Ltd.",
-     "drugs": [
-      "HSK31858, tablet"
-     ],
-     "status": "Recruiting",
-     "start": "2025-09-28"
     },
     {
      "nct": "NCT07720375",
@@ -6784,14 +7540,14 @@
      "start": "2026-10"
     }
    ],
-   "trialTotal": 26,
-   "cell": "airway epithelial cell",
-   "cellSub": "ciliated and secretory bronchial epithelium with defective CFTR"
+   "trialTotal": 26
   },
   {
    "d": "Sickle cell disease",
    "g": "Rare / genetic",
    "note": "The first disease ever traced to a single DNA letter — and the first cured by editing one.",
+   "cell": "erythroid precursor",
+   "cellSub": "bone-marrow erythroblast making sickle haemoglobin (HbS)",
    "targets": [
     {
      "k": "BCL11A enhancer",
@@ -6822,15 +7578,15 @@
        "year": "2024"
       },
       {
-       "pmid": "42193948",
-       "title": "The Journey of Gene Therapy in Sickle Cell Disease: How Molecular Advances Meet Clinical Care",
-       "journal": "Cells",
-       "year": "2026"
-      },
-      {
        "pmid": "42274009",
        "title": "Exa-cel in Children with Transfusion-Dependent β-Thalassemia or Sickle Cell Disease",
        "journal": "N Engl J Med",
+       "year": "2026"
+      },
+      {
+       "pmid": "42193948",
+       "title": "The Journey of Gene Therapy in Sickle Cell Disease: How Molecular Advances Meet Clinical Care",
+       "journal": "Cells",
        "year": "2026"
       }
      ]
@@ -6870,10 +7626,10 @@
        "year": "2024"
       },
       {
-       "pmid": "39391326",
-       "title": "Gene Therapies for Sickle Cell Disease",
-       "journal": "J Pharm Technol",
-       "year": "2024"
+       "pmid": "34898139",
+       "title": "Biologic and Clinical Efficacy of LentiGlobin for Sickle Cell Disease",
+       "journal": "N Engl J Med",
+       "year": "2022"
       }
      ]
     },
@@ -6912,10 +7668,10 @@
        "year": "2023"
       },
       {
-       "pmid": "42584024",
-       "title": "2026 Update on Clinical Trials in β-Thalassemia",
-       "journal": "Am J Hematol",
-       "year": "2026"
+       "pmid": "38066911",
+       "title": "Pyruvate kinase activators: targeting red cell metabolism in thalassemia",
+       "journal": "Hematology Am Soc Hematol Educ Program",
+       "year": "2023"
       }
      ]
     }
@@ -6927,8 +7683,22 @@
      "loc": "immune",
      "freq": "most patients worldwide",
      "why": "A $2–3M therapy requiring transplant-grade hospital care reaches almost none of the roughly 8 million people with the disease.",
+     "bk": "access",
      "drugged": false,
-     "bk": "access"
+     "papers": [
+      {
+       "pmid": "36206076",
+       "title": "Global perspectives on cellular therapy for children with sickle cell disease",
+       "journal": "Curr Opin Hematol",
+       "year": "2022"
+      },
+      {
+       "pmid": "42227898",
+       "title": "Haploidentical transplant, gene therapy, and standard care in sickle cell disease: a cost-effectiveness analysis",
+       "journal": "Blood",
+       "year": "2026"
+      }
+     ]
     },
     {
      "k": "Organ damage already done",
@@ -6936,8 +7706,22 @@
      "loc": "cyto",
      "freq": "adults",
      "why": "Editing stops new crises; it does not restore a damaged kidney or brain.",
+     "bk": "damage",
      "drugged": false,
-     "bk": "damage"
+     "papers": [
+      {
+       "pmid": "33626864",
+       "title": "Chronic organ injuries in children with sickle cell disease",
+       "journal": "Haematologica",
+       "year": "2021"
+      },
+      {
+       "pmid": "41158674",
+       "title": "Emerging pathways in thromboinflammation of sickle cell disease: novel findings in disease pathogenesis",
+       "journal": "Res Pract Thromb Haemost",
+       "year": "2025"
+      }
+     ]
     }
    ],
    "edges": [
@@ -7062,14 +7846,14 @@
      "start": "2026-07-21"
     }
    ],
-   "trialTotal": 65,
-   "cell": "erythroid precursor",
-   "cellSub": "bone-marrow erythroblast making sickle haemoglobin (HbS)"
+   "trialTotal": 65
   },
   {
    "d": "HIV",
    "g": "Infectious",
    "note": "A virus turned into a chronic condition, and now into something preventable with two injections a year.",
+   "cell": "CD4+ T lymphocyte",
+   "cellSub": "activated and resting memory CD4+ T cell carrying the provirus",
    "targets": [
     {
      "k": "HIV capsid (CA)",
@@ -7152,12 +7936,6 @@
      ],
      "papers": [
       {
-       "pmid": "37200995",
-       "title": "Bictegravir/emtricitabine/tenofovir alafenamide as initial treatment for HIV-1: five-year follow-up from two randomized trials",
-       "journal": "EClinicalMedicine",
-       "year": "2023"
-      },
-      {
        "pmid": "31606734",
        "title": "Weight Gain Following Initiation of Antiretroviral Therapy: Risk Factors in Randomized Comparative Clinical Trials",
        "journal": "Clin Infect Dis",
@@ -7168,6 +7946,12 @@
        "title": "Bictegravir, emtricitabine, and tenofovir alafenamide versus dolutegravir, abacavir, and lamivudine for initial treatment of HIV-1 infection (GS-US-380-1489): a double-blind, multicentre, phase 3, randomised controlled non-inferiority trial",
        "journal": "Lancet",
        "year": "2017"
+      },
+      {
+       "pmid": "41295281",
+       "title": "Metabolomic Profile of Weight Gain of People Living with HIV Treated with Integrase Strand Transfer Inhibitor Regimens Reveals Dysregulated Lipid Metabolism and Mitochondrial Dysfunction",
+       "journal": "Metabolites",
+       "year": "2025"
       }
      ]
     }
@@ -7179,8 +7963,22 @@
      "loc": "nucleus",
      "freq": "every patient",
      "why": "Silent proviral DNA inside long-lived cells is why treatment is lifelong; no drug clears it.",
+     "bk": "escape",
      "drugged": false,
-     "bk": "escape"
+     "papers": [
+      {
+       "pmid": "38473868",
+       "title": "HIV Reservoirs and Treatment Strategies toward Curing HIV Infection",
+       "journal": "Int J Mol Sci",
+       "year": "2024"
+      },
+      {
+       "pmid": "30056745",
+       "title": "Barriers for HIV Cure: The Latent Reservoir",
+       "journal": "AIDS Res Hum Retroviruses",
+       "year": "2018"
+      }
+     ]
     },
     {
      "k": "Broadly neutralising antibody escape",
@@ -7188,8 +7986,22 @@
      "loc": "surface",
      "freq": "variable",
      "why": "The envelope mutates away from antibodies faster than they can be developed, which is also why there is no vaccine.",
+     "bk": "escape",
      "drugged": false,
-     "bk": "escape"
+     "papers": [
+      {
+       "pmid": "41053396",
+       "title": "Profiling of HIV-1 elite neutralizer cohort reveals a CD4bs bnAb for HIV-1 prevention and therapy",
+       "journal": "Nat Immunol",
+       "year": "2025"
+      },
+      {
+       "pmid": "30784575",
+       "title": "Playing Chess with HIV",
+       "journal": "Immunity",
+       "year": "2019"
+      }
+     ]
     }
    ],
    "edges": [
@@ -7319,14 +8131,14 @@
      "start": "2026-02-11"
     }
    ],
-   "trialTotal": 133,
-   "cell": "CD4+ T lymphocyte",
-   "cellSub": "activated and resting memory CD4+ T cell carrying the provirus"
+   "trialTotal": 133
   },
   {
    "d": "Spinal muscular atrophy and Duchenne",
    "g": "Rare / genetic",
    "note": "Where RNA splicing and gene delivery first changed a child's prognosis outright.",
+   "cell": "motor neuron and myofibre",
+   "cellSub": "spinal α-motor neuron (SMA); skeletal muscle fibre (DMD)",
    "targets": [
     {
      "k": "SMN2 pre-mRNA splicing",
@@ -7435,8 +8247,16 @@
      "loc": "immune",
      "freq": "every gene therapy",
      "why": "A patient can be dosed once, must not have pre-existing antibodies, and liver toxicity has caused deaths — the ceiling on the whole field.",
+     "bk": "barrier",
      "drugged": false,
-     "bk": "barrier"
+     "papers": [
+      {
+       "pmid": "41153417",
+       "title": "How Close Are We to Achieving Durable and Efficacious Gene Therapy for Hemophilia A and B?",
+       "journal": "Genes (Basel)",
+       "year": "2025"
+      }
+     ]
     },
     {
      "k": "Motor neurons already lost",
@@ -7444,8 +8264,22 @@
      "loc": "cyto",
      "freq": "late treatment",
      "why": "Newborn screening matters more than the drug: treat after the neurons die and the benefit largely disappears.",
+     "bk": "damage",
      "drugged": false,
-     "bk": "damage"
+     "papers": [
+      {
+       "pmid": "39189228",
+       "title": "Systematic Review of Presymptomatic Treatment for Spinal Muscular Atrophy",
+       "journal": "Int J Neonatal Screen",
+       "year": "2024"
+      },
+      {
+       "pmid": "41109767",
+       "title": "Updates of spinal muscular atrophy in advanced therapies",
+       "journal": "J Formos Med Assoc",
+       "year": "2026"
+      }
+     ]
     }
    ],
    "edges": [
@@ -7565,14 +8399,14 @@
      "start": "2025-10-22"
     }
    ],
-   "trialTotal": 36,
-   "cell": "motor neuron and myofibre",
-   "cellSub": "spinal α-motor neuron (SMA); skeletal muscle fibre (DMD)"
+   "trialTotal": 36
   },
   {
    "d": "Asthma, COPD and atopic disease",
    "g": "Immune / inflammatory",
    "note": "One cytokine axis explained eczema, asthma and nasal polyps at once.",
+   "cell": "airway epithelial cell",
+   "cellSub": "bronchial epithelium signalling to eosinophils, mast cells and ILC2s",
    "targets": [
     {
      "k": "IL-4Rα (IL-4/IL-13)",
@@ -7704,10 +8538,10 @@
        "year": "2015"
       },
       {
-       "pmid": "33295032",
-       "title": "Anti-IL-5 therapies for chronic obstructive pulmonary disease",
-       "journal": "Cochrane Database Syst Rev",
-       "year": "2020"
+       "pmid": "42072432",
+       "title": "Mucus Plugging as a Treatable Trait Across the Asthma-COPD Spectrum: The Role of Type 2 Cytokine Blockade and Quantitative Imaging",
+       "journal": "Biomedicines",
+       "year": "2026"
       }
      ]
     }
@@ -7719,8 +8553,22 @@
      "loc": "immune",
      "freq": "~30–50% of severe asthma",
      "why": "Every approved biologic targets the type-2 axis; patients without it still have nothing but steroids.",
+     "bk": "unknown",
      "drugged": false,
-     "bk": "unknown"
+     "papers": [
+      {
+       "pmid": "34109244",
+       "title": "Identification and treatment of T2-low asthma in the era of biologics",
+       "journal": "ERJ Open Res",
+       "year": "2021"
+      },
+      {
+       "pmid": "35786146",
+       "title": "Investigational approaches for unmet need in severe asthma",
+       "journal": "Expert Rev Respir Med",
+       "year": "2022"
+      }
+     ]
     },
     {
      "k": "Fixed airway remodelling",
@@ -7728,8 +8576,22 @@
      "loc": "cyto",
      "freq": "long-standing disease",
      "why": "Scarred airways do not reopen, whichever cytokine is blocked.",
+     "bk": "damage",
      "drugged": false,
-     "bk": "damage"
+     "papers": [
+      {
+       "pmid": "35950646",
+       "title": "Biologics and airway remodeling in severe asthma",
+       "journal": "Allergy",
+       "year": "2022"
+      },
+      {
+       "pmid": "16128222",
+       "title": "Asthma is not a common cause of severe chronic respiratory failure in non-smokers: ALOT study",
+       "journal": "Monaldi Arch Chest Dis",
+       "year": "2005"
+      }
+     ]
     }
    ],
    "edges": [
@@ -7831,18 +8693,6 @@
      "start": "2026-02-11"
     },
     {
-     "nct": "NCT07869043",
-     "title": "A Study to Learn About the Study Medicine Called Tilrekimig ( PF-07275315) in People With Severe Asthma",
-     "phase": "Phase 3",
-     "n": 1100,
-     "sponsor": "Pfizer",
-     "drugs": [
-      "tilrekimig"
-     ],
-     "status": "Recruiting",
-     "start": "2026-09-30"
-    },
-    {
      "nct": "NCT07772921",
      "title": "A Study to Learn About the Study Medicine Called Tilrekimig in People With Severe Asthma",
      "phase": "Phase 3",
@@ -7853,16 +8703,28 @@
      ],
      "status": "Recruiting",
      "start": "2026-08-20"
+    },
+    {
+     "nct": "NCT07869043",
+     "title": "A Study to Learn About the Study Medicine Called Tilrekimig ( PF-07275315) in People With Severe Asthma",
+     "phase": "Phase 3",
+     "n": 1100,
+     "sponsor": "Pfizer",
+     "drugs": [
+      "tilrekimig"
+     ],
+     "status": "Recruiting",
+     "start": "2026-09-30"
     }
    ],
-   "trialTotal": 183,
-   "cell": "airway epithelial cell",
-   "cellSub": "bronchial epithelium signalling to eosinophils, mast cells and ILC2s"
+   "trialTotal": 183
   },
   {
    "d": "Autoimmune disease (psoriasis, IBD, arthritis, lupus)",
    "g": "Immune / inflammatory",
    "note": "The largest drug market after obesity — and the place CAR-T is being re-aimed.",
+   "cell": "autoreactive lymphocyte",
+   "cellSub": "Th17/Th1 cell and plasma cell at inflamed skin, gut or synovium",
    "targets": [
     {
      "k": "TNF-α",
@@ -7962,22 +8824,22 @@
      ],
      "papers": [
       {
-       "pmid": "37069321",
-       "title": "IL-12 and IL-23 pathway inhibition in inflammatory bowel disease",
-       "journal": "Nat Rev Gastroenterol Hepatol",
-       "year": "2023"
-      },
-      {
-       "pmid": "42012779",
-       "title": "Interleukin-23 Inhibitors in Inflammatory Bowel Disease",
-       "journal": "BioDrugs",
-       "year": "2026"
-      },
-      {
-       "pmid": "39425738",
-       "title": "Comparative Efficacy of Advanced Therapies for Management of Moderate-to-Severe Ulcerative Colitis: 2024 American Gastroenterological Association Evidence Synthesis",
-       "journal": "Gastroenterology",
+       "pmid": "38796266",
+       "title": "Biologics for Psoriasis",
+       "journal": "Dermatol Clin",
        "year": "2024"
+      },
+      {
+       "pmid": "39994836",
+       "title": "Epidemiology, pathogenesis, diagnosis, and treatment of inflammatory bowel disease: Insights from the past two years",
+       "journal": "Chin Med J (Engl)",
+       "year": "2025"
+      },
+      {
+       "pmid": "40145093",
+       "title": "Guselkumab binding to CD64(+) IL-23-producing myeloid cells enhances potency for neutralizing IL-23 signaling",
+       "journal": "Front Immunol",
+       "year": "2025"
       }
      ]
     },
@@ -8015,22 +8877,22 @@
      ],
      "papers": [
       {
-       "pmid": "34820733",
-       "title": "[Janus kinase inhibitors]",
-       "journal": "Z Rheumatol",
-       "year": "2022"
-      },
-      {
        "pmid": "31211506",
        "title": "Comparison of the efficacy and safety of tofacitinib and upadacitinib in patients with active rheumatoid arthritis: A Bayesian network meta-analysis of randomized controlled trials",
        "journal": "Int J Rheum Dis",
        "year": "2019"
       },
       {
-       "pmid": "35919945",
-       "title": "Upadacitinib for the Treatment of Rheumatoid Arthritis: An Extensive Review",
-       "journal": "Ann Pharmacother",
-       "year": "2023"
+       "pmid": "32499126",
+       "title": "Efficacy and Safety of Tofacitinib, Baricitinib, and Upadacitinib for Rheumatoid Arthritis: A Systematic Review and Meta-Analysis",
+       "journal": "Mayo Clin Proc",
+       "year": "2020"
+      },
+      {
+       "pmid": "31926171",
+       "title": "Safety of Janus Kinase Inhibitors in Patients With Inflammatory Bowel Diseases or Other Immune-mediated Diseases: A Systematic Review and Meta-Analysis",
+       "journal": "Gastroenterology",
+       "year": "2020"
       }
      ]
     },
@@ -8063,15 +8925,15 @@
        "year": "2019"
       },
       {
-       "pmid": "26567768",
-       "title": "Vedolizumab for the treatment of ulcerative colitis",
-       "journal": "Expert Opin Biol Ther",
-       "year": "2016"
-      },
-      {
        "pmid": "27134663",
        "title": "The role of vedolizumab in patients with moderate-to-severe Crohn's disease and ulcerative colitis",
        "journal": "Ther Adv Gastroenterol",
+       "year": "2016"
+      },
+      {
+       "pmid": "26948838",
+       "title": "Efficacy and safety of vedolizumab in the treatment of ulcerative colitis",
+       "journal": "Gastroenterol Hepatol",
        "year": "2016"
       }
      ]
@@ -8126,8 +8988,22 @@
      "loc": "nucleus",
      "freq": "most diseases",
      "why": "In almost no autoimmune disease do we know what the immune system is actually attacking, so every drug suppresses inflammation rather than correcting the mistake.",
+     "bk": "unknown",
      "drugged": false,
-     "bk": "unknown"
+     "papers": [
+      {
+       "pmid": "39137044",
+       "title": "Teplizumab induces persistent changes in the antigen-specific repertoire in individuals at risk for type 1 diabetes",
+       "journal": "J Clin Invest",
+       "year": "2024"
+      },
+      {
+       "pmid": "30451735",
+       "title": "Unmet challenges in membranous nephropathy",
+       "journal": "Curr Opin Nephrol Hypertens",
+       "year": "2019"
+      }
+     ]
     },
     {
      "k": "Loss of response over time",
@@ -8135,8 +9011,22 @@
      "loc": "immune",
      "freq": "20–40% at 5 years",
      "why": "Patients cycle through classes because the body neutralises the biologic.",
+     "bk": "escape",
      "drugged": false,
-     "bk": "escape"
+     "papers": [
+      {
+       "pmid": "38905039",
+       "title": "Immunogenicity of biologics used in the treatment of asthma",
+       "journal": "Hum Antibodies",
+       "year": "2024"
+      },
+      {
+       "pmid": "31600487",
+       "title": "HLA-DQA1*05 Carriage Associated With Development of Anti-Drug Antibodies to Infliximab and Adalimumab in Patients With Crohn's Disease",
+       "journal": "Gastroenterology",
+       "year": "2020"
+      }
+     ]
     }
    ],
    "edges": [
@@ -8264,14 +9154,14 @@
      "start": "2026-08-31"
     }
    ],
-   "trialTotal": 326,
-   "cell": "autoreactive lymphocyte",
-   "cellSub": "Th17/Th1 cell and plasma cell at inflamed skin, gut or synovium"
+   "trialTotal": 325
   },
   {
    "d": "Multiple sclerosis",
    "g": "Neuro-immune",
    "note": "B cells, not T cells — a target the field got wrong for thirty years.",
+   "cell": "oligodendrocyte and clonal B cell",
+   "cellSub": "CNS myelinating oligodendrocyte attacked by B and T cells",
    "targets": [
     {
      "k": "CD20 (B cells)",
@@ -8302,7 +9192,7 @@
        "rev": 3.2,
        "ry": 2024,
        "ctq": "ofatumumab",
-       "live": 35
+       "live": 36
       }
      ],
      "papers": [
@@ -8375,8 +9265,22 @@
      "loc": "immune",
      "freq": "most patients eventually",
      "why": "Antibodies stop relapses but disability still accumulates; this is the field's unmet target.",
+     "bk": "barrier",
      "drugged": false,
-     "bk": "barrier"
+     "papers": [
+      {
+       "pmid": "40163009",
+       "title": "[Prognostic significance of smoldering disease in multiple sclerosis, monitoring progression by imaging]",
+       "journal": "Ideggyogy Sz",
+       "year": "2025"
+      },
+      {
+       "pmid": "42512509",
+       "title": "Beyond Relapses: A Multimodal Biomarker Framework for Progression Independent of Relapse Activity and Smouldering Multiple Sclerosis",
+       "journal": "Brain Sci",
+       "year": "2026"
+      }
+     ]
     },
     {
      "k": "Remyelination",
@@ -8384,8 +9288,22 @@
      "loc": "cyto",
      "freq": "never achieved",
      "why": "No approved drug restores myelin — every trial of a remyelinating agent has so far failed.",
+     "bk": "damage",
      "drugged": false,
-     "bk": "damage"
+     "papers": [
+      {
+       "pmid": "37059811",
+       "title": "Inflammation in multiple sclerosis: consequences for remyelination and disease progression",
+       "journal": "Nat Rev Neurol",
+       "year": "2023"
+      },
+      {
+       "pmid": "30696832",
+       "title": "Remyelination promoting therapies in multiple sclerosis animal models: a systematic review and meta-analysis",
+       "journal": "Sci Rep",
+       "year": "2019"
+      }
+     ]
     }
    ],
    "edges": [
@@ -8510,14 +9428,14 @@
      "start": "2024-12-13"
     }
    ],
-   "trialTotal": 94,
-   "cell": "oligodendrocyte and clonal B cell",
-   "cellSub": "CNS myelinating oligodendrocyte attacked by B and T cells"
+   "trialTotal": 94
   },
   {
    "d": "Idiopathic pulmonary fibrosis",
    "g": "Organ fibrosis",
    "note": "Two drugs that slow it, none that stop it — and a target list built from genetics.",
+   "cell": "alveolar type II cell and myofibroblast",
+   "cellSub": "senescent AT2 cell driving fibroblast-to-myofibroblast transition",
    "targets": [
     {
      "k": "PDE4B",
@@ -8548,16 +9466,16 @@
        "year": "2026"
       },
       {
+       "pmid": "41255094",
+       "title": "Nerandomilast, a PDE4B inhibitor, alleviates silica-induced lung inflammation and fibrosis by inhibition of NLRP3 inflammasome and TGF-β/Smad signalling",
+       "journal": "Br J Pharmacol",
+       "year": "2026"
+      },
+      {
        "pmid": "39183442",
        "title": "PDE4B inhibition by nerandomilast: Effects on lung fibrosis and transcriptome in fibrotic rats and on biomarkers in human lung epithelial cells",
        "journal": "Br J Pharmacol",
        "year": "2024"
-      },
-      {
-       "pmid": "40239038",
-       "title": "Insights into the Cellular and Molecular Mechanisms behind the Antifibrotic Effects of Nerandomilast",
-       "journal": "Am J Respir Cell Mol Biol",
-       "year": "2025"
       }
      ]
     },
@@ -8658,8 +9576,22 @@
      "loc": "nucleus",
      "freq": "~35% of patients",
      "why": "The strongest genetic risk factor for IPF sits in a promoter, and nothing targets it.",
+     "bk": "noncode",
      "drugged": false,
-     "bk": "noncode"
+     "papers": [
+      {
+       "pmid": "21506741",
+       "title": "A common MUC5B promoter polymorphism and pulmonary fibrosis",
+       "journal": "N Engl J Med",
+       "year": "2011"
+      },
+      {
+       "pmid": "26595739",
+       "title": "MUC5B and Idiopathic Pulmonary Fibrosis",
+       "journal": "Ann Am Thorac Soc",
+       "year": "2015"
+      }
+     ]
     },
     {
      "k": "Short telomeres",
@@ -8667,8 +9599,22 @@
      "loc": "nucleus",
      "freq": "~25%",
      "why": "Marks faster decline and worse response; no therapy exists.",
+     "bk": "noncode",
      "drugged": false,
-     "bk": "noncode"
+     "papers": [
+      {
+       "pmid": "40632247",
+       "title": "Use of Telomere Length as a Biomarker in Idiopathic Pulmonary Fibrosis",
+       "journal": "Lung",
+       "year": "2025"
+      },
+      {
+       "pmid": "34933798",
+       "title": "Lung transplantation for idiopathic pulmonary fibrosis enriches for individuals with telomere-mediated disease",
+       "journal": "J Heart Lung Transplant",
+       "year": "2022"
+      }
+     ]
     },
     {
      "k": "Scar already laid down",
@@ -8676,8 +9622,22 @@
      "loc": "cyto",
      "freq": "universal",
      "why": "Every approved drug slows fibrosis. None reverses it, which is why transplant is still the only cure.",
+     "bk": "damage",
      "drugged": false,
-     "bk": "damage"
+     "papers": [
+      {
+       "pmid": "27529121",
+       "title": "Pulmonary Fibrosis in Hermansky-Pudlak Syndrome",
+       "journal": "Ann Am Thorac Soc",
+       "year": "2016"
+      },
+      {
+       "pmid": "38618480",
+       "title": "Current and Novel Treatment Modalities of Idiopathic Pulmonary Fibrosis",
+       "journal": "Cureus",
+       "year": "2024"
+      }
+     ]
     }
    ],
    "edges": [
@@ -8806,14 +9766,14 @@
      "start": "2026-01-08"
     }
    ],
-   "trialTotal": 44,
-   "cell": "alveolar type II cell and myofibroblast",
-   "cellSub": "senescent AT2 cell driving fibroblast-to-myofibroblast transition"
+   "trialTotal": 44
   },
   {
    "d": "Amyotrophic lateral sclerosis",
    "g": "Neurodegeneration",
    "note": "The clearest proof that knowing the gene is not the same as having a drug.",
+   "cell": "motor neuron",
+   "cellSub": "cortical and spinal motor neuron with TDP-43 mislocalisation",
    "targets": [
     {
      "k": "SOD1",
@@ -8883,8 +9843,22 @@
      "loc": "nucleus",
      "freq": "~90% of cases",
      "why": "The overwhelming majority of patients have no identified target at all.",
+     "bk": "unknown",
      "drugged": false,
-     "bk": "unknown"
+     "papers": [
+      {
+       "pmid": "37043475",
+       "title": "Genetic variability in sporadic amyotrophic lateral sclerosis",
+       "journal": "Brain",
+       "year": "2023"
+      },
+      {
+       "pmid": "32310611",
+       "title": "Amyotrophic Lateral Sclerosis",
+       "journal": "",
+       "year": "2024"
+      }
+     ]
     },
     {
      "k": "Motor neuron death",
@@ -8892,8 +9866,22 @@
      "loc": "cyto",
      "freq": "universal",
      "why": "Irreversible, and fast: the median survival of 3 years leaves little room for a slow-acting drug.",
+     "bk": "damage",
      "drugged": false,
-     "bk": "damage"
+     "papers": [
+      {
+       "pmid": "24399773",
+       "title": "Advances in motor neurone disease",
+       "journal": "J R Soc Med",
+       "year": "2014"
+      },
+      {
+       "pmid": "37709948",
+       "title": "The amyotrophic lateral sclerosis exposome: recent advances and future directions",
+       "journal": "Nat Rev Neurol",
+       "year": "2023"
+      }
+     ]
     }
    ],
    "edges": [
@@ -9020,14 +10008,14 @@
      "start": "2026-04-08"
     }
    ],
-   "trialTotal": 41,
-   "cell": "motor neuron",
-   "cellSub": "cortical and spinal motor neuron with TDP-43 mislocalisation"
+   "trialTotal": 41
   },
   {
    "d": "Chronic hepatitis B",
    "g": "Infectious",
    "note": "Suppressed in millions, cured in almost none — the target is the viral reservoir itself.",
+   "cell": "infected hepatocyte",
+   "cellSub": "hepatocyte harbouring episomal cccDNA and integrated HBV DNA",
    "targets": [
     {
      "k": "HBV surface antigen (RNA)",
@@ -9100,7 +10088,7 @@
        "rev": 1.1,
        "ry": 2024,
        "ctq": "tenofovir alafenamide hepatitis B",
-       "live": 33
+       "live": 34
       }
      ],
      "papers": [
@@ -9117,10 +10105,10 @@
        "year": "2017"
       },
       {
-       "pmid": "34762265",
-       "title": "Hepatitis B Before and After Hepatocellular Carcinoma",
-       "journal": "J Gastrointest Cancer",
-       "year": "2021"
+       "pmid": "35216027",
+       "title": "Current Trend in Antiviral Therapy for Chronic Hepatitis B",
+       "journal": "Viruses",
+       "year": "2022"
       }
      ]
     }
@@ -9132,8 +10120,22 @@
      "loc": "nucleus",
      "freq": "every infection",
      "why": "A stable mini-chromosome of viral DNA that no approved drug touches — the single reason hepatitis B cannot be cured.",
+     "bk": "escape",
      "drugged": false,
-     "bk": "escape"
+     "papers": [
+      {
+       "pmid": "39858456",
+       "title": "HBV cccDNA: The Molecular Reservoir of Hepatitis B Persistence and Challenges to Achieve Viral Eradication",
+       "journal": "Biomolecules",
+       "year": "2025"
+      },
+      {
+       "pmid": "26048673",
+       "title": "HBV cccDNA: viral persistence reservoir and key obstacle for a cure of chronic hepatitis B",
+       "journal": "Gut",
+       "year": "2015"
+      }
+     ]
     },
     {
      "k": "Integrated HBV DNA",
@@ -9141,8 +10143,22 @@
      "loc": "nucleus",
      "freq": "common in chronic infection",
      "why": "Keeps producing surface antigen and raises liver cancer risk even when the virus is suppressed.",
+     "bk": "escape",
      "drugged": false,
-     "bk": "escape"
+     "papers": [
+      {
+       "pmid": "17206756",
+       "title": "Hepatitis B virus-induced oncogenesis",
+       "journal": "World J Gastroenterol",
+       "year": "2007"
+      },
+      {
+       "pmid": "25529093",
+       "title": "What can we learn from hepatitis B virus clinical cohorts?",
+       "journal": "Liver Int",
+       "year": "2015"
+      }
+     ]
     }
    ],
    "edges": [
@@ -9268,14 +10284,14 @@
      "start": "2024-06-06"
     }
    ],
-   "trialTotal": 37,
-   "cell": "infected hepatocyte",
-   "cellSub": "hepatocyte harbouring episomal cccDNA and integrated HBV DNA"
+   "trialTotal": 37
   },
   {
    "d": "Major depression",
    "g": "Psychiatric",
    "note": "Hundreds of millions treated, almost none of it aimed at a known cause — the targets are the neurotransmitter systems we can reach, not the illness.",
+   "cell": "monoaminergic and cortical neuron",
+   "cellSub": "serotonergic raphe projection onto a prefrontal glutamatergic synapse",
    "targets": [
     {
      "k": "Serotonin transporter (SERT)",
@@ -9359,15 +10375,15 @@
        "year": "2020"
       },
       {
-       "pmid": "36049604",
-       "title": "The association between stage of treatment-resistant depression and clinical utility of ketamine/esketamine: A systematic review",
-       "journal": "J Affect Disord",
-       "year": "2022"
-      },
-      {
        "pmid": "35760879",
        "title": "Blood-based biomarkers of antidepressant response to ketamine and esketamine: A systematic review and meta-analysis",
        "journal": "Mol Psychiatry",
+       "year": "2022"
+      },
+      {
+       "pmid": "36049604",
+       "title": "The association between stage of treatment-resistant depression and clinical utility of ketamine/esketamine: A systematic review",
+       "journal": "J Affect Disord",
        "year": "2022"
       }
      ]
@@ -9407,10 +10423,10 @@
        "year": "2025"
       },
       {
-       "pmid": "37557991",
-       "title": "Clinical efficacy and safety of Zuranolone (SAGE-217) in individuals with major depressive disorder",
+       "pmid": "38325605",
+       "title": "The magnitude and sustainability of treatment benefit of zuranolone on function and well-being as assessed by the SF-36 in adult patients with MDD and PPD: An integrated analysis of 4 randomized clinical trials",
        "journal": "J Affect Disord",
-       "year": "2023"
+       "year": "2024"
       }
      ]
     }
@@ -9422,8 +10438,22 @@
      "loc": "cyto",
      "freq": "every case",
      "why": "No molecular lesion has ever been found; every approved drug was discovered by accident and reverse-engineered into a theory.",
+     "bk": "unknown",
      "drugged": false,
-     "bk": "unknown"
+     "papers": [
+      {
+       "pmid": "22826338",
+       "title": "The neurobiology of depression--revisiting the serotonin hypothesis. I. Cellular and molecular mechanisms",
+       "journal": "Philos Trans R Soc Lond B Biol Sci",
+       "year": "2012"
+      },
+      {
+       "pmid": "10775018",
+       "title": "Depression: the case for a monoamine deficiency",
+       "journal": "J Clin Psychiatry",
+       "year": "2000"
+      }
+     ]
     },
     {
      "k": "Treatment-resistant depression",
@@ -9431,8 +10461,22 @@
      "loc": "cyto",
      "freq": "~30% of patients",
      "why": "A third of patients fail two adequate trials, and apart from esketamine and ECT there is nothing aimed at them.",
+     "bk": "unknown",
      "drugged": false,
-     "bk": "unknown"
+     "papers": [
+      {
+       "pmid": "37713549",
+       "title": "Treatment-resistant depression: definition, prevalence, detection, management, and investigational interventions",
+       "journal": "World Psychiatry",
+       "year": "2023"
+      },
+      {
+       "pmid": "37149351",
+       "title": "Treatment-Resistant Late-Life Depression: A Review of Clinical Features, Neuropsychology, Neurobiology, and Treatment",
+       "journal": "Psychiatr Clin North Am",
+       "year": "2023"
+      }
+     ]
     },
     {
      "k": "Anhedonia",
@@ -9440,8 +10484,22 @@
      "loc": "nucleus",
      "freq": "most severe cases",
      "why": "The loss of pleasure responds worst to serotonergic drugs and has no mechanism anyone can drug.",
+     "bk": "unknown",
      "drugged": false,
-     "bk": "unknown"
+     "papers": [
+      {
+       "pmid": "37018416",
+       "title": "Chemogenetics identifies separate area 25 brain circuits involved in anhedonia and anxiety in marmosets",
+       "journal": "Sci Transl Med",
+       "year": "2023"
+      },
+      {
+       "pmid": "41304909",
+       "title": "Bromocriptine, Selegiline and Amantadine in the Treatment of Depression-A Systematic Review",
+       "journal": "Pharmaceuticals (Basel)",
+       "year": "2025"
+      }
+     ]
     }
    ],
    "edges": [
@@ -9509,6 +10567,19 @@
      "start": "2025-04-16"
     },
     {
+     "nct": "NCT07979478",
+     "title": "Study of Intramuscular Bretisilocin to Assess Adverse Events in Adult Participants With Major Depressive Disorder",
+     "phase": "Phase 3",
+     "n": 775,
+     "sponsor": "AbbVie",
+     "drugs": [
+      "Bretisilocin",
+      "Standard of Care"
+     ],
+     "status": "Not yet recruiting",
+     "start": "2026-12-07"
+    },
+    {
      "nct": "NCT06559306",
      "title": "Phase 3 Study of Adjunctive Treatment With Seltorexant in Adult and Elderly Participants With Major Depressive Disorder and Insomnia Symptoms",
      "phase": "Phase 3",
@@ -9521,19 +10592,6 @@
      ],
      "status": "Recruiting",
      "start": "2024-07-25"
-    },
-    {
-     "nct": "NCT07573176",
-     "title": "A Study of Seltorexant as Monotherapy in Adults and Elderly Participants With Major Depressive Disorder",
-     "phase": "Phase 3",
-     "n": 600,
-     "sponsor": "Janssen Research & Development, LLC",
-     "drugs": [
-      "Seltorexant",
-      "Placebo"
-     ],
-     "status": "Recruiting",
-     "start": "2026-04-30"
     },
     {
      "nct": "NCT04984512",
@@ -9549,27 +10607,27 @@
      "start": "2021-12-14"
     },
     {
-     "nct": "NCT07747389",
-     "title": "A Study of Lumateperone Versus Placebo in Participants With Major Depressive Disorder",
+     "nct": "NCT07573176",
+     "title": "A Study of Seltorexant as Monotherapy in Adults and Elderly Participants With Major Depressive Disorder",
      "phase": "Phase 3",
-     "n": 585,
-     "sponsor": "Intra-Cellular Therapies, Inc.",
+     "n": 600,
+     "sponsor": "Janssen Research & Development, LLC",
      "drugs": [
-      "Lumateperone",
+      "Seltorexant",
       "Placebo"
      ],
      "status": "Recruiting",
-     "start": "2026-11-16"
+     "start": "2026-04-30"
     }
    ],
-   "trialTotal": 137,
-   "cell": "monoaminergic and cortical neuron",
-   "cellSub": "serotonergic raphe projection onto a prefrontal glutamatergic synapse"
+   "trialTotal": 138
   },
   {
    "d": "ADHD",
    "g": "Psychiatric",
    "note": "The best-working drugs in psychiatry, aimed at a circuit we can modulate but a cause we cannot name.",
+   "cell": "catecholaminergic neuron",
+   "cellSub": "prefrontal dopamine and noradrenaline synapse",
    "targets": [
     {
      "k": "Dopamine / noradrenaline transporters (DAT, NET)",
@@ -9605,22 +10663,22 @@
      ],
      "papers": [
       {
-       "pmid": "29428394",
-       "title": "The pharmacology of amphetamine and methylphenidate: Relevance to the neurobiology of attention-deficit/hyperactivity disorder and other psychiatric comorbidities",
-       "journal": "Neurosci Biobehav Rev",
-       "year": "2018"
-      },
-      {
-       "pmid": "39980035",
-       "title": "Comparison of serious adverse effects of methylphenidate, atomoxetine and amphetamine in the treatment of ADHD: an adverse event analysis based on the FAERS database",
-       "journal": "BMC Pharmacol Toxicol",
-       "year": "2025"
-      },
-      {
        "pmid": "30893533",
        "title": "Psychosis with Methylphenidate or Amphetamine in Patients with ADHD",
        "journal": "N Engl J Med",
        "year": "2019"
+      },
+      {
+       "pmid": "31581854",
+       "title": "An update on the pharmacokinetic considerations in the treatment of ADHD with long-acting methylphenidate and amphetamine formulations",
+       "journal": "Expert Opin Drug Metab Toxicol",
+       "year": "2019"
+      },
+      {
+       "pmid": "24259638",
+       "title": "A review of the pathophysiology, etiology, and treatment of attention-deficit hyperactivity disorder (ADHD)",
+       "journal": "Ann Pharmacother",
+       "year": "2014"
       }
      ]
     },
@@ -9685,8 +10743,22 @@
      "loc": "nucleus",
      "freq": "~75% heritable",
      "why": "Highly heritable but polygenic — no single gene to aim at, so nothing in the pipeline targets the cause.",
+     "bk": "noncode",
      "drugged": false,
-     "bk": "noncode"
+     "papers": [
+      {
+       "pmid": "37582857",
+       "title": "Polygenic contributions to performance on the Balloon Analogue Risk Task",
+       "journal": "Mol Psychiatry",
+       "year": "2023"
+      },
+      {
+       "pmid": "37464041",
+       "title": "Depression pathophysiology, risk prediction of recurrence and comorbid psychiatric disorders using genome-wide analyses",
+       "journal": "Nat Med",
+       "year": "2023"
+      }
+     ]
     },
     {
      "k": "Stimulant shortage and scheduling",
@@ -9694,8 +10766,22 @@
      "loc": "immune",
      "freq": "recurring since 2022",
      "why": "The drugs work; controlled-substance quotas and supply gaps repeatedly stop people getting them.",
+     "bk": "access",
      "drugged": false,
-     "bk": "access"
+     "papers": [
+      {
+       "pmid": "39930973",
+       "title": "Utilisation Trends of Lisdexamfetamine: Insights From Recent Medicine Shortages in Australia",
+       "journal": "Pharmacoepidemiol Drug Saf",
+       "year": "2025"
+      },
+      {
+       "pmid": "41384423",
+       "title": "Restricted Supply, Rising Demand: Reimagining Prescription Stimulant Regulation Amid A National Shortage",
+       "journal": "J Law Med Ethics",
+       "year": "2026"
+      }
+     ]
     },
     {
      "k": "Adult and female underdiagnosis",
@@ -9703,8 +10789,22 @@
      "loc": "immune",
      "freq": "majority of adult cases",
      "why": "Diagnostic criteria were written for boys; most affected adults are never identified, so no drug reaches them.",
+     "bk": "access",
      "drugged": false,
-     "bk": "access"
+     "papers": [
+      {
+       "pmid": "15723425",
+       "title": "Treating adolescent girls and women with ADHD: gender-specific issues",
+       "journal": "J Clin Psychol",
+       "year": "2005"
+      },
+      {
+       "pmid": "17492608",
+       "title": "[Adult attention-deficit/hyperactivity disorder: descriptive study in a Memory Unit]",
+       "journal": "Rev Neurol",
+       "year": "2007"
+      }
+     ]
     }
    ],
    "edges": [
@@ -9734,20 +10834,6 @@
      "start": "2025-04-30"
     },
     {
-     "nct": "NCT07717879",
-     "title": "Forward Treatment of Attention Deficit and Hyperactivity Using Solriamfetol (FOCUS-2)",
-     "phase": "Phase 3",
-     "n": 468,
-     "sponsor": "Axsome Therapeutics, Inc.",
-     "drugs": [
-      "Solriamfetol Dose A",
-      "Solriamfetol Dose B",
-      "Placebo"
-     ],
-     "status": "Recruiting",
-     "start": "2026-07-06"
-    },
-    {
      "nct": "NCT07717892",
      "title": "Forward Treatment of Attention Deficit and Hyperactivity Using Solriamfetol (FOCUS-3)",
      "phase": "Phase 3",
@@ -9760,6 +10846,20 @@
      ],
      "status": "Recruiting",
      "start": "2026-06-25"
+    },
+    {
+     "nct": "NCT07717879",
+     "title": "Forward Treatment of Attention Deficit and Hyperactivity Using Solriamfetol (FOCUS-2)",
+     "phase": "Phase 3",
+     "n": 468,
+     "sponsor": "Axsome Therapeutics, Inc.",
+     "drugs": [
+      "Solriamfetol Dose A",
+      "Solriamfetol Dose B",
+      "Placebo"
+     ],
+     "status": "Recruiting",
+     "start": "2026-07-06"
     },
     {
      "nct": "NCT07086313",
@@ -9828,14 +10928,14 @@
      "start": "2026-07"
     }
    ],
-   "trialTotal": 24,
-   "cell": "catecholaminergic neuron",
-   "cellSub": "prefrontal dopamine and noradrenaline synapse"
+   "trialTotal": 24
   },
   {
    "d": "Schizophrenia",
    "g": "Psychiatric",
    "note": "Seventy years of drugs aimed at one receptor, and the symptoms that disable people most are still untouched.",
+   "cell": "dopaminergic and cortical neuron",
+   "cellSub": "striatal D2 synapse; cortical NMDA-receptor interneuron",
    "targets": [
     {
      "k": "Dopamine D2 receptor",
@@ -9928,8 +11028,22 @@
      "loc": "cyto",
      "freq": "most patients",
      "why": "Flat affect and withdrawal drive most of the disability and no approved drug improves them.",
+     "bk": "unknown",
      "drugged": false,
-     "bk": "unknown"
+     "papers": [
+      {
+       "pmid": "32110026",
+       "title": "Negative Symptoms in Schizophrenia: A Review and Clinical Guide for Recognition, Assessment, and Treatment",
+       "journal": "Neuropsychiatr Dis Treat",
+       "year": "2020"
+      },
+      {
+       "pmid": "25895634",
+       "title": "Pharmacological treatment of negative symptoms in schizophrenia",
+       "journal": "Eur Arch Psychiatry Clin Neurosci",
+       "year": "2015"
+      }
+     ]
     },
     {
      "k": "Cognitive impairment",
@@ -9937,8 +11051,22 @@
      "loc": "cyto",
      "freq": "~80% of patients",
      "why": "The best predictor of whether someone can work or live alone, and the biggest repeated failure in CNS drug development.",
+     "bk": "unknown",
      "drugged": false,
-     "bk": "unknown"
+     "papers": [
+      {
+       "pmid": "19447570",
+       "title": "Prefrontal cognitive dysfunction is associated with tobacco dependence treatment failure in smokers with schizophrenia",
+       "journal": "Drug Alcohol Depend",
+       "year": "2009"
+      },
+      {
+       "pmid": "39218136",
+       "title": "Finding the Right Dose: NMDA Receptor-Modulating Treatments for Cognitive and Plasticity Deficits in Schizophrenia and the Role of Pharmacodynamic Target Engagement",
+       "journal": "Biol Psychiatry",
+       "year": "2025"
+      }
+     ]
     },
     {
      "k": "Treatment-resistant psychosis",
@@ -9946,8 +11074,22 @@
      "loc": "nucleus",
      "freq": "~30% of patients",
      "why": "Only clozapine works, and its blood-monitoring requirement means most eligible patients never receive it.",
+     "bk": "access",
      "drugged": false,
-     "bk": "access"
+     "papers": [
+      {
+       "pmid": "37842767",
+       "title": "A systematic review of clozapine-associated inflammation and related monitoring",
+       "journal": "Pharmacotherapy",
+       "year": "2023"
+      },
+      {
+       "pmid": "31603988",
+       "title": "How and when to use clozapine",
+       "journal": "Acta Psychiatr Scand",
+       "year": "2020"
+      }
+     ]
     }
    ],
    "edges": [
@@ -10016,18 +11158,16 @@
      "start": "2025-12-16"
     },
     {
-     "nct": "NCT07703956",
-     "title": "Evaluating Safety and Efficacy of VV119 in Acute Schizophrenia Adults",
-     "phase": "Phase 2",
+     "nct": "NCT07759869",
+     "title": "A Study to Evaluate the Long-term Safety of HS-10380 in Patients With Schizophrenia",
+     "phase": "Phase 3",
      "n": 500,
-     "sponsor": "Vigonvita Life Sciences",
+     "sponsor": "Jiangsu Hansoh Pharmaceutical Co., Ltd.",
      "drugs": [
-      "VV119 2mg",
-      "VV119 4mg",
-      "VV119 6mg"
+      "HS-10380"
      ],
-     "status": "Recruiting",
-     "start": "2026-08-19"
+     "status": "Not yet recruiting",
+     "start": "2026-09-09"
     },
     {
      "nct": "NCT07459647",
@@ -10042,16 +11182,18 @@
      "start": "2026-03-31"
     },
     {
-     "nct": "NCT07759869",
-     "title": "A Study to Evaluate the Long-term Safety of HS-10380 in Patients With Schizophrenia",
-     "phase": "Phase 3",
+     "nct": "NCT07703956",
+     "title": "Evaluating Safety and Efficacy of VV119 in Acute Schizophrenia Adults",
+     "phase": "Phase 2",
      "n": 500,
-     "sponsor": "Jiangsu Hansoh Pharmaceutical Co., Ltd.",
+     "sponsor": "Vigonvita Life Sciences",
      "drugs": [
-      "HS-10380"
+      "VV119 2mg",
+      "VV119 4mg",
+      "VV119 6mg"
      ],
-     "status": "Not yet recruiting",
-     "start": "2026-09-09"
+     "status": "Recruiting",
+     "start": "2026-08-19"
     },
     {
      "nct": "NCT07911787",
@@ -10068,14 +11210,14 @@
      "start": "2026-11-04"
     }
    ],
-   "trialTotal": 84,
-   "cell": "dopaminergic and cortical neuron",
-   "cellSub": "striatal D2 synapse; cortical NMDA-receptor interneuron"
+   "trialTotal": 84
   },
   {
    "d": "Addiction (opioid, alcohol, stimulant)",
    "g": "Psychiatric",
    "note": "Opioid and alcohol use disorder have drugs that cut deaths; stimulant use disorder has none at all.",
+   "cell": "mesolimbic dopamine neuron",
+   "cellSub": "VTA–nucleus accumbens synapse bearing μ-opioid receptors",
    "targets": [
     {
      "k": "Mu-opioid receptor",
@@ -10159,16 +11301,16 @@
        "year": "2013"
       },
       {
-       "pmid": "16908789",
-       "title": "Efficacy and safety of the novel selective nicotinic acetylcholine receptor partial agonist, varenicline, for smoking cessation",
-       "journal": "Arch Intern Med",
-       "year": "2006"
-      },
-      {
        "pmid": "17438382",
        "title": "Varenicline: a selective alpha4beta2 nicotinic acetylcholine receptor partial agonist approved for smoking cessation",
        "journal": "Cardiol Rev",
        "year": "2007"
+      },
+      {
+       "pmid": "17293731",
+       "title": "Smoking cessation efficacy and safety of varenicline, an alpha4beta2 nicotinic receptor partial agonist",
+       "journal": "J Cardiovasc Nurs",
+       "year": "2006"
       }
      ]
     }
@@ -10180,8 +11322,22 @@
      "loc": "cyto",
      "freq": "methamphetamine, cocaine",
      "why": "Decades of trials have produced no approved drug for methamphetamine or cocaine use disorder, while deaths keep rising.",
+     "bk": "unknown",
      "drugged": false,
-     "bk": "unknown"
+     "papers": [
+      {
+       "pmid": "36401591",
+       "title": "Clinical management of psychostimulant withdrawal: review of the evidence",
+       "journal": "Addiction",
+       "year": "2023"
+      },
+      {
+       "pmid": "25957927",
+       "title": "Clinical trials of N-acetylcysteine in psychiatry and neurology: A systematic review",
+       "journal": "Neurosci Biobehav Rev",
+       "year": "2015"
+      }
+     ]
     },
     {
      "k": "Treatment access",
@@ -10189,8 +11345,22 @@
      "loc": "immune",
      "freq": "~80% untreated",
      "why": "Buprenorphine halves mortality but prescribing rules, stigma and clinic deserts keep most people from ever starting it.",
+     "bk": "access",
      "drugged": false,
-     "bk": "access"
+     "papers": [
+      {
+       "pmid": "40112301",
+       "title": "Inpatient Buprenorphine Initiation for Pregnant Patients",
+       "journal": "Obstet Gynecol",
+       "year": "2025"
+      },
+      {
+       "pmid": "35945636",
+       "title": "Perceptions of buprenorphine barriers and efficacy among nurse practitioners and physician assistants",
+       "journal": "Addict Sci Clin Pract",
+       "year": "2022"
+      }
+     ]
     },
     {
      "k": "Relapse after withdrawal",
@@ -10198,8 +11368,22 @@
      "loc": "nucleus",
      "freq": "most attempts",
      "why": "Cue-driven relapse persists long after the drug is gone and nothing on the market targets the learning itself.",
+     "bk": "unknown",
      "drugged": false,
-     "bk": "unknown"
+     "papers": [
+      {
+       "pmid": "33250444",
+       "title": "Neural mechanisms underlying incubation of methamphetamine craving: A mini-review",
+       "journal": "Pharmacol Biochem Behav",
+       "year": "2020"
+      },
+      {
+       "pmid": "27603142",
+       "title": "Incubation of Cue-Induced Craving in Adults Addicted to Cocaine Measured by Electroencephalography",
+       "journal": "JAMA Psychiatry",
+       "year": "2016"
+      }
+     ]
     }
    ],
    "edges": [
@@ -10306,21 +11490,20 @@
      "start": "2026-03-15"
     },
     {
-     "nct": "NCT04689152",
-     "title": "Clinical Trial to Evaluate the Efficacy and Safety of Cellgram-LC Administration in Patients With Alcoholic Cirrhosis",
+     "nct": "NCT07257939",
+     "title": "NTI164 in Autism Spectrum Disorder",
      "phase": "Phase 3",
      "n": 200,
-     "sponsor": "Pharmicell Co., Ltd.",
+     "sponsor": "Fenix Innovation Group",
      "drugs": [
-      "Cellgram-LC"
+      "NTI164",
+      "Placebo"
      ],
      "status": "Recruiting",
-     "start": "2021-04-19"
+     "start": "2026-11-01"
     }
    ],
-   "trialTotal": 199,
-   "cell": "mesolimbic dopamine neuron",
-   "cellSub": "VTA–nucleus accumbens synapse bearing μ-opioid receptors"
+   "trialTotal": 201
   }
  ]
 }
