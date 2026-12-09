@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T04:16:12.000Z",
+  "generatedAt": "2026-12-09T18:58:50.878Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -9,6 +9,78 @@
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "Drug industry heavyweights push back against Treasury rule",
+          "link": "https://endpoints.news/drug-industry-heavyweights-push-back-against-treasury-rule/",
+          "pubDate": "2026-12-09T18:32:57.000Z",
+          "description": "A divisive, yearlong debate over whether the US should restrict deals with Chinese biotech companies culminated in a wave of public pushback from pharmaceutical companies, trade groups and investors to the Trump administration's plans. After ..."
+        },
+        {
+          "title": "Sobi bets up to $4.4B on China’s Ribo, siRNA partner to Boehringer, Madrigal",
+          "link": "https://endpoints.news/sobi-bets-up-to-4-4b-on-chinas-ribo-sirna-partner-to-boehringer-madrigal/",
+          "pubDate": "2026-12-09T18:32:37.000Z",
+          "description": "Sobi is turning to a popular siRNA biotech in Suzhou, China, for a broad development spree in cardiometabolic diseases, nephrology and hematology. The Swedish drugmaker is paying $100 million upfront to its new partner Ribo ..."
+        },
+        {
+          "title": "Six takeaways from Belén Garijo’s pipeline cuts and reorganization at Sanofi",
+          "link": "https://endpoints.news/six-takeaways-from-belen-garijos-sanofi-pipeline-cuts-and-reorganization/",
+          "pubDate": "2026-12-09T18:05:29.000Z",
+          "description": "Belén Garijo is far from sentimental about the Sanofi she inherited in May when she took over as CEO. Wednesday’s strategy update included a decisive retreat from oncology and non-rare neurology, eliminating ..."
+        },
+        {
+          "title": "Exclusive: Siddhartha Mukherjee steps down as Manas CEO",
+          "link": "https://endpoints.news/exclusive-siddhartha-mukherjee-steps-down-as-manas-ceo/",
+          "pubDate": "2026-12-09T16:44:05.000Z",
+          "description": "The idea for Manas AI emerged out of dinner conversations between physician-scientist Siddhartha Mukherjee and tech billionaire Reid Hoffman. Mukherjee, the Pulitzer Prize-winning biographer of cancer and serial biotech entrepreneur, then agreed to step into ..."
+        },
+        {
+          "title": "Sanofi gives up on Nurix's STAT6 work; Dianthus' shares rise on neuropathy data",
+          "link": "https://endpoints.news/sanofi-gives-up-on-nurixs-stat6-work-dianthus-shares-rise-on-neuropathy-data/",
+          "pubDate": "2026-12-09T15:51:28.000Z",
+          "description": "Plus news about GSK, MBX Biosciences, Clywedog Therapeutics, Pheno Therapeutics and Amatica Health. Sanofi ditches Nurix Therapeutics’ STAT6: The French pharma, currently working through the largest industry acquisition in 3.5 years, is"
+        },
+        {
+          "title": "Otsuka, Ionis detail impressive Phase 3 success in genetic form of ALS",
+          "link": "https://endpoints.news/otsuka-ionis-detail-impressive-phase-3-success-in-genetic-form-of-als/",
+          "pubDate": "2026-12-09T15:31:11.000Z",
+          "description": "Otsuka and Ionis fleshed out a Phase 3 dataset on Wednesday for a drug designed to treat a rare genetic form of ALS. After 72 weeks, ALS patients with a mutation of the FUS gene ..."
+        },
+        {
+          "title": "State medical board group proposes framework for overseeing clinical AI",
+          "link": "https://endpoints.news/state-medical-board-group-proposes-framework-for-overseeing-clinical-ai/",
+          "pubDate": "2026-12-09T15:17:29.000Z",
+          "description": "The Federation of State Medical Boards (FSMB) on Tuesday published a proposed framework to oversee AI that performs certain healthcare functions, such as selecting treatments or renewing prescriptions, without a clinician reviewing each decision. It’s ..."
+        },
+        {
+          "title": "Cash-strapped Inventiva plummets on delayed pivotal MASH readout",
+          "link": "https://endpoints.news/cash-strapped-inventiva-plummets-on-delayed-pivotal-mash-readout/",
+          "pubDate": "2026-12-09T15:08:02.000Z",
+          "description": "The Phase 3 trial of Inventiva’s MASH candidate hasn’t succeeded or failed so much as failed to do either. In a release published after the market closed Tuesday, the company said ..."
+        },
+        {
+          "title": "Sanofi cuts 16 assets in major R&D overhaul that pushes out oncology, neurology",
+          "link": "https://endpoints.news/sanofi-cuts-16-assets-in-major-rd-overhaul-that-pushes-out-oncology-neurology/",
+          "pubDate": "2026-12-09T12:30:03.000Z",
+          "description": "Sanofi's new CEO is swiftly and aggressively making her mark. The French drugmaker under Belén Garijo is fine-tuning its R&D apparatus, slashing 16 of 77 pipeline assets this year as it shrinks to fewer therapeutic ..."
+        },
+        {
+          "title": "Roche bets up to $1.5B on Progentos to expand MS portfolio",
+          "link": "https://endpoints.news/roche-bets-up-to-1-5b-on-progentos-to-expand-ms-portfolio/",
+          "pubDate": "2026-12-09T12:00:16.000Z",
+          "description": "Roche is devoting as much as $1.45 billion to acquire Progentos Therapeutics, giving the Swiss pharma another arrow in its quiver for treating multiple sclerosis. Progentos announced the deal Wednesday morning, about two and a ..."
+        },
+        {
+          "title": "Source Bio raises $38M to reverse liver fibrosis with gene therapy",
+          "link": "https://endpoints.news/source-bio-raises-38m-to-reverse-liver-fibrosis-with-gene-therapy/",
+          "pubDate": "2026-12-09T11:30:04.000Z",
+          "description": "Gene therapy’s roots are in rare disease, but the latest startup in the field of one-and-done medicines is aiming its engineered viruses at a common liver condition known as MASH. Source Bio launched Wednesday with ..."
+        },
+        {
+          "title": "UK biotech Enara lands $117M for T cell engagers",
+          "link": "https://endpoints.news/uk-biotech-enara-lands-117m-for-t-cell-engagers/",
+          "pubDate": "2026-12-09T08:00:33.000Z",
+          "description": "An Oxford, UK-based biotech working on T cell engagers has corralled $117 million to get into the clinic in the coming months. Seven-year-old Enara Bio disclosed the Series C Wednesday morning. The new capital, nearly ..."
+        },
         {
           "title": "Lilly's psychedelic cheek film clears Phase 2 with bigger study set for 2027",
           "link": "https://endpoints.news/lillys-psychedelic-cheek-film-clears-phase-2-with-bigger-study-set-for-2027/",
@@ -26,84 +98,18 @@
           "link": "https://endpoints.news/immunics-shares-plummet-on-ms-drug-failure-georgiamunes-95m-raise/",
           "pubDate": "2026-12-08T16:15:37.000Z",
           "description": "Plus, news about Cytokinetics, Fortitude Biomedicines, Alltrna and Ipsen. Immunic’s multiple sclerosis drug fails both pivotal studies, shares crash: The biotech’s drug, vidofludimus calcium, missed the primary endpoint in two Phase ..."
-        },
-        {
-          "title": "What’s driving telehealth M&A",
-          "link": "https://endpoints.news/whats-driving-telehealth-ma/",
-          "pubDate": "2026-12-08T14:58:44.000Z",
-          "description": "Period-tracking app Flo is the latest consumer company to set its sights on providing virtual care. Through its purchase, announced on Thursday, of menopause-focused Elektra Health and a partnership with Hello Alpha, Flo is launching ..."
-        },
-        {
-          "title": "Vivace raises $140M to fund late-stage trials of mesothelioma drug",
-          "link": "https://endpoints.news/vivace-raises-140m-to-fund-late-stage-trials-of-mesothelioma-drug/",
-          "pubDate": "2026-12-08T14:00:12.000Z",
-          "description": "Vivace Therapeutics, which is working on a cancer therapy targeting the Hippo pathway, has raised $140 million in a Series E round. The California biotech will use the money to move the candidate into late-stage ..."
-        },
-        {
-          "title": "Epana launches with $118M to develop precision immunology therapies with AI",
-          "link": "https://endpoints.news/epana-launches-with-118m-to-develop-precision-immunology-therapies-with-ai/",
-          "pubDate": "2026-12-08T11:00:29.000Z",
-          "description": "Epana, a startup focused on developing drugs that precisely eliminate or modulate disease-causing immune cells, launched with $118 million on Tuesday. The company is building an AI model that is trained on genetic and molecular ..."
-        },
-        {
-          "title": "Cogent's mast cell drug bezuclastinib will need REMS, shares sink",
-          "link": "https://endpoints.news/cogents-mast-cell-drug-bezuclastinib-will-need-rems-shares-sink/",
-          "pubDate": "2026-12-08T10:44:12.000Z",
-          "description": "The FDA has told Cogent Biosciences that its asset for a rare mast cell disease will require a drug safety program, and the biotech is expecting the candidate's Dec. 30 PDUFA date will be extended ..."
-        },
-        {
-          "title": "Lilly outlines big plans to beat pharma's patent cliff curse",
-          "link": "https://endpoints.news/lilly-outlines-big-plans-to-beat-pharmas-patent-cliff-curse/",
-          "pubDate": "2026-12-08T03:08:43.000Z",
-          "description": "Eli Lilly’s weight loss drug windfall has catapulted the once-sleepy Indianapolis-based drugmaker into the ranks of the world’s most valuable companies. And it has no plans to slow down. On Monday, the company made its ..."
-        },
-        {
-          "title": "HHS’ new 340B rebate model pilot gets early wins",
-          "link": "https://endpoints.news/hhs-new-340b-rebate-model-pilot-gets-early-wins/",
-          "pubDate": "2026-12-07T20:22:46.000Z",
-          "description": "The pharmaceutical industry has scored two tentative wins in its bid to rein in a federal drug discount program for hospitals. A Maine federal judge on Friday denied a request to stop the government from ..."
-        },
-        {
-          "title": "Telehealth startup Fabric’s latest acquisition pushes it into new territory",
-          "link": "https://endpoints.news/telehealth-startup-fabrics-latest-acquisition-pushes-it-into-new-territory/",
-          "pubDate": "2026-12-07T18:28:49.000Z",
-          "description": "Fabric announced last week that it had acquired fellow virtual care company PlushCare. The deal, which closed at the end of July, marks Fabric’s sixth acquisition, and its largest to date by price, Fabric CEO ..."
-        },
-        {
-          "title": "FDA's Brenner vows to be 'relentless advocate' for staff",
-          "link": "https://endpoints.news/fdas-brenner-vows-to-be-relentless-advocate-for-staff/",
-          "pubDate": "2026-12-07T18:02:10.000Z",
-          "description": "New Acting FDA Commissioner Sara Brenner pledged to listen to staff and push for support to help them do their jobs in her first communication to the agency on Monday. \"I will ..."
-        },
-        {
-          "title": "Drugmakers resist Democrats' call for Trump drug pricing disclosures",
-          "link": "https://endpoints.news/drugmakers-resist-democrats-call-for-trump-drug-pricing-disclosures/",
-          "pubDate": "2026-12-07T17:46:47.000Z",
-          "description": "Multiple pharmaceutical companies are pushing back in meetings with congressional Democrats against requests for unredacted versions of their drug pricing contracts with the Trump administration, according to people familiar with the discussions. The meetings offer ..."
-        },
-        {
-          "title": "#ASH26: Roche’s lukewarm Lunsumio benefit in lymphoma; Novo’s sickle cell drug stumbles on fatigue",
-          "link": "https://endpoints.news/ash26-roches-lukewarm-lunsumio-benefit-in-lymphoma-novos-sickle-cell-drug-stumbles-on-fatigue/",
-          "pubDate": "2026-12-07T17:42:57.000Z",
-          "description": "The American Society of Hematology published late-breaking abstracts on Monday ahead of its annual congress later this week in New Orleans. The abstracts included the first numbers from a Phase 3 trial of Lunsumio in ..."
-        },
-        {
-          "title": "AbbVie to collaborate with Halozyme on immunology; Roche gets lupus go-ahead",
-          "link": "https://endpoints.news/abbvie-to-collaborate-with-halozyme-on-immunology-roche-gets-lupus-go-ahead/",
-          "pubDate": "2026-12-07T15:46:39.000Z",
-          "description": "AbbVie, Halozyme enter immunology deal: AbbVie has signed a collaboration with Halozyme Therapeutics, an $11.3 billion San Diego biotech specializing in drug delivery. The two will work on subcutaneous therapies for ..."
-        },
-        {
-          "title": "Denali to seek accelerated approval for rare disease drug after Phase 1/2 win",
-          "link": "https://endpoints.news/denali-to-seek-accelerated-approval-for-rare-disease-drug-after-phase-1-2-win/",
-          "pubDate": "2026-12-07T15:32:02.000Z",
-          "description": "An experimental rare disease drug from Denali Therapeutics succeeded in a small open-label trial, the biotech said Monday morning, setting up a likely FDA submission next year. Denali said the program, known as zafinofusp alfa ..."
         }
       ]
     },
     "statnews": {
       "name": "STAT News (Biotech)",
       "items": [
+        {
+          "title": "STAT+: Data issues thwart plans for closely watched MASH drug",
+          "link": "https://www.statnews.com/2026/12/09/biotech-news-data-issues-thwart-plans-for-closely-watched-mash-drug/?utm_campaign=rss",
+          "pubDate": "2026-12-09T16:00:27.000Z",
+          "description": "Inventiva said that analyses from a study of its experimental MASH drug “cannot be reliably interpreted,” leading its shares to plunge in after-hours trading."
+        },
         {
           "title": "STAT+: French biotech Inventiva says data on closely watched MASH treatment ‘cannot be reliably interpreted’",
           "link": "https://www.statnews.com/2026/12/08/inventiva-mash-lanifibranor-clinical-trial-failure/?utm_campaign=rss",
@@ -187,18 +193,36 @@
           "link": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-profile-sara-brenner-fda-acting-commissioner-dc-diagnosis/?utm_campaign=rss",
           "pubDate": "2026-12-01T15:27:42.000Z",
           "description": "RFK Jr. taps a new team to lead the FDA, and a deep dive on the CEO of Epic Systems."
-        },
-        {
-          "title": "STAT+: FDA sees Candel’s prostate cancer data as insufficient",
-          "link": "https://www.statnews.com/2026/12/01/biotech-news-fda-sees-candel-prostate-cancer-data-as-insufficient/?utm_campaign=rss",
-          "pubDate": "2026-12-01T14:09:06.000Z",
-          "description": "The FDA told Candel Therapeutics that the company's proposed application for its prostate cancer drug is insufficient. Here's why."
         }
       ]
     },
     "biopharmadive": {
       "name": "BioPharma Dive",
       "items": [
+        {
+          "title": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
+          "link": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
+          "pubDate": "2026-12-09T16:24:00.000Z",
+          "description": "The company is trimming about a fifth of its clinical research, won&rsquo;t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday."
+        },
+        {
+          "title": "A gene therapy biotech debuts with a MASH-targeting treatment",
+          "link": "https://www.biopharmadive.com/news/source-bio-gene-therapy-mash-fgf21/876771/",
+          "pubDate": "2026-12-09T14:32:00.000Z",
+          "description": "Source Bio is making a gene therapy that durably boosts levels of the hormone FGF21, a drug target that&rsquo;s the focus of at least three other recent pharma acquisitions of MASH therapies."
+        },
+        {
+          "title": "Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal",
+          "link": "https://www.biopharmadive.com/news/roche-progentos-acquisition-deal-ms-biotech-drug/876781/",
+          "pubDate": "2026-12-09T12:18:00.000Z",
+          "description": "The Progentos&nbsp;deal, which could be worth up to $1.45 billion,&nbsp;continues a trend of back-half-of-the-year acquisitions for Roche."
+        },
+        {
+          "title": "Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs",
+          "link": "https://www.biopharmadive.com/news/enara-t-cell-engager-dark-genome-series-c/876701/",
+          "pubDate": "2026-12-09T08:00:00.000Z",
+          "description": "Enara is making bispecific T-cell engagers&nbsp;&mdash; en vogue among oncology drugmakers&nbsp;&mdash; that home in on previously undiscovered cancer targets.&nbsp;"
+        },
         {
           "title": "J&J, with latest sales forecast, asks investors to think long-term",
           "link": "https://www.biopharmadive.com/news/johnson-johnson-2027-pharmaceutical-sales-revenue-outlook/876666/",
@@ -234,36 +258,42 @@
           "link": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
           "pubDate": "2026-12-07T16:36:00.000Z",
           "description": "Expected to become a big seller, retatrutide helped study enrollees lose more than a quarter of their body weight, albeit at the cost of more side effects."
-        },
-        {
-          "title": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’",
-          "link": "https://www.biopharmadive.com/news/abbvie-genmab-fda-reassess-epkinly-lymphoma-data/876526/",
-          "pubDate": "2026-12-07T13:23:00.000Z",
-          "description": "The FDA has called for an &ldquo;independent assessment&rdquo; of recent findings that suggested an Epkinly-based regimen could become a new treatment standard in a common blood cancer.&nbsp;"
-        },
-        {
-          "title": "Adherence isn’t just a patient problem. It’s a design problem that can affect therapeutic outcomes.",
-          "link": "https://www.biopharmadive.com/spons/adherence-isnt-just-a-patient-problem-its-a-design-problem-that-can-affe/875813/",
-          "pubDate": "2026-12-07T10:00:00.000Z",
-          "description": "Missed doses aren't always on the patient. Often the culprit is how the drug is designed."
-        },
-        {
-          "title": "Why a trial that is 90% powered can carry close to a 50% probability of success",
-          "link": "https://www.biopharmadive.com/spons/why-a-trial-that-is-90-powered-can-carry-close-to-a-50-probability-of-suc/875817/",
-          "pubDate": "2026-12-07T10:00:00.000Z",
-          "description": "Checking assurance alongside power is one step in a nine-domain review of any phase 2 or 3 program."
-        },
-        {
-          "title": "The week in charts: the FDA’s revolving door",
-          "link": "https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410/",
-          "pubDate": "2026-12-04T16:09:00.000Z",
-          "description": "The latest installment in BioPharma Dive&rsquo;s visualization-focused series examines the unprecedented level of turnover within the FDA&rsquo;s highest ranks."
         }
       ]
     },
     "gen": {
       "name": "GEN",
       "items": [
+        {
+          "title": "U.K. Launches Regulatory Support Service for Biomanufacturing Tech Developers",
+          "link": "https://www.genengnews.com/topics/bioprocessing/growing-apart-culture-based-sterility-test-alternatives-2/",
+          "pubDate": "2026-12-09T17:00:58.000Z",
+          "description": "The U.K. regulator, the Medicines and Healthcare products Regulatory Agency (MHRA), launched a support service for developers working on novel biopharmaceutical manufacturing technologies, citing a desire to bolster the country’s status as a hub for innovation. The post U.K. Launches Regulatory Support Service for Biomanufacturing Tech Developers appeared first on GEN - Genetic Engineering and Bio"
+        },
+        {
+          "title": "Exosome-Based Therapy Pioneer Quests for High Quality",
+          "link": "https://www.genengnews.com/topics/bioprocessing/exosome-based-therapy-pioneer-quests-for-high-quality/",
+          "pubDate": "2026-12-09T17:00:46.000Z",
+          "description": "A pioneer in exosome-based therapies says it is focusing on promoting high product quality standards in the industry by adopting a master cell bank and patented technology with a packed-bed bioreactor. The post Exosome-Based Therapy Pioneer Quests for High Quality appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
+        {
+          "title": "Function-First Cytotoxicity Screening Cuts Antibody ID Time",
+          "link": "https://www.genengnews.com/topics/bioprocessing/function-first-cytotoxicity-screening-cuts-antibody-id-time/",
+          "pubDate": "2026-12-09T17:00:09.000Z",
+          "description": "By bypassing the conventional binding-based preselection process, the researchers reduced the time required for antibody screening from approximately five weeks to two weeks, while allowing more candidates to be evaluated directly for cytotoxic activity. The post Function-First Cytotoxicity Screening Cuts Antibody ID Time appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
+        {
+          "title": "What Happens When Manufacturing Meets the Clinic",
+          "link": "https://www.genengnews.com/topics/bioprocessing/what-happens-when-manufacturing-meets-the-clinic/",
+          "pubDate": "2026-12-09T17:00:06.000Z",
+          "description": "At CTMC, bringing clinicians and manufacturing specialists together changes more than factory timelines. Jason Bock describes how early trial input, simpler biopsies, and coordinated scheduling can get cell therapies to patients sooner with rigorous oversight. The post What Happens When Manufacturing Meets the Clinic appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
+        {
+          "title": "Epana Launches with $118M and a Cell-Targeting Approach to Treating Autoimmune, Chronic Inflammatory Diseases",
+          "link": "https://www.genengnews.com/topics/drug-discovery/epana-launches-with-118m-and-a-cell-targeting-approach-to-treating-autoimmune-chronic-inflammatory-diseases/",
+          "pubDate": "2026-12-09T11:51:44.000Z",
+          "description": "Epana applies an artificial intelligence (AI)-native platform called the Generative Atlas of Immune Archetypes or GAIA™, a multimodal foundation model that according to the company is trained on a proprietary dataset of trillions of measurements derived from thousands of patient samples spanning more than 120 autoimmune and immune-mediated diseases. The post Epana Launches with $118M and a Cell-Ta"
+        },
         {
           "title": "Organ Chip Models Human Fallopian Tube for Preclinical Contraceptive Testing",
           "link": "https://www.genengnews.com/topics/drug-discovery/organ-chip-models-human-fallopian-tube-for-preclinical-contraceptive-testing/",
@@ -293,42 +323,24 @@
           "link": "https://www.genengnews.com/multimedia/webinars/delivering-wet-lab-data-to-validate-ai-designed-antibodies-at-scale-with-rushdata/",
           "pubDate": "2026-12-08T17:44:19.000Z",
           "description": "In this GEN webinar, Brady Wu, PhD, will explore how antibody discovery has evolved from hybridoma and single B-cell methods to include AI-driven de novo design. The post Delivering Wet-Lab Data to Validate AI-Designed Antibodies at Scale with RushDATA appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "Small Loop Deletions Reprogram Kinase Signaling Without Losing Catalytic Activity",
-          "link": "https://www.genengnews.com/topics/drug-discovery/small-loop-deletions-reprogram-kinase-signaling-without-losing-catalytic-activity/",
-          "pubDate": "2026-12-07T23:26:35.000Z",
-          "description": "Deleting three amino acids from an activation loop in SRC kinase, along with one substitution, narrowed the proteins it targets in cells while preserving catalytic efficiency. The post Small Loop Deletions Reprogram Kinase Signaling Without Losing Catalytic Activity appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "New Microscope, Flamingo, Delivers Advanced 3D Microscopy in Portable Form",
-          "link": "https://www.genengnews.com/topics/translational-medicine/new-microscope-flamingo-delivers-advanced-3d-microscopy-in-portable-form/",
-          "pubDate": "2026-12-07T20:18:08.000Z",
-          "description": "Researchers have developed Flamingo, a portable, affordable, and customizable microscope that makes advanced 3D biological imaging more accessible, enabling global collaboration and new discoveries across diverse fields of biology. The post New Microscope, Flamingo, Delivers Advanced 3D Microscopy in Portable Form appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "Hv1-STING Axis Identified as Potential Therapeutic Target in Glioblastoma",
-          "link": "https://www.genengnews.com/topics/cancer/hv1-sting-axis-identified-as-potential-therapeutic-target-in-glioblastoma/",
-          "pubDate": "2026-12-07T17:07:34.000Z",
-          "description": "Removing a protein, Hv1 proton channel, from immune cells in glioma-bearing mice prolonged survival, and pointed to the Hv1-STING axis as a potential target for central nervous system cancers. The post Hv1-STING Axis Identified as Potential Therapeutic Target in Glioblastoma appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "Iguana Protein Found to Suppress Mosquito-Borne Viruses Including Dengue, West Nile",
-          "link": "https://www.genengnews.com/topics/infectious-diseases/iguana-protein-found-to-suppress-mosquito-borne-viruses-including-dengue-west-nile/",
-          "pubDate": "2026-12-07T16:48:21.000Z",
-          "description": "Researchers discovered in iguanas a previously unknown TRIM E3 ubiquitin ligase protein that in preclinical tests potentially suppressed several orthoflaviviruses responsible for major mosquito-borne human diseases, including dengue, yellow fever, and West Nile. The post Iguana Protein Found to Suppress Mosquito-Borne Viruses Including Dengue, West Nile appeared first on GEN - Genetic Engineering "
-        },
-        {
-          "title": "StockWatch: After Strong Phase III Results, Analysts Predict Billions in Sales for Argenx’s Empasiprubart",
-          "link": "https://www.genengnews.com/topics/translational-medicine/stockwatch-after-strong-phase-iii-results-analysts-predict-billions-in-sales-for-argenxs-empasiprubart/",
-          "pubDate": "2026-12-07T16:34:32.000Z",
-          "description": "Argenx has released data from the 154-patient Phase III EMPASSION trial (NCT06742190) showing that empasiprubart met the study’s primary endpoint by demonstrating non-inferiority to intravenous immunoglobulin (IVIg) in grip strength. The post StockWatch: After Strong Phase III Results, Analysts Predict Billions in Sales for Argenx’s Empasiprubart appeared first on GEN - Genetic Engineering and Bio"
         }
       ]
     },
     "labiotech": {
       "name": "Labiotech",
       "items": [
+        {
+          "title": "Preclinical Pulse: The research catching our eye in December 2026",
+          "link": "https://www.labiotech.eu/best-biotech/preclinical-pulse-december-2026/",
+          "pubDate": "2026-12-09T09:00:00.000Z",
+          "description": "Delve into Labiotech's preclinical pulse of December 2026 and find out what research caught our eye in the last month. The post Preclinical Pulse: The research catching our eye in December 2026 appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly "
+        },
+        {
+          "title": "Eight impactful biotech companies to know in New York",
+          "link": "https://www.labiotech.eu/best-biotech/biotech-companies-new-york/",
+          "pubDate": "2026-12-08T14:00:00.000Z",
+          "description": "Discover eight leading biotech companies in New York, where public investment has propelled the city into a thriving biotech hub. The post Eight impactful biotech companies to know in New York appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly p"
+        },
         {
           "title": "CRISPR technology’s next wave: Ten companies to watch in 2027",
           "link": "https://www.labiotech.eu/best-biotech/crispr-companies/",
@@ -388,18 +400,6 @@
           "link": "https://www.labiotech.eu/best-biotech/us-biotech-incubator/",
           "pubDate": "2026-11-25T14:00:00.000Z",
           "description": "Discover 10 biotech incubators in the U.S. and how they support early-stage companies through laboratory space, funding, and partnerships. The post 10 U.S. biotech incubators supporting the next generation of startups appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author a"
-        },
-        {
-          "title": "10 biotech programs set to enter human trials in 2027",
-          "link": "https://www.labiotech.eu/more-news/human-trial/",
-          "pubDate": "2026-11-25T09:00:00.000Z",
-          "description": "Find out about 10 biotech programs that are on track to enter first human trials in 2027, a critical step for the companies behind them. The post 10 biotech programs set to enter human trials in 2027 appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is str"
-        },
-        {
-          "title": "Basel: What’s behind the success of one of Europe’s leading biotech hubs?",
-          "link": "https://www.labiotech.eu/in-depth/basel-biotech-hub/",
-          "pubDate": "2026-11-24T14:00:00.000Z",
-          "description": "Find out what makes Basel's biotech hub so successful, as it has cemented its place as one of Europe's brightest life sciences ecosystems. The post Basel: What’s behind the success of one of Europe’s leading biotech hubs? appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s auth"
         }
       ]
     }
