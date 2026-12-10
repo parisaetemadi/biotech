@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T08:30:26.609Z",
+  "generatedAt": "2026-12-10T20:54:17.603Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -9,6 +9,66 @@
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "FDA tech chief eyes more postmarket oversight for gen AI-powered medical devices",
+          "link": "https://endpoints.news/fda-tech-chief-eyes-more-postmarket-oversight-for-gen-ai-powered-medical-devices/",
+          "pubDate": "2026-12-10T19:14:39.000Z",
+          "description": "The FDA is considering the role of enhanced postmarket monitoring for generative AI-enabled clinical technology, Jared Seehafer, the federal agency’s first deputy commissioner for technology, told Endpoints News in an interview. Accepting more uncertainty before ..."
+        },
+        {
+          "title": "Why investors are embracing Lilly's biotech buying spree",
+          "link": "https://endpoints.news/why-investors-are-embracing-lillys-biotech-buying-spree/",
+          "pubDate": "2026-12-10T18:46:45.000Z",
+          "description": "Eli Lilly’s unprecedented biotech buying spree has the backing of shareholders, who see the company’s extraordinary financial strength as an opportunity to take scientific risks that many of its peers cannot afford. The"
+        },
+        {
+          "title": "Merck's sac-TMT trial win; Rani offers up to $1.4B to license Innovent antibody",
+          "link": "https://endpoints.news/mercks-sac-tmt-trial-win-rani-offers-up-to-1-4b-to-license-innovent-antibody/",
+          "pubDate": "2026-12-10T17:13:43.000Z",
+          "description": "Plus news about Kiniksa Pharmaceuticals, AC Immune, ImageneBio, MBX Biosciences, Dianthus Therapeutics and ProKidney. Merck’s sac-TMT gets another Phase 3 win in China: In patients with triple-negative breast cancer who hadn’t received any previous ..."
+        },
+        {
+          "title": "Vanda says no to Bausch Health’s M&A offer",
+          "link": "https://endpoints.news/vanda-says-no-to-bausch-healths-ma-offer/",
+          "pubDate": "2026-12-10T16:45:07.000Z",
+          "description": "Bausch Health wants to acquire Vanda Pharmaceuticals, but the DC drugmaker does not want to be bought. At least not for the price Bausch is offering. Bausch Health revealed Thursday morning ..."
+        },
+        {
+          "title": "Neumora, Aligos, Alumis and Voyager shrink ambitions, with some laying off staff",
+          "link": "https://endpoints.news/neumora-aligos-alumis-and-voyager-shrink-ambitions-with-some-laying-off-staff/",
+          "pubDate": "2026-12-10T16:05:20.000Z",
+          "description": "Neumora, once referred to as the \"Really Big Neuroscience Company,\" is quite small now. On Thursday, it announced plans to lay off 66% of its staff to go all in on an NLRP3 prospect that ..."
+        },
+        {
+          "title": "What’s next for AI scribes",
+          "link": "https://endpoints.news/whats-next-for-ai-scribes/",
+          "pubDate": "2026-12-10T15:36:06.000Z",
+          "description": "AI scribes have been one of the hottest products in health tech over the past few years, promising to save doctors time by writing their notes. Startups flooded the space, investors piled in and hospitals ..."
+        },
+        {
+          "title": "AI scribes lost their edge. Now they’re trying on new identities",
+          "link": "https://endpoints.news/ai-scribes-lost-their-edge-now-theyre-trying-on-new-identities/",
+          "pubDate": "2026-12-10T14:00:46.000Z",
+          "description": "Ambient scribes rank among healthcare’s most sought-after AI tools. But as the companies that offer AI notetaking evolve in increasingly similar ways, they're having to get creative with how they make money. ..."
+        },
+        {
+          "title": "For Epicrispr's CEO, FSHD is personal. Now she's taking it public in a SPAC deal",
+          "link": "https://endpoints.news/for-epicrisprs-ceo-fshd-is-personal-now-shes-taking-it-public-via-spac/",
+          "pubDate": "2026-12-10T13:00:03.000Z",
+          "description": "Amber Salzman used to get bombarded with drug development requests at her husband’s family parties. Many of his relatives have facioscapulohumeral muscular dystrophy (FSHD), a muscle-wasting disease with no FDA-approved treatments. They knew Salzman worked ..."
+        },
+        {
+          "title": "Endpoints 100 survey: Biotech execs aren’t partying about their prospects for 2027, but they’ll do",
+          "link": "https://endpoints.news/endpoints-100-survey-biotech-execs-arent-partying-about-their-prospects-for-2027-but-theyll-do/",
+          "pubDate": "2026-12-10T11:30:13.000Z",
+          "description": "If you had to boil down the C-suite’s outlook for biotech next year, two words emerge: Pretty good. Following an upbeat assessment from H1, when execs were breathing much easier following the dour feelings sparked ..."
+        },
+        {
+          "title": "Bristol Myers to buy blood disorder biotech Halia for $1.8B",
+          "link": "https://endpoints.news/bristol-myers-to-buy-blood-disorder-biotech-halia-for-1-8b/",
+          "pubDate": "2026-12-10T11:19:13.000Z",
+          "description": "Holiday shopping is in full swing, and Big Pharma is filling its cart too. Bristol Myers Squibb said Thursday it will pay $1.8 billion in cash to scoop up Halia Therapeutics, getting its hands on ..."
+        },
         {
           "title": "Ro secures up to $2B from General Catalyst to get more customers",
           "link": "https://endpoints.news/ro-secures-up-to-2b-from-general-catalyst-to-get-more-customers/",
@@ -38,72 +98,42 @@
           "link": "https://endpoints.news/six-takeaways-from-belen-garijos-sanofi-pipeline-cuts-and-reorganization/",
           "pubDate": "2026-12-09T18:05:29.000Z",
           "description": "Belén Garijo is far from sentimental about the Sanofi she inherited in May, when she took over as CEO. Wednesday’s strategy update included a decisive retreat from oncology and non-rare neurology, eliminating ..."
-        },
-        {
-          "title": "Exclusive: Siddhartha Mukherjee steps down as Manas CEO",
-          "link": "https://endpoints.news/exclusive-siddhartha-mukherjee-steps-down-as-manas-ceo/",
-          "pubDate": "2026-12-09T16:44:05.000Z",
-          "description": "The idea for Manas AI emerged out of dinner conversations between physician-scientist Siddhartha Mukherjee and tech billionaire Reid Hoffman. Mukherjee, the Pulitzer Prize-winning biographer of cancer and serial biotech entrepreneur, then agreed to step into ..."
-        },
-        {
-          "title": "Sanofi gives up on Nurix's STAT6 work; Dianthus' shares rise on neuropathy data",
-          "link": "https://endpoints.news/sanofi-gives-up-on-nurixs-stat6-work-dianthus-shares-rise-on-neuropathy-data/",
-          "pubDate": "2026-12-09T15:51:28.000Z",
-          "description": "Plus news about GSK, MBX Biosciences, Clywedog Therapeutics, Pheno Therapeutics and Amatica Health. Sanofi ditches Nurix Therapeutics’ STAT6: The French pharma, currently working through the largest industry acquisition in 3.5 years, is"
-        },
-        {
-          "title": "Otsuka, Ionis detail impressive Phase 3 success in genetic form of ALS",
-          "link": "https://endpoints.news/otsuka-ionis-detail-impressive-phase-3-success-in-genetic-form-of-als/",
-          "pubDate": "2026-12-09T15:31:11.000Z",
-          "description": "Otsuka and Ionis fleshed out a Phase 3 dataset on Wednesday for a drug designed to treat a rare genetic form of ALS. After 72 weeks, ALS patients with a mutation of the FUS gene ..."
-        },
-        {
-          "title": "State medical board group proposes framework for overseeing clinical AI",
-          "link": "https://endpoints.news/state-medical-board-group-proposes-framework-for-overseeing-clinical-ai/",
-          "pubDate": "2026-12-09T15:17:29.000Z",
-          "description": "The Federation of State Medical Boards (FSMB) on Tuesday published a proposed framework to oversee AI that performs certain healthcare functions, such as selecting treatments or renewing prescriptions, without a clinician reviewing each decision. It’s ..."
-        },
-        {
-          "title": "Cash-strapped Inventiva plummets on delayed pivotal MASH readout",
-          "link": "https://endpoints.news/cash-strapped-inventiva-plummets-on-delayed-pivotal-mash-readout/",
-          "pubDate": "2026-12-09T15:08:02.000Z",
-          "description": "The Phase 3 trial of Inventiva’s MASH candidate hasn’t succeeded or failed so much as failed to do either. In a release published after the market closed Tuesday, the company said ..."
-        },
-        {
-          "title": "Sanofi cuts 16 assets in major R&D overhaul that pushes out oncology, neurology",
-          "link": "https://endpoints.news/sanofi-cuts-16-assets-in-major-rd-overhaul-that-pushes-out-oncology-neurology/",
-          "pubDate": "2026-12-09T12:30:03.000Z",
-          "description": "Sanofi's new CEO is swiftly and aggressively making her mark. The French drugmaker under Belén Garijo is fine-tuning its R&D apparatus, slashing 16 of 77 pipeline assets this year as it shrinks to fewer therapeutic ..."
-        },
-        {
-          "title": "Roche bets up to $1.5B on Progentos to expand MS portfolio",
-          "link": "https://endpoints.news/roche-bets-up-to-1-5b-on-progentos-to-expand-ms-portfolio/",
-          "pubDate": "2026-12-09T12:00:16.000Z",
-          "description": "Roche is devoting as much as $1.45 billion to acquire Progentos Therapeutics, giving the Swiss pharma another arrow in its quiver for treating multiple sclerosis. Progentos announced the deal Wednesday morning, about two and a ..."
-        },
-        {
-          "title": "Source Bio raises $38M to reverse liver fibrosis with gene therapy",
-          "link": "https://endpoints.news/source-bio-raises-38m-to-reverse-liver-fibrosis-with-gene-therapy/",
-          "pubDate": "2026-12-09T11:30:04.000Z",
-          "description": "Gene therapy’s roots are in rare disease, but the latest startup in the field of one-and-done medicines is aiming its engineered viruses at a common liver condition known as MASH. Source Bio launched Wednesday with ..."
-        },
-        {
-          "title": "UK biotech Enara lands $117M for T cell engagers",
-          "link": "https://endpoints.news/uk-biotech-enara-lands-117m-for-t-cell-engagers/",
-          "pubDate": "2026-12-09T08:00:33.000Z",
-          "description": "An Oxford, UK-based biotech working on T cell engagers has corralled $117 million to get into the clinic in the coming months. Seven-year-old Enara Bio disclosed the Series C Wednesday morning. The new capital, nearly ..."
-        },
-        {
-          "title": "Lilly's psychedelic cheek film clears Phase 2 with bigger study set for 2027",
-          "link": "https://endpoints.news/lillys-psychedelic-cheek-film-clears-phase-2-with-bigger-study-set-for-2027/",
-          "pubDate": "2026-12-08T19:27:23.000Z",
-          "description": "An experimental psychedelic drug developed by AtaiBeckley, a company that Eli Lilly acquired for $2.8 billion upfront earlier this year, has succeeded in its Phase 2 study. The treatment, known as VLS-01 ..."
         }
       ]
     },
     "statnews": {
       "name": "STAT News (Biotech)",
       "items": [
+        {
+          "title": "STAT+: Biotech’s year of magical thinking held paradoxes and volatility",
+          "link": "https://www.statnews.com/2026/12/10/biotechs-year-of-magical-thinking-held-paradoxes-and-volatility/?utm_campaign=rss",
+          "pubDate": "2026-12-10T15:30:50.000Z",
+          "description": "It’s been a paradoxical year for biotech: The XBI is up 31%, but many institutional investors are still reeling from the market’s volatility. What now?"
+        },
+        {
+          "title": "STAT+: Voyager Therapeutics’ Alzheimer’s drug fails amid tau momentum",
+          "link": "https://www.statnews.com/2026/12/10/voyager-therapeutics-alzheimers-drug-fails-amid-tau-momentum/?utm_campaign=rss",
+          "pubDate": "2026-12-10T15:01:32.000Z",
+          "description": "Voyager Therapeutics’ tau-targeting Alzheimer’s drug missed a key endpoint in an early-stage trial, prompting it to discontinue development."
+        },
+        {
+          "title": "STAT+: Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
+          "link": "https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/?utm_campaign=rss",
+          "pubDate": "2026-12-10T14:33:40.000Z",
+          "description": "In this edition: Officials wrestle with overlapping AI regulations, a chat with FDA's new technology chief, and warning letters over GLP-1 marketing."
+        },
+        {
+          "title": "STAT+: A nontraditional outlook for biotech in 2027",
+          "link": "https://www.statnews.com/2026/12/10/biotech-outlook-2027-clinical-trials-to-watch/?utm_campaign=rss",
+          "pubDate": "2026-12-10T11:30:00.000Z",
+          "description": "2026 was a weird and challenging year for biotech. Stability might be the best antidote for 2027."
+        },
+        {
+          "title": "STAT+: Alzheimer’s research success brings ‘hope’ to Down syndrome community",
+          "link": "https://www.statnews.com/2026/12/10/alzheimers-research-success-brings-hope-down-syndrome-community/?utm_campaign=rss",
+          "pubDate": "2026-12-10T09:30:00.000Z",
+          "description": "Advocates for people with Down syndrome are hopeful that recent successes in Alzheimer's drug research could lead to new therapies for the community."
+        },
         {
           "title": "STAT+: Data issues thwart plans for closely watched MASH drug",
           "link": "https://www.statnews.com/2026/12/09/biotech-news-data-issues-thwart-plans-for-closely-watched-mash-drug/?utm_campaign=rss",
@@ -163,42 +193,30 @@
           "link": "https://www.statnews.com/2026/12/03/biogen-lupus-drug-litifilimab-trial-mixed-results/?utm_campaign=rss",
           "pubDate": "2026-12-03T11:55:00.000Z",
           "description": "Biogen reported mixed outcomes from late-stage clinical trials evaluating an experimental immunology drug seen as an important growth driver."
-        },
-        {
-          "title": "STAT+: The fragility of ImmunityBio’s brain tumor survival data",
-          "link": "https://www.statnews.com/2026/12/03/immunitybio-patrick-soon-shiong-cancer-therapy-trial/?utm_campaign=rss",
-          "pubDate": "2026-12-03T11:30:00.000Z",
-          "description": "Billionaire physician Patrick Soon-Shiong, the majority owner of ImmunityBio, has a theory on his company's cancer treatment. A closer look raises questions."
-        },
-        {
-          "title": "STAT+: CatalYm, whose experimental cancer drug is being closely watched, raises $153 million",
-          "link": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/?utm_campaign=rss",
-          "pubDate": "2026-12-02T12:00:00.000Z",
-          "description": "The biotech CatalYm said it had raised roughly $153 million in new funding to cover new trials for its closely watched experimental cancer medicine."
-        },
-        {
-          "title": "STAT+: Argenx looks to get second drug on the market after positive muscle disease study",
-          "link": "https://www.statnews.com/2026/12/02/argenx-empasiprubart-multifocal-motor-neuropathy-phase-3-study/?utm_campaign=rss",
-          "pubDate": "2026-12-02T08:37:31.000Z",
-          "description": "An experimental drug from Argenx hit its mark in a study in a rare muscular disease, giving the company a path to getting its second medicine approved."
-        },
-        {
-          "title": "STAT+: What to know about RFK Jr.’s new picks to lead the FDA",
-          "link": "https://www.statnews.com/2026/12/01/fda-new-leadership-sara-brenner-jeff-vacirca-what-to-know/?utm_campaign=rss",
-          "pubDate": "2026-12-01T22:31:54.000Z",
-          "description": "Sara Brenner and Jeff Vacirca are MAHA-aligned doctors set to take on major roles at the FDA."
-        },
-        {
-          "title": "STAT+: A profile of Judy Faulkner, and a new FDA leader",
-          "link": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-profile-sara-brenner-fda-acting-commissioner-dc-diagnosis/?utm_campaign=rss",
-          "pubDate": "2026-12-01T15:27:42.000Z",
-          "description": "RFK Jr. taps a new team to lead the FDA, and a deep dive on the CEO of Epic Systems."
         }
       ]
     },
     "biopharmadive": {
       "name": "BioPharma Dive",
       "items": [
+        {
+          "title": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results",
+          "link": "https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
+          "pubDate": "2026-12-10T16:58:00.000Z",
+          "description": "Voyager&rsquo;s &ldquo;VY7523,&rdquo; a tau-directed antibody,&nbsp;didn&rsquo;t slow growth of brain lesions, forcing the company to halt development and focus on a gene therapy that&rsquo;s just entered human testing."
+        },
+        {
+          "title": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
+          "link": "https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/876934/",
+          "pubDate": "2026-12-10T16:04:00.000Z",
+          "description": "Described by one analyst as a &ldquo;savvy&rdquo; move, Bristol Myers&rsquo; first purchase since late last year complements a lucrative, existing drug franchise for myelodysplastic syndromes."
+        },
+        {
+          "title": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
+          "link": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/",
+          "pubDate": "2026-12-10T13:52:00.000Z",
+          "description": "New study results suggested to some analysts that Dianthus&rsquo; autoimmune therapy could be superior to a closely watched Argenx medicine. Elsewhere, a biotech&rsquo;s shares collapsed and GSK formed a major academic alliance."
+        },
         {
           "title": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
           "link": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
@@ -240,24 +258,6 @@
           "link": "https://www.biopharmadive.com/news/cogent-fda-rems-bezuclastinib-systemic-mastocytosis/876649/",
           "pubDate": "2026-12-08T13:32:00.000Z",
           "description": "The surprise requirement of monitoring for liver toxicity gave a rival Sanofi drug a potential competitive advantage and sent shares plunging by around 30%.&nbsp;"
-        },
-        {
-          "title": "An immune drugmaker starts up to take an ‘ambitious moonshot’",
-          "link": "https://www.biopharmadive.com/news/epana-immune-disease-precision-medicine-launch/876584/",
-          "pubDate": "2026-12-08T11:00:00.000Z",
-          "description": "Epana is using an AI-centric approach to unearth precise immune disease treatments with &ldquo;curative&rdquo; potential, rather than leaving patients on therapy for life."
-        },
-        {
-          "title": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup",
-          "link": "https://www.biopharmadive.com/news/Ultragenyx-emil-kakkis-retire-amlogenyx-alzheimers-startup/876537/",
-          "pubDate": "2026-12-07T17:17:00.000Z",
-          "description": "Emil Kakkis, who led Ultragenyx&rsquo;s rise from startup to a drugmaker with multiple marketed gene therapies, is stepping down after a particularly turbulent year for the company.&nbsp;"
-        },
-        {
-          "title": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
-          "link": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
-          "pubDate": "2026-12-07T16:36:00.000Z",
-          "description": "Expected to become a big seller, retatrutide helped study enrollees lose more than a quarter of their body weight, albeit at the cost of more side effects."
         }
       ]
     },
@@ -265,70 +265,76 @@
       "name": "GEN",
       "items": [
         {
-          "title": "Ion Cloud Nanostructures Give Neurons a Boost, Support Functional Recovery in Mice with Spinal Cord Injury",
-          "link": "https://www.genengnews.com/topics/translational-medicine/ion-cloud-nanostructures-give-neurons-a-boost-support-functional-recovery-in-mice-with-spinal-cord-injury/",
-          "pubDate": "2026-12-09T21:35:20.000Z",
-          "description": "Researchers developed a nanostructured biomaterial, surrounded by a dense ion cloud, that in lab experiments helped support neuronal growth and electrical activity, sustained neuronal firing in slices of rat brain kept alive in culture, increased neuron survival, and improved functional recovery in a mouse model of severe spinal cord injury. The post Ion Cloud Nanostructures Give Neurons a Boost, "
+          "title": "Proteomics Decoding the Unread Layer",
+          "link": "https://www.genengnews.com/topics/omics/proteomics-decoding-the-unread-layer/",
+          "pubDate": "2026-12-10T19:03:51.000Z",
+          "description": "Raman spectroscopy, nanopore, and affinity-based platforms may help redefine how researchers measure and interpret the proteome. The post Proteomics Decoding the Unread Layer appeared first on GEN - Genetic Engineering and Biotechnology News."
         },
         {
-          "title": "Mosaic Nanoparticle Vaccine Shows Broad Protection Against SARS-CoV-2 and Related Viruses",
-          "link": "https://www.genengnews.com/topics/infectious-diseases/mosaic-nanoparticle-vaccine-shows-broad-protection-against-sars-cov-2-and-related-viruses/",
-          "pubDate": "2026-12-09T19:02:34.000Z",
-          "description": "A phylogeny-guided mosaic nanoparticle vaccine generated broad antibody responses against SARS-CoV-2 variants and related sarbecoviruses in animal models. The post Mosaic Nanoparticle Vaccine Shows Broad Protection Against SARS-CoV-2 and Related Viruses appeared first on GEN - Genetic Engineering and Biotechnology News."
+          "title": "Top 50 NIH Funded Institutions of FY 2026",
+          "link": "https://www.genengnews.com/industry-news/top-50-nih-funded-institutions-of-fy-2026/",
+          "pubDate": "2026-12-10T18:42:27.000Z",
+          "description": "Advocates anticipate relief from the new Congress as nearly half of the largest recipients of agency grants continued to see their funding reduced from the previous fiscal year. Among those that will be watching closely are institutions that depend on NIH grants to fund their research. Here, Alex Philippidis lists the top 50 institutions ranked by how much NIH money they received during FY 2026, w"
         },
         {
-          "title": "Anti-HIV Antibody Delivered by AAV Prevents Rebound of Simian HIV in Newborn Macaques",
-          "link": "https://www.genengnews.com/topics/drug-discovery/anti-hiv-antibody-delivered-by-aav-prevents-rebound-of-simian-hiv-in-newborn-macaques/",
-          "pubDate": "2026-12-09T19:00:30.000Z",
-          "description": "A single dose of new antibody regimen for HIV, delivered via adeno-associated virus, prevented rebound of SIV in newborn macaques, pointing to a potential approach to addressing gaps in care for children living with HIV who are at high risk of viral rebound after losing access to antiretroviral therapy. The post Anti-HIV Antibody Delivered by AAV Prevents Rebound of Simian HIV in Newborn Macaques "
+          "title": "Lipolysis Identified as a Key Protective Factor and Potential Target in Sepsis",
+          "link": "https://www.genengnews.com/topics/drug-discovery/lipolysis-identified-as-a-key-protective-factor-and-potential-target-in-sepsis/",
+          "pubDate": "2026-12-10T18:37:01.000Z",
+          "description": "Lipolysis has been identified as a key protective factor in sepsis, with mouse models and electronic health record analyses showing that FDA-approved β3-adrenergic agonists—which stimulate this process—could improve patient outcomes. The post Lipolysis Identified as a Key Protective Factor and Potential Target in Sepsis appeared first on GEN - Genetic Engineering and Biotechnology News."
         },
         {
-          "title": "Measuring What Matters in Viral Vector Production",
-          "link": "https://www.genengnews.com/resources/ebooks/measuring-what-matters-in-viral-vector-production/",
-          "pubDate": "2026-12-09T18:55:38.000Z",
-          "description": "This eBook explores several areas where robust standards, reference materials, and analytical approaches can help address critical challenges in cell and gene therapy development and manufacturing. The post Measuring What Matters in Viral Vector Production appeared first on GEN - Genetic Engineering and Biotechnology News."
+          "title": "Epigenomics Hits the Mark",
+          "link": "https://www.genengnews.com/topics/genome-editing/epigenomics-hits-the-mark/",
+          "pubDate": "2026-12-10T18:08:10.000Z",
+          "description": "Next-generation epigenomics therapies are beginning to traverse through clinical trials, opening up treatment opportunities for more diseases. The post Epigenomics Hits the Mark appeared first on GEN - Genetic Engineering and Biotechnology News."
         },
         {
-          "title": "U.K. Launches Regulatory Support Service for Biomanufacturing Tech Developers",
-          "link": "https://www.genengnews.com/topics/bioprocessing/growing-apart-culture-based-sterility-test-alternatives-2/",
-          "pubDate": "2026-12-09T17:00:58.000Z",
-          "description": "The U.K. regulator, the Medicines and Healthcare products Regulatory Agency (MHRA), launched a support service for developers working on novel biopharmaceutical manufacturing technologies, citing a desire to bolster the country’s status as a hub for innovation. The post U.K. Launches Regulatory Support Service for Biomanufacturing Tech Developers appeared first on GEN - Genetic Engineering and Bio"
+          "title": "Skin Atlas Maps Out Potential Strategies vs. Eczema, Psoriasis",
+          "link": "https://www.genengnews.com/topics/translational-medicine/skin-atlas-maps-out-potential-strategies-vs-eczema-psoriasis/",
+          "pubDate": "2026-12-10T17:03:42.000Z",
+          "description": "Researchers created a high-definition molecular map of human skin, revealing immune niches that are invisible under a microscope and that may harbor cells driving the reoccurrence of psoriasis and eczema, potentially pointing to therapeutic strategies. The post Skin Atlas Maps Out Potential Strategies vs. Eczema, Psoriasis appeared first on GEN - Genetic Engineering and Biotechnology News."
         },
         {
-          "title": "Exosome-Based Therapy Pioneer Quests for High Quality",
-          "link": "https://www.genengnews.com/topics/bioprocessing/exosome-based-therapy-pioneer-quests-for-high-quality/",
-          "pubDate": "2026-12-09T17:00:46.000Z",
-          "description": "A pioneer in exosome-based therapies says it is focusing on promoting high product quality standards in the industry by adopting a master cell bank and patented technology with a packed-bed bioreactor. The post Exosome-Based Therapy Pioneer Quests for High Quality appeared first on GEN - Genetic Engineering and Biotechnology News."
+          "title": "BMS to Acquire Halia Therapeutics for $1.8B+, Expanding Blood Cancer Pipeline",
+          "link": "https://www.genengnews.com/topics/cancer/bms-to-acquire-halia-therapeutics-for-1-8b-expanding-blood-cancer-pipeline/",
+          "pubDate": "2026-12-10T16:34:08.000Z",
+          "description": "Halia’s pipeline is led by lead candidate ofirnoflast (HT-6184), an oral, allosteric NEK7 inhibitor designed to inhibit NLRP3 inflammasome assembly and the resulting inflammatory signaling believed to contribute to ineffective red blood cell production in lower-risk myelodysplastic syndromes (MDS). The post BMS to Acquire Halia Therapeutics for $1.8B+, Expanding Blood Cancer Pipeline appeared firs"
         },
         {
-          "title": "Function-First Cytotoxicity Screening Cuts Antibody ID Time",
-          "link": "https://www.genengnews.com/topics/bioprocessing/function-first-cytotoxicity-screening-cuts-antibody-id-time/",
-          "pubDate": "2026-12-09T17:00:09.000Z",
-          "description": "By bypassing the conventional binding-based preselection process, the researchers reduced the time required for antibody screening from approximately five weeks to two weeks, while allowing more candidates to be evaluated directly for cytotoxic activity. The post Function-First Cytotoxicity Screening Cuts Antibody ID Time appeared first on GEN - Genetic Engineering and Biotechnology News."
+          "title": "SMSR Microscopy Pushing the Limits of What Is Seen… and Measured",
+          "link": "https://www.genengnews.com/topics/translational-medicine/smsr-microscopy-pushing-the-limits-of-what-is-seen-and-measured/",
+          "pubDate": "2026-12-10T16:30:36.000Z",
+          "description": "Single-molecule super-resolution microscopy reached the sub-nanometer scale, enabling visuals and live-cell measurements. The post SMSR Microscopy Pushing the Limits of What Is Seen… and Measured appeared first on GEN - Genetic Engineering and Biotechnology News."
         },
         {
-          "title": "What Happens When Manufacturing Meets the Clinic",
-          "link": "https://www.genengnews.com/topics/bioprocessing/what-happens-when-manufacturing-meets-the-clinic/",
-          "pubDate": "2026-12-09T17:00:06.000Z",
-          "description": "At CTMC, bringing clinicians and manufacturing specialists together changes more than factory timelines. Jason Bock describes how early trial input, simpler biopsies, and coordinated scheduling can get cell therapies to patients sooner with rigorous oversight. The post What Happens When Manufacturing Meets the Clinic appeared first on GEN - Genetic Engineering and Biotechnology News."
+          "title": "AI Drug Discovery Faces Its Reality Check",
+          "link": "https://www.genengnews.com/topics/artificial-intelligence/ai-drug-discovery-faces-its-reality-check/",
+          "pubDate": "2026-12-10T16:01:46.000Z",
+          "description": "From generative molecular design to clinical development, companies are discovering where artificial intelligence delivers—and where biology still sets the rules. The post AI Drug Discovery Faces Its Reality Check appeared first on GEN - Genetic Engineering and Biotechnology News."
         },
         {
-          "title": "Epana Launches with $118M and a Cell-Targeting Approach to Treating Autoimmune, Chronic Inflammatory Diseases",
-          "link": "https://www.genengnews.com/topics/drug-discovery/epana-launches-with-118m-and-a-cell-targeting-approach-to-treating-autoimmune-chronic-inflammatory-diseases/",
-          "pubDate": "2026-12-09T11:51:44.000Z",
-          "description": "Epana applies an artificial intelligence (AI)-native platform called the Generative Atlas of Immune Archetypes or GAIA™, a multimodal foundation model that according to the company is trained on a proprietary dataset of trillions of measurements derived from thousands of patient samples spanning more than 120 autoimmune and immune-mediated diseases. The post Epana Launches with $118M and a Cell-Ta"
+          "title": "Tunable RNA Boosts Gene Function in Haploinsufficiencies",
+          "link": "https://www.genengnews.com/topics/genome-editing/tunable-rna-boosts-gene-function-in-haploinsufficiencies/",
+          "pubDate": "2026-12-10T15:46:41.000Z",
+          "description": "Tunable RNA therapeutics address haploinsufficiencies, potentially expanding gene therapy options for rare and not-so-rare diseases. The post Tunable RNA Boosts Gene Function in Haploinsufficiencies appeared first on GEN - Genetic Engineering and Biotechnology News."
         },
         {
-          "title": "Organ Chip Models Human Fallopian Tube for Preclinical Contraceptive Testing",
-          "link": "https://www.genengnews.com/topics/drug-discovery/organ-chip-models-human-fallopian-tube-for-preclinical-contraceptive-testing/",
-          "pubDate": "2026-12-08T22:35:44.000Z",
-          "description": "Wyss Institute researchers built a human fallopian tube chip to study sperm behavior and screen non-hormonal contraceptives for efficacy and tissue safety. The post Organ Chip Models Human Fallopian Tube for Preclinical Contraceptive Testing appeared first on GEN - Genetic Engineering and Biotechnology News."
+          "title": "Improving Supply Chain Resilience by Making Critical Ingredients in New Ways",
+          "link": "https://www.genengnews.com/topics/bioprocessing/improving-supply-chain-resilience-by-making-critical-ingredients-in-new-ways/",
+          "pubDate": "2026-12-10T15:25:18.000Z",
+          "description": "In this point of view USP's Gabriela Grasa Mannino, PhD, around the world, countries are reshoring production and rethinking manufacturing pathways to reduce dependencies on a limited number of sources. The post Improving Supply Chain Resilience by Making Critical Ingredients in New Ways appeared first on GEN - Genetic Engineering and Biotechnology News."
         }
       ]
     },
     "labiotech": {
       "name": "Labiotech",
       "items": [
+        {
+          "title": "Huntington’s disease research: moving past setbacks",
+          "link": "https://www.labiotech.eu/in-depth/huntingtons-disease-treatments/",
+          "pubDate": "2026-12-09T14:00:00.000Z",
+          "description": "For years, biotechs have been trying to develop medicines to cure the disease but much to no avail. Now, as clinical studies advance, there is hope. The post Huntington’s disease research: moving past setbacks appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or ow"
+        },
         {
           "title": "Preclinical Pulse: The research catching our eye in December 2026",
           "link": "https://www.labiotech.eu/best-biotech/preclinical-pulse-december-2026/",
@@ -394,12 +400,6 @@
           "link": "https://www.labiotech.eu/podcast/perturbai-and-openai-turn-crispr-data-into-drug-targets/",
           "pubDate": "2026-11-27T09:03:36.000Z",
           "description": "Biomedical experiments are now generating data faster than scientists can interpret it. That means promising drug targets can stay hidden, and discovery still relies heavily on luck. The post PerturbAI and OpenAI turn CRISPR data into drug targets appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permis"
-        },
-        {
-          "title": "10 U.S. biotech incubators supporting the next generation of startups",
-          "link": "https://www.labiotech.eu/best-biotech/us-biotech-incubator/",
-          "pubDate": "2026-11-25T14:00:00.000Z",
-          "description": "Discover 10 biotech incubators in the U.S. and how they support early-stage companies through laboratory space, funding, and partnerships. The post 10 U.S. biotech incubators supporting the next generation of startups appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author a"
         }
       ]
     }

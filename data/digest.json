@@ -1,179 +1,127 @@
 {
-  "generatedAt": "2026-12-10T08:30:27.371Z",
+  "generatedAt": "2026-12-10T20:54:18.238Z",
   "date": "2026-12-10",
   "counts": {
     "headlines": 62,
-    "stories": 56,
+    "stories": 58,
     "sources": 6,
-    "multiOutlet": 4
+    "multiOutlet": 2
   },
   "window": {
-    "from": "2026-11-25T14:00:00.000Z",
-    "to": "2026-12-09T21:35:20.000Z"
+    "from": "2026-11-27T09:03:36.000Z",
+    "to": "2026-12-10T19:14:39.000Z"
   },
   "buckets": [
     {
       "id": "other",
       "label": "Everything else",
-      "count": 15,
-      "share": 27
-    },
-    {
-      "id": "readout",
-      "label": "Trial data",
-      "count": 10,
-      "share": 18
+      "count": 24,
+      "share": 41
     },
     {
       "id": "deal",
       "label": "Deals & M&A",
+      "count": 8,
+      "share": 14
+    },
+    {
+      "id": "readout",
+      "label": "Trial data",
       "count": 7,
-      "share": 13
+      "share": 12
     },
     {
       "id": "regulatory",
       "label": "Regulatory",
       "count": 6,
-      "share": 11
+      "share": 10
     },
     {
       "id": "funding",
       "label": "Funding & IPOs",
-      "count": 6,
-      "share": 11
+      "count": 4,
+      "share": 7
     },
     {
       "id": "setback",
       "label": "Cuts & setbacks",
-      "count": 5,
-      "share": 9
-    },
-    {
-      "id": "people",
-      "label": "People & policy",
-      "count": 5,
-      "share": 9
+      "count": 4,
+      "share": 7
     },
     {
       "id": "science",
       "label": "Science & tools",
+      "count": 3,
+      "share": 5
+    },
+    {
+      "id": "people",
+      "label": "People & policy",
       "count": 2,
-      "share": 4
+      "share": 3
     }
   ],
   "leads": [
     {
-      "title": "Roche bets up to $1.5B on Progentos to expand MS portfolio",
-      "link": "https://endpoints.news/roche-bets-up-to-1-5b-on-progentos-to-expand-ms-portfolio/",
-      "pubDate": "2026-12-09T12:18:00.000Z",
-      "summary": "Roche is devoting as much as $1.45 billion to acquire Progentos Therapeutics, giving the Swiss pharma another arrow in its quiver for treating multiple sclerosis.",
-      "source": "Endpoints News",
+      "title": "BMS to Acquire Halia Therapeutics for $1.8B+, Expanding Blood Cancer Pipeline",
+      "link": "https://www.genengnews.com/topics/cancer/bms-to-acquire-halia-therapeutics-for-1-8b-expanding-blood-cancer-pipeline/",
+      "pubDate": "2026-12-10T16:34:08.000Z",
+      "summary": "Halia’s pipeline is led by lead candidate ofirnoflast (HT-6184), an oral, allosteric NEK7 inhibitor designed to inhibit NLRP3 inflammasome assembly and the resulting inflammatory signaling believed to contribute to ineffective red blood cell production in…",
+      "source": "GEN",
       "bucket": "deal",
       "bucketLabel": "Deals & M&A",
       "money": {
-        "raw": "$1.5B",
+        "raw": "$1.8B",
         "currency": "$",
-        "usdM": 1500
+        "usdM": 1800
       },
       "titleMoney": {
-        "raw": "$1.5B",
+        "raw": "$1.8B",
         "currency": "$",
-        "usdM": 1500
+        "usdM": 1800
       },
       "phase": null,
-      "companies": [
-        "Roche"
-      ],
+      "companies": [],
       "outlets": [
+        "GEN",
         "BioPharma Dive",
         "Endpoints News"
       ],
       "merged": [
         {
-          "title": "Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal",
-          "link": "https://www.biopharmadive.com/news/roche-progentos-acquisition-deal-ms-biotech-drug/876781/",
+          "title": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
+          "link": "https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/876934/",
           "source": "BioPharma Dive"
-        }
-      ],
-      "score": 9
-    },
-    {
-      "title": "Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs",
-      "link": "https://www.biopharmadive.com/news/enara-t-cell-engager-dark-genome-series-c/876701/",
-      "pubDate": "2026-12-09T08:00:33.000Z",
-      "summary": "An Oxford, UK-based biotech working on T cell engagers has corralled $117 million to get into the clinic in the coming months. Seven-year-old Enara Bio disclosed the Series C Wednesday morning.",
-      "source": "BioPharma Dive",
-      "bucket": "funding",
-      "bucketLabel": "Funding & IPOs",
-      "money": {
-        "raw": "$117M",
-        "currency": "$",
-        "usdM": 117
-      },
-      "titleMoney": {
-        "raw": "$117M",
-        "currency": "$",
-        "usdM": 117
-      },
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News",
-        "BioPharma Dive"
-      ],
-      "merged": [
+        },
         {
-          "title": "UK biotech Enara lands $117M for T cell engagers",
-          "link": "https://endpoints.news/uk-biotech-enara-lands-117m-for-t-cell-engagers/",
+          "title": "Bristol Myers to buy blood disorder biotech Halia for $1.8B",
+          "link": "https://endpoints.news/bristol-myers-to-buy-blood-disorder-biotech-halia-for-1-8b/",
           "source": "Endpoints News"
         }
       ],
-      "score": 8
+      "score": 12
     },
     {
-      "title": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
-      "link": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
-      "pubDate": "2026-12-07T19:44:35.000Z",
-      "summary": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing new obesity treatments that have longer-lasting effects.",
-      "source": "BioPharma Dive",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Eli Lilly"
-      ],
-      "outlets": [
-        "STAT News (Biotech)",
-        "BioPharma Dive"
-      ],
-      "merged": [
-        {
-          "title": "Eli Lilly to advance monthly obesity drug to late-stage trials",
-          "link": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/?utm_campaign=rss",
-          "source": "STAT News (Biotech)"
-        }
-      ],
-      "score": 8
-    },
-    {
-      "title": "Lilly's psychedelic cheek film clears Phase 2 with bigger study set for 2027",
-      "link": "https://endpoints.news/lillys-psychedelic-cheek-film-clears-phase-2-with-bigger-study-set-for-2027/",
-      "pubDate": "2026-12-08T19:27:23.000Z",
-      "summary": "An experimental psychedelic drug developed by AtaiBeckley, a company that Eli Lilly acquired for $2.8 billion upfront earlier this year, has succeeded in its Phase 2 study.",
+      "title": "Merck's sac-TMT trial win; Rani offers up to $1.4B to license Innovent antibody",
+      "link": "https://endpoints.news/mercks-sac-tmt-trial-win-rani-offers-up-to-1-4b-to-license-innovent-antibody/",
+      "pubDate": "2026-12-10T17:13:43.000Z",
+      "summary": "Plus news about Kiniksa Pharmaceuticals, AC Immune, ImageneBio, MBX Biosciences, Dianthus Therapeutics and ProKidney. Merck’s sac-TMT gets another Phase 3 win in China: In patients with triple-negative breast cancer who hadn’t received any previous ...",
       "source": "Endpoints News",
       "bucket": "readout",
       "bucketLabel": "Trial data",
       "money": {
-        "raw": "$2.8 billion",
+        "raw": "$1.4B",
         "currency": "$",
-        "usdM": 2800
+        "usdM": 1400
       },
-      "titleMoney": null,
-      "phase": "Phase 2",
+      "titleMoney": {
+        "raw": "$1.4B",
+        "currency": "$",
+        "usdM": 1400
+      },
+      "phase": "Phase 3",
       "companies": [
-        "Eli Lilly"
+        "Merck"
       ],
       "outlets": [
         "Endpoints News"
@@ -182,10 +130,10 @@
       "score": 7
     },
     {
-      "title": "Sanofi cuts 16 assets in major R&D overhaul that pushes out oncology, neurology",
-      "link": "https://endpoints.news/sanofi-cuts-16-assets-in-major-rd-overhaul-that-pushes-out-oncology-neurology/",
+      "title": "Six takeaways from Belén Garijo’s pipeline cuts and reorganization at Sanofi",
+      "link": "https://endpoints.news/six-takeaways-from-belen-garijos-sanofi-pipeline-cuts-and-reorganization/",
       "pubDate": "2026-12-09T18:05:29.000Z",
-      "summary": "Sanofi's new CEO is swiftly and aggressively making her mark. The French drugmaker under Belén Garijo is fine-tuning its R&D apparatus, slashing 16 of 77 pipeline assets this year as it shrinks to fewer therapeutic ...",
+      "summary": "Belén Garijo is far from sentimental about the Sanofi she inherited in May, when she took over as CEO. Wednesday’s strategy update included a decisive retreat from oncology and non-rare neurology, eliminating ...",
       "source": "Endpoints News",
       "bucket": "setback",
       "bucketLabel": "Cuts & setbacks",
@@ -204,166 +152,32 @@
           "title": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
           "link": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
           "source": "BioPharma Dive"
-        },
-        {
-          "title": "Six takeaways from Belén Garijo’s pipeline cuts and reorganization at Sanofi",
-          "link": "https://endpoints.news/six-takeaways-from-belen-garijos-sanofi-pipeline-cuts-and-reorganization/",
-          "source": "Endpoints News"
         }
       ],
       "score": 6
-    }
-  ],
-  "stories": [
+    },
     {
-      "title": "Roche bets up to $1.5B on Progentos to expand MS portfolio",
-      "link": "https://endpoints.news/roche-bets-up-to-1-5b-on-progentos-to-expand-ms-portfolio/",
+      "title": "Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal",
+      "link": "https://www.biopharmadive.com/news/roche-progentos-acquisition-deal-ms-biotech-drug/876781/",
       "pubDate": "2026-12-09T12:18:00.000Z",
-      "summary": "Roche is devoting as much as $1.45 billion to acquire Progentos Therapeutics, giving the Swiss pharma another arrow in its quiver for treating multiple sclerosis.",
-      "source": "Endpoints News",
+      "summary": "The Progentos deal, which could be worth up to $1.45 billion, continues a trend of back-half-of-the-year acquisitions for Roche.",
+      "source": "BioPharma Dive",
       "bucket": "deal",
       "bucketLabel": "Deals & M&A",
       "money": {
-        "raw": "$1.5B",
+        "raw": "$1.45 billion",
         "currency": "$",
-        "usdM": 1500
+        "usdM": 1450
       },
-      "titleMoney": {
-        "raw": "$1.5B",
-        "currency": "$",
-        "usdM": 1500
-      },
+      "titleMoney": null,
       "phase": null,
       "companies": [
         "Roche"
       ],
       "outlets": [
-        "BioPharma Dive",
-        "Endpoints News"
-      ],
-      "merged": [
-        {
-          "title": "Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal",
-          "link": "https://www.biopharmadive.com/news/roche-progentos-acquisition-deal-ms-biotech-drug/876781/",
-          "source": "BioPharma Dive"
-        }
-      ],
-      "score": 9
-    },
-    {
-      "title": "Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs",
-      "link": "https://www.biopharmadive.com/news/enara-t-cell-engager-dark-genome-series-c/876701/",
-      "pubDate": "2026-12-09T08:00:33.000Z",
-      "summary": "An Oxford, UK-based biotech working on T cell engagers has corralled $117 million to get into the clinic in the coming months. Seven-year-old Enara Bio disclosed the Series C Wednesday morning.",
-      "source": "BioPharma Dive",
-      "bucket": "funding",
-      "bucketLabel": "Funding & IPOs",
-      "money": {
-        "raw": "$117M",
-        "currency": "$",
-        "usdM": 117
-      },
-      "titleMoney": {
-        "raw": "$117M",
-        "currency": "$",
-        "usdM": 117
-      },
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News",
         "BioPharma Dive"
-      ],
-      "merged": [
-        {
-          "title": "UK biotech Enara lands $117M for T cell engagers",
-          "link": "https://endpoints.news/uk-biotech-enara-lands-117m-for-t-cell-engagers/",
-          "source": "Endpoints News"
-        }
-      ],
-      "score": 8
-    },
-    {
-      "title": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
-      "link": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
-      "pubDate": "2026-12-07T19:44:35.000Z",
-      "summary": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing new obesity treatments that have longer-lasting effects.",
-      "source": "BioPharma Dive",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Eli Lilly"
-      ],
-      "outlets": [
-        "STAT News (Biotech)",
-        "BioPharma Dive"
-      ],
-      "merged": [
-        {
-          "title": "Eli Lilly to advance monthly obesity drug to late-stage trials",
-          "link": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/?utm_campaign=rss",
-          "source": "STAT News (Biotech)"
-        }
-      ],
-      "score": 8
-    },
-    {
-      "title": "Lilly's psychedelic cheek film clears Phase 2 with bigger study set for 2027",
-      "link": "https://endpoints.news/lillys-psychedelic-cheek-film-clears-phase-2-with-bigger-study-set-for-2027/",
-      "pubDate": "2026-12-08T19:27:23.000Z",
-      "summary": "An experimental psychedelic drug developed by AtaiBeckley, a company that Eli Lilly acquired for $2.8 billion upfront earlier this year, has succeeded in its Phase 2 study.",
-      "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": {
-        "raw": "$2.8 billion",
-        "currency": "$",
-        "usdM": 2800
-      },
-      "titleMoney": null,
-      "phase": "Phase 2",
-      "companies": [
-        "Eli Lilly"
-      ],
-      "outlets": [
-        "Endpoints News"
       ],
       "merged": [],
-      "score": 7
-    },
-    {
-      "title": "Sanofi cuts 16 assets in major R&D overhaul that pushes out oncology, neurology",
-      "link": "https://endpoints.news/sanofi-cuts-16-assets-in-major-rd-overhaul-that-pushes-out-oncology-neurology/",
-      "pubDate": "2026-12-09T18:05:29.000Z",
-      "summary": "Sanofi's new CEO is swiftly and aggressively making her mark. The French drugmaker under Belén Garijo is fine-tuning its R&D apparatus, slashing 16 of 77 pipeline assets this year as it shrinks to fewer therapeutic ...",
-      "source": "Endpoints News",
-      "bucket": "setback",
-      "bucketLabel": "Cuts & setbacks",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Sanofi"
-      ],
-      "outlets": [
-        "Endpoints News",
-        "BioPharma Dive"
-      ],
-      "merged": [
-        {
-          "title": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
-          "link": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
-          "source": "BioPharma Dive"
-        },
-        {
-          "title": "Six takeaways from Belén Garijo’s pipeline cuts and reorganization at Sanofi",
-          "link": "https://endpoints.news/six-takeaways-from-belen-garijos-sanofi-pipeline-cuts-and-reorganization/",
-          "source": "Endpoints News"
-        }
-      ],
       "score": 6
     },
     {
@@ -390,6 +204,241 @@
       ],
       "merged": [],
       "score": 6
+    }
+  ],
+  "stories": [
+    {
+      "title": "BMS to Acquire Halia Therapeutics for $1.8B+, Expanding Blood Cancer Pipeline",
+      "link": "https://www.genengnews.com/topics/cancer/bms-to-acquire-halia-therapeutics-for-1-8b-expanding-blood-cancer-pipeline/",
+      "pubDate": "2026-12-10T16:34:08.000Z",
+      "summary": "Halia’s pipeline is led by lead candidate ofirnoflast (HT-6184), an oral, allosteric NEK7 inhibitor designed to inhibit NLRP3 inflammasome assembly and the resulting inflammatory signaling believed to contribute to ineffective red blood cell production in…",
+      "source": "GEN",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$1.8B",
+        "currency": "$",
+        "usdM": 1800
+      },
+      "titleMoney": {
+        "raw": "$1.8B",
+        "currency": "$",
+        "usdM": 1800
+      },
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN",
+        "BioPharma Dive",
+        "Endpoints News"
+      ],
+      "merged": [
+        {
+          "title": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
+          "link": "https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/876934/",
+          "source": "BioPharma Dive"
+        },
+        {
+          "title": "Bristol Myers to buy blood disorder biotech Halia for $1.8B",
+          "link": "https://endpoints.news/bristol-myers-to-buy-blood-disorder-biotech-halia-for-1-8b/",
+          "source": "Endpoints News"
+        }
+      ],
+      "score": 12
+    },
+    {
+      "title": "Merck's sac-TMT trial win; Rani offers up to $1.4B to license Innovent antibody",
+      "link": "https://endpoints.news/mercks-sac-tmt-trial-win-rani-offers-up-to-1-4b-to-license-innovent-antibody/",
+      "pubDate": "2026-12-10T17:13:43.000Z",
+      "summary": "Plus news about Kiniksa Pharmaceuticals, AC Immune, ImageneBio, MBX Biosciences, Dianthus Therapeutics and ProKidney. Merck’s sac-TMT gets another Phase 3 win in China: In patients with triple-negative breast cancer who hadn’t received any previous ...",
+      "source": "Endpoints News",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": {
+        "raw": "$1.4B",
+        "currency": "$",
+        "usdM": 1400
+      },
+      "titleMoney": {
+        "raw": "$1.4B",
+        "currency": "$",
+        "usdM": 1400
+      },
+      "phase": "Phase 3",
+      "companies": [
+        "Merck"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 7
+    },
+    {
+      "title": "Six takeaways from Belén Garijo’s pipeline cuts and reorganization at Sanofi",
+      "link": "https://endpoints.news/six-takeaways-from-belen-garijos-sanofi-pipeline-cuts-and-reorganization/",
+      "pubDate": "2026-12-09T18:05:29.000Z",
+      "summary": "Belén Garijo is far from sentimental about the Sanofi she inherited in May, when she took over as CEO. Wednesday’s strategy update included a decisive retreat from oncology and non-rare neurology, eliminating ...",
+      "source": "Endpoints News",
+      "bucket": "setback",
+      "bucketLabel": "Cuts & setbacks",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Sanofi"
+      ],
+      "outlets": [
+        "Endpoints News",
+        "BioPharma Dive"
+      ],
+      "merged": [
+        {
+          "title": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
+          "link": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
+          "source": "BioPharma Dive"
+        }
+      ],
+      "score": 6
+    },
+    {
+      "title": "Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal",
+      "link": "https://www.biopharmadive.com/news/roche-progentos-acquisition-deal-ms-biotech-drug/876781/",
+      "pubDate": "2026-12-09T12:18:00.000Z",
+      "summary": "The Progentos deal, which could be worth up to $1.45 billion, continues a trend of back-half-of-the-year acquisitions for Roche.",
+      "source": "BioPharma Dive",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$1.45 billion",
+        "currency": "$",
+        "usdM": 1450
+      },
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Roche"
+      ],
+      "outlets": [
+        "BioPharma Dive"
+      ],
+      "merged": [],
+      "score": 6
+    },
+    {
+      "title": "Top biotech deals in November 2026",
+      "link": "https://www.labiotech.eu/trends-news/biotech-deals-november-2026/",
+      "pubDate": "2026-12-04T14:00:00.000Z",
+      "summary": "November saw fewer deals in the biotech space but also the priciest pharma acquisition, Sanofi’s $41 billion takeover of Insmed. The post Top biotech deals in November 2026 appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu.",
+      "source": "Labiotech",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$41 billion",
+        "currency": "$",
+        "usdM": 41000
+      },
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Insmed",
+        "Sanofi"
+      ],
+      "outlets": [
+        "Labiotech"
+      ],
+      "merged": [],
+      "score": 6
+    },
+    {
+      "title": "FDA tech chief eyes more postmarket oversight for gen AI-powered medical devices",
+      "link": "https://endpoints.news/fda-tech-chief-eyes-more-postmarket-oversight-for-gen-ai-powered-medical-devices/",
+      "pubDate": "2026-12-10T19:14:39.000Z",
+      "summary": "The FDA is considering the role of enhanced postmarket monitoring for generative AI-enabled clinical technology, Jared Seehafer, the federal agency’s first deputy commissioner for technology, told Endpoints News in an interview.",
+      "source": "Endpoints News",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Lipolysis Identified as a Key Protective Factor and Potential Target in Sepsis",
+      "link": "https://www.genengnews.com/topics/drug-discovery/lipolysis-identified-as-a-key-protective-factor-and-potential-target-in-sepsis/",
+      "pubDate": "2026-12-10T18:37:01.000Z",
+      "summary": "Lipolysis has been identified as a key protective factor in sepsis, with mouse models and electronic health record analyses showing that FDA-approved β3-adrenergic agonists—which stimulate this process—could improve patient outcomes.",
+      "source": "GEN",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Voyager Therapeutics’ Alzheimer’s drug fails amid tau momentum",
+      "link": "https://www.statnews.com/2026/12/10/voyager-therapeutics-alzheimers-drug-fails-amid-tau-momentum/?utm_campaign=rss",
+      "pubDate": "2026-12-10T15:01:32.000Z",
+      "summary": "Voyager Therapeutics’ tau-targeting Alzheimer’s drug missed a key endpoint in an early-stage trial, prompting it to discontinue development.",
+      "source": "STAT News (Biotech)",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "STAT News (Biotech)"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
+      "link": "https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/?utm_campaign=rss",
+      "pubDate": "2026-12-10T14:33:40.000Z",
+      "summary": "In this edition: Officials wrestle with overlapping AI regulations, a chat with FDA's new technology chief, and warning letters over GLP-1 marketing.",
+      "source": "STAT News (Biotech)",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "STAT News (Biotech)"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "For Epicrispr's CEO, FSHD is personal. Now she's taking it public in a SPAC deal",
+      "link": "https://endpoints.news/for-epicrisprs-ceo-fshd-is-personal-now-shes-taking-it-public-via-spac/",
+      "pubDate": "2026-12-10T13:00:03.000Z",
+      "summary": "Amber Salzman used to get bombarded with drug development requests at her husband’s family parties. Many of his relatives have facioscapulohumeral muscular dystrophy (FSHD), a muscle-wasting disease with no FDA-approved treatments.",
+      "source": "Endpoints News",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
     },
     {
       "title": "Ro secures up to $2B from General Catalyst to get more customers",
@@ -446,42 +495,6 @@
       "score": 5
     },
     {
-      "title": "U.K. Launches Regulatory Support Service for Biomanufacturing Tech Developers",
-      "link": "https://www.genengnews.com/topics/bioprocessing/growing-apart-culture-based-sterility-test-alternatives-2/",
-      "pubDate": "2026-12-09T17:00:58.000Z",
-      "summary": "The U.K. regulator, the Medicines and Healthcare products Regulatory Agency (MHRA), launched a support service for developers working on novel biopharmaceutical manufacturing technologies, citing a desire to bolster the country’s status as a hub for…",
-      "source": "GEN",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "GEN"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "What Happens When Manufacturing Meets the Clinic",
-      "link": "https://www.genengnews.com/topics/bioprocessing/what-happens-when-manufacturing-meets-the-clinic/",
-      "pubDate": "2026-12-09T17:00:06.000Z",
-      "summary": "At CTMC, bringing clinicians and manufacturing specialists together changes more than factory timelines. Jason Bock describes how early trial input, simpler biopsies, and coordinated scheduling can get cell therapies to patients sooner with rigorous oversight.",
-      "source": "GEN",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "GEN"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "French biotech Inventiva says data on closely watched MASH treatment ‘cannot be reliably interpreted’",
       "link": "https://www.statnews.com/2026/12/08/inventiva-mash-lanifibranor-clinical-trial-failure/?utm_campaign=rss",
       "pubDate": "2026-12-09T16:00:27.000Z",
@@ -506,110 +519,27 @@
       "score": 5
     },
     {
-      "title": "Otsuka, Ionis detail impressive Phase 3 success in genetic form of ALS",
-      "link": "https://endpoints.news/otsuka-ionis-detail-impressive-phase-3-success-in-genetic-form-of-als/",
-      "pubDate": "2026-12-09T15:31:11.000Z",
-      "summary": "Otsuka and Ionis fleshed out a Phase 3 dataset on Wednesday for a drug designed to treat a rare genetic form of ALS. After 72 weeks, ALS patients with a mutation of the FUS gene ...",
-      "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": "Phase 3",
-      "companies": [
-        "Ionis",
-        "Otsuka"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Cash-strapped Inventiva plummets on delayed pivotal MASH readout",
-      "link": "https://endpoints.news/cash-strapped-inventiva-plummets-on-delayed-pivotal-mash-readout/",
-      "pubDate": "2026-12-09T15:08:02.000Z",
-      "summary": "The Phase 3 trial of Inventiva’s MASH candidate hasn’t succeeded or failed so much as failed to do either. In a release published after the market closed Tuesday, the company said ...",
-      "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": "Phase 3",
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Epana Launches with $118M and a Cell-Targeting Approach to Treating Autoimmune, Chronic Inflammatory Diseases",
-      "link": "https://www.genengnews.com/topics/drug-discovery/epana-launches-with-118m-and-a-cell-targeting-approach-to-treating-autoimmune-chronic-inflammatory-diseases/",
-      "pubDate": "2026-12-09T11:51:44.000Z",
-      "summary": "Epana applies an artificial intelligence (AI)-native platform called the Generative Atlas of Immune Archetypes or GAIA™, a multimodal foundation model that according to the company is trained on a proprietary dataset of trillions of measurements derived from…",
-      "source": "GEN",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": {
-        "raw": "$118M",
-        "currency": "$",
-        "usdM": 118
-      },
-      "titleMoney": {
-        "raw": "$118M",
-        "currency": "$",
-        "usdM": 118
-      },
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "GEN"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Source Bio raises $38M to reverse liver fibrosis with gene therapy",
-      "link": "https://endpoints.news/source-bio-raises-38m-to-reverse-liver-fibrosis-with-gene-therapy/",
-      "pubDate": "2026-12-09T11:30:04.000Z",
-      "summary": "Gene therapy’s roots are in rare disease, but the latest startup in the field of one-and-done medicines is aiming its engineered viruses at a common liver condition known as MASH.",
-      "source": "Endpoints News",
+      "title": "Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs",
+      "link": "https://www.biopharmadive.com/news/enara-t-cell-engager-dark-genome-series-c/876701/",
+      "pubDate": "2026-12-09T08:00:00.000Z",
+      "summary": "Enara is making bispecific T-cell engagers — en vogue among oncology drugmakers — that home in on previously undiscovered cancer targets.",
+      "source": "BioPharma Dive",
       "bucket": "funding",
       "bucketLabel": "Funding & IPOs",
       "money": {
-        "raw": "$38M",
+        "raw": "$117M",
         "currency": "$",
-        "usdM": 38
+        "usdM": 117
       },
       "titleMoney": {
-        "raw": "$38M",
+        "raw": "$117M",
         "currency": "$",
-        "usdM": 38
+        "usdM": 117
       },
       "phase": null,
       "companies": [],
       "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Organ Chip Models Human Fallopian Tube for Preclinical Contraceptive Testing",
-      "link": "https://www.genengnews.com/topics/drug-discovery/organ-chip-models-human-fallopian-tube-for-preclinical-contraceptive-testing/",
-      "pubDate": "2026-12-08T22:35:44.000Z",
-      "summary": "Wyss Institute researchers built a human fallopian tube chip to study sperm behavior and screen non-hormonal contraceptives for efficacy and tissue safety.",
-      "source": "GEN",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "GEN"
+        "BioPharma Dive"
       ],
       "merged": [],
       "score": 5
@@ -684,6 +614,26 @@
       "score": 5
     },
     {
+      "title": "Eli Lilly to advance monthly obesity drug to late-stage trials",
+      "link": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/?utm_campaign=rss",
+      "pubDate": "2026-12-07T19:44:35.000Z",
+      "summary": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing new obesity treatments that have longer-lasting effects.",
+      "source": "STAT News (Biotech)",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Eli Lilly"
+      ],
+      "outlets": [
+        "STAT News (Biotech)"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
       "title": "Lilly’s triple-G drug beats Zepbound head-to-head",
       "link": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss",
       "pubDate": "2026-12-07T15:07:50.000Z",
@@ -742,88 +692,6 @@
       "score": 5
     },
     {
-      "title": "CatalYm, whose experimental cancer drug is being closely watched, raises $153 million",
-      "link": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/?utm_campaign=rss",
-      "pubDate": "2026-12-02T12:00:00.000Z",
-      "summary": "The biotech CatalYm said it had raised roughly $153 million in new funding to cover new trials for its closely watched experimental cancer medicine.",
-      "source": "STAT News (Biotech)",
-      "bucket": "funding",
-      "bucketLabel": "Funding & IPOs",
-      "money": {
-        "raw": "$153 million",
-        "currency": "$",
-        "usdM": 153
-      },
-      "titleMoney": {
-        "raw": "$153 million",
-        "currency": "$",
-        "usdM": 153
-      },
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Argenx looks to get second drug on the market after positive muscle disease study",
-      "link": "https://www.statnews.com/2026/12/02/argenx-empasiprubart-multifocal-motor-neuropathy-phase-3-study/?utm_campaign=rss",
-      "pubDate": "2026-12-02T08:37:31.000Z",
-      "summary": "An experimental drug from Argenx hit its mark in a study in a rare muscular disease, giving the company a path to getting its second medicine approved.",
-      "source": "STAT News (Biotech)",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Argenx"
-      ],
-      "outlets": [
-        "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "What to know about RFK Jr.’s new picks to lead the FDA",
-      "link": "https://www.statnews.com/2026/12/01/fda-new-leadership-sara-brenner-jeff-vacirca-what-to-know/?utm_campaign=rss",
-      "pubDate": "2026-12-01T22:31:54.000Z",
-      "summary": "Sara Brenner and Jeff Vacirca are MAHA-aligned doctors set to take on major roles at the FDA.",
-      "source": "STAT News (Biotech)",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "A profile of Judy Faulkner, and a new FDA leader",
-      "link": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-profile-sara-brenner-fda-acting-commissioner-dc-diagnosis/?utm_campaign=rss",
-      "pubDate": "2026-12-01T15:27:42.000Z",
-      "summary": "RFK Jr. taps a new team to lead the FDA, and a deep dive on the CEO of Epic Systems.",
-      "source": "STAT News (Biotech)",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "PerturbAI and OpenAI turn CRISPR data into drug targets",
       "link": "https://www.labiotech.eu/podcast/perturbai-and-openai-turn-crispr-data-into-drug-targets/",
       "pubDate": "2026-11-27T09:03:36.000Z",
@@ -842,22 +710,41 @@
       "score": 5
     },
     {
-      "title": "Sanofi gives up on Nurix's STAT6 work; Dianthus' shares rise on neuropathy data",
-      "link": "https://endpoints.news/sanofi-gives-up-on-nurixs-stat6-work-dianthus-shares-rise-on-neuropathy-data/",
-      "pubDate": "2026-12-09T15:51:28.000Z",
-      "summary": "Plus news about GSK, MBX Biosciences, Clywedog Therapeutics, Pheno Therapeutics and Amatica Health. Sanofi ditches Nurix Therapeutics’ STAT6: The French pharma, currently working through the largest industry acquisition in 3.5 years,…",
+      "title": "Vanda says no to Bausch Health’s M&A offer",
+      "link": "https://endpoints.news/vanda-says-no-to-bausch-healths-ma-offer/",
+      "pubDate": "2026-12-10T16:45:07.000Z",
+      "summary": "Bausch Health wants to acquire Vanda Pharmaceuticals, but the DC drugmaker does not want to be bought. At least not for the price Bausch is offering. Bausch Health revealed Thursday morning ...",
       "source": "Endpoints News",
       "bucket": "deal",
       "bucketLabel": "Deals & M&A",
       "money": null,
       "titleMoney": null,
       "phase": null,
-      "companies": [
-        "GSK",
-        "Sanofi"
-      ],
+      "companies": [],
       "outlets": [
         "Endpoints News"
+      ],
+      "merged": [],
+      "score": 4
+    },
+    {
+      "title": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
+      "link": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/",
+      "pubDate": "2026-12-10T13:52:00.000Z",
+      "summary": "New study results suggested to some analysts that Dianthus’ autoimmune therapy could be superior to a closely watched Argenx medicine. Elsewhere, a biotech’s shares collapsed and GSK formed a major academic alliance.",
+      "source": "BioPharma Dive",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Argenx",
+        "Cytokinetics",
+        "GSK"
+      ],
+      "outlets": [
+        "BioPharma Dive"
       ],
       "merged": [],
       "score": 4
@@ -919,28 +806,84 @@
       "score": 4
     },
     {
-      "title": "10 U.S. biotech incubators supporting the next generation of startups",
-      "link": "https://www.labiotech.eu/best-biotech/us-biotech-incubator/",
-      "pubDate": "2026-11-25T14:00:00.000Z",
-      "summary": "Discover 10 biotech incubators in the U.S. and how they support early-stage companies through laboratory space, funding, and partnerships.",
-      "source": "Labiotech",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
+      "title": "Proteomics Decoding the Unread Layer",
+      "link": "https://www.genengnews.com/topics/omics/proteomics-decoding-the-unread-layer/",
+      "pubDate": "2026-12-10T19:03:51.000Z",
+      "summary": "Raman spectroscopy, nanopore, and affinity-based platforms may help redefine how researchers measure and interpret the proteome. The post Proteomics Decoding the Unread Layer appeared first on GEN - Genetic Engineering and Biotechnology News.",
+      "source": "GEN",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
       "money": null,
       "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
-        "Labiotech"
+        "GEN"
       ],
       "merged": [],
-      "score": 4
+      "score": 3
     },
     {
-      "title": "Ion Cloud Nanostructures Give Neurons a Boost, Support Functional Recovery in Mice with Spinal Cord Injury",
-      "link": "https://www.genengnews.com/topics/translational-medicine/ion-cloud-nanostructures-give-neurons-a-boost-support-functional-recovery-in-mice-with-spinal-cord-injury/",
-      "pubDate": "2026-12-09T21:35:20.000Z",
-      "summary": "Researchers developed a nanostructured biomaterial, surrounded by a dense ion cloud, that in lab experiments helped support neuronal growth and electrical activity, sustained neuronal firing in slices of rat brain kept alive in culture, increased neuron…",
+      "title": "Why investors are embracing Lilly's biotech buying spree",
+      "link": "https://endpoints.news/why-investors-are-embracing-lillys-biotech-buying-spree/",
+      "pubDate": "2026-12-10T18:46:45.000Z",
+      "summary": "Eli Lilly’s unprecedented biotech buying spree has the backing of shareholders, who see the company’s extraordinary financial strength as an opportunity to take scientific risks that many of its peers cannot afford.",
+      "source": "Endpoints News",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Eli Lilly"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "Top 50 NIH Funded Institutions of FY 2026",
+      "link": "https://www.genengnews.com/industry-news/top-50-nih-funded-institutions-of-fy-2026/",
+      "pubDate": "2026-12-10T18:42:27.000Z",
+      "summary": "Advocates anticipate relief from the new Congress as nearly half of the largest recipients of agency grants continued to see their funding reduced from the previous fiscal year.",
+      "source": "GEN",
+      "bucket": "funding",
+      "bucketLabel": "Funding & IPOs",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "Epigenomics Hits the Mark",
+      "link": "https://www.genengnews.com/topics/genome-editing/epigenomics-hits-the-mark/",
+      "pubDate": "2026-12-10T18:08:10.000Z",
+      "summary": "Next-generation epigenomics therapies are beginning to traverse through clinical trials, opening up treatment opportunities for more diseases. The post Epigenomics Hits the Mark appeared first on GEN - Genetic Engineering and Biotechnology News.",
+      "source": "GEN",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "Skin Atlas Maps Out Potential Strategies vs. Eczema, Psoriasis",
+      "link": "https://www.genengnews.com/topics/translational-medicine/skin-atlas-maps-out-potential-strategies-vs-eczema-psoriasis/",
+      "pubDate": "2026-12-10T17:03:42.000Z",
+      "summary": "Researchers created a high-definition molecular map of human skin, revealing immune niches that are invisible under a microscope and that may harbor cells driving the reoccurrence of psoriasis and eczema, potentially pointing to therapeutic strategies.",
       "source": "GEN",
       "bucket": "science",
       "bucketLabel": "Science & tools",
@@ -955,29 +898,11 @@
       "score": 3
     },
     {
-      "title": "Mosaic Nanoparticle Vaccine Shows Broad Protection Against SARS-CoV-2 and Related Viruses",
-      "link": "https://www.genengnews.com/topics/infectious-diseases/mosaic-nanoparticle-vaccine-shows-broad-protection-against-sars-cov-2-and-related-viruses/",
-      "pubDate": "2026-12-09T19:02:34.000Z",
-      "summary": "A phylogeny-guided mosaic nanoparticle vaccine generated broad antibody responses against SARS-CoV-2 variants and related sarbecoviruses in animal models.",
-      "source": "GEN",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "GEN"
-      ],
-      "merged": [],
-      "score": 3
-    },
-    {
-      "title": "Head of congressional panel plans new lobbying firm in 2027",
-      "link": "https://endpoints.news/head-of-congressional-panel-plans-new-lobbying-firm-in-2027/",
-      "pubDate": "2026-12-09T19:00:32.000Z",
-      "summary": "As a key congressional commission focused on US biotech competitiveness winds down, the group’s executive director is plotting her next steps. Caitlin Frazer, who helps lead the National Security Commission on Emerging Biotechnology (NSCEB), is ...",
-      "source": "Endpoints News",
+      "title": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results",
+      "link": "https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
+      "pubDate": "2026-12-10T16:58:00.000Z",
+      "summary": "Voyager’s \"VY7523,\" a tau-directed antibody, didn’t slow growth of brain lesions, forcing the company to halt development and focus on a gene therapy that’s just entered human testing.",
+      "source": "BioPharma Dive",
       "bucket": "setback",
       "bucketLabel": "Cuts & setbacks",
       "money": null,
@@ -985,34 +910,16 @@
       "phase": null,
       "companies": [],
       "outlets": [
-        "Endpoints News"
+        "BioPharma Dive"
       ],
       "merged": [],
       "score": 3
     },
     {
-      "title": "Anti-HIV Antibody Delivered by AAV Prevents Rebound of Simian HIV in Newborn Macaques",
-      "link": "https://www.genengnews.com/topics/drug-discovery/anti-hiv-antibody-delivered-by-aav-prevents-rebound-of-simian-hiv-in-newborn-macaques/",
-      "pubDate": "2026-12-09T19:00:30.000Z",
-      "summary": "A single dose of new antibody regimen for HIV, delivered via adeno-associated virus, prevented rebound of SIV in newborn macaques, pointing to a potential approach to addressing gaps in care for children living with HIV who are at high risk of viral rebound…",
-      "source": "GEN",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "GEN"
-      ],
-      "merged": [],
-      "score": 3
-    },
-    {
-      "title": "Measuring What Matters in Viral Vector Production",
-      "link": "https://www.genengnews.com/resources/ebooks/measuring-what-matters-in-viral-vector-production/",
-      "pubDate": "2026-12-09T18:55:38.000Z",
-      "summary": "This eBook explores several areas where robust standards, reference materials, and analytical approaches can help address critical challenges in cell and gene therapy development and manufacturing.",
+      "title": "SMSR Microscopy Pushing the Limits of What Is Seen… and Measured",
+      "link": "https://www.genengnews.com/topics/translational-medicine/smsr-microscopy-pushing-the-limits-of-what-is-seen-and-measured/",
+      "pubDate": "2026-12-10T16:30:36.000Z",
+      "summary": "Single-molecule super-resolution microscopy reached the sub-nanometer scale, enabling visuals and live-cell measurements.",
       "source": "GEN",
       "bucket": "science",
       "bucketLabel": "Science & tools",
@@ -1027,10 +934,10 @@
       "score": 3
     },
     {
-      "title": "Drug industry heavyweights push back against Treasury rule",
-      "link": "https://endpoints.news/drug-industry-heavyweights-push-back-against-treasury-rule/",
-      "pubDate": "2026-12-09T18:32:57.000Z",
-      "summary": "A divisive, yearlong debate over whether the US should restrict deals with Chinese biotech companies culminated in a wave of public pushback from pharmaceutical companies, trade groups and investors to the Trump administration's plans.",
+      "title": "Neumora, Aligos, Alumis and Voyager shrink ambitions, with some laying off staff",
+      "link": "https://endpoints.news/neumora-aligos-alumis-and-voyager-shrink-ambitions-with-some-laying-off-staff/",
+      "pubDate": "2026-12-10T16:05:20.000Z",
+      "summary": "Neumora, once referred to as the \"Really Big Neuroscience Company,\" is quite small now. On Thursday, it announced plans to lay off 66% of its staff to go all in on an NLRP3 prospect that ...",
       "source": "Endpoints News",
       "bucket": "other",
       "bucketLabel": "Everything else",
@@ -1045,13 +952,13 @@
       "score": 3
     },
     {
-      "title": "Exosome-Based Therapy Pioneer Quests for High Quality",
-      "link": "https://www.genengnews.com/topics/bioprocessing/exosome-based-therapy-pioneer-quests-for-high-quality/",
-      "pubDate": "2026-12-09T17:00:46.000Z",
-      "summary": "A pioneer in exosome-based therapies says it is focusing on promoting high product quality standards in the industry by adopting a master cell bank and patented technology with a packed-bed bioreactor.",
+      "title": "AI Drug Discovery Faces Its Reality Check",
+      "link": "https://www.genengnews.com/topics/artificial-intelligence/ai-drug-discovery-faces-its-reality-check/",
+      "pubDate": "2026-12-10T16:01:46.000Z",
+      "summary": "From generative molecular design to clinical development, companies are discovering where artificial intelligence delivers—and where biology still sets the rules.",
       "source": "GEN",
-      "bucket": "setback",
-      "bucketLabel": "Cuts & setbacks",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
       "money": null,
       "titleMoney": null,
       "phase": null,
@@ -1063,13 +970,67 @@
       "score": 3
     },
     {
-      "title": "Function-First Cytotoxicity Screening Cuts Antibody ID Time",
-      "link": "https://www.genengnews.com/topics/bioprocessing/function-first-cytotoxicity-screening-cuts-antibody-id-time/",
-      "pubDate": "2026-12-09T17:00:09.000Z",
-      "summary": "By bypassing the conventional binding-based preselection process, the researchers reduced the time required for antibody screening from approximately five weeks to two weeks, while allowing more candidates to be evaluated directly for cytotoxic activity.",
+      "title": "Tunable RNA Boosts Gene Function in Haploinsufficiencies",
+      "link": "https://www.genengnews.com/topics/genome-editing/tunable-rna-boosts-gene-function-in-haploinsufficiencies/",
+      "pubDate": "2026-12-10T15:46:41.000Z",
+      "summary": "Tunable RNA therapeutics address haploinsufficiencies, potentially expanding gene therapy options for rare and not-so-rare diseases.",
       "source": "GEN",
-      "bucket": "setback",
-      "bucketLabel": "Cuts & setbacks",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "What’s next for AI scribes",
+      "link": "https://endpoints.news/whats-next-for-ai-scribes/",
+      "pubDate": "2026-12-10T15:36:06.000Z",
+      "summary": "AI scribes have been one of the hottest products in health tech over the past few years, promising to save doctors time by writing their notes. Startups flooded the space, investors piled in and hospitals ...",
+      "source": "Endpoints News",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "Biotech’s year of magical thinking held paradoxes and volatility",
+      "link": "https://www.statnews.com/2026/12/10/biotechs-year-of-magical-thinking-held-paradoxes-and-volatility/?utm_campaign=rss",
+      "pubDate": "2026-12-10T15:30:50.000Z",
+      "summary": "It’s been a paradoxical year for biotech: The XBI is up 31%, but many institutional investors are still reeling from the market’s volatility. What now?",
+      "source": "STAT News (Biotech)",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "STAT News (Biotech)"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "Improving Supply Chain Resilience by Making Critical Ingredients in New Ways",
+      "link": "https://www.genengnews.com/topics/bioprocessing/improving-supply-chain-resilience-by-making-critical-ingredients-in-new-ways/",
+      "pubDate": "2026-12-10T15:25:18.000Z",
+      "summary": "In this point of view USP's Gabriela Grasa Mannino, PhD, around the world, countries are reshoring production and rethinking manufacturing pathways to reduce dependencies on a limited number of sources.",
+      "source": "GEN",
+      "bucket": "science",
+      "bucketLabel": "Science & tools",
       "money": null,
       "titleMoney": null,
       "phase": null,
@@ -1092,24 +1053,13 @@
       "bucketLabel": "Funding & IPOs"
     },
     {
-      "raw": "$1.5B",
-      "usdM": 1500,
-      "title": "Roche bets up to $1.5B on Progentos to expand MS portfolio",
-      "link": "https://endpoints.news/roche-bets-up-to-1-5b-on-progentos-to-expand-ms-portfolio/",
-      "source": "Endpoints News",
-      "companies": [
-        "Roche"
-      ],
-      "bucketLabel": "Deals & M&A"
-    },
-    {
-      "raw": "$153 million",
-      "usdM": 153,
-      "title": "CatalYm, whose experimental cancer drug is being closely watched, raises $153 million",
-      "link": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/?utm_campaign=rss",
-      "source": "STAT News (Biotech)",
+      "raw": "$1.8B",
+      "usdM": 1800,
+      "title": "BMS to Acquire Halia Therapeutics for $1.8B+, Expanding Blood Cancer Pipeline",
+      "link": "https://www.genengnews.com/topics/cancer/bms-to-acquire-halia-therapeutics-for-1-8b-expanding-blood-cancer-pipeline/",
+      "source": "GEN",
       "companies": [],
-      "bucketLabel": "Funding & IPOs"
+      "bucketLabel": "Deals & M&A"
     },
     {
       "raw": "$117M",
@@ -1119,37 +1069,38 @@
       "source": "BioPharma Dive",
       "companies": [],
       "bucketLabel": "Funding & IPOs"
-    },
-    {
-      "raw": "$38M",
-      "usdM": 38,
-      "title": "Source Bio raises $38M to reverse liver fibrosis with gene therapy",
-      "link": "https://endpoints.news/source-bio-raises-38m-to-reverse-liver-fibrosis-with-gene-therapy/",
-      "source": "Endpoints News",
-      "companies": [],
-      "bucketLabel": "Funding & IPOs"
     }
   ],
   "companies": [
     {
+      "name": "Eli Lilly",
+      "mentions": 3,
+      "buckets": [
+        "Trial data",
+        "Everything else"
+      ],
+      "title": "Eli Lilly to advance monthly obesity drug to late-stage trials",
+      "link": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/?utm_campaign=rss"
+    },
+    {
       "name": "Sanofi",
-      "mentions": 4,
+      "mentions": 3,
       "buckets": [
         "Cuts & setbacks",
         "Deals & M&A",
         "Regulatory"
       ],
-      "title": "Sanofi cuts 16 assets in major R&D overhaul that pushes out oncology, neurology",
-      "link": "https://endpoints.news/sanofi-cuts-16-assets-in-major-rd-overhaul-that-pushes-out-oncology-neurology/"
+      "title": "Six takeaways from Belén Garijo’s pipeline cuts and reorganization at Sanofi",
+      "link": "https://endpoints.news/six-takeaways-from-belen-garijos-sanofi-pipeline-cuts-and-reorganization/"
     },
     {
-      "name": "Eli Lilly",
-      "mentions": 3,
+      "name": "Cytokinetics",
+      "mentions": 2,
       "buckets": [
-        "Trial data"
+        "Deals & M&A"
       ],
-      "title": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
-      "link": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/"
+      "title": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
+      "link": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/"
     },
     {
       "name": "GSK",
@@ -1165,10 +1116,10 @@
       "name": "Argenx",
       "mentions": 1,
       "buckets": [
-        "Regulatory"
+        "Deals & M&A"
       ],
-      "title": "Argenx looks to get second drug on the market after positive muscle disease study",
-      "link": "https://www.statnews.com/2026/12/02/argenx-empasiprubart-multifocal-motor-neuropathy-phase-3-study/?utm_campaign=rss"
+      "title": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
+      "link": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/"
     },
     {
       "name": "Biogen",
@@ -1198,15 +1149,6 @@
       "link": "https://www.biopharmadive.com/news/cogent-fda-rems-bezuclastinib-systemic-mastocytosis/876649/"
     },
     {
-      "name": "Cytokinetics",
-      "mentions": 1,
-      "buckets": [
-        "Deals & M&A"
-      ],
-      "title": "Cytokinetics expands reach of heart drug with international marketing pact",
-      "link": "https://www.statnews.com/2026/12/08/biotech-news-cytokinetics-expands-reach-of-heart-drug/?utm_campaign=rss"
-    },
-    {
       "name": "Insmed",
       "mentions": 1,
       "buckets": [
@@ -1214,15 +1156,6 @@
       ],
       "title": "Top biotech deals in November 2026",
       "link": "https://www.labiotech.eu/trends-news/biotech-deals-november-2026/"
-    },
-    {
-      "name": "Ionis",
-      "mentions": 1,
-      "buckets": [
-        "Trial data"
-      ],
-      "title": "Otsuka, Ionis detail impressive Phase 3 success in genetic form of ALS",
-      "link": "https://endpoints.news/otsuka-ionis-detail-impressive-phase-3-success-in-genetic-form-of-als/"
     },
     {
       "name": "Kymera",
@@ -1241,16 +1174,21 @@
       ],
       "title": "Sobi bets up to $4.4B on China’s Ribo, siRNA partner to Boehringer, Madrigal",
       "link": "https://endpoints.news/sobi-bets-up-to-4-4b-on-chinas-ribo-sirna-partner-to-boehringer-madrigal/"
+    },
+    {
+      "name": "Merck",
+      "mentions": 1,
+      "buckets": [
+        "Trial data"
+      ],
+      "title": "Merck's sac-TMT trial win; Rani offers up to $1.4B to license Innovent antibody",
+      "link": "https://endpoints.news/mercks-sac-tmt-trial-win-rani-offers-up-to-1-4b-to-license-innovent-antibody/"
     }
   ],
   "phases": [
     {
-      "phase": "Phase 2",
-      "count": 1
-    },
-    {
       "phase": "Phase 3",
-      "count": 3
+      "count": 2
     }
   ],
   "history": [
@@ -1410,16 +1348,16 @@
     },
     {
       "date": "2026-12-10",
-      "stories": 56,
+      "stories": 58,
       "buckets": {
-        "other": 15,
-        "readout": 10,
-        "deal": 7,
+        "other": 24,
+        "deal": 8,
+        "readout": 7,
         "regulatory": 6,
-        "funding": 6,
-        "setback": 5,
-        "people": 5,
-        "science": 2
+        "funding": 4,
+        "setback": 4,
+        "science": 3,
+        "people": 2
       }
     }
   ]
