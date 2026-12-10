@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T18:58:51.261Z",
-  "date": "2026-12-09",
+  "generatedAt": "2026-12-10T03:36:59.735Z",
+  "date": "2026-12-10",
   "counts": {
     "headlines": 62,
     "stories": 56,
@@ -9,26 +9,26 @@
   },
   "window": {
     "from": "2026-11-25T14:00:00.000Z",
-    "to": "2026-12-09T18:32:57.000Z"
+    "to": "2026-12-09T21:35:20.000Z"
   },
   "buckets": [
     {
-      "id": "readout",
-      "label": "Trial data",
-      "count": 13,
-      "share": 23
-    },
-    {
       "id": "other",
       "label": "Everything else",
-      "count": 13,
-      "share": 23
+      "count": 15,
+      "share": 27
+    },
+    {
+      "id": "readout",
+      "label": "Trial data",
+      "count": 10,
+      "share": 18
     },
     {
       "id": "deal",
       "label": "Deals & M&A",
-      "count": 8,
-      "share": 14
+      "count": 7,
+      "share": 13
     },
     {
       "id": "regulatory",
@@ -39,6 +39,12 @@
     {
       "id": "funding",
       "label": "Funding & IPOs",
+      "count": 6,
+      "share": 11
+    },
+    {
+      "id": "setback",
+      "label": "Cuts & setbacks",
       "count": 5,
       "share": 9
     },
@@ -47,12 +53,6 @@
       "label": "People & policy",
       "count": 5,
       "share": 9
-    },
-    {
-      "id": "setback",
-      "label": "Cuts & setbacks",
-      "count": 4,
-      "share": 7
     },
     {
       "id": "science",
@@ -182,33 +182,36 @@
       "score": 7
     },
     {
-      "title": "Immunic's shares plummet on MS drug failure; Georgiamune's $95M raise",
-      "link": "https://endpoints.news/immunics-shares-plummet-on-ms-drug-failure-georgiamunes-95m-raise/",
-      "pubDate": "2026-12-08T16:15:37.000Z",
-      "summary": "Plus, news about Cytokinetics, Fortitude Biomedicines, Alltrna and Ipsen. Immunic’s multiple sclerosis drug fails both pivotal studies, shares crash: The biotech’s drug, vidofludimus calcium, missed the primary endpoint in two Phase ...",
+      "title": "Sanofi cuts 16 assets in major R&D overhaul that pushes out oncology, neurology",
+      "link": "https://endpoints.news/sanofi-cuts-16-assets-in-major-rd-overhaul-that-pushes-out-oncology-neurology/",
+      "pubDate": "2026-12-09T18:05:29.000Z",
+      "summary": "Sanofi's new CEO is swiftly and aggressively making her mark. The French drugmaker under Belén Garijo is fine-tuning its R&D apparatus, slashing 16 of 77 pipeline assets this year as it shrinks to fewer therapeutic ...",
       "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": {
-        "raw": "$95M",
-        "currency": "$",
-        "usdM": 95
-      },
-      "titleMoney": {
-        "raw": "$95M",
-        "currency": "$",
-        "usdM": 95
-      },
+      "bucket": "setback",
+      "bucketLabel": "Cuts & setbacks",
+      "money": null,
+      "titleMoney": null,
       "phase": null,
       "companies": [
-        "Cytokinetics",
-        "Ipsen"
+        "Sanofi"
       ],
       "outlets": [
-        "Endpoints News"
+        "Endpoints News",
+        "BioPharma Dive"
       ],
-      "merged": [],
-      "score": 7
+      "merged": [
+        {
+          "title": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
+          "link": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
+          "source": "BioPharma Dive"
+        },
+        {
+          "title": "Six takeaways from Belén Garijo’s pipeline cuts and reorganization at Sanofi",
+          "link": "https://endpoints.news/six-takeaways-from-belen-garijos-sanofi-pipeline-cuts-and-reorganization/",
+          "source": "Endpoints News"
+        }
+      ],
+      "score": 6
     }
   ],
   "stories": [
@@ -332,35 +335,6 @@
       "score": 7
     },
     {
-      "title": "Immunic's shares plummet on MS drug failure; Georgiamune's $95M raise",
-      "link": "https://endpoints.news/immunics-shares-plummet-on-ms-drug-failure-georgiamunes-95m-raise/",
-      "pubDate": "2026-12-08T16:15:37.000Z",
-      "summary": "Plus, news about Cytokinetics, Fortitude Biomedicines, Alltrna and Ipsen. Immunic’s multiple sclerosis drug fails both pivotal studies, shares crash: The biotech’s drug, vidofludimus calcium, missed the primary endpoint in two Phase ...",
-      "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": {
-        "raw": "$95M",
-        "currency": "$",
-        "usdM": 95
-      },
-      "titleMoney": {
-        "raw": "$95M",
-        "currency": "$",
-        "usdM": 95
-      },
-      "phase": null,
-      "companies": [
-        "Cytokinetics",
-        "Ipsen"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 7
-    },
-    {
       "title": "Sanofi cuts 16 assets in major R&D overhaul that pushes out oncology, neurology",
       "link": "https://endpoints.news/sanofi-cuts-16-assets-in-major-rd-overhaul-that-pushes-out-oncology-neurology/",
       "pubDate": "2026-12-09T18:05:29.000Z",
@@ -416,6 +390,32 @@
       ],
       "merged": [],
       "score": 6
+    },
+    {
+      "title": "Ro secures up to $2B from General Catalyst to get more customers",
+      "link": "https://endpoints.news/ro-secures-up-to-2b-from-general-catalyst-to-get-more-customers/",
+      "pubDate": "2026-12-09T19:24:20.000Z",
+      "summary": "Health tech startup Ro has secured up to $2 billion in funding from General Catalyst to drive customer growth, as the GLP-1 business booms. Instead of giving Ro the sum upfront, the venture firm will ...",
+      "source": "Endpoints News",
+      "bucket": "funding",
+      "bucketLabel": "Funding & IPOs",
+      "money": {
+        "raw": "$2B",
+        "currency": "$",
+        "usdM": 2000
+      },
+      "titleMoney": {
+        "raw": "$2B",
+        "currency": "$",
+        "usdM": 2000
+      },
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
     },
     {
       "title": "Sobi bets up to $4.4B on China’s Ribo, siRNA partner to Boehringer, Madrigal",
@@ -601,42 +601,6 @@
       "link": "https://www.genengnews.com/topics/drug-discovery/organ-chip-models-human-fallopian-tube-for-preclinical-contraceptive-testing/",
       "pubDate": "2026-12-08T22:35:44.000Z",
       "summary": "Wyss Institute researchers built a human fallopian tube chip to study sperm behavior and screen non-hormonal contraceptives for efficacy and tissue safety.",
-      "source": "GEN",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "GEN"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "From Complex Experiments to Connected Insight",
-      "link": "https://www.genengnews.com/multimedia/podcasts/gencast/from-complex-experiments-to-connected-insight/",
-      "pubDate": "2026-12-08T18:25:30.000Z",
-      "summary": "In this GEN podcast, the third in a series, we are in conversation with Molecular Devices’ Boyd Butler, PhD. He explores what becomes possible when instruments, software, and data work together around scientists.",
-      "source": "GEN",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "GEN"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Delivering Wet-Lab Data to Validate AI-Designed Antibodies at Scale with RushDATA",
-      "link": "https://www.genengnews.com/multimedia/webinars/delivering-wet-lab-data-to-validate-ai-designed-antibodies-at-scale-with-rushdata/",
-      "pubDate": "2026-12-08T17:44:19.000Z",
-      "summary": "In this GEN webinar, Brady Wu, PhD, will explore how antibody discovery has evolved from hybridoma and single B-cell methods to include AI-driven de novo design.",
       "source": "GEN",
       "bucket": "readout",
       "bucketLabel": "Trial data",
@@ -917,26 +881,6 @@
       "score": 4
     },
     {
-      "title": "Lilly outlicenses cancer drug to Andrew Lo-backed Khora Therapeutics",
-      "link": "https://endpoints.news/lilly-outlicenses-cancer-drug-to-andrew-lo-backed-khora-therapeutics/",
-      "pubDate": "2026-12-08T16:26:54.000Z",
-      "summary": "Eli Lilly has brought a lot into its R&D arsenal this year by virtue of a GLP-1-fueled deal bonanza. But the pharma giant is also willing to give up a few pipeline projects.",
-      "source": "Endpoints News",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Eli Lilly"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 4
-    },
-    {
       "title": "Cytokinetics expands reach of heart drug with international marketing pact",
       "link": "https://www.statnews.com/2026/12/08/biotech-news-cytokinetics-expands-reach-of-heart-drug/?utm_campaign=rss",
       "pubDate": "2026-12-08T14:42:15.000Z",
@@ -993,6 +937,96 @@
       "score": 4
     },
     {
+      "title": "Ion Cloud Nanostructures Give Neurons a Boost, Support Functional Recovery in Mice with Spinal Cord Injury",
+      "link": "https://www.genengnews.com/topics/translational-medicine/ion-cloud-nanostructures-give-neurons-a-boost-support-functional-recovery-in-mice-with-spinal-cord-injury/",
+      "pubDate": "2026-12-09T21:35:20.000Z",
+      "summary": "Researchers developed a nanostructured biomaterial, surrounded by a dense ion cloud, that in lab experiments helped support neuronal growth and electrical activity, sustained neuronal firing in slices of rat brain kept alive in culture, increased neuron…",
+      "source": "GEN",
+      "bucket": "science",
+      "bucketLabel": "Science & tools",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "Mosaic Nanoparticle Vaccine Shows Broad Protection Against SARS-CoV-2 and Related Viruses",
+      "link": "https://www.genengnews.com/topics/infectious-diseases/mosaic-nanoparticle-vaccine-shows-broad-protection-against-sars-cov-2-and-related-viruses/",
+      "pubDate": "2026-12-09T19:02:34.000Z",
+      "summary": "A phylogeny-guided mosaic nanoparticle vaccine generated broad antibody responses against SARS-CoV-2 variants and related sarbecoviruses in animal models.",
+      "source": "GEN",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "Head of congressional panel plans new lobbying firm in 2027",
+      "link": "https://endpoints.news/head-of-congressional-panel-plans-new-lobbying-firm-in-2027/",
+      "pubDate": "2026-12-09T19:00:32.000Z",
+      "summary": "As a key congressional commission focused on US biotech competitiveness winds down, the group’s executive director is plotting her next steps. Caitlin Frazer, who helps lead the National Security Commission on Emerging Biotechnology (NSCEB), is ...",
+      "source": "Endpoints News",
+      "bucket": "setback",
+      "bucketLabel": "Cuts & setbacks",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "Anti-HIV Antibody Delivered by AAV Prevents Rebound of Simian HIV in Newborn Macaques",
+      "link": "https://www.genengnews.com/topics/drug-discovery/anti-hiv-antibody-delivered-by-aav-prevents-rebound-of-simian-hiv-in-newborn-macaques/",
+      "pubDate": "2026-12-09T19:00:30.000Z",
+      "summary": "A single dose of new antibody regimen for HIV, delivered via adeno-associated virus, prevented rebound of SIV in newborn macaques, pointing to a potential approach to addressing gaps in care for children living with HIV who are at high risk of viral rebound…",
+      "source": "GEN",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "Measuring What Matters in Viral Vector Production",
+      "link": "https://www.genengnews.com/resources/ebooks/measuring-what-matters-in-viral-vector-production/",
+      "pubDate": "2026-12-09T18:55:38.000Z",
+      "summary": "This eBook explores several areas where robust standards, reference materials, and analytical approaches can help address critical challenges in cell and gene therapy development and manufacturing.",
+      "source": "GEN",
+      "bucket": "science",
+      "bucketLabel": "Science & tools",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
       "title": "Drug industry heavyweights push back against Treasury rule",
       "link": "https://endpoints.news/drug-industry-heavyweights-push-back-against-treasury-rule/",
       "pubDate": "2026-12-09T18:32:57.000Z",
@@ -1045,45 +1079,18 @@
       ],
       "merged": [],
       "score": 3
-    },
-    {
-      "title": "Exclusive: Siddhartha Mukherjee steps down as Manas CEO",
-      "link": "https://endpoints.news/exclusive-siddhartha-mukherjee-steps-down-as-manas-ceo/",
-      "pubDate": "2026-12-09T16:44:05.000Z",
-      "summary": "The idea for Manas AI emerged out of dinner conversations between physician-scientist Siddhartha Mukherjee and tech billionaire Reid Hoffman.",
-      "source": "Endpoints News",
-      "bucket": "people",
-      "bucketLabel": "People & policy",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 3
-    },
-    {
-      "title": "State medical board group proposes framework for overseeing clinical AI",
-      "link": "https://endpoints.news/state-medical-board-group-proposes-framework-for-overseeing-clinical-ai/",
-      "pubDate": "2026-12-09T15:17:29.000Z",
-      "summary": "The Federation of State Medical Boards (FSMB) on Tuesday published a proposed framework to oversee AI that performs certain healthcare functions, such as selecting treatments or renewing prescriptions, without a clinician reviewing each decision.",
-      "source": "Endpoints News",
-      "bucket": "people",
-      "bucketLabel": "People & policy",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 3
     }
   ],
   "deals": [
+    {
+      "raw": "$2B",
+      "usdM": 2000,
+      "title": "Ro secures up to $2B from General Catalyst to get more customers",
+      "link": "https://endpoints.news/ro-secures-up-to-2b-from-general-catalyst-to-get-more-customers/",
+      "source": "Endpoints News",
+      "companies": [],
+      "bucketLabel": "Funding & IPOs"
+    },
     {
       "raw": "$1.5B",
       "usdM": 1500,
@@ -1125,16 +1132,6 @@
   ],
   "companies": [
     {
-      "name": "Eli Lilly",
-      "mentions": 4,
-      "buckets": [
-        "Trial data",
-        "Deals & M&A"
-      ],
-      "title": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
-      "link": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/"
-    },
-    {
       "name": "Sanofi",
       "mentions": 4,
       "buckets": [
@@ -1146,14 +1143,13 @@
       "link": "https://endpoints.news/sanofi-cuts-16-assets-in-major-rd-overhaul-that-pushes-out-oncology-neurology/"
     },
     {
-      "name": "Cytokinetics",
-      "mentions": 2,
+      "name": "Eli Lilly",
+      "mentions": 3,
       "buckets": [
-        "Trial data",
-        "Deals & M&A"
+        "Trial data"
       ],
-      "title": "Immunic's shares plummet on MS drug failure; Georgiamune's $95M raise",
-      "link": "https://endpoints.news/immunics-shares-plummet-on-ms-drug-failure-georgiamunes-95m-raise/"
+      "title": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
+      "link": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/"
     },
     {
       "name": "GSK",
@@ -1202,6 +1198,15 @@
       "link": "https://www.biopharmadive.com/news/cogent-fda-rems-bezuclastinib-systemic-mastocytosis/876649/"
     },
     {
+      "name": "Cytokinetics",
+      "mentions": 1,
+      "buckets": [
+        "Deals & M&A"
+      ],
+      "title": "Cytokinetics expands reach of heart drug with international marketing pact",
+      "link": "https://www.statnews.com/2026/12/08/biotech-news-cytokinetics-expands-reach-of-heart-drug/?utm_campaign=rss"
+    },
+    {
       "name": "Insmed",
       "mentions": 1,
       "buckets": [
@@ -1220,15 +1225,6 @@
       "link": "https://endpoints.news/otsuka-ionis-detail-impressive-phase-3-success-in-genetic-form-of-als/"
     },
     {
-      "name": "Ipsen",
-      "mentions": 1,
-      "buckets": [
-        "Trial data"
-      ],
-      "title": "Immunic's shares plummet on MS drug failure; Georgiamune's $95M raise",
-      "link": "https://endpoints.news/immunics-shares-plummet-on-ms-drug-failure-georgiamunes-95m-raise/"
-    },
-    {
       "name": "Kymera",
       "mentions": 1,
       "buckets": [
@@ -1236,6 +1232,15 @@
       ],
       "title": "The biggest biotech funding rounds in November 2026",
       "link": "https://www.labiotech.eu/in-depth/biotech-funding-rounds-november-2026/"
+    },
+    {
+      "name": "Madrigal",
+      "mentions": 1,
+      "buckets": [
+        "Everything else"
+      ],
+      "title": "Sobi bets up to $4.4B on China’s Ribo, siRNA partner to Boehringer, Madrigal",
+      "link": "https://endpoints.news/sobi-bets-up-to-4-4b-on-chinas-ribo-sirna-partner-to-boehringer-madrigal/"
     }
   ],
   "phases": [
@@ -1400,6 +1405,20 @@
         "funding": 5,
         "people": 5,
         "setback": 4,
+        "science": 2
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "stories": 56,
+      "buckets": {
+        "other": 15,
+        "readout": 10,
+        "deal": 7,
+        "regulatory": 6,
+        "funding": 6,
+        "setback": 5,
+        "people": 5,
         "science": 2
       }
     }

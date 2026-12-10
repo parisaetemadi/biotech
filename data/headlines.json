@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:58:50.878Z",
+  "generatedAt": "2026-12-10T03:36:58.618Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -9,6 +9,18 @@
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "Ro secures up to $2B from General Catalyst to get more customers",
+          "link": "https://endpoints.news/ro-secures-up-to-2b-from-general-catalyst-to-get-more-customers/",
+          "pubDate": "2026-12-09T19:24:20.000Z",
+          "description": "Health tech startup Ro has secured up to $2 billion in funding from General Catalyst to drive customer growth, as the GLP-1 business booms. Instead of giving Ro the sum upfront, the venture firm will ..."
+        },
+        {
+          "title": "Head of congressional panel plans new lobbying firm in 2027",
+          "link": "https://endpoints.news/head-of-congressional-panel-plans-new-lobbying-firm-in-2027/",
+          "pubDate": "2026-12-09T19:00:32.000Z",
+          "description": "As a key congressional commission focused on US biotech competitiveness winds down, the group’s executive director is plotting her next steps. Caitlin Frazer, who helps lead the National Security Commission on Emerging Biotechnology (NSCEB), is ..."
+        },
         {
           "title": "Drug industry heavyweights push back against Treasury rule",
           "link": "https://endpoints.news/drug-industry-heavyweights-push-back-against-treasury-rule/",
@@ -25,7 +37,7 @@
           "title": "Six takeaways from Belén Garijo’s pipeline cuts and reorganization at Sanofi",
           "link": "https://endpoints.news/six-takeaways-from-belen-garijos-sanofi-pipeline-cuts-and-reorganization/",
           "pubDate": "2026-12-09T18:05:29.000Z",
-          "description": "Belén Garijo is far from sentimental about the Sanofi she inherited in May when she took over as CEO. Wednesday’s strategy update included a decisive retreat from oncology and non-rare neurology, eliminating ..."
+          "description": "Belén Garijo is far from sentimental about the Sanofi she inherited in May, when she took over as CEO. Wednesday’s strategy update included a decisive retreat from oncology and non-rare neurology, eliminating ..."
         },
         {
           "title": "Exclusive: Siddhartha Mukherjee steps down as Manas CEO",
@@ -86,18 +98,6 @@
           "link": "https://endpoints.news/lillys-psychedelic-cheek-film-clears-phase-2-with-bigger-study-set-for-2027/",
           "pubDate": "2026-12-08T19:27:23.000Z",
           "description": "An experimental psychedelic drug developed by AtaiBeckley, a company that Eli Lilly acquired for $2.8 billion upfront earlier this year, has succeeded in its Phase 2 study. The treatment, known as VLS-01 ..."
-        },
-        {
-          "title": "Lilly outlicenses cancer drug to Andrew Lo-backed Khora Therapeutics",
-          "link": "https://endpoints.news/lilly-outlicenses-cancer-drug-to-andrew-lo-backed-khora-therapeutics/",
-          "pubDate": "2026-12-08T16:26:54.000Z",
-          "description": "Eli Lilly has brought a lot into its R&D arsenal this year by virtue of a GLP-1-fueled deal bonanza. But the pharma giant is also willing to give up a few pipeline projects. The drugmaker ..."
-        },
-        {
-          "title": "Immunic's shares plummet on MS drug failure; Georgiamune's $95M raise",
-          "link": "https://endpoints.news/immunics-shares-plummet-on-ms-drug-failure-georgiamunes-95m-raise/",
-          "pubDate": "2026-12-08T16:15:37.000Z",
-          "description": "Plus, news about Cytokinetics, Fortitude Biomedicines, Alltrna and Ipsen. Immunic’s multiple sclerosis drug fails both pivotal studies, shares crash: The biotech’s drug, vidofludimus calcium, missed the primary endpoint in two Phase ..."
         }
       ]
     },
@@ -265,6 +265,30 @@
       "name": "GEN",
       "items": [
         {
+          "title": "Ion Cloud Nanostructures Give Neurons a Boost, Support Functional Recovery in Mice with Spinal Cord Injury",
+          "link": "https://www.genengnews.com/topics/translational-medicine/ion-cloud-nanostructures-give-neurons-a-boost-support-functional-recovery-in-mice-with-spinal-cord-injury/",
+          "pubDate": "2026-12-09T21:35:20.000Z",
+          "description": "Researchers developed a nanostructured biomaterial, surrounded by a dense ion cloud, that in lab experiments helped support neuronal growth and electrical activity, sustained neuronal firing in slices of rat brain kept alive in culture, increased neuron survival, and improved functional recovery in a mouse model of severe spinal cord injury. The post Ion Cloud Nanostructures Give Neurons a Boost, "
+        },
+        {
+          "title": "Mosaic Nanoparticle Vaccine Shows Broad Protection Against SARS-CoV-2 and Related Viruses",
+          "link": "https://www.genengnews.com/topics/infectious-diseases/mosaic-nanoparticle-vaccine-shows-broad-protection-against-sars-cov-2-and-related-viruses/",
+          "pubDate": "2026-12-09T19:02:34.000Z",
+          "description": "A phylogeny-guided mosaic nanoparticle vaccine generated broad antibody responses against SARS-CoV-2 variants and related sarbecoviruses in animal models. The post Mosaic Nanoparticle Vaccine Shows Broad Protection Against SARS-CoV-2 and Related Viruses appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
+        {
+          "title": "Anti-HIV Antibody Delivered by AAV Prevents Rebound of Simian HIV in Newborn Macaques",
+          "link": "https://www.genengnews.com/topics/drug-discovery/anti-hiv-antibody-delivered-by-aav-prevents-rebound-of-simian-hiv-in-newborn-macaques/",
+          "pubDate": "2026-12-09T19:00:30.000Z",
+          "description": "A single dose of new antibody regimen for HIV, delivered via adeno-associated virus, prevented rebound of SIV in newborn macaques, pointing to a potential approach to addressing gaps in care for children living with HIV who are at high risk of viral rebound after losing access to antiretroviral therapy. The post Anti-HIV Antibody Delivered by AAV Prevents Rebound of Simian HIV in Newborn Macaques "
+        },
+        {
+          "title": "Measuring What Matters in Viral Vector Production",
+          "link": "https://www.genengnews.com/resources/ebooks/measuring-what-matters-in-viral-vector-production/",
+          "pubDate": "2026-12-09T18:55:38.000Z",
+          "description": "This eBook explores several areas where robust standards, reference materials, and analytical approaches can help address critical challenges in cell and gene therapy development and manufacturing. The post Measuring What Matters in Viral Vector Production appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
+        {
           "title": "U.K. Launches Regulatory Support Service for Biomanufacturing Tech Developers",
           "link": "https://www.genengnews.com/topics/bioprocessing/growing-apart-culture-based-sterility-test-alternatives-2/",
           "pubDate": "2026-12-09T17:00:58.000Z",
@@ -299,30 +323,6 @@
           "link": "https://www.genengnews.com/topics/drug-discovery/organ-chip-models-human-fallopian-tube-for-preclinical-contraceptive-testing/",
           "pubDate": "2026-12-08T22:35:44.000Z",
           "description": "Wyss Institute researchers built a human fallopian tube chip to study sperm behavior and screen non-hormonal contraceptives for efficacy and tissue safety. The post Organ Chip Models Human Fallopian Tube for Preclinical Contraceptive Testing appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "Lab-Grown Pericytes Restore Blood-Brain Barrier in Mice, Offering Hope for Alzheimer’s Treatment",
-          "link": "https://www.genengnews.com/topics/translational-medicine/lab-grown-pericytes-restore-blood-brain-barrier-in-mice-offering-hope-for-alzheimers-treatment/",
-          "pubDate": "2026-12-08T21:10:45.000Z",
-          "description": "Researchers demonstrated that iPSC-derived pericytes have similar molecular machinery to cultured primary human brain pericytes, with mouse studies indicating that autologous iPSC-PCs may in the future be developed as cell therapies for neurological disorders conditions involving pericyte loss and BBB dysfunction. The post Lab-Grown Pericytes Restore Blood-Brain Barrier in Mice, Offering Hope for "
-        },
-        {
-          "title": "Protein Proximity Networks Uncover Disease-Specific Targets",
-          "link": "https://www.genengnews.com/multimedia/webinars/protein-proximity-networks-uncover-disease-specific-targets/",
-          "pubDate": "2026-12-08T19:47:49.000Z",
-          "description": "In this GEN webinar, Petter Brodin, MD, PhD (Karolinska Institutet and Imperial College London) will show how spatial protein organization can shed light on immune dysregulation mechanisms in monogenic and common inflammatory diseases. The post Protein Proximity Networks Uncover Disease-Specific Targets appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "From Complex Experiments to Connected Insight",
-          "link": "https://www.genengnews.com/multimedia/podcasts/gencast/from-complex-experiments-to-connected-insight/",
-          "pubDate": "2026-12-08T18:25:30.000Z",
-          "description": "In this GEN podcast, the third in a series, we are in conversation with Molecular Devices’ Boyd Butler, PhD. He explores what becomes possible when instruments, software, and data work together around scientists. The post From Complex Experiments to Connected Insight appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "Delivering Wet-Lab Data to Validate AI-Designed Antibodies at Scale with RushDATA",
-          "link": "https://www.genengnews.com/multimedia/webinars/delivering-wet-lab-data-to-validate-ai-designed-antibodies-at-scale-with-rushdata/",
-          "pubDate": "2026-12-08T17:44:19.000Z",
-          "description": "In this GEN webinar, Brady Wu, PhD, will explore how antibody discovery has evolved from hybridoma and single B-cell methods to include AI-driven de novo design. The post Delivering Wet-Lab Data to Validate AI-Designed Antibodies at Scale with RushDATA appeared first on GEN - Genetic Engineering and Biotechnology News."
         }
       ]
     },
