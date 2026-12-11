@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:50:33.829Z",
+  "generatedAt": "2026-12-11T21:58:50.693Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -10,10 +10,64 @@
       "name": "Endpoints News",
       "items": [
         {
+          "title": "Takeda outlines ambitions to maintain leadership in orexin space",
+          "link": "https://endpoints.news/takeda-outlines-ambitions-to-maintain-leadership-in-orexin-space/",
+          "pubDate": "2026-12-11T20:09:57.000Z",
+          "description": "Takeda on Thursday touted strong early demand for its narcolepsy drug Orzeyful and laid out a plan to maintain its lead in the increasingly competitive field. Since 2024, Takeda has been attempting ..."
+        },
+        {
+          "title": "EU committee recommends against authorization for Merck KGaA drug",
+          "link": "https://endpoints.news/eu-committee-recommends-against-authorization-for-merck-kgaa-drug/",
+          "pubDate": "2026-12-11T18:55:23.000Z",
+          "description": "On Friday, Europe's drug regulator recommended against approving Merck KGaA's pimicotinib for rare noncancerous joint tumors. The opinion is a disappointment for the Germany-based drugmaker, which has invested in rare disease products ..."
+        },
+        {
+          "title": "Novo Nordisk Foundation’s incoming CEO on its cardiometabolic focus and moving beyond the lab",
+          "link": "https://endpoints.news/novo-nordisk-foundations-incoming-ceo-on-its-cardiometabolic-focus-and-moving-beyond-the-lab/",
+          "pubDate": "2026-12-11T16:23:08.000Z",
+          "description": "Flemming Konradsen intends to keep a steady hand on the tiller of the Novo Nordisk Foundation when he moves into the corner office as CEO at the start of next year. “We ..."
+        },
+        {
+          "title": "FDA delays Corcept's review; AstraZeneca details Phase 3 miss in breast cancer",
+          "link": "https://endpoints.news/fda-delays-corcepts-review-astrazeneca-details-phase-3-miss-in-breast-cancer/",
+          "pubDate": "2026-12-11T15:55:25.000Z",
+          "description": "Plus, news about Novo and Santa Ana Bio. FDA extends review for Corcept: Regulators will take an extra 90 days to decide whether to approve relacorilant in hypercortisolism, pushing the PDUFA ..."
+        },
+        {
+          "title": "BioNTech says it won't partner with founders' new company",
+          "link": "https://endpoints.news/biontech-says-it-wont-partner-with-founders-new-company/",
+          "pubDate": "2026-12-11T14:08:38.000Z",
+          "description": "BioNTech won't back a new company spun out by its co-founders, putting the future of the startup into question and suggesting a break between the German biotech and the husband-and-wife duo who built it. In ..."
+        },
+        {
+          "title": "Lexicon aims for heart muscle disorder win for FDA-rejected diabetes drug",
+          "link": "https://endpoints.news/lexicon-aims-for-heart-muscle-disorder-win-for-fda-rejected-diabetes-drug/",
+          "pubDate": "2026-12-11T13:00:14.000Z",
+          "description": "Lexicon Pharmaceuticals has had a tricky time with its lead product, sotagliflozin. The asset was rejected twice by the FDA as a type 1 diabetes therapy, and though it was approved in heart failure, it ..."
+        },
+        {
+          "title": "Emil Kakkis takes a final bow at Ultragenyx; Zealand Pharma, Alumis CMOs to step down",
+          "link": "https://endpoints.news/emil-kakkis-takes-a-final-bow-at-ultragenyx-zealand-pharma-alumis-cmos-to-step-down/",
+          "pubDate": "2026-12-11T12:00:53.000Z",
+          "description": "Emil Kakkis closed out a 16-year chapter at Ultragenyx on Dec. 4. Ultragenyx's founding CEO left his executive posts and board seat, but he will keep leading the"
+        },
+        {
+          "title": "Pain biotech with assets from Korea, China aims to outdo Vertex's Journavx with $195M",
+          "link": "https://endpoints.news/pain-biotech-with-assets-from-korea-china-aims-to-outdo-vertexs-journavx-with-195m/",
+          "pubDate": "2026-12-11T11:30:58.000Z",
+          "description": "A pain biotech from the team that put together the obesity specialist Metsera broke cover on Friday with $195 million in funding across Series A and B rounds. The New York-based company ..."
+        },
+        {
+          "title": "Novo Nordisk Foundation names new CEO as Krogsgaard Thomsen moves to chair",
+          "link": "https://endpoints.news/novo-nordisk-foundation-names-new-ceo-as-krogsgaard-thomsen-moves-to-chair/",
+          "pubDate": "2026-12-11T11:01:19.000Z",
+          "description": "The third-richest charitable foundation in the world is doing a reshuffle. Mads Krogsgaard Thomsen has led the Novo Nordisk Foundation — which controls Novo, among other companies — for five years. But he ..."
+        },
+        {
           "title": "Priothera gets $90M for leukemia candidate shelved by Novartis",
           "link": "https://endpoints.news/priothera-gets-90m-for-leukemia-candidate-shelved-by-novartis/",
           "pubDate": "2026-12-11T08:00:08.000Z",
-          "description": "A Dublin-based biotech has raised another $90 million to advance a blood cancer drug that was put on the back burner by Novartis. Priothera launched about six years ago with $35.5 ..."
+          "description": "A Dublin-based biotech has raised another $90 million to advance a blood cancer drug that was put on the back burner by Novartis. Priothera launched about six years ago with a ..."
         },
         {
           "title": "FDA tech chief eyes more postmarket oversight for gen AI-powered medical devices",
@@ -44,66 +98,30 @@
           "link": "https://endpoints.news/neumora-aligos-alumis-and-voyager-shrink-ambitions-with-some-laying-off-staff/",
           "pubDate": "2026-12-10T16:05:20.000Z",
           "description": "Neumora, once referred to as the \"Really Big Neuroscience Company,\" is quite small now. On Thursday, it announced plans to lay off 66% of its staff to go all in on an NLRP3 prospect that ..."
-        },
-        {
-          "title": "What’s next for AI scribes",
-          "link": "https://endpoints.news/whats-next-for-ai-scribes/",
-          "pubDate": "2026-12-10T15:36:06.000Z",
-          "description": "AI scribes have been one of the hottest products in health tech over the past few years, promising to save doctors time by writing their notes. Startups flooded the space, investors piled in and hospitals ..."
-        },
-        {
-          "title": "AI scribes lost their edge. Now they’re trying on new identities",
-          "link": "https://endpoints.news/ai-scribes-lost-their-edge-now-theyre-trying-on-new-identities/",
-          "pubDate": "2026-12-10T14:00:46.000Z",
-          "description": "Ambient scribes rank among healthcare’s most sought-after AI tools. But as the companies that offer AI notetaking evolve in increasingly similar ways, they're having to get creative with how they make money. ..."
-        },
-        {
-          "title": "For Epicrispr's CEO, FSHD is personal. Now she's taking it public in a SPAC deal",
-          "link": "https://endpoints.news/for-epicrisprs-ceo-fshd-is-personal-now-shes-taking-it-public-via-spac/",
-          "pubDate": "2026-12-10T13:00:03.000Z",
-          "description": "Amber Salzman used to get bombarded with drug development requests at her husband’s family parties. Many of his relatives have facioscapulohumeral muscular dystrophy (FSHD), a muscle-wasting disease with no FDA-approved treatments. They knew Salzman worked ..."
-        },
-        {
-          "title": "Endpoints 100 survey: Biotech execs aren’t partying about their prospects for 2027, but they’ll do",
-          "link": "https://endpoints.news/endpoints-100-survey-biotech-execs-arent-partying-about-their-prospects-for-2027-but-theyll-do/",
-          "pubDate": "2026-12-10T11:30:13.000Z",
-          "description": "If you had to boil down the C-suite’s outlook for biotech next year, two words emerge: Pretty good. Following an upbeat assessment from H1, when execs were breathing much easier following the dour feelings sparked ..."
-        },
-        {
-          "title": "Bristol Myers to buy blood disorder biotech Halia for $1.8B",
-          "link": "https://endpoints.news/bristol-myers-to-buy-blood-disorder-biotech-halia-for-1-8b/",
-          "pubDate": "2026-12-10T11:19:13.000Z",
-          "description": "Holiday shopping is in full swing, and Big Pharma is filling its cart too. Bristol Myers Squibb said Thursday it will pay $1.8 billion in cash to scoop up Halia Therapeutics, getting its hands on ..."
-        },
-        {
-          "title": "Ro secures up to $2B from General Catalyst to get more customers",
-          "link": "https://endpoints.news/ro-secures-up-to-2b-from-general-catalyst-to-get-more-customers/",
-          "pubDate": "2026-12-09T19:24:20.000Z",
-          "description": "Health tech startup Ro has secured up to $2 billion in funding from General Catalyst to drive customer growth, as the GLP-1 business booms. Instead of giving Ro the sum upfront, the venture firm will ..."
-        },
-        {
-          "title": "Head of congressional panel plans new lobbying firm in 2027",
-          "link": "https://endpoints.news/head-of-congressional-panel-plans-new-lobbying-firm-in-2027/",
-          "pubDate": "2026-12-09T19:00:32.000Z",
-          "description": "As a key congressional commission focused on US biotech competitiveness winds down, the group’s executive director is plotting her next steps. Caitlin Frazer, who helps lead the National Security Commission on Emerging Biotechnology (NSCEB), is ..."
-        },
-        {
-          "title": "Drug industry heavyweights push back against Treasury rule",
-          "link": "https://endpoints.news/drug-industry-heavyweights-push-back-against-treasury-rule/",
-          "pubDate": "2026-12-09T18:32:57.000Z",
-          "description": "A divisive, yearlong debate over whether the US should restrict deals with Chinese biotech companies culminated in a wave of public pushback from pharmaceutical companies, trade groups and investors to the Trump administration's plans. After ..."
-        },
-        {
-          "title": "Sobi bets up to $4.4B on China’s Ribo, siRNA partner to Boehringer, Madrigal",
-          "link": "https://endpoints.news/sobi-bets-up-to-4-4b-on-chinas-ribo-sirna-partner-to-boehringer-madrigal/",
-          "pubDate": "2026-12-09T18:32:37.000Z",
-          "description": "Sobi is turning to a popular siRNA biotech in Suzhou, China, for a broad development spree in cardiometabolic diseases, nephrology and hematology. The Swedish drugmaker is paying $100 million upfront to its new partner Ribo ..."
         }
       ]
     },
     "statnews": {
       "name": "STAT News (Biotech)",
       "items": [
+        {
+          "title": "STAT+: NIH to study Ozempic as long Covid treatment",
+          "link": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/?utm_campaign=rss",
+          "pubDate": "2026-12-11T18:36:08.000Z",
+          "description": "NIH will study Novo Nordisk's GLP-1 drug semaglutide as a therapy to target inflammation in long Covid."
+        },
+        {
+          "title": "STAT+: BioNTech’s deal with founders’ new startup falls apart",
+          "link": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss",
+          "pubDate": "2026-12-11T15:39:10.000Z",
+          "description": "BioNTech is no longer going to share mRNA technology with its co-founders’ new company Arife, raising questions about what’s next for the startup."
+        },
+        {
+          "title": "STAT+: Niroda Therapeutics launches with $195 million to rival Vertex’s Journavx with new pain drugs",
+          "link": "https://www.statnews.com/2026/12/11/niroda-therapeutics-non-opioid-pain-drugs-rival-vertex-journavx/?utm_campaign=rss",
+          "pubDate": "2026-12-11T11:30:00.000Z",
+          "description": "Niroda Therapeutics, a biotech looking to develop non-opioid forms of pain relief, launched on Friday"
+        },
         {
           "title": "STAT+: Average health care CEO pay jumps 19% as execs take home a collective $4.3 billion",
           "link": "https://www.statnews.com/2026/12/11/health-care-affordability-ceo-compensation-tops-4-billion-dollars/?utm_campaign=rss",
@@ -175,30 +193,36 @@
           "link": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/?utm_campaign=rss",
           "pubDate": "2026-12-07T19:44:35.000Z",
           "description": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing new obesity treatments that have longer-lasting effects."
-        },
-        {
-          "title": "STAT+: Lilly’s triple-G drug beats Zepbound head-to-head",
-          "link": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss",
-          "pubDate": "2026-12-07T15:07:50.000Z",
-          "description": "Eli Lilly shared that its next-gen obesity drug retatrutide led to more weight loss in a head-to-head trial against its blockbuster Zepbound."
-        },
-        {
-          "title": "STAT+: FDA approves first drug for CNS lymphoma",
-          "link": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/?utm_campaign=rss",
-          "pubDate": "2026-12-04T17:17:37.000Z",
-          "description": "The FDA has approved the first drug specifically used to treat primary central nervous system lymphoma — a rare, aggressive cancer."
-        },
-        {
-          "title": "STAT+: GSK tests Shingrix in heart attack, stroke trial",
-          "link": "https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/?utm_campaign=rss",
-          "pubDate": "2026-12-03T13:15:43.000Z",
-          "description": "GSK said that it had started a Phase 3 study testing whether its blockbuster shingles vaccine Shingrix can also reduce the risk of heart attack and stroke."
         }
       ]
     },
     "biopharmadive": {
       "name": "BioPharma Dive",
       "items": [
+        {
+          "title": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
+          "link": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
+          "pubDate": "2026-12-11T17:12:00.000Z",
+          "description": "The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. Elsewhere, Alumis turned to layoffs while MBX scored with its monthly obesity drug."
+        },
+        {
+          "title": "Epicrispr, an epigenetics company, to go public via SPAC deal",
+          "link": "https://www.biopharmadive.com/news/epicrispr-spac-deal-rainier-epigenetic-muscular-dystrophy/877067/",
+          "pubDate": "2026-12-11T16:32:00.000Z",
+          "description": "The deal will stock the startup with $202 million to advance a one-time genetic medicine for a common form of muscular dystrophy."
+        },
+        {
+          "title": "This week in charts: the year in biotech M&A and IPOs",
+          "link": "https://www.biopharmadive.com/news/biotech-charts-2026-deals-ipos-mergers-acquisitions/876598/",
+          "pubDate": "2026-12-11T12:00:00.000Z",
+          "description": "Spending on company acquisitions surged to seven-year highs in 2026, even with a second-half slowdown. Meanwhile, patience paid off for the startups who waited out the sector&rsquo;s downturn."
+        },
+        {
+          "title": "Niroda, a well-funded pain drugmaker, debuts with a plan to challenge Vertex",
+          "link": "https://www.biopharmadive.com/news/niroda-pain-sodium-ion-channels-clive-meanwell/876987/",
+          "pubDate": "2026-12-11T11:30:00.000Z",
+          "description": "Formed by Clive Meanwell&rsquo;s firm Population Health Partners, the young biotech has multiple types of non-opioid drugs in development for acute and chronic forms of pain."
+        },
         {
           "title": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results",
           "link": "https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
@@ -234,30 +258,6 @@
           "link": "https://www.biopharmadive.com/news/roche-progentos-acquisition-deal-ms-biotech-drug/876781/",
           "pubDate": "2026-12-09T12:18:00.000Z",
           "description": "The Progentos&nbsp;deal, which could be worth up to $1.45 billion,&nbsp;continues a trend of back-half-of-the-year acquisitions for Roche."
-        },
-        {
-          "title": "Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs",
-          "link": "https://www.biopharmadive.com/news/enara-t-cell-engager-dark-genome-series-c/876701/",
-          "pubDate": "2026-12-09T08:00:00.000Z",
-          "description": "Enara is making bispecific T-cell engagers&nbsp;&mdash; en vogue among oncology drugmakers&nbsp;&mdash; that home in on previously undiscovered cancer targets.&nbsp;"
-        },
-        {
-          "title": "J&J, with latest sales forecast, asks investors to think long-term",
-          "link": "https://www.biopharmadive.com/news/johnson-johnson-2027-pharmaceutical-sales-revenue-outlook/876666/",
-          "pubDate": "2026-12-08T17:10:54.000Z",
-          "description": "The pharma giant&rsquo;s 2027 outlook fell short of expectations. But J&amp;J projects faster growth afterwards, fueled by 17 medicines it believes can top $5 billion in annual sales."
-        },
-        {
-          "title": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds",
-          "link": "https://www.biopharmadive.com/news/medicare-glp1-bridge-program-wegovy-zepbound-foundayo/876528/",
-          "pubDate": "2026-12-08T14:01:00.000Z",
-          "description": "Most seniors want Medicare to cover GLP-1s for weight loss. Yet, nearly three-quarters still don&rsquo;t know Medicare launched a pilot this summer expanding affordable access."
-        },
-        {
-          "title": "FDA demands safeguards before approving Cogent drug for rare disease",
-          "link": "https://www.biopharmadive.com/news/cogent-fda-rems-bezuclastinib-systemic-mastocytosis/876649/",
-          "pubDate": "2026-12-08T13:32:00.000Z",
-          "description": "The surprise requirement of monitoring for liver toxicity gave a rival Sanofi drug a potential competitive advantage and sent shares plunging by around 30%.&nbsp;"
         }
       ]
     },
@@ -265,16 +265,22 @@
       "name": "GEN",
       "items": [
         {
+          "title": "Parkinson’s-Related Protein Changes Linked to Early Cognitive Decline and Potential Drug Targets",
+          "link": "https://www.genengnews.com/topics/translational-medicine/parkinsons-related-protein-changes-linked-to-early-cognitive-decline-and-potential-drug-targets/",
+          "pubDate": "2026-12-11T16:51:15.000Z",
+          "description": "Preclinical study results indicate that Parkinson’s disease may be altering around 1,000 proteins involved in how neurons fire electrical signals in the brain’s cortex to cause cortical dysfunction, identifying links with kinase enzymes and pointing to potential therapeutic targets. The post Parkinson’s-Related Protein Changes Linked to Early Cognitive Decline and Potential Drug Targets appeared f"
+        },
+        {
           "title": "Multiomic Study Supports Testing IL-1 Blockade for Lung Precancer",
           "link": "https://www.genengnews.com/topics/cancer/multiomic-study-supports-testing-il-1-blockade-for-lung-precancer/",
           "pubDate": "2026-12-10T22:54:58.000Z",
           "description": "Tissue profiling and an early trial using the IL-1β-neutralizing antibody, canakinumab, explore whether targeting inflammation could help intercept lung cancer before invasive disease develops. The post Multiomic Study Supports Testing IL-1 Blockade for Lung Precancer appeared first on GEN - Genetic Engineering and Biotechnology News."
         },
         {
-          "title": "Proteomics Decoding the Unread Layer",
+          "title": "Proteomics: Decoding the Unread Layer",
           "link": "https://www.genengnews.com/topics/omics/proteomics-decoding-the-unread-layer/",
           "pubDate": "2026-12-10T19:03:51.000Z",
-          "description": "Raman spectroscopy, nanopore, and affinity-based platforms may help redefine how researchers measure and interpret the proteome. The post Proteomics Decoding the Unread Layer appeared first on GEN - Genetic Engineering and Biotechnology News."
+          "description": "Raman spectroscopy, nanopore, and affinity-based platforms may help redefine how researchers measure and interpret the proteome. The post Proteomics: Decoding the Unread Layer appeared first on GEN - Genetic Engineering and Biotechnology News."
         },
         {
           "title": "Top 50 NIH Funded Institutions of FY 2026",
@@ -317,18 +323,18 @@
           "link": "https://www.genengnews.com/topics/artificial-intelligence/ai-drug-discovery-faces-its-reality-check/",
           "pubDate": "2026-12-10T16:01:46.000Z",
           "description": "From generative molecular design to clinical development, companies are discovering where artificial intelligence delivers—and where biology still sets the rules. The post AI Drug Discovery Faces Its Reality Check appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "Tunable RNA Boosts Gene Function in Haploinsufficiencies",
-          "link": "https://www.genengnews.com/topics/genome-editing/tunable-rna-boosts-gene-function-in-haploinsufficiencies/",
-          "pubDate": "2026-12-10T15:46:41.000Z",
-          "description": "Tunable RNA therapeutics address haploinsufficiencies, potentially expanding gene therapy options for rare and not-so-rare diseases. The post Tunable RNA Boosts Gene Function in Haploinsufficiencies appeared first on GEN - Genetic Engineering and Biotechnology News."
         }
       ]
     },
     "labiotech": {
       "name": "Labiotech",
       "items": [
+        {
+          "title": "AI drug discovery: What works, what doesn’t, and what’s next",
+          "link": "https://www.labiotech.eu/podcast/ai-drug-discovery-what-works-what-doesnt-and-whats-next/",
+          "pubDate": "2026-12-11T09:00:00.000Z",
+          "description": "Today we're speaking with Curia, we'll talk about the state of the AI drug discovery market, and what the next few years could realistically bring. The post AI drug discovery: What works, what doesn’t, and what’s next appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author a"
+        },
         {
           "title": "Huntington’s disease research: moving past setbacks",
           "link": "https://www.labiotech.eu/in-depth/huntingtons-disease-treatments/",
@@ -394,12 +400,6 @@
           "link": "https://www.labiotech.eu/trends-news/eit-health-summit-2026-ai-funding-womens-health/",
           "pubDate": "2026-11-27T15:27:59.000Z",
           "description": "At the EIT Health Summit in Madrid, Spain, conversations around AI, funding, and collaboration took priority. The post The challenge of implementing European innovation in healthcare: AI, women’s health, and funding at EIT Health 2026 appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from thi"
-        },
-        {
-          "title": "PerturbAI and OpenAI turn CRISPR data into drug targets",
-          "link": "https://www.labiotech.eu/podcast/perturbai-and-openai-turn-crispr-data-into-drug-targets/",
-          "pubDate": "2026-11-27T09:03:36.000Z",
-          "description": "Biomedical experiments are now generating data faster than scientists can interpret it. That means promising drug targets can stay hidden, and discovery still relies heavily on luck. The post PerturbAI and OpenAI turn CRISPR data into drug targets appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permis"
         }
       ]
     }
