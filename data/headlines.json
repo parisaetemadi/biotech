@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:54:17.603Z",
+  "generatedAt": "2026-12-11T06:08:58.553Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -265,6 +265,12 @@
       "name": "GEN",
       "items": [
         {
+          "title": "Multiomic Study Supports Testing IL-1 Blockade for Lung Precancer",
+          "link": "https://www.genengnews.com/topics/cancer/multiomic-study-supports-testing-il-1-blockade-for-lung-precancer/",
+          "pubDate": "2026-12-10T22:54:58.000Z",
+          "description": "Tissue profiling and an early trial using the IL-1β-neutralizing antibody, canakinumab, explore whether targeting inflammation could help intercept lung cancer before invasive disease develops. The post Multiomic Study Supports Testing IL-1 Blockade for Lung Precancer appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
+        {
           "title": "Proteomics Decoding the Unread Layer",
           "link": "https://www.genengnews.com/topics/omics/proteomics-decoding-the-unread-layer/",
           "pubDate": "2026-12-10T19:03:51.000Z",
@@ -317,12 +323,6 @@
           "link": "https://www.genengnews.com/topics/genome-editing/tunable-rna-boosts-gene-function-in-haploinsufficiencies/",
           "pubDate": "2026-12-10T15:46:41.000Z",
           "description": "Tunable RNA therapeutics address haploinsufficiencies, potentially expanding gene therapy options for rare and not-so-rare diseases. The post Tunable RNA Boosts Gene Function in Haploinsufficiencies appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "Improving Supply Chain Resilience by Making Critical Ingredients in New Ways",
-          "link": "https://www.genengnews.com/topics/bioprocessing/improving-supply-chain-resilience-by-making-critical-ingredients-in-new-ways/",
-          "pubDate": "2026-12-10T15:25:18.000Z",
-          "description": "In this point of view USP's Gabriela Grasa Mannino, PhD, around the world, countries are reshoring production and rethinking manufacturing pathways to reduce dependencies on a limited number of sources. The post Improving Supply Chain Resilience by Making Critical Ingredients in New Ways appeared first on GEN - Genetic Engineering and Biotechnology News."
         }
       ]
     },

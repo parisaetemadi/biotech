@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T20:54:18.238Z",
-  "date": "2026-12-10",
+  "generatedAt": "2026-12-11T06:08:59.343Z",
+  "date": "2026-12-11",
   "counts": {
     "headlines": 62,
     "stories": 58,
@@ -9,7 +9,7 @@
   },
   "window": {
     "from": "2026-11-27T09:03:36.000Z",
-    "to": "2026-12-10T19:14:39.000Z"
+    "to": "2026-12-10T22:54:58.000Z"
   },
   "buckets": [
     {
@@ -19,16 +19,16 @@
       "share": 41
     },
     {
-      "id": "deal",
-      "label": "Deals & M&A",
+      "id": "readout",
+      "label": "Trial data",
       "count": 8,
       "share": 14
     },
     {
-      "id": "readout",
-      "label": "Trial data",
-      "count": 7,
-      "share": 12
+      "id": "deal",
+      "label": "Deals & M&A",
+      "count": 8,
+      "share": 14
     },
     {
       "id": "regulatory",
@@ -49,14 +49,14 @@
       "share": 7
     },
     {
-      "id": "science",
-      "label": "Science & tools",
-      "count": 3,
-      "share": 5
-    },
-    {
       "id": "people",
       "label": "People & policy",
+      "count": 2,
+      "share": 3
+    },
+    {
+      "id": "science",
+      "label": "Science & tools",
       "count": 2,
       "share": 3
     }
@@ -349,6 +349,24 @@
       ],
       "merged": [],
       "score": 6
+    },
+    {
+      "title": "Multiomic Study Supports Testing IL-1 Blockade for Lung Precancer",
+      "link": "https://www.genengnews.com/topics/cancer/multiomic-study-supports-testing-il-1-blockade-for-lung-precancer/",
+      "pubDate": "2026-12-10T22:54:58.000Z",
+      "summary": "Tissue profiling and an early trial using the IL-1β-neutralizing antibody, canakinumab, explore whether targeting inflammation could help intercept lung cancer before invasive disease develops.",
+      "source": "GEN",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 5
     },
     {
       "title": "FDA tech chief eyes more postmarket oversight for gen AI-powered medical devices",
@@ -1022,24 +1040,6 @@
       ],
       "merged": [],
       "score": 3
-    },
-    {
-      "title": "Improving Supply Chain Resilience by Making Critical Ingredients in New Ways",
-      "link": "https://www.genengnews.com/topics/bioprocessing/improving-supply-chain-resilience-by-making-critical-ingredients-in-new-ways/",
-      "pubDate": "2026-12-10T15:25:18.000Z",
-      "summary": "In this point of view USP's Gabriela Grasa Mannino, PhD, around the world, countries are reshoring production and rethinking manufacturing pathways to reduce dependencies on a limited number of sources.",
-      "source": "GEN",
-      "bucket": "science",
-      "bucketLabel": "Science & tools",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "GEN"
-      ],
-      "merged": [],
-      "score": 3
     }
   ],
   "deals": [
@@ -1358,6 +1358,20 @@
         "setback": 4,
         "science": 3,
         "people": 2
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "stories": 58,
+      "buckets": {
+        "other": 24,
+        "readout": 8,
+        "deal": 8,
+        "regulatory": 6,
+        "funding": 4,
+        "setback": 4,
+        "people": 2,
+        "science": 2
       }
     }
   ]
