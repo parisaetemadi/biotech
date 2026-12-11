@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-11T06:08:59.343Z",
+  "generatedAt": "2026-12-11T09:50:34.881Z",
   "date": "2026-12-11",
   "counts": {
     "headlines": 62,
-    "stories": 58,
+    "stories": 59,
     "sources": 6,
-    "multiOutlet": 2
+    "multiOutlet": 1
   },
   "window": {
     "from": "2026-11-27T09:03:36.000Z",
-    "to": "2026-12-10T22:54:58.000Z"
+    "to": "2026-12-11T09:30:00.000Z"
   },
   "buckets": [
     {
       "id": "other",
       "label": "Everything else",
-      "count": 24,
-      "share": 41
+      "count": 23,
+      "share": 39
     },
     {
       "id": "readout",
@@ -39,8 +39,8 @@
     {
       "id": "funding",
       "label": "Funding & IPOs",
-      "count": 4,
-      "share": 7
+      "count": 5,
+      "share": 8
     },
     {
       "id": "setback",
@@ -51,8 +51,8 @@
     {
       "id": "people",
       "label": "People & policy",
-      "count": 2,
-      "share": 3
+      "count": 3,
+      "share": 5
     },
     {
       "id": "science",
@@ -130,33 +130,6 @@
       "score": 7
     },
     {
-      "title": "Six takeaways from Belén Garijo’s pipeline cuts and reorganization at Sanofi",
-      "link": "https://endpoints.news/six-takeaways-from-belen-garijos-sanofi-pipeline-cuts-and-reorganization/",
-      "pubDate": "2026-12-09T18:05:29.000Z",
-      "summary": "Belén Garijo is far from sentimental about the Sanofi she inherited in May, when she took over as CEO. Wednesday’s strategy update included a decisive retreat from oncology and non-rare neurology, eliminating ...",
-      "source": "Endpoints News",
-      "bucket": "setback",
-      "bucketLabel": "Cuts & setbacks",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Sanofi"
-      ],
-      "outlets": [
-        "Endpoints News",
-        "BioPharma Dive"
-      ],
-      "merged": [
-        {
-          "title": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
-          "link": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
-          "source": "BioPharma Dive"
-        }
-      ],
-      "score": 6
-    },
-    {
       "title": "Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal",
       "link": "https://www.biopharmadive.com/news/roche-progentos-acquisition-deal-ms-biotech-drug/876781/",
       "pubDate": "2026-12-09T12:18:00.000Z",
@@ -204,6 +177,32 @@
       ],
       "merged": [],
       "score": 6
+    },
+    {
+      "title": "Average health care CEO pay jumps 19% as execs take home a collective $4.3 billion",
+      "link": "https://www.statnews.com/2026/12/11/health-care-affordability-ceo-compensation-tops-4-billion-dollars/?utm_campaign=rss",
+      "pubDate": "2026-12-11T09:30:00.000Z",
+      "summary": "Health care execs are reaping massive personal fortunes — six took home more than $100 million.",
+      "source": "STAT News (Biotech)",
+      "bucket": "people",
+      "bucketLabel": "People & policy",
+      "money": {
+        "raw": "$4.3 billion",
+        "currency": "$",
+        "usdM": 4300
+      },
+      "titleMoney": {
+        "raw": "$4.3 billion",
+        "currency": "$",
+        "usdM": 4300
+      },
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "STAT News (Biotech)"
+      ],
+      "merged": [],
+      "score": 5
     }
   ],
   "stories": [
@@ -275,33 +274,6 @@
       "score": 7
     },
     {
-      "title": "Six takeaways from Belén Garijo’s pipeline cuts and reorganization at Sanofi",
-      "link": "https://endpoints.news/six-takeaways-from-belen-garijos-sanofi-pipeline-cuts-and-reorganization/",
-      "pubDate": "2026-12-09T18:05:29.000Z",
-      "summary": "Belén Garijo is far from sentimental about the Sanofi she inherited in May, when she took over as CEO. Wednesday’s strategy update included a decisive retreat from oncology and non-rare neurology, eliminating ...",
-      "source": "Endpoints News",
-      "bucket": "setback",
-      "bucketLabel": "Cuts & setbacks",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Sanofi"
-      ],
-      "outlets": [
-        "Endpoints News",
-        "BioPharma Dive"
-      ],
-      "merged": [
-        {
-          "title": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
-          "link": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
-          "source": "BioPharma Dive"
-        }
-      ],
-      "score": 6
-    },
-    {
       "title": "Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal",
       "link": "https://www.biopharmadive.com/news/roche-progentos-acquisition-deal-ms-biotech-drug/876781/",
       "pubDate": "2026-12-09T12:18:00.000Z",
@@ -349,6 +321,60 @@
       ],
       "merged": [],
       "score": 6
+    },
+    {
+      "title": "Average health care CEO pay jumps 19% as execs take home a collective $4.3 billion",
+      "link": "https://www.statnews.com/2026/12/11/health-care-affordability-ceo-compensation-tops-4-billion-dollars/?utm_campaign=rss",
+      "pubDate": "2026-12-11T09:30:00.000Z",
+      "summary": "Health care execs are reaping massive personal fortunes — six took home more than $100 million.",
+      "source": "STAT News (Biotech)",
+      "bucket": "people",
+      "bucketLabel": "People & policy",
+      "money": {
+        "raw": "$4.3 billion",
+        "currency": "$",
+        "usdM": 4300
+      },
+      "titleMoney": {
+        "raw": "$4.3 billion",
+        "currency": "$",
+        "usdM": 4300
+      },
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "STAT News (Biotech)"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Priothera gets $90M for leukemia candidate shelved by Novartis",
+      "link": "https://endpoints.news/priothera-gets-90m-for-leukemia-candidate-shelved-by-novartis/",
+      "pubDate": "2026-12-11T08:00:08.000Z",
+      "summary": "A Dublin-based biotech has raised another $90 million to advance a blood cancer drug that was put on the back burner by Novartis. Priothera launched about six years ago with $35.5 ...",
+      "source": "Endpoints News",
+      "bucket": "funding",
+      "bucketLabel": "Funding & IPOs",
+      "money": {
+        "raw": "$90M",
+        "currency": "$",
+        "usdM": 90
+      },
+      "titleMoney": {
+        "raw": "$90M",
+        "currency": "$",
+        "usdM": 90
+      },
+      "phase": null,
+      "companies": [
+        "Novartis"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
     },
     {
       "title": "Multiomic Study Supports Testing IL-1 Blockade for Lung Precancer",
@@ -1022,24 +1048,6 @@
       ],
       "merged": [],
       "score": 3
-    },
-    {
-      "title": "Biotech’s year of magical thinking held paradoxes and volatility",
-      "link": "https://www.statnews.com/2026/12/10/biotechs-year-of-magical-thinking-held-paradoxes-and-volatility/?utm_campaign=rss",
-      "pubDate": "2026-12-10T15:30:50.000Z",
-      "summary": "It’s been a paradoxical year for biotech: The XBI is up 31%, but many institutional investors are still reeling from the market’s volatility. What now?",
-      "source": "STAT News (Biotech)",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 3
     }
   ],
   "deals": [
@@ -1069,6 +1077,17 @@
       "source": "BioPharma Dive",
       "companies": [],
       "bucketLabel": "Funding & IPOs"
+    },
+    {
+      "raw": "$90M",
+      "usdM": 90,
+      "title": "Priothera gets $90M for leukemia candidate shelved by Novartis",
+      "link": "https://endpoints.news/priothera-gets-90m-for-leukemia-candidate-shelved-by-novartis/",
+      "source": "Endpoints News",
+      "companies": [
+        "Novartis"
+      ],
+      "bucketLabel": "Funding & IPOs"
     }
   ],
   "companies": [
@@ -1086,12 +1105,12 @@
       "name": "Sanofi",
       "mentions": 3,
       "buckets": [
-        "Cuts & setbacks",
         "Deals & M&A",
-        "Regulatory"
+        "Regulatory",
+        "Cuts & setbacks"
       ],
-      "title": "Six takeaways from Belén Garijo’s pipeline cuts and reorganization at Sanofi",
-      "link": "https://endpoints.news/six-takeaways-from-belen-garijos-sanofi-pipeline-cuts-and-reorganization/"
+      "title": "Top biotech deals in November 2026",
+      "link": "https://www.labiotech.eu/trends-news/biotech-deals-november-2026/"
     },
     {
       "name": "Cytokinetics",
@@ -1120,15 +1139,6 @@
       ],
       "title": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
       "link": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/"
-    },
-    {
-      "name": "Biogen",
-      "mentions": 1,
-      "buckets": [
-        "Everything else"
-      ],
-      "title": "Biogen reports mixed outcomes from trials of lupus drug",
-      "link": "https://www.statnews.com/2026/12/03/biogen-lupus-drug-litifilimab-trial-mixed-results/?utm_campaign=rss"
     },
     {
       "name": "Boehringer Ingelheim",
@@ -1183,6 +1193,15 @@
       ],
       "title": "Merck's sac-TMT trial win; Rani offers up to $1.4B to license Innovent antibody",
       "link": "https://endpoints.news/mercks-sac-tmt-trial-win-rani-offers-up-to-1-4b-to-license-innovent-antibody/"
+    },
+    {
+      "name": "Novartis",
+      "mentions": 1,
+      "buckets": [
+        "Funding & IPOs"
+      ],
+      "title": "Priothera gets $90M for leukemia candidate shelved by Novartis",
+      "link": "https://endpoints.news/priothera-gets-90m-for-leukemia-candidate-shelved-by-novartis/"
     }
   ],
   "phases": [
@@ -1362,15 +1381,15 @@
     },
     {
       "date": "2026-12-11",
-      "stories": 58,
+      "stories": 59,
       "buckets": {
-        "other": 24,
+        "other": 23,
         "readout": 8,
         "deal": 8,
         "regulatory": 6,
-        "funding": 4,
+        "funding": 5,
         "setback": 4,
-        "people": 2,
+        "people": 3,
         "science": 2
       }
     }

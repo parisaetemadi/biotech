@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T06:08:58.553Z",
+  "generatedAt": "2026-12-11T09:50:33.829Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -9,6 +9,12 @@
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "Priothera gets $90M for leukemia candidate shelved by Novartis",
+          "link": "https://endpoints.news/priothera-gets-90m-for-leukemia-candidate-shelved-by-novartis/",
+          "pubDate": "2026-12-11T08:00:08.000Z",
+          "description": "A Dublin-based biotech has raised another $90 million to advance a blood cancer drug that was put on the back burner by Novartis. Priothera launched about six years ago with $35.5 ..."
+        },
         {
           "title": "FDA tech chief eyes more postmarket oversight for gen AI-powered medical devices",
           "link": "https://endpoints.news/fda-tech-chief-eyes-more-postmarket-oversight-for-gen-ai-powered-medical-devices/",
@@ -92,18 +98,18 @@
           "link": "https://endpoints.news/sobi-bets-up-to-4-4b-on-chinas-ribo-sirna-partner-to-boehringer-madrigal/",
           "pubDate": "2026-12-09T18:32:37.000Z",
           "description": "Sobi is turning to a popular siRNA biotech in Suzhou, China, for a broad development spree in cardiometabolic diseases, nephrology and hematology. The Swedish drugmaker is paying $100 million upfront to its new partner Ribo ..."
-        },
-        {
-          "title": "Six takeaways from Belén Garijo’s pipeline cuts and reorganization at Sanofi",
-          "link": "https://endpoints.news/six-takeaways-from-belen-garijos-sanofi-pipeline-cuts-and-reorganization/",
-          "pubDate": "2026-12-09T18:05:29.000Z",
-          "description": "Belén Garijo is far from sentimental about the Sanofi she inherited in May, when she took over as CEO. Wednesday’s strategy update included a decisive retreat from oncology and non-rare neurology, eliminating ..."
         }
       ]
     },
     "statnews": {
       "name": "STAT News (Biotech)",
       "items": [
+        {
+          "title": "STAT+: Average health care CEO pay jumps 19% as execs take home a collective $4.3 billion",
+          "link": "https://www.statnews.com/2026/12/11/health-care-affordability-ceo-compensation-tops-4-billion-dollars/?utm_campaign=rss",
+          "pubDate": "2026-12-11T09:30:00.000Z",
+          "description": "Health care execs are reaping massive personal fortunes — six took home more than $100 million."
+        },
         {
           "title": "STAT+: Biotech’s year of magical thinking held paradoxes and volatility",
           "link": "https://www.statnews.com/2026/12/10/biotechs-year-of-magical-thinking-held-paradoxes-and-volatility/?utm_campaign=rss",
@@ -187,12 +193,6 @@
           "link": "https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/?utm_campaign=rss",
           "pubDate": "2026-12-03T13:15:43.000Z",
           "description": "GSK said that it had started a Phase 3 study testing whether its blockbuster shingles vaccine Shingrix can also reduce the risk of heart attack and stroke."
-        },
-        {
-          "title": "STAT+: Biogen reports mixed outcomes from trials of lupus drug",
-          "link": "https://www.statnews.com/2026/12/03/biogen-lupus-drug-litifilimab-trial-mixed-results/?utm_campaign=rss",
-          "pubDate": "2026-12-03T11:55:00.000Z",
-          "description": "Biogen reported mixed outcomes from late-stage clinical trials evaluating an experimental immunology drug seen as an important growth driver."
         }
       ]
     },
