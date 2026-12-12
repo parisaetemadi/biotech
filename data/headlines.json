@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:07:55.530Z",
+  "generatedAt": "2026-12-12T10:15:01.988Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -105,6 +105,12 @@
       "name": "STAT News (Biotech)",
       "items": [
         {
+          "title": "STAT+: Myeloma researchers are grappling with a word that once felt unreachable: cure",
+          "link": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/?utm_campaign=rss",
+          "pubDate": "2026-12-12T09:30:00.000Z",
+          "description": "Experts in multiple myeloma say a new definition of \"cure\" is \"something we had all been wishing, dreaming, hoping about.\""
+        },
+        {
           "title": "STAT+: NIH to study Ozempic as long Covid treatment",
           "link": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/?utm_campaign=rss",
           "pubDate": "2026-12-11T18:36:08.000Z",
@@ -187,12 +193,6 @@
           "link": "https://www.statnews.com/2026/12/08/biotech-news-cytokinetics-expands-reach-of-heart-drug/?utm_campaign=rss",
           "pubDate": "2026-12-08T14:42:15.000Z",
           "description": "Cytokinetics announced a new partnership with Medison aimed at expanding sales of its heart drug Myqorzo beyond the U.S., Europe, China, and Japan."
-        },
-        {
-          "title": "STAT+: Eli Lilly to advance monthly obesity drug to late-stage trials",
-          "link": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/?utm_campaign=rss",
-          "pubDate": "2026-12-07T19:44:35.000Z",
-          "description": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing new obesity treatments that have longer-lasting effects."
         }
       ]
     },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:07:56.228Z",
+  "generatedAt": "2026-12-12T10:15:02.787Z",
   "date": "2026-12-12",
   "counts": {
     "headlines": 62,
@@ -9,14 +9,14 @@
   },
   "window": {
     "from": "2026-11-27T15:27:59.000Z",
-    "to": "2026-12-11T20:09:57.000Z"
+    "to": "2026-12-12T09:30:00.000Z"
   },
   "buckets": [
     {
       "id": "other",
       "label": "Everything else",
-      "count": 20,
-      "share": 34
+      "count": 21,
+      "share": 36
     },
     {
       "id": "deal",
@@ -25,14 +25,14 @@
       "share": 19
     },
     {
-      "id": "readout",
-      "label": "Trial data",
-      "count": 7,
-      "share": 12
-    },
-    {
       "id": "regulatory",
       "label": "Regulatory",
+      "count": 6,
+      "share": 10
+    },
+    {
+      "id": "readout",
+      "label": "Trial data",
       "count": 6,
       "share": 10
     },
@@ -693,26 +693,6 @@
       "score": 5
     },
     {
-      "title": "Eli Lilly to advance monthly obesity drug to late-stage trials",
-      "link": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/?utm_campaign=rss",
-      "pubDate": "2026-12-07T19:44:35.000Z",
-      "summary": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing new obesity treatments that have longer-lasting effects.",
-      "source": "STAT News (Biotech)",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Eli Lilly"
-      ],
-      "outlets": [
-        "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "BioNTech’s deal with founders’ new startup falls apart",
       "link": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss",
       "pubDate": "2026-12-11T15:39:10.000Z",
@@ -845,6 +825,24 @@
       ],
       "merged": [],
       "score": 4
+    },
+    {
+      "title": "Myeloma researchers are grappling with a word that once felt unreachable: cure",
+      "link": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/?utm_campaign=rss",
+      "pubDate": "2026-12-12T09:30:00.000Z",
+      "summary": "Experts in multiple myeloma say a new definition of \"cure\" is \"something we had all been wishing, dreaming, hoping…",
+      "source": "STAT News (Biotech)",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "STAT News (Biotech)"
+      ],
+      "merged": [],
+      "score": 3
     },
     {
       "title": "Takeda outlines ambitions to maintain leadership in orexin space",
@@ -1116,16 +1114,6 @@
       "link": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/"
     },
     {
-      "name": "Eli Lilly",
-      "mentions": 2,
-      "buckets": [
-        "Trial data",
-        "Everything else"
-      ],
-      "title": "Eli Lilly to advance monthly obesity drug to late-stage trials",
-      "link": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/?utm_campaign=rss"
-    },
-    {
       "name": "Merck",
       "mentions": 2,
       "buckets": [
@@ -1200,6 +1188,15 @@
       ],
       "title": "FDA delays Corcept's review; AstraZeneca details Phase 3 miss in breast cancer",
       "link": "https://endpoints.news/fda-delays-corcepts-review-astrazeneca-details-phase-3-miss-in-breast-cancer/"
+    },
+    {
+      "name": "Eli Lilly",
+      "mentions": 1,
+      "buckets": [
+        "Everything else"
+      ],
+      "title": "Why investors are embracing Lilly's biotech buying spree",
+      "link": "https://endpoints.news/why-investors-are-embracing-lillys-biotech-buying-spree/"
     },
     {
       "name": "GSK",
@@ -1404,10 +1401,10 @@
       "date": "2026-12-12",
       "stories": 58,
       "buckets": {
-        "other": 20,
+        "other": 21,
         "deal": 11,
-        "readout": 7,
         "regulatory": 6,
+        "readout": 6,
         "funding": 4,
         "setback": 4,
         "people": 4,
