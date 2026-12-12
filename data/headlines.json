@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T10:15:01.988Z",
+  "generatedAt": "2026-12-12T20:45:11.197Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -9,6 +9,24 @@
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "#ASH26: J&J touts Talvey, Tecvayli combination data in earlier-line multiple myeloma",
+          "link": "https://endpoints.news/ash26-jj-touts-talvey-tecvayli-combination-data-in-earlier-line-multiple-myeloma/",
+          "pubDate": "2026-12-12T15:20:36.000Z",
+          "description": "NEW ORLEANS – Johnson & Johnson says that its bispecific T cell engagers Talvey and Tecvayli are strong options for two groups of patients with earlier-line multiple myeloma, continuing the company’s winning streak in the ..."
+        },
+        {
+          "title": "#ASH26: BeOne outlines Phase 3 win for Brukinsa in mantle cell lymphoma",
+          "link": "https://endpoints.news/ash26-beone-outlines-phase-3-win-for-brukinsa-in-mantle-cell-lymphoma/",
+          "pubDate": "2026-12-12T13:01:23.000Z",
+          "description": "BeOne Medicines detailed its Phase 3 win for a new Brukinsa combination on Saturday as the company gears up for another potential approval in patients not eligible for a stem cell transplant. In the first-line ..."
+        },
+        {
+          "title": "Sanofi's shakeup; Lilly's patent cliff plans; and more",
+          "link": "https://endpoints.news/sanofis-shakeup-lillys-patent-cliff-plans-and-more/",
+          "pubDate": "2026-12-12T11:00:38.000Z",
+          "description": "Welcome back to another edition of Endpoints Weekly! We're fast approaching the new year but that doesn't mean the news is slowing down. Make sure to keep it locked in at Endpoints for all the ..."
+        },
         {
           "title": "Takeda outlines ambitions to maintain leadership in orexin space",
           "link": "https://endpoints.news/takeda-outlines-ambitions-to-maintain-leadership-in-orexin-space/",
@@ -80,30 +98,18 @@
           "link": "https://endpoints.news/why-investors-are-embracing-lillys-biotech-buying-spree/",
           "pubDate": "2026-12-10T18:46:45.000Z",
           "description": "Eli Lilly’s unprecedented biotech buying spree has the backing of shareholders, who see the company’s extraordinary financial strength as an opportunity to take scientific risks that many of its peers cannot afford. The"
-        },
-        {
-          "title": "Merck's sac-TMT trial win; Rani offers up to $1.4B to license Innovent antibody",
-          "link": "https://endpoints.news/mercks-sac-tmt-trial-win-rani-offers-up-to-1-4b-to-license-innovent-antibody/",
-          "pubDate": "2026-12-10T17:13:43.000Z",
-          "description": "Plus news about Kiniksa Pharmaceuticals, AC Immune, ImageneBio, MBX Biosciences, Dianthus Therapeutics and ProKidney. Merck’s sac-TMT gets another Phase 3 win in China: In patients with triple-negative breast cancer who hadn’t received any previous ..."
-        },
-        {
-          "title": "Vanda says no to Bausch Health’s M&A offer",
-          "link": "https://endpoints.news/vanda-says-no-to-bausch-healths-ma-offer/",
-          "pubDate": "2026-12-10T16:45:07.000Z",
-          "description": "Bausch Health wants to acquire Vanda Pharmaceuticals, but the DC drugmaker does not want to be bought. At least not for the price Bausch is offering. Bausch Health revealed Thursday morning ..."
-        },
-        {
-          "title": "Neumora, Aligos, Alumis and Voyager shrink ambitions, with some laying off staff",
-          "link": "https://endpoints.news/neumora-aligos-alumis-and-voyager-shrink-ambitions-with-some-laying-off-staff/",
-          "pubDate": "2026-12-10T16:05:20.000Z",
-          "description": "Neumora, once referred to as the \"Really Big Neuroscience Company,\" is quite small now. On Thursday, it announced plans to lay off 66% of its staff to go all in on an NLRP3 prospect that ..."
         }
       ]
     },
     "statnews": {
       "name": "STAT News (Biotech)",
       "items": [
+        {
+          "title": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
+          "link": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss",
+          "pubDate": "2026-12-12T15:00:00.000Z",
+          "description": "A one-time therapy from Beam Therapeutics that uses CRISPR gene editing eliminated episodes of severe pain in people with sickle cell disease in a key study."
+        },
         {
           "title": "STAT+: Myeloma researchers are grappling with a word that once felt unreachable: cure",
           "link": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/?utm_campaign=rss",
@@ -187,12 +193,6 @@
           "link": "https://www.statnews.com/2026/12/08/treeline-biosciences-cancer-biotech-merger-interview/?utm_campaign=rss",
           "pubDate": "2026-12-08T14:52:59.000Z",
           "description": "For years, Treeline Biosciences has been biotech’s silent startup. Now its co-founders have plenty to say."
-        },
-        {
-          "title": "STAT+: Cytokinetics expands reach of heart drug with international marketing pact",
-          "link": "https://www.statnews.com/2026/12/08/biotech-news-cytokinetics-expands-reach-of-heart-drug/?utm_campaign=rss",
-          "pubDate": "2026-12-08T14:42:15.000Z",
-          "description": "Cytokinetics announced a new partnership with Medison aimed at expanding sales of its heart drug Myqorzo beyond the U.S., Europe, China, and Japan."
         }
       ]
     },
@@ -265,6 +265,12 @@
       "name": "GEN",
       "items": [
         {
+          "title": "Red Wave: New Study Shows Blood Exchange Benefits Adults with Sickle Cell Disease",
+          "link": "https://www.genengnews.com/topics/genome-editing/red-wave-new-study-shows-blood-exchange-benefits-adults-with-sickle-cell-disease/",
+          "pubDate": "2026-12-12T15:00:05.000Z",
+          "description": "About one-third of adults with SCD develop pulmonary hypertension, chronic kidney disease, or both, which puts them at higher risk of hospitalization and death. Led by investigators at the University of Maryland School of Medicine, the study reports a 34% reduction in hospitalizations, deaths, and emergency care among seriously ill SCD adults with lung conditions or kidney disease. The post Red Wa"
+        },
+        {
           "title": "Parkinson’s-Related Protein Changes Linked to Early Cognitive Decline and Potential Drug Targets",
           "link": "https://www.genengnews.com/topics/translational-medicine/parkinsons-related-protein-changes-linked-to-early-cognitive-decline-and-potential-drug-targets/",
           "pubDate": "2026-12-11T16:51:15.000Z",
@@ -317,18 +323,18 @@
           "link": "https://www.genengnews.com/topics/translational-medicine/smsr-microscopy-pushing-the-limits-of-what-is-seen-and-measured/",
           "pubDate": "2026-12-10T16:30:36.000Z",
           "description": "Single-molecule super-resolution microscopy reached the sub-nanometer scale, enabling visuals and live-cell measurements. The post SMSR Microscopy Pushing the Limits of What Is Seen… and Measured appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "AI Drug Discovery Faces Its Reality Check",
-          "link": "https://www.genengnews.com/topics/artificial-intelligence/ai-drug-discovery-faces-its-reality-check/",
-          "pubDate": "2026-12-10T16:01:46.000Z",
-          "description": "From generative molecular design to clinical development, companies are discovering where artificial intelligence delivers—and where biology still sets the rules. The post AI Drug Discovery Faces Its Reality Check appeared first on GEN - Genetic Engineering and Biotechnology News."
         }
       ]
     },
     "labiotech": {
       "name": "Labiotech",
       "items": [
+        {
+          "title": "SABCS 2026: trends and highlights of breast cancer research",
+          "link": "https://www.labiotech.eu/trends-news/sabcs-2026-trends-and-highlights-breast-cancer-research/",
+          "pubDate": "2026-12-11T14:00:00.000Z",
+          "description": "The big themes at SABCS 2026 were de-escalating treatment without compromising efficacy, integrating AI and targeted therapies in the clinic. The post SABCS 2026: trends and highlights of breast cancer research appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or o"
+        },
         {
           "title": "AI drug discovery: What works, what doesn’t, and what’s next",
           "link": "https://www.labiotech.eu/podcast/ai-drug-discovery-what-works-what-doesnt-and-whats-next/",
@@ -394,12 +400,6 @@
           "link": "https://www.labiotech.eu/in-depth/epigenetic-modulation/",
           "pubDate": "2026-11-30T14:04:27.000Z",
           "description": "From menin to PRMT5 and EZH2 inhibitors, explore how drugmakers are targeting epigenetic modulation to treat blood cancers and solid tumors. The post The next wave of epigenetic drug development in oncology appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner"
-        },
-        {
-          "title": "The challenge of implementing European innovation in healthcare: AI, women’s health, and funding at EIT Health 2026",
-          "link": "https://www.labiotech.eu/trends-news/eit-health-summit-2026-ai-funding-womens-health/",
-          "pubDate": "2026-11-27T15:27:59.000Z",
-          "description": "At the EIT Health Summit in Madrid, Spain, conversations around AI, funding, and collaboration took priority. The post The challenge of implementing European innovation in healthcare: AI, women’s health, and funding at EIT Health 2026 appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from thi"
         }
       ]
     }

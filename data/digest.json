@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T10:15:02.787Z",
+  "generatedAt": "2026-12-12T20:45:12.174Z",
   "date": "2026-12-12",
   "counts": {
     "headlines": 62,
@@ -8,43 +8,43 @@
     "multiOutlet": 2
   },
   "window": {
-    "from": "2026-11-27T15:27:59.000Z",
-    "to": "2026-12-12T09:30:00.000Z"
+    "from": "2026-11-30T14:04:27.000Z",
+    "to": "2026-12-12T15:20:36.000Z"
   },
   "buckets": [
     {
       "id": "other",
       "label": "Everything else",
-      "count": 21,
-      "share": 36
-    },
-    {
-      "id": "deal",
-      "label": "Deals & M&A",
-      "count": 11,
-      "share": 19
-    },
-    {
-      "id": "regulatory",
-      "label": "Regulatory",
-      "count": 6,
-      "share": 10
+      "count": 20,
+      "share": 34
     },
     {
       "id": "readout",
       "label": "Trial data",
-      "count": 6,
-      "share": 10
+      "count": 8,
+      "share": 14
     },
     {
-      "id": "funding",
-      "label": "Funding & IPOs",
-      "count": 4,
-      "share": 7
+      "id": "deal",
+      "label": "Deals & M&A",
+      "count": 8,
+      "share": 14
+    },
+    {
+      "id": "regulatory",
+      "label": "Regulatory",
+      "count": 7,
+      "share": 12
     },
     {
       "id": "setback",
       "label": "Cuts & setbacks",
+      "count": 5,
+      "share": 9
+    },
+    {
+      "id": "funding",
+      "label": "Funding & IPOs",
       "count": 4,
       "share": 7
     },
@@ -131,34 +131,6 @@
       "score": 8
     },
     {
-      "title": "Merck's sac-TMT trial win; Rani offers up to $1.4B to license Innovent antibody",
-      "link": "https://endpoints.news/mercks-sac-tmt-trial-win-rani-offers-up-to-1-4b-to-license-innovent-antibody/",
-      "pubDate": "2026-12-10T17:13:43.000Z",
-      "summary": "Plus news about Kiniksa Pharmaceuticals, AC Immune, ImageneBio, MBX Biosciences, Dianthus Therapeutics and ProKidney. Merck’s sac-TMT gets another Phase 3 win in China: In patients with triple-negative breast cancer who hadn’t received any previous ...",
-      "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": {
-        "raw": "$1.4B",
-        "currency": "$",
-        "usdM": 1400
-      },
-      "titleMoney": {
-        "raw": "$1.4B",
-        "currency": "$",
-        "usdM": 1400
-      },
-      "phase": "Phase 3",
-      "companies": [
-        "Merck"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 7
-    },
-    {
       "title": "Epicrispr, an epigenetics company, to go public via SPAC deal",
       "link": "https://www.biopharmadive.com/news/epicrispr-spac-deal-rainier-epigenetic-muscular-dystrophy/877067/",
       "pubDate": "2026-12-11T16:32:00.000Z",
@@ -200,6 +172,31 @@
       ],
       "outlets": [
         "BioPharma Dive"
+      ],
+      "merged": [],
+      "score": 6
+    },
+    {
+      "title": "Top biotech deals in November 2026",
+      "link": "https://www.labiotech.eu/trends-news/biotech-deals-november-2026/",
+      "pubDate": "2026-12-04T14:00:00.000Z",
+      "summary": "November saw fewer deals in the biotech space but also the priciest pharma acquisition, Sanofi’s $41 billion takeover of Insmed. The post Top biotech deals in November 2026 appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu.",
+      "source": "Labiotech",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$41 billion",
+        "currency": "$",
+        "usdM": 41000
+      },
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Insmed",
+        "Sanofi"
+      ],
+      "outlets": [
+        "Labiotech"
       ],
       "merged": [],
       "score": 6
@@ -275,34 +272,6 @@
       "score": 8
     },
     {
-      "title": "Merck's sac-TMT trial win; Rani offers up to $1.4B to license Innovent antibody",
-      "link": "https://endpoints.news/mercks-sac-tmt-trial-win-rani-offers-up-to-1-4b-to-license-innovent-antibody/",
-      "pubDate": "2026-12-10T17:13:43.000Z",
-      "summary": "Plus news about Kiniksa Pharmaceuticals, AC Immune, ImageneBio, MBX Biosciences, Dianthus Therapeutics and ProKidney. Merck’s sac-TMT gets another Phase 3 win in China: In patients with triple-negative breast cancer who hadn’t received any previous ...",
-      "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": {
-        "raw": "$1.4B",
-        "currency": "$",
-        "usdM": 1400
-      },
-      "titleMoney": {
-        "raw": "$1.4B",
-        "currency": "$",
-        "usdM": 1400
-      },
-      "phase": "Phase 3",
-      "companies": [
-        "Merck"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 7
-    },
-    {
       "title": "Epicrispr, an epigenetics company, to go public via SPAC deal",
       "link": "https://www.biopharmadive.com/news/epicrispr-spac-deal-rainier-epigenetic-muscular-dystrophy/877067/",
       "pubDate": "2026-12-11T16:32:00.000Z",
@@ -372,6 +341,82 @@
       ],
       "merged": [],
       "score": 6
+    },
+    {
+      "title": "#ASH26: J&J touts Talvey, Tecvayli combination data in earlier-line multiple myeloma",
+      "link": "https://endpoints.news/ash26-jj-touts-talvey-tecvayli-combination-data-in-earlier-line-multiple-myeloma/",
+      "pubDate": "2026-12-12T15:20:36.000Z",
+      "summary": "NEW ORLEANS – Johnson & Johnson says that its bispecific T cell engagers Talvey and Tecvayli are strong options for two groups of patients with earlier-line multiple myeloma, continuing the company’s winning streak in the ...",
+      "source": "Endpoints News",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Johnson & Johnson"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Red Wave: New Study Shows Blood Exchange Benefits Adults with Sickle Cell Disease",
+      "link": "https://www.genengnews.com/topics/genome-editing/red-wave-new-study-shows-blood-exchange-benefits-adults-with-sickle-cell-disease/",
+      "pubDate": "2026-12-12T15:00:05.000Z",
+      "summary": "About one-third of adults with SCD develop pulmonary hypertension, chronic kidney disease, or both, which puts them at higher risk of hospitalization and death.",
+      "source": "GEN",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
+      "link": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss",
+      "pubDate": "2026-12-12T15:00:00.000Z",
+      "summary": "A one-time therapy from Beam Therapeutics that uses CRISPR gene editing eliminated episodes of severe pain in people with sickle cell disease in a key study.",
+      "source": "STAT News (Biotech)",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Beam"
+      ],
+      "outlets": [
+        "STAT News (Biotech)"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "#ASH26: BeOne outlines Phase 3 win for Brukinsa in mantle cell lymphoma",
+      "link": "https://endpoints.news/ash26-beone-outlines-phase-3-win-for-brukinsa-in-mantle-cell-lymphoma/",
+      "pubDate": "2026-12-12T13:01:23.000Z",
+      "summary": "BeOne Medicines detailed its Phase 3 win for a new Brukinsa combination on Saturday as the company gears up for another potential approval in patients not eligible for a stem cell transplant.",
+      "source": "Endpoints News",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": "Phase 3",
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
     },
     {
       "title": "EU committee recommends against authorization for Merck KGaA drug",
@@ -731,24 +776,6 @@
       "score": 4
     },
     {
-      "title": "Vanda says no to Bausch Health’s M&A offer",
-      "link": "https://endpoints.news/vanda-says-no-to-bausch-healths-ma-offer/",
-      "pubDate": "2026-12-10T16:45:07.000Z",
-      "summary": "Bausch Health wants to acquire Vanda Pharmaceuticals, but the DC drugmaker does not want to be bought. At least not for the price Bausch is offering. Bausch Health revealed Thursday morning ...",
-      "source": "Endpoints News",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 4
-    },
-    {
       "title": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
       "link": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/",
       "pubDate": "2026-12-10T13:52:00.000Z",
@@ -789,42 +816,25 @@
       "score": 4
     },
     {
-      "title": "Cytokinetics expands reach of heart drug with international marketing pact",
-      "link": "https://www.statnews.com/2026/12/08/biotech-news-cytokinetics-expands-reach-of-heart-drug/?utm_campaign=rss",
-      "pubDate": "2026-12-08T14:42:15.000Z",
-      "summary": "Cytokinetics announced a new partnership with Medison aimed at expanding sales of its heart drug Myqorzo beyond the U.S., Europe, China, and Japan.",
-      "source": "STAT News (Biotech)",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
+      "title": "Sanofi's shakeup; Lilly's patent cliff plans; and more",
+      "link": "https://endpoints.news/sanofis-shakeup-lillys-patent-cliff-plans-and-more/",
+      "pubDate": "2026-12-12T11:00:38.000Z",
+      "summary": "Welcome back to another edition of Endpoints Weekly! We're fast approaching the new year but that doesn't mean the news is slowing down. Make sure to keep it locked in at Endpoints for all the ...",
+      "source": "Endpoints News",
+      "bucket": "setback",
+      "bucketLabel": "Cuts & setbacks",
       "money": null,
       "titleMoney": null,
       "phase": null,
       "companies": [
-        "Cytokinetics"
+        "Lilly",
+        "Sanofi"
       ],
       "outlets": [
-        "STAT News (Biotech)"
+        "Endpoints News"
       ],
       "merged": [],
-      "score": 4
-    },
-    {
-      "title": "The challenge of implementing European innovation in healthcare: AI, women’s health, and funding at EIT Health 2026",
-      "link": "https://www.labiotech.eu/trends-news/eit-health-summit-2026-ai-funding-womens-health/",
-      "pubDate": "2026-11-27T15:27:59.000Z",
-      "summary": "At the EIT Health Summit in Madrid, Spain, conversations around AI, funding, and collaboration took priority.",
-      "source": "Labiotech",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Labiotech"
-      ],
-      "merged": [],
-      "score": 4
+      "score": 3
     },
     {
       "title": "Myeloma researchers are grappling with a word that once felt unreachable: cure",
@@ -929,6 +939,24 @@
       "score": 3
     },
     {
+      "title": "SABCS 2026: trends and highlights of breast cancer research",
+      "link": "https://www.labiotech.eu/trends-news/sabcs-2026-trends-and-highlights-breast-cancer-research/",
+      "pubDate": "2026-12-11T14:00:00.000Z",
+      "summary": "The big themes at SABCS 2026 were de-escalating treatment without compromising efficacy, integrating AI and targeted therapies in the clinic.",
+      "source": "Labiotech",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Labiotech"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
       "title": "Emil Kakkis takes a final bow at Ultragenyx; Zealand Pharma, Alumis CMOs to step down",
       "link": "https://endpoints.news/emil-kakkis-takes-a-final-bow-at-ultragenyx-zealand-pharma-alumis-cmos-to-step-down/",
       "pubDate": "2026-12-11T12:00:53.000Z",
@@ -1022,42 +1050,6 @@
       ],
       "merged": [],
       "score": 3
-    },
-    {
-      "title": "Epigenomics Hits the Mark",
-      "link": "https://www.genengnews.com/topics/genome-editing/epigenomics-hits-the-mark/",
-      "pubDate": "2026-12-10T18:08:10.000Z",
-      "summary": "Next-generation epigenomics therapies are beginning to traverse through clinical trials, opening up treatment opportunities for more diseases. The post Epigenomics Hits the Mark appeared first on GEN - Genetic Engineering and Biotechnology News.",
-      "source": "GEN",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "GEN"
-      ],
-      "merged": [],
-      "score": 3
-    },
-    {
-      "title": "Skin Atlas Maps Out Potential Strategies vs. Eczema, Psoriasis",
-      "link": "https://www.genengnews.com/topics/translational-medicine/skin-atlas-maps-out-potential-strategies-vs-eczema-psoriasis/",
-      "pubDate": "2026-12-10T17:03:42.000Z",
-      "summary": "Researchers created a high-definition molecular map of human skin, revealing immune niches that are invisible under a microscope and that may harbor cells driving the reoccurrence of psoriasis and eczema, potentially pointing to therapeutic strategies.",
-      "source": "GEN",
-      "bucket": "science",
-      "bucketLabel": "Science & tools",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "GEN"
-      ],
-      "merged": [],
-      "score": 3
     }
   ],
   "deals": [
@@ -1095,6 +1087,16 @@
   ],
   "companies": [
     {
+      "name": "Sanofi",
+      "mentions": 3,
+      "buckets": [
+        "Deals & M&A",
+        "Cuts & setbacks"
+      ],
+      "title": "Top biotech deals in November 2026",
+      "link": "https://www.labiotech.eu/trends-news/biotech-deals-november-2026/"
+    },
+    {
       "name": "BioNTech",
       "mentions": 2,
       "buckets": [
@@ -1105,25 +1107,6 @@
       "link": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss"
     },
     {
-      "name": "Cytokinetics",
-      "mentions": 2,
-      "buckets": [
-        "Deals & M&A"
-      ],
-      "title": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
-      "link": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/"
-    },
-    {
-      "name": "Merck",
-      "mentions": 2,
-      "buckets": [
-        "Trial data",
-        "Regulatory"
-      ],
-      "title": "Merck's sac-TMT trial win; Rani offers up to $1.4B to license Innovent antibody",
-      "link": "https://endpoints.news/mercks-sac-tmt-trial-win-rani-offers-up-to-1-4b-to-license-innovent-antibody/"
-    },
-    {
       "name": "Novo Nordisk",
       "mentions": 2,
       "buckets": [
@@ -1132,16 +1115,6 @@
       ],
       "title": "NIH to study Ozempic as long Covid treatment",
       "link": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/?utm_campaign=rss"
-    },
-    {
-      "name": "Sanofi",
-      "mentions": 2,
-      "buckets": [
-        "Deals & M&A",
-        "Cuts & setbacks"
-      ],
-      "title": "Top biotech deals in November 2026",
-      "link": "https://www.labiotech.eu/trends-news/biotech-deals-november-2026/"
     },
     {
       "name": "Vertex",
@@ -1172,6 +1145,15 @@
       "link": "https://endpoints.news/fda-delays-corcepts-review-astrazeneca-details-phase-3-miss-in-breast-cancer/"
     },
     {
+      "name": "Beam",
+      "mentions": 1,
+      "buckets": [
+        "Trial data"
+      ],
+      "title": "Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
+      "link": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss"
+    },
+    {
       "name": "Boehringer Ingelheim",
       "mentions": 1,
       "buckets": [
@@ -1188,6 +1170,15 @@
       ],
       "title": "FDA delays Corcept's review; AstraZeneca details Phase 3 miss in breast cancer",
       "link": "https://endpoints.news/fda-delays-corcepts-review-astrazeneca-details-phase-3-miss-in-breast-cancer/"
+    },
+    {
+      "name": "Cytokinetics",
+      "mentions": 1,
+      "buckets": [
+        "Deals & M&A"
+      ],
+      "title": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
+      "link": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/"
     },
     {
       "name": "Eli Lilly",
@@ -1401,12 +1392,12 @@
       "date": "2026-12-12",
       "stories": 58,
       "buckets": {
-        "other": 21,
-        "deal": 11,
-        "regulatory": 6,
-        "readout": 6,
+        "other": 20,
+        "readout": 8,
+        "deal": 8,
+        "regulatory": 7,
+        "setback": 5,
         "funding": 4,
-        "setback": 4,
         "people": 4,
         "science": 2
       }
