@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-13T08:06:47.062Z",
+  "generatedAt": "2026-12-13T19:57:24.513Z",
   "date": "2026-12-13",
   "counts": {
     "headlines": 62,
-    "stories": 57,
+    "stories": 56,
     "sources": 6,
     "multiOutlet": 2
   },
   "window": {
     "from": "2026-11-30T14:04:27.000Z",
-    "to": "2026-12-12T22:49:42.000Z"
+    "to": "2026-12-13T17:40:09.000Z"
   },
   "buckets": [
     {
       "id": "other",
       "label": "Everything else",
-      "count": 19,
-      "share": 33
+      "count": 18,
+      "share": 32
     },
     {
       "id": "readout",
@@ -34,7 +34,7 @@
       "id": "regulatory",
       "label": "Regulatory",
       "count": 7,
-      "share": 12
+      "share": 13
     },
     {
       "id": "setback",
@@ -343,6 +343,33 @@
       "score": 6
     },
     {
+      "title": "#ASH26: Pfizer chases J&J with Phase 3 Elrexfio wins in earlier-line multiple myeloma",
+      "link": "https://endpoints.news/ash26-pfizer-chases-jj-with-phase-3-elrexfio-wins-in-earlier-line-multiple-myeloma/",
+      "pubDate": "2026-12-13T17:40:09.000Z",
+      "summary": "NEW ORLEANS — Johnson & Johnson says that its bispecific T cell engagers Talvey and Tecvayli are strong options for two groups of patients with earlier-line multiple myeloma, continuing the company’s winning streak in the ...",
+      "source": "Endpoints News",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": "Phase 3",
+      "companies": [
+        "Johnson & Johnson",
+        "Pfizer"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [
+        {
+          "title": "#ASH26: J&J touts Talvey, Tecvayli combination data in earlier-line multiple myeloma",
+          "link": "https://endpoints.news/ash26-jj-touts-talvey-tecvayli-combination-data-in-earlier-line-multiple-myeloma/",
+          "source": "Endpoints News"
+        }
+      ],
+      "score": 5
+    },
+    {
       "title": "At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
       "link": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss",
       "pubDate": "2026-12-12T22:49:42.000Z",
@@ -366,26 +393,6 @@
           "source": "STAT News (Biotech)"
         }
       ],
-      "score": 5
-    },
-    {
-      "title": "#ASH26: J&J touts Talvey, Tecvayli combination data in earlier-line multiple myeloma",
-      "link": "https://endpoints.news/ash26-jj-touts-talvey-tecvayli-combination-data-in-earlier-line-multiple-myeloma/",
-      "pubDate": "2026-12-12T15:20:36.000Z",
-      "summary": "NEW ORLEANS – Johnson & Johnson says that its bispecific T cell engagers Talvey and Tecvayli are strong options for two groups of patients with earlier-line multiple myeloma, continuing the company’s winning streak in the ...",
-      "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Johnson & Johnson"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
       "score": 5
     },
     {
@@ -718,32 +725,6 @@
       "score": 5
     },
     {
-      "title": "How a MAHA nonprofit got $1 million from the rural hospital fund",
-      "link": "https://www.statnews.com/2026/12/08/congress-deal-to-avoid-shutdown-maha-nonprofit-dc-diagnosis/?utm_campaign=rss",
-      "pubDate": "2026-12-08T17:08:59.000Z",
-      "summary": "Congress is racing to avoid a shutdown, and how a little-known MAHA nonprofit got a piece of the rural health fund.",
-      "source": "STAT News (Biotech)",
-      "bucket": "setback",
-      "bucketLabel": "Cuts & setbacks",
-      "money": {
-        "raw": "$1 million",
-        "currency": "$",
-        "usdM": 1
-      },
-      "titleMoney": {
-        "raw": "$1 million",
-        "currency": "$",
-        "usdM": 1
-      },
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "BioNTech’s deal with founders’ new startup falls apart",
       "link": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss",
       "pubDate": "2026-12-11T15:39:10.000Z",
@@ -820,6 +801,24 @@
       ],
       "merged": [],
       "score": 4
+    },
+    {
+      "title": "Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
+      "link": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss",
+      "pubDate": "2026-12-13T12:00:00.000Z",
+      "summary": "Data reported at ASH show fewer cases of severe graft vs. host disease in blood cell transplant patients who swallowed fecal microbiota capsules for a week.",
+      "source": "STAT News (Biotech)",
+      "bucket": "setback",
+      "bucketLabel": "Cuts & setbacks",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "STAT News (Biotech)"
+      ],
+      "merged": [],
+      "score": 3
     },
     {
       "title": "Sanofi's shakeup; Lilly's patent cliff plans; and more",
@@ -1020,26 +1019,6 @@
       "score": 3
     },
     {
-      "title": "Why investors are embracing Lilly's biotech buying spree",
-      "link": "https://endpoints.news/why-investors-are-embracing-lillys-biotech-buying-spree/",
-      "pubDate": "2026-12-10T18:46:45.000Z",
-      "summary": "Eli Lilly’s unprecedented biotech buying spree has the backing of shareholders, who see the company’s extraordinary financial strength as an opportunity to take scientific risks that many of its peers cannot afford.",
-      "source": "Endpoints News",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Eli Lilly"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 3
-    },
-    {
       "title": "Top 50 NIH Funded Institutions of FY 2026",
       "link": "https://www.genengnews.com/industry-news/top-50-nih-funded-institutions-of-fy-2026/",
       "pubDate": "2026-12-10T18:42:27.000Z",
@@ -1047,6 +1026,24 @@
       "source": "GEN",
       "bucket": "funding",
       "bucketLabel": "Funding & IPOs",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "Epigenomics Hits the Mark",
+      "link": "https://www.genengnews.com/topics/genome-editing/epigenomics-hits-the-mark/",
+      "pubDate": "2026-12-10T18:08:10.000Z",
+      "summary": "Next-generation epigenomics therapies are beginning to traverse through clinical trials, opening up treatment opportunities for more diseases. The post Epigenomics Hits the Mark appeared first on GEN - Genetic Engineering and Biotechnology News.",
+      "source": "GEN",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
       "money": null,
       "titleMoney": null,
       "phase": null,
@@ -1187,15 +1184,6 @@
       "link": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/"
     },
     {
-      "name": "Eli Lilly",
-      "mentions": 1,
-      "buckets": [
-        "Everything else"
-      ],
-      "title": "Why investors are embracing Lilly's biotech buying spree",
-      "link": "https://endpoints.news/why-investors-are-embracing-lillys-biotech-buying-spree/"
-    },
-    {
       "name": "GSK",
       "mentions": 1,
       "buckets": [
@@ -1203,12 +1191,21 @@
       ],
       "title": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
       "link": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/"
+    },
+    {
+      "name": "Insmed",
+      "mentions": 1,
+      "buckets": [
+        "Deals & M&A"
+      ],
+      "title": "Top biotech deals in November 2026",
+      "link": "https://www.labiotech.eu/trends-news/biotech-deals-november-2026/"
     }
   ],
   "phases": [
     {
       "phase": "Phase 3",
-      "count": 2
+      "count": 3
     }
   ],
   "history": [
@@ -1396,9 +1393,9 @@
     },
     {
       "date": "2026-12-13",
-      "stories": 57,
+      "stories": 56,
       "buckets": {
-        "other": 19,
+        "other": 18,
         "readout": 8,
         "deal": 8,
         "regulatory": 7,

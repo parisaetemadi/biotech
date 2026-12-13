@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T08:06:46.406Z",
+  "generatedAt": "2026-12-13T19:57:23.880Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -10,10 +10,16 @@
       "name": "Endpoints News",
       "items": [
         {
+          "title": "#ASH26: Pfizer chases J&J with Phase 3 Elrexfio wins in earlier-line multiple myeloma",
+          "link": "https://endpoints.news/ash26-pfizer-chases-jj-with-phase-3-elrexfio-wins-in-earlier-line-multiple-myeloma/",
+          "pubDate": "2026-12-13T17:40:09.000Z",
+          "description": "NEW ORLEANS — Pfizer is laying the groundwork for Elrexfio to be used in earlier lines of multiple myeloma, although Johnson & Johnson’s Tecvayli, with the same mechanism, appears to have an efficacy edge when comparing ..."
+        },
+        {
           "title": "#ASH26: J&J touts Talvey, Tecvayli combination data in earlier-line multiple myeloma",
           "link": "https://endpoints.news/ash26-jj-touts-talvey-tecvayli-combination-data-in-earlier-line-multiple-myeloma/",
           "pubDate": "2026-12-12T15:20:36.000Z",
-          "description": "NEW ORLEANS – Johnson & Johnson says that its bispecific T cell engagers Talvey and Tecvayli are strong options for two groups of patients with earlier-line multiple myeloma, continuing the company’s winning streak in the ..."
+          "description": "NEW ORLEANS — Johnson & Johnson says that its bispecific T cell engagers Talvey and Tecvayli are strong options for two groups of patients with earlier-line multiple myeloma, continuing the company’s winning streak in the ..."
         },
         {
           "title": "#ASH26: BeOne outlines Phase 3 win for Brukinsa in mantle cell lymphoma",
@@ -92,18 +98,18 @@
           "link": "https://endpoints.news/fda-tech-chief-eyes-more-postmarket-oversight-for-gen-ai-powered-medical-devices/",
           "pubDate": "2026-12-10T19:14:39.000Z",
           "description": "The FDA is considering the role of enhanced postmarket monitoring for generative AI-enabled clinical technology, Jared Seehafer, the federal agency’s first deputy commissioner for technology, told Endpoints News in an interview. Accepting more uncertainty before ..."
-        },
-        {
-          "title": "Why investors are embracing Lilly's biotech buying spree",
-          "link": "https://endpoints.news/why-investors-are-embracing-lillys-biotech-buying-spree/",
-          "pubDate": "2026-12-10T18:46:45.000Z",
-          "description": "Eli Lilly’s unprecedented biotech buying spree has the backing of shareholders, who see the company’s extraordinary financial strength as an opportunity to take scientific risks that many of its peers cannot afford. The"
         }
       ]
     },
     "statnews": {
       "name": "STAT News (Biotech)",
       "items": [
+        {
+          "title": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
+          "link": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss",
+          "pubDate": "2026-12-13T12:00:00.000Z",
+          "description": "Data reported at ASH show fewer cases of severe graft vs. host disease in blood cell transplant patients who swallowed fecal microbiota capsules for a week."
+        },
         {
           "title": "STAT+: At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
           "link": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss",
@@ -187,12 +193,6 @@
           "link": "https://www.statnews.com/2026/12/08/inventiva-mash-lanifibranor-clinical-trial-failure/?utm_campaign=rss",
           "pubDate": "2026-12-08T22:12:45.000Z",
           "description": "The biotech Inventiva said data from a closely watched trial of its liver disease drug “cannot be reliably interpreted,” throwing its plans for the medicine into disarray."
-        },
-        {
-          "title": "STAT+: How a MAHA nonprofit got $1 million from the rural hospital fund",
-          "link": "https://www.statnews.com/2026/12/08/congress-deal-to-avoid-shutdown-maha-nonprofit-dc-diagnosis/?utm_campaign=rss",
-          "pubDate": "2026-12-08T17:08:59.000Z",
-          "description": "Congress is racing to avoid a shutdown, and how a little-known MAHA nonprofit got a piece of the rural health fund."
         }
       ]
     },
