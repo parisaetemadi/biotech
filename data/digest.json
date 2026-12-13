@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-12T20:45:12.174Z",
-  "date": "2026-12-12",
+  "generatedAt": "2026-12-13T04:52:36.508Z",
+  "date": "2026-12-13",
   "counts": {
     "headlines": 62,
-    "stories": 58,
+    "stories": 57,
     "sources": 6,
     "multiOutlet": 2
   },
   "window": {
     "from": "2026-11-30T14:04:27.000Z",
-    "to": "2026-12-12T15:20:36.000Z"
+    "to": "2026-12-12T22:49:42.000Z"
   },
   "buckets": [
     {
       "id": "other",
       "label": "Everything else",
-      "count": 20,
-      "share": 34
+      "count": 19,
+      "share": 33
     },
     {
       "id": "readout",
@@ -58,7 +58,7 @@
       "id": "science",
       "label": "Science & tools",
       "count": 2,
-      "share": 3
+      "share": 4
     }
   ],
   "leads": [
@@ -343,6 +343,32 @@
       "score": 6
     },
     {
+      "title": "At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
+      "link": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss",
+      "pubDate": "2026-12-12T22:49:42.000Z",
+      "summary": "A one-time therapy from Beam Therapeutics that uses CRISPR gene editing eliminated episodes of severe pain in people with sickle cell disease in a key study.",
+      "source": "STAT News (Biotech)",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Beam"
+      ],
+      "outlets": [
+        "STAT News (Biotech)"
+      ],
+      "merged": [
+        {
+          "title": "Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
+          "link": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss",
+          "source": "STAT News (Biotech)"
+        }
+      ],
+      "score": 5
+    },
+    {
       "title": "#ASH26: J&J touts Talvey, Tecvayli combination data in earlier-line multiple myeloma",
       "link": "https://endpoints.news/ash26-jj-touts-talvey-tecvayli-combination-data-in-earlier-line-multiple-myeloma/",
       "pubDate": "2026-12-12T15:20:36.000Z",
@@ -376,26 +402,6 @@
       "companies": [],
       "outlets": [
         "GEN"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
-      "link": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss",
-      "pubDate": "2026-12-12T15:00:00.000Z",
-      "summary": "A one-time therapy from Beam Therapeutics that uses CRISPR gene editing eliminated episodes of severe pain in people with sickle cell disease in a key study.",
-      "source": "STAT News (Biotech)",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Beam"
-      ],
-      "outlets": [
-        "STAT News (Biotech)"
       ],
       "merged": [],
       "score": 5
@@ -1150,8 +1156,8 @@
       "buckets": [
         "Trial data"
       ],
-      "title": "Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
-      "link": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss"
+      "title": "At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
+      "link": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss"
     },
     {
       "name": "Boehringer Ingelheim",
@@ -1206,20 +1212,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-29",
-      "stories": 67,
-      "buckets": {
-        "readout": 16,
-        "regulatory": 14,
-        "other": 12,
-        "deal": 9,
-        "science": 7,
-        "people": 4,
-        "setback": 3,
-        "funding": 2
-      }
-    },
     {
       "date": "2026-11-30",
       "stories": 64,
@@ -1393,6 +1385,20 @@
       "stories": 58,
       "buckets": {
         "other": 20,
+        "readout": 8,
+        "deal": 8,
+        "regulatory": 7,
+        "setback": 5,
+        "funding": 4,
+        "people": 4,
+        "science": 2
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "stories": 57,
+      "buckets": {
+        "other": 19,
         "readout": 8,
         "deal": 8,
         "regulatory": 7,

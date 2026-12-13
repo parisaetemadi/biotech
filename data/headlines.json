@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T20:45:11.197Z",
+  "generatedAt": "2026-12-13T04:52:36.042Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -105,6 +105,12 @@
       "name": "STAT News (Biotech)",
       "items": [
         {
+          "title": "STAT+: At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
+          "link": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss",
+          "pubDate": "2026-12-12T22:49:42.000Z",
+          "description": "The ASH meeting kicked off with promising data on Beam's sickle cell therapy and a debate over whether multiple myeloma might be considered curable."
+        },
+        {
           "title": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
           "link": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss",
           "pubDate": "2026-12-12T15:00:00.000Z",
@@ -187,12 +193,6 @@
           "link": "https://www.statnews.com/2026/12/08/congress-deal-to-avoid-shutdown-maha-nonprofit-dc-diagnosis/?utm_campaign=rss",
           "pubDate": "2026-12-08T17:08:59.000Z",
           "description": "Congress is racing to avoid a shutdown, and how a little-known MAHA nonprofit got a piece of the rural health fund."
-        },
-        {
-          "title": "STAT+: Treeline Biosciences, biotech’s silent unicorn, speaks at last",
-          "link": "https://www.statnews.com/2026/12/08/treeline-biosciences-cancer-biotech-merger-interview/?utm_campaign=rss",
-          "pubDate": "2026-12-08T14:52:59.000Z",
-          "description": "For years, Treeline Biosciences has been biotech’s silent startup. Now its co-founders have plenty to say."
         }
       ]
     },
