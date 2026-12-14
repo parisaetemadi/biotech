@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-13T19:57:24.513Z",
-  "date": "2026-12-13",
+  "generatedAt": "2026-12-14T03:58:45.345Z",
+  "date": "2026-12-14",
   "counts": {
     "headlines": 62,
-    "stories": 56,
+    "stories": 57,
     "sources": 6,
     "multiOutlet": 2
   },
   "window": {
     "from": "2026-11-30T14:04:27.000Z",
-    "to": "2026-12-13T17:40:09.000Z"
+    "to": "2026-12-13T22:03:48.000Z"
   },
   "buckets": [
     {
@@ -21,8 +21,8 @@
     {
       "id": "readout",
       "label": "Trial data",
-      "count": 8,
-      "share": 14
+      "count": 9,
+      "share": 16
     },
     {
       "id": "deal",
@@ -34,19 +34,19 @@
       "id": "regulatory",
       "label": "Regulatory",
       "count": 7,
-      "share": 13
+      "share": 12
+    },
+    {
+      "id": "funding",
+      "label": "Funding & IPOs",
+      "count": 5,
+      "share": 9
     },
     {
       "id": "setback",
       "label": "Cuts & setbacks",
       "count": 5,
       "share": 9
-    },
-    {
-      "id": "funding",
-      "label": "Funding & IPOs",
-      "count": 4,
-      "share": 7
     },
     {
       "id": "people",
@@ -57,8 +57,8 @@
     {
       "id": "science",
       "label": "Science & tools",
-      "count": 2,
-      "share": 4
+      "count": 1,
+      "share": 2
     }
   ],
   "leads": [
@@ -341,6 +341,24 @@
       ],
       "merged": [],
       "score": 6
+    },
+    {
+      "title": "StockWatch: Inventiva Shares Crater as Readability Setback Pushes Back Timing of Topline Data",
+      "link": "https://www.genengnews.com/topics/translational-medicine/stockwatch-inventiva-shares-crater-as-readability-setback-pushes-back-timing-of-topline-data/",
+      "pubDate": "2026-12-13T21:22:19.000Z",
+      "summary": "Inventiva said it will push back the scheduled readout of topline results from its Phase III NATiV3 trial (NCT04849728) to the first quarter of 2027 and seek an urgent meeting with regulators to hammer out an alternative data readout method.",
+      "source": "GEN",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": "Phase 3",
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 5
     },
     {
       "title": "#ASH26: Pfizer chases J&J with Phase 3 Elrexfio wins in earlier-line multiple myeloma",
@@ -701,10 +719,10 @@
       "score": 5
     },
     {
-      "title": "French biotech Inventiva says data on closely watched MASH treatment ‘cannot be reliably interpreted’",
-      "link": "https://www.statnews.com/2026/12/08/inventiva-mash-lanifibranor-clinical-trial-failure/?utm_campaign=rss",
+      "title": "Data issues thwart plans for closely watched MASH drug",
+      "link": "https://www.statnews.com/2026/12/09/biotech-news-data-issues-thwart-plans-for-closely-watched-mash-drug/?utm_campaign=rss",
       "pubDate": "2026-12-09T16:00:27.000Z",
-      "summary": "The biotech Inventiva said data from a closely watched trial of its liver disease drug “cannot be reliably interpreted,” throwing its plans for the medicine into disarray.",
+      "summary": "Inventiva said that analyses from a study of its experimental MASH drug “cannot be reliably interpreted,” leading its shares to plunge in after-hours trading.",
       "source": "STAT News (Biotech)",
       "bucket": "readout",
       "bucketLabel": "Trial data",
@@ -715,13 +733,7 @@
       "outlets": [
         "STAT News (Biotech)"
       ],
-      "merged": [
-        {
-          "title": "Data issues thwart plans for closely watched MASH drug",
-          "link": "https://www.statnews.com/2026/12/09/biotech-news-data-issues-thwart-plans-for-closely-watched-mash-drug/?utm_campaign=rss",
-          "source": "STAT News (Biotech)"
-        }
-      ],
+      "merged": [],
       "score": 5
     },
     {
@@ -801,6 +813,26 @@
       ],
       "merged": [],
       "score": 4
+    },
+    {
+      "title": "ASH highlights: Incyte’s ‘989 shows promise, fecal transplants surprise, and Francis Collins speaks",
+      "link": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/?utm_campaign=rss",
+      "pubDate": "2026-12-13T22:03:48.000Z",
+      "summary": "Highlights from a hematology meeting include data on Incyte's '989 for myelofibrosis, benefit of fecal transplants, and concerns about research funding.",
+      "source": "STAT News (Biotech)",
+      "bucket": "funding",
+      "bucketLabel": "Funding & IPOs",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Incyte"
+      ],
+      "outlets": [
+        "STAT News (Biotech)"
+      ],
+      "merged": [],
+      "score": 3
     },
     {
       "title": "Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
@@ -1017,42 +1049,6 @@
       ],
       "merged": [],
       "score": 3
-    },
-    {
-      "title": "Top 50 NIH Funded Institutions of FY 2026",
-      "link": "https://www.genengnews.com/industry-news/top-50-nih-funded-institutions-of-fy-2026/",
-      "pubDate": "2026-12-10T18:42:27.000Z",
-      "summary": "Advocates anticipate relief from the new Congress as nearly half of the largest recipients of agency grants continued to see their funding reduced from the previous fiscal year.",
-      "source": "GEN",
-      "bucket": "funding",
-      "bucketLabel": "Funding & IPOs",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "GEN"
-      ],
-      "merged": [],
-      "score": 3
-    },
-    {
-      "title": "Epigenomics Hits the Mark",
-      "link": "https://www.genengnews.com/topics/genome-editing/epigenomics-hits-the-mark/",
-      "pubDate": "2026-12-10T18:08:10.000Z",
-      "summary": "Next-generation epigenomics therapies are beginning to traverse through clinical trials, opening up treatment opportunities for more diseases. The post Epigenomics Hits the Mark appeared first on GEN - Genetic Engineering and Biotechnology News.",
-      "source": "GEN",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "GEN"
-      ],
-      "merged": [],
-      "score": 3
     }
   ],
   "deals": [
@@ -1193,36 +1189,22 @@
       "link": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/"
     },
     {
-      "name": "Insmed",
+      "name": "Incyte",
       "mentions": 1,
       "buckets": [
-        "Deals & M&A"
+        "Funding & IPOs"
       ],
-      "title": "Top biotech deals in November 2026",
-      "link": "https://www.labiotech.eu/trends-news/biotech-deals-november-2026/"
+      "title": "ASH highlights: Incyte’s ‘989 shows promise, fecal transplants surprise, and Francis Collins speaks",
+      "link": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/?utm_campaign=rss"
     }
   ],
   "phases": [
     {
       "phase": "Phase 3",
-      "count": 3
+      "count": 4
     }
   ],
   "history": [
-    {
-      "date": "2026-11-30",
-      "stories": 64,
-      "buckets": {
-        "readout": 17,
-        "regulatory": 12,
-        "deal": 10,
-        "other": 9,
-        "science": 6,
-        "people": 5,
-        "setback": 3,
-        "funding": 2
-      }
-    },
     {
       "date": "2026-12-01",
       "stories": 66,
@@ -1403,6 +1385,20 @@
         "funding": 4,
         "people": 4,
         "science": 2
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "stories": 57,
+      "buckets": {
+        "other": 18,
+        "readout": 9,
+        "deal": 8,
+        "regulatory": 7,
+        "funding": 5,
+        "setback": 5,
+        "people": 4,
+        "science": 1
       }
     }
   ]
