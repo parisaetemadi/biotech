@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:41:26.062Z",
+  "generatedAt": "2026-12-14T22:42:54.078Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -10,10 +10,70 @@
       "name": "Endpoints News",
       "items": [
         {
+          "title": "#ASH26: Relay touts plan for accelerated approval of vascular anomalies drug",
+          "link": "https://endpoints.news/ash26-relay-touts-plan-for-accelerated-approval-of-vascular-anomalies-drug/",
+          "pubDate": "2026-12-14T21:00:18.000Z",
+          "description": "NEW ORLEANS — Relay Therapeutics said Monday it has reached an agreement with the FDA on an expedited path to approval for its rare disease drug zovegalisib, allowing it to convert an ongoing mid-stage trial into ..."
+        },
+        {
+          "title": "Bristol Myers’ latest setback puts its future in cardiovascular medicine in question",
+          "link": "https://endpoints.news/bristol-myers-latest-setback-puts-its-future-in-cardiovascular-medicine-in-question/",
+          "pubDate": "2026-12-14T19:53:11.000Z",
+          "description": "For decades, cardiovascular medicine has been a mainstay for Bristol Myers Squibb. Its best-selling drug, the blood thinner Eliquis, accounted for nearly a third of its revenues last year. Before that, the antiplatelet pill Plavix ..."
+        },
+        {
+          "title": "How Sanofi and Insmed negotiated their lightning-fast $41B deal",
+          "link": "https://endpoints.news/how-sanofi-and-insmed-negotiated-their-lightning-fast-41-billion-deal/",
+          "pubDate": "2026-12-14T19:34:13.000Z",
+          "description": "It took Sanofi just six weeks to lock up biopharma’s biggest deal in more than three years. Financial documents filed on Monday show how Sanofi’s new CEO Belén Garijo went from a dinner in Paris ..."
+        },
+        {
+          "title": "Cabaletta halts its autoimmune CAR-T program following patient death",
+          "link": "https://endpoints.news/cabaletta-halts-its-autoimmune-car-t-program-following-patient-death/",
+          "pubDate": "2026-12-14T18:59:44.000Z",
+          "description": "Cabaletta Bio is pausing clinical trials for its autoimmune CAR-T therapy resecabtagene autoleucel, also known as rese-cel, following a patient’s death in a myositis study. The adult patient developed grade 1 cytokine release syndrome nine ..."
+        },
+        {
+          "title": "Sarepta's muscular dystrophy win and loss; Vanda's CRL drives down stock",
+          "link": "https://endpoints.news/sareptas-muscular-dystrophy-win-and-loss-vandas-crl-drives-down-stock/",
+          "pubDate": "2026-12-14T16:37:45.000Z",
+          "description": "Plus, news about Saol Therapeutics, Arrowhead Pharmaceuticals and Eli Lilly. Split results for Sarepta: Sarepta Therapeutics released Phase 1/2 results Monday for two experimental muscular dystrophy therapies. The first program, SRP-1001, targets facioscapulohumeral muscular dystrophy ..."
+        },
+        {
+          "title": "#ASH26: Gilead's CAR-T, T cell engagers, Incyte and Merck jostle for the spotlight",
+          "link": "https://endpoints.news/ash26-gileads-car-t-t-cell-engagers-incyte-and-merck-jostle-for-the-spotlight/",
+          "pubDate": "2026-12-14T16:30:31.000Z",
+          "description": "About 32,000 delegates were registered to hear the latest data in person or virtually at this year’s American Society of Hematology’s annual meeting in New Orleans. Many tuned in to the brewing race between"
+        },
+        {
+          "title": "Capricor’s CEO resigns, layoffs coming after latest rejection",
+          "link": "https://endpoints.news/capricors-ceo-resigns-layoffs-coming-after-latest-rejection/",
+          "pubDate": "2026-12-14T16:26:01.000Z",
+          "description": "Capricor Therapeutics will have new leadership as the fight continues with the FDA over a Duchenne muscular dystrophy cell therapy that was rejected for the second time. Longtime CEO Linda Marbán has resigned, the company ..."
+        },
+        {
+          "title": "Oruka surges after it touts yearly data for Skyrizi challenger, pushes up Phase 3 trial",
+          "link": "https://endpoints.news/oruka-surges-after-it-touts-yearly-data-for-skyrizi-challenger-pushes-up-phase-3-trial/",
+          "pubDate": "2026-12-14T14:51:17.000Z",
+          "description": "Oruka Therapeutics released a small but promising long-term dataset on Monday suggesting its experimental psoriasis drug could challenge the dominance of AbbVie’s Skyrizi. The biotech said 89% (25 of 28) of ..."
+        },
+        {
+          "title": "Updated: Bristol Myers and J&J’s blood thinner misses in another trial",
+          "link": "https://endpoints.news/bristol-myers-squibb-and-johnson-johnsons-blood-thinner-misses-in-another-trial/",
+          "pubDate": "2026-12-14T12:23:45.000Z",
+          "description": "A second late-stage trial of Bristol Myers Squibb and Johnson & Johnson’s anticoagulant milvexian has been disclosed as a failure. The miss is bad for J&J — but disastrous for Bristol Myers ..."
+        },
+        {
+          "title": "Frontier Medicines teams with Chugai on drug R&D",
+          "link": "https://endpoints.news/exclusive-frontier-medicines-teams-with-chugai-on-drug-rd/",
+          "pubDate": "2026-12-14T12:00:51.000Z",
+          "description": "Frontier Medicines, a 7-year-old startup working on covalent drug discovery, will form an alliance with Roche-affiliated Chugai to create new small molecules for cancer. The deal comes with $20 million to start, and Chugai will ..."
+        },
+        {
           "title": "#ASH26: Pfizer chases J&J with Phase 3 Elrexfio wins in earlier-line multiple myeloma",
           "link": "https://endpoints.news/ash26-pfizer-chases-jj-with-phase-3-elrexfio-wins-in-earlier-line-multiple-myeloma/",
           "pubDate": "2026-12-13T17:40:09.000Z",
-          "description": "NEW ORLEANS — Pfizer is laying the groundwork for Elrexfio to be used in earlier lines of multiple myeloma, although Johnson & Johnson’s Tecvayli, with the same mechanism, appears to have an efficacy edge when comparing ..."
+          "description": "NEW ORLEANS — Pfizer is laying the groundwork for Elrexfio to be used in earlier lines of multiple myeloma, although Johnson & Johnson’s Tecvayli — with the same mechanism — appears to have an efficacy edge when comparing ..."
         },
         {
           "title": "#ASH26: J&J touts Talvey, Tecvayli combination data in earlier-line multiple myeloma",
@@ -38,72 +98,72 @@
           "link": "https://endpoints.news/takeda-outlines-ambitions-to-maintain-leadership-in-orexin-space/",
           "pubDate": "2026-12-11T20:09:57.000Z",
           "description": "Takeda on Thursday touted strong early demand for its narcolepsy drug Orzeyful and laid out a plan to maintain its lead in the increasingly competitive field. Since 2024, Takeda has been attempting ..."
-        },
-        {
-          "title": "EU committee recommends against authorization for Merck KGaA drug",
-          "link": "https://endpoints.news/eu-committee-recommends-against-authorization-for-merck-kgaa-drug/",
-          "pubDate": "2026-12-11T18:55:23.000Z",
-          "description": "On Friday, Europe's drug regulator recommended against approving Merck KGaA's pimicotinib for rare noncancerous joint tumors. The opinion is a disappointment for the Germany-based drugmaker, which has invested in rare disease products ..."
-        },
-        {
-          "title": "Novo Nordisk Foundation’s incoming CEO on its cardiometabolic focus and moving beyond the lab",
-          "link": "https://endpoints.news/novo-nordisk-foundations-incoming-ceo-on-its-cardiometabolic-focus-and-moving-beyond-the-lab/",
-          "pubDate": "2026-12-11T16:23:08.000Z",
-          "description": "Flemming Konradsen intends to keep a steady hand on the tiller of the Novo Nordisk Foundation when he moves into the corner office as CEO at the start of next year. “We ..."
-        },
-        {
-          "title": "FDA delays Corcept's review; AstraZeneca details Phase 3 miss in breast cancer",
-          "link": "https://endpoints.news/fda-delays-corcepts-review-astrazeneca-details-phase-3-miss-in-breast-cancer/",
-          "pubDate": "2026-12-11T15:55:25.000Z",
-          "description": "Plus, news about Novo and Santa Ana Bio. FDA extends review for Corcept: Regulators will take an extra 90 days to decide whether to approve relacorilant in hypercortisolism, pushing the PDUFA ..."
-        },
-        {
-          "title": "BioNTech says it won't partner with founders' new company",
-          "link": "https://endpoints.news/biontech-says-it-wont-partner-with-founders-new-company/",
-          "pubDate": "2026-12-11T14:08:38.000Z",
-          "description": "BioNTech won't back a new company spun out by its co-founders, putting the future of the startup into question and suggesting a break between the German biotech and the husband-and-wife duo who built it. In ..."
-        },
-        {
-          "title": "Lexicon aims for heart muscle disorder win for FDA-rejected diabetes drug",
-          "link": "https://endpoints.news/lexicon-aims-for-heart-muscle-disorder-win-for-fda-rejected-diabetes-drug/",
-          "pubDate": "2026-12-11T13:00:14.000Z",
-          "description": "Lexicon Pharmaceuticals has had a tricky time with its lead product, sotagliflozin. The asset was rejected twice by the FDA as a type 1 diabetes therapy, and though it was approved in heart failure, it ..."
-        },
-        {
-          "title": "Emil Kakkis takes a final bow at Ultragenyx; Zealand Pharma, Alumis CMOs to step down",
-          "link": "https://endpoints.news/emil-kakkis-takes-a-final-bow-at-ultragenyx-zealand-pharma-alumis-cmos-to-step-down/",
-          "pubDate": "2026-12-11T12:00:53.000Z",
-          "description": "Emil Kakkis closed out a 16-year chapter at Ultragenyx on Dec. 4. Ultragenyx's founding CEO left his executive posts and board seat, but he will keep leading the"
-        },
-        {
-          "title": "Pain biotech with assets from Korea, China aims to outdo Vertex's Journavx with $195M",
-          "link": "https://endpoints.news/pain-biotech-with-assets-from-korea-china-aims-to-outdo-vertexs-journavx-with-195m/",
-          "pubDate": "2026-12-11T11:30:58.000Z",
-          "description": "A pain biotech from the team that put together the obesity specialist Metsera broke cover on Friday with $195 million in funding across Series A and B rounds. The New York-based company ..."
-        },
-        {
-          "title": "Novo Nordisk Foundation names new CEO as Krogsgaard Thomsen moves to chair",
-          "link": "https://endpoints.news/novo-nordisk-foundation-names-new-ceo-as-krogsgaard-thomsen-moves-to-chair/",
-          "pubDate": "2026-12-11T11:01:19.000Z",
-          "description": "The third-richest charitable foundation in the world is doing a reshuffle. Mads Krogsgaard Thomsen has led the Novo Nordisk Foundation — which controls Novo, among other companies — for five years. But he ..."
-        },
-        {
-          "title": "Priothera gets $90M for leukemia candidate shelved by Novartis",
-          "link": "https://endpoints.news/priothera-gets-90m-for-leukemia-candidate-shelved-by-novartis/",
-          "pubDate": "2026-12-11T08:00:08.000Z",
-          "description": "A Dublin-based biotech has raised another $90 million to advance a blood cancer drug that was put on the back burner by Novartis. Priothera launched about six years ago with a ..."
-        },
-        {
-          "title": "FDA tech chief eyes more postmarket oversight for gen AI-powered medical devices",
-          "link": "https://endpoints.news/fda-tech-chief-eyes-more-postmarket-oversight-for-gen-ai-powered-medical-devices/",
-          "pubDate": "2026-12-10T19:14:39.000Z",
-          "description": "The FDA is considering the role of enhanced postmarket monitoring for generative AI-enabled clinical technology, Jared Seehafer, the federal agency’s first deputy commissioner for technology, told Endpoints News in an interview. Accepting more uncertainty before ..."
         }
       ]
     },
     "statnews": {
       "name": "STAT News (Biotech)",
       "items": [
+        {
+          "title": "STAT+: ASH highlights: Data on a drug for a rare blood vessel disorder and a look at ‘financial toxicity’",
+          "link": "https://www.statnews.com/2026/12/14/ash-highlights-relay-therapeutics-financial-toxicity/?utm_campaign=rss",
+          "pubDate": "2026-12-14T21:20:00.000Z",
+          "description": "Highlights from a hematology meeting include fresh data on a drug for a rare blood vessel disorder and Merck’s acquired treatment for chronic myeloid leukemia."
+        },
+        {
+          "title": "STAT+: Relay Therapeutics drug shrinks lesions in patients with rare blood vessel disorder",
+          "link": "https://www.statnews.com/2026/12/14/vascular-anomalies-blood-vessels-relay-therapeutics-zovegalisib-ash/?utm_campaign=rss",
+          "pubDate": "2026-12-14T21:00:00.000Z",
+          "description": "Vascular anomalies, a rare blood vessel disorder, could get a second treatment if promising data from Relay holds up in an expanded trial."
+        },
+        {
+          "title": "STAT+: Who’s making nine figures in health care, and the hospital scene in GTA 6",
+          "link": "https://www.statnews.com/2026/12/14/health-care-ceo-compensation-humana-medicare-advantage-strategy-health-care-inc/?utm_campaign=rss",
+          "pubDate": "2026-12-14T19:37:06.000Z",
+          "description": "We reveal the highest-paid CEOs in health care, in this week's Health Care Inc. newsletter."
+        },
+        {
+          "title": "STAT+: Lilly’s GLP-1 pill wins another FDA approval",
+          "link": "https://www.statnews.com/2026/12/14/biotech-news-eli-lilly-glp-1-pill-wins-another-fda-approval/?utm_campaign=rss",
+          "pubDate": "2026-12-14T17:53:53.000Z",
+          "description": "On Friday, the FDA approved Eli Lilly’s GLP-1 pill, Foundayo, for Type 2 diabetes — opening up a massive market for the obesity drug."
+        },
+        {
+          "title": "STAT+: Capricor Therapeutics replaces CEO following FDA rejection",
+          "link": "https://www.statnews.com/2026/12/14/capricor-therapeutics-replaces-ceo-following-fda-rejection/?utm_campaign=rss",
+          "pubDate": "2026-12-14T15:01:46.000Z",
+          "description": "The CEO of the embattled biotech Capricor Therapeutics is out, following last month’s rejection of the company’s Duchenne muscular dystrophy treatment by the FDA."
+        },
+        {
+          "title": "STAT+: Cabaletta Bio pauses CAR-T trials after death in autoimmune study",
+          "link": "https://www.statnews.com/2026/12/14/cabaletta-bio-car-t-patient-death-autoimmune-disease-study/?utm_campaign=rss",
+          "pubDate": "2026-12-14T13:37:51.000Z",
+          "description": "A patient with an autoimmune disease died after receiving a CAR-T therapy made by Cabaletta Bio, the latest safety issue in studies testing the approach."
+        },
+        {
+          "title": "STAT+: Next-generation blood thinner from Bristol Myers Squibb, J&J fails another key trial",
+          "link": "https://www.statnews.com/2026/12/14/bristol-myers-squibb-blood-thinner-trial/?utm_campaign=rss",
+          "pubDate": "2026-12-14T13:04:44.000Z",
+          "description": "Bristol Myers Squibb said its closely watched experimental blood thinner failed in a large Phase 3 trial."
+        },
+        {
+          "title": "STAT+: Oruka Therapeutics’ psoriasis drug succeeds in key study, setting it up to potentially rival Skyrizi",
+          "link": "https://www.statnews.com/2026/12/14/oruka-therapeutics-psoriasis-drug-trial/?utm_campaign=rss",
+          "pubDate": "2026-12-14T12:52:28.000Z",
+          "description": "A once-yearly psoriasis drug developed by Oruka Therapeutics was effective in a mid-stage study, setting the experimental treatment up as a serious challenger to AbbVie’s Skyrizi."
+        },
+        {
+          "title": "STAT+: From two investors, a look at the future of medical data",
+          "link": "https://www.statnews.com/2026/12/14/highlander-health-amy-abernethy-invest-clinical-trials-medical-data/?utm_campaign=rss",
+          "pubDate": "2026-12-14T12:00:00.000Z",
+          "description": "Amy Abernethy and Brad Hirsch of Highlander Health are pursuing multiple ways of speeding clinical trials to keep drug development competitive with China."
+        },
+        {
+          "title": "Opinion: Invivyd CEO: The measles discussion-to-innovation ratio is all wrong",
+          "link": "https://www.statnews.com/2026/12/14/measles-vaccine-alternatives-monoclonal-antibodies-invivyd-oped/?utm_campaign=rss",
+          "pubDate": "2026-12-14T09:30:00.000Z",
+          "description": "“Let’s start arguing less about vaccines, and start innovating more for the benefit of human health,” writes Invivyd’s Marc Elia."
+        },
         {
           "title": "STAT+: ASH highlights: Incyte’s ‘989 shows promise, fecal transplants surprise, and Francis Collins speaks",
           "link": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/?utm_campaign=rss",
@@ -133,72 +193,48 @@
           "link": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/?utm_campaign=rss",
           "pubDate": "2026-12-12T09:30:00.000Z",
           "description": "Experts in multiple myeloma say a new definition of \"cure\" is \"something we had all been wishing, dreaming, hoping about.\""
-        },
-        {
-          "title": "STAT+: NIH to study Ozempic as long Covid treatment",
-          "link": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/?utm_campaign=rss",
-          "pubDate": "2026-12-11T18:36:08.000Z",
-          "description": "NIH will study Novo Nordisk's GLP-1 drug semaglutide as a therapy to target inflammation in long Covid."
-        },
-        {
-          "title": "STAT+: BioNTech’s deal with founders’ new startup falls apart",
-          "link": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss",
-          "pubDate": "2026-12-11T15:39:10.000Z",
-          "description": "BioNTech is no longer going to share mRNA technology with its co-founders’ new company Arife, raising questions about what’s next for the startup."
-        },
-        {
-          "title": "STAT+: Niroda Therapeutics launches with $195 million to rival Vertex’s Journavx with new pain drugs",
-          "link": "https://www.statnews.com/2026/12/11/niroda-therapeutics-non-opioid-pain-drugs-rival-vertex-journavx/?utm_campaign=rss",
-          "pubDate": "2026-12-11T11:30:00.000Z",
-          "description": "Niroda Therapeutics, a biotech looking to develop non-opioid forms of pain relief, launched on Friday"
-        },
-        {
-          "title": "STAT+: Average health care CEO pay jumps 19% as execs take home a collective $4.3 billion",
-          "link": "https://www.statnews.com/2026/12/11/health-care-affordability-ceo-compensation-tops-4-billion-dollars/?utm_campaign=rss",
-          "pubDate": "2026-12-11T09:30:00.000Z",
-          "description": "Health care execs are reaping massive personal fortunes — six took home more than $100 million."
-        },
-        {
-          "title": "STAT+: Biotech’s year of magical thinking held paradoxes and volatility",
-          "link": "https://www.statnews.com/2026/12/10/biotechs-year-of-magical-thinking-held-paradoxes-and-volatility/?utm_campaign=rss",
-          "pubDate": "2026-12-10T15:30:50.000Z",
-          "description": "It’s been a paradoxical year for biotech: The XBI is up 31%, but many institutional investors are still reeling from the market’s volatility. What now?"
-        },
-        {
-          "title": "STAT+: Voyager Therapeutics’ Alzheimer’s drug fails amid tau momentum",
-          "link": "https://www.statnews.com/2026/12/10/voyager-therapeutics-alzheimers-drug-fails-amid-tau-momentum/?utm_campaign=rss",
-          "pubDate": "2026-12-10T15:01:32.000Z",
-          "description": "Voyager Therapeutics’ tau-targeting Alzheimer’s drug missed a key endpoint in an early-stage trial, prompting it to discontinue development."
-        },
-        {
-          "title": "STAT+: Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
-          "link": "https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/?utm_campaign=rss",
-          "pubDate": "2026-12-10T14:33:40.000Z",
-          "description": "In this edition: Officials wrestle with overlapping AI regulations, a chat with FDA's new technology chief, and warning letters over GLP-1 marketing."
-        },
-        {
-          "title": "STAT+: A nontraditional outlook for biotech in 2027",
-          "link": "https://www.statnews.com/2026/12/10/biotech-outlook-2027-clinical-trials-to-watch/?utm_campaign=rss",
-          "pubDate": "2026-12-10T11:30:00.000Z",
-          "description": "2026 was a weird and challenging year for biotech. Stability might be the best antidote for 2027."
-        },
-        {
-          "title": "STAT+: Alzheimer’s research success brings ‘hope’ to Down syndrome community",
-          "link": "https://www.statnews.com/2026/12/10/alzheimers-research-success-brings-hope-down-syndrome-community/?utm_campaign=rss",
-          "pubDate": "2026-12-10T09:30:00.000Z",
-          "description": "Advocates for people with Down syndrome are hopeful that recent successes in Alzheimer's drug research could lead to new therapies for the community."
-        },
-        {
-          "title": "STAT+: Data issues thwart plans for closely watched MASH drug",
-          "link": "https://www.statnews.com/2026/12/09/biotech-news-data-issues-thwart-plans-for-closely-watched-mash-drug/?utm_campaign=rss",
-          "pubDate": "2026-12-09T16:00:27.000Z",
-          "description": "Inventiva said that analyses from a study of its experimental MASH drug “cannot be reliably interpreted,” leading its shares to plunge in after-hours trading."
         }
       ]
     },
     "biopharmadive": {
       "name": "BioPharma Dive",
       "items": [
+        {
+          "title": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing",
+          "link": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
+          "pubDate": "2026-12-14T20:05:00.000Z",
+          "description": "New study results surpassed Wall Street expectations as well as benchmarks associated with AbbVie&rsquo;s blockbuster biologic Skyrizi, lifting Oruka&rsquo;s market value past $7 billion."
+        },
+        {
+          "title": "Cabaletta halts testing of autoimmune cell therapy after patient death",
+          "link": "https://www.biopharmadive.com/news/cabaletta-patient-death-autoimmune-car-t-rese-cel/877229/",
+          "pubDate": "2026-12-14T17:13:00.000Z",
+          "description": "The news represents the latest big setback for a field that&rsquo;s now seen several programs slowed by serious safety concerns.&nbsp;"
+        },
+        {
+          "title": "Bristol Myers, J&J blood thinner suffers ‘stunning’ failure in stroke study",
+          "link": "https://www.biopharmadive.com/news/bristol-myers-milvexian-fail-secondary-stroke-prevention-study-results/877191/",
+          "pubDate": "2026-12-14T16:34:00.000Z",
+          "description": "Milvexian&rsquo;s second negative readout in a large trial sparked a share sell-off and surprised some analysts, as a rival Bayer drug recently approved by U.S. regulators succeeded in a similar setting.&nbsp;"
+        },
+        {
+          "title": "ASH ‘26: Carvykti’s edge, Disc’s second act and a Jakafi successor",
+          "link": "https://www.biopharmadive.com/news/ash-2026-results-gilead-disc-incyte-myeloma-myelofibrosis/877171/",
+          "pubDate": "2026-12-14T14:17:00.000Z",
+          "description": "Some analysts came away from ASH skeptical a Gilead&nbsp;drug can compete with the leading multiple myeloma cell therapy. Meanwhile, a few emerging medicines could change how myelofibrosis is treated."
+        },
+        {
+          "title": "The expanding role of testing in clinical trial design",
+          "link": "https://www.biopharmadive.com/spons/the-expanding-role-of-testing-in-clinical-trial-design/876521/",
+          "pubDate": "2026-12-14T10:00:00.000Z",
+          "description": "Clinical trials are evolving fast. Is your testing strategy keeping up?"
+        },
+        {
+          "title": "From risk to readiness: Building safety evidence before submission",
+          "link": "https://www.biopharmadive.com/spons/from-risk-to-readiness-building-safety-evidence-before-submission/876637/",
+          "pubDate": "2026-12-14T10:00:00.000Z",
+          "description": "How early risk assessments can help cell and gene therapy developers avoid regulatory delays."
+        },
         {
           "title": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
           "link": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
@@ -215,55 +251,31 @@
           "title": "This week in charts: the year in biotech M&A and IPOs",
           "link": "https://www.biopharmadive.com/news/biotech-charts-2026-deals-ipos-mergers-acquisitions/876598/",
           "pubDate": "2026-12-11T12:00:00.000Z",
-          "description": "Spending on company acquisitions surged to seven-year highs in 2026, even with a second-half slowdown. Meanwhile, patience paid off for the startups who waited out the sector&rsquo;s downturn."
+          "description": "Spending on company acquisitions surged to seven-year highs in 2026, even with a second-half slowdown. Meanwhile, patience paid off for the startups that waited out the sector&rsquo;s downturn."
         },
         {
           "title": "Niroda, a well-funded pain drugmaker, debuts with a plan to challenge Vertex",
           "link": "https://www.biopharmadive.com/news/niroda-pain-sodium-ion-channels-clive-meanwell/876987/",
           "pubDate": "2026-12-11T11:30:00.000Z",
           "description": "Formed by Clive Meanwell&rsquo;s firm Population Health Partners, the young biotech has multiple types of non-opioid drugs in development for acute and chronic forms of pain."
-        },
-        {
-          "title": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results",
-          "link": "https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
-          "pubDate": "2026-12-10T16:58:00.000Z",
-          "description": "Voyager&rsquo;s &ldquo;VY7523,&rdquo; a tau-directed antibody,&nbsp;didn&rsquo;t slow growth of brain lesions, forcing the company to halt development and focus on a gene therapy that&rsquo;s just entered human testing."
-        },
-        {
-          "title": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
-          "link": "https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/876934/",
-          "pubDate": "2026-12-10T16:04:00.000Z",
-          "description": "Described by one analyst as a &ldquo;savvy&rdquo; move, Bristol Myers&rsquo; first purchase since late last year complements a lucrative, existing drug franchise for myelodysplastic syndromes."
-        },
-        {
-          "title": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
-          "link": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/",
-          "pubDate": "2026-12-10T13:52:00.000Z",
-          "description": "New study results suggested to some analysts that Dianthus&rsquo; autoimmune therapy could be superior to a closely watched Argenx medicine. Elsewhere, a biotech&rsquo;s shares collapsed and GSK formed a major academic alliance."
-        },
-        {
-          "title": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
-          "link": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
-          "pubDate": "2026-12-09T16:24:00.000Z",
-          "description": "The company is trimming about a fifth of its clinical research, won&rsquo;t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday."
-        },
-        {
-          "title": "A gene therapy biotech debuts with a MASH-targeting treatment",
-          "link": "https://www.biopharmadive.com/news/source-bio-gene-therapy-mash-fgf21/876771/",
-          "pubDate": "2026-12-09T14:32:00.000Z",
-          "description": "Source Bio is making a gene therapy that durably boosts levels of the hormone FGF21, a drug target that&rsquo;s the focus of at least three other recent pharma acquisitions of MASH therapies."
-        },
-        {
-          "title": "Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal",
-          "link": "https://www.biopharmadive.com/news/roche-progentos-acquisition-deal-ms-biotech-drug/876781/",
-          "pubDate": "2026-12-09T12:18:00.000Z",
-          "description": "The Progentos&nbsp;deal, which could be worth up to $1.45 billion,&nbsp;continues a trend of back-half-of-the-year acquisitions for Roche."
         }
       ]
     },
     "gen": {
       "name": "GEN",
       "items": [
+        {
+          "title": "Gut Microbiome Changes Linked to Brain Aging and Neurodegeneration in Preclinical Study",
+          "link": "https://www.genengnews.com/topics/translational-medicine/gut-microbiome-changes-linked-to-brain-aging-and-neurodegeneration-in-preclinical-study/",
+          "pubDate": "2026-12-14T17:45:38.000Z",
+          "description": "Study findings suggest that age-related changes in molecules produced by the gut microbiome impact on RNA splicing and chromatin accessibility in the mouse brain and may play a role in normal brain aging and in common neurodegenerative diseases. The post Gut Microbiome Changes Linked to Brain Aging and Neurodegeneration in Preclinical Study appeared first on GEN - Genetic Engineering and Biotechno"
+        },
+        {
+          "title": "New Vivax Malaria Research Model Paves the Way to Test Vaccines and Treatments",
+          "link": "https://www.genengnews.com/topics/infectious-diseases/new-vivax-malaria-research-model-paves-the-way-to-test-vaccines-and-treatments/",
+          "pubDate": "2026-12-14T11:28:04.000Z",
+          "description": "Scientists at Oxford and Radboud University have developed new experimental models to study vivax malaria infection, transmission, and relapse, creating opportunities to accelerate vaccine and treatment development. The post New Vivax Malaria Research Model Paves the Way to Test Vaccines and Treatments appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
         {
           "title": "StockWatch: Inventiva Shares Crater as Readability Setback Pushes Back Timing of Topline Data",
           "link": "https://www.genengnews.com/topics/translational-medicine/stockwatch-inventiva-shares-crater-as-readability-setback-pushes-back-timing-of-topline-data/",
@@ -311,24 +323,18 @@
           "link": "https://www.genengnews.com/topics/genome-editing/epigenomics-hits-the-mark/",
           "pubDate": "2026-12-10T18:08:10.000Z",
           "description": "Next-generation epigenomics therapies are beginning to traverse through clinical trials, opening up treatment opportunities for more diseases. The post Epigenomics Hits the Mark appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "Skin Atlas Maps Out Potential Strategies vs. Eczema, Psoriasis",
-          "link": "https://www.genengnews.com/topics/translational-medicine/skin-atlas-maps-out-potential-strategies-vs-eczema-psoriasis/",
-          "pubDate": "2026-12-10T17:03:42.000Z",
-          "description": "Researchers created a high-definition molecular map of human skin, revealing immune niches that are invisible under a microscope and that may harbor cells driving the reoccurrence of psoriasis and eczema, potentially pointing to therapeutic strategies. The post Skin Atlas Maps Out Potential Strategies vs. Eczema, Psoriasis appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "BMS to Acquire Halia Therapeutics for $1.8B+, Expanding Blood Cancer Pipeline",
-          "link": "https://www.genengnews.com/topics/cancer/bms-to-acquire-halia-therapeutics-for-1-8b-expanding-blood-cancer-pipeline/",
-          "pubDate": "2026-12-10T16:34:08.000Z",
-          "description": "Halia’s pipeline is led by lead candidate ofirnoflast (HT-6184), an oral, allosteric NEK7 inhibitor designed to inhibit NLRP3 inflammasome assembly and the resulting inflammatory signaling believed to contribute to ineffective red blood cell production in lower-risk myelodysplastic syndromes (MDS). The post BMS to Acquire Halia Therapeutics for $1.8B+, Expanding Blood Cancer Pipeline appeared firs"
         }
       ]
     },
     "labiotech": {
       "name": "Labiotech",
       "items": [
+        {
+          "title": "15 biotech companies we are betting on for 2027",
+          "link": "https://www.labiotech.eu/best-biotech/biotech-companies-to-watch-2027/",
+          "pubDate": "2026-12-14T14:00:00.000Z",
+          "description": "Discover the top biotech companies to watch in 2027 that are set for major clinical, regulatory, and strategic milestones. The post 15 biotech companies we are betting on for 2027 appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly prohibited. Ex"
+        },
         {
           "title": "SABCS 2026: trends and highlights of breast cancer research",
           "link": "https://www.labiotech.eu/trends-news/sabcs-2026-trends-and-highlights-breast-cancer-research/",
@@ -394,12 +400,6 @@
           "link": "https://www.labiotech.eu/top-pharma-strategy/boehringer-ingelheim-pipeline-2026/",
           "pubDate": "2026-12-01T14:00:00.000Z",
           "description": "It was more of the same for Boehringer Ingelheim’s pipeline strategy in 2026, as we look at its expanding pipeline and current focus areas. The post Boehringer Ingelheim’s pipeline strategy in 2026: Building on last year’s ambitions appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this "
-        },
-        {
-          "title": "The next wave of epigenetic drug development in oncology",
-          "link": "https://www.labiotech.eu/in-depth/epigenetic-modulation/",
-          "pubDate": "2026-11-30T14:04:27.000Z",
-          "description": "From menin to PRMT5 and EZH2 inhibitors, explore how drugmakers are targeting epigenetic modulation to treat blood cancers and solid tumors. The post The next wave of epigenetic drug development in oncology appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner"
         }
       ]
     }
