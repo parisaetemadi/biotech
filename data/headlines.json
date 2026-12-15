@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:18:35.937Z",
+  "generatedAt": "2026-12-15T14:46:28.743Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -10,13 +10,25 @@
       "name": "Endpoints News",
       "items": [
         {
+          "title": "Arul Health raises $2M to build a personal AI assistant for chronic care",
+          "link": "https://endpoints.news/arul-health-raises-2m-to-build-a-personal-ai-assistant-for-chronic-care/",
+          "pubDate": "2026-12-15T14:00:35.000Z",
+          "description": "Personal AI agents have emerged as a way to help people carry out everyday tasks. One startup that wants to build one for people with chronic illnesses has raised $2.1 million, Endpoints News learned exclusively. ..."
+        },
+        {
+          "title": "Erasca licenses PRMT5 drug from China, raises $400M",
+          "link": "https://endpoints.news/erasca-licenses-prmt5-drug-from-china-raises-400m/",
+          "pubDate": "2026-12-15T10:42:24.000Z",
+          "description": "Erasca is once again going to a Chinese biotech to chase Revolution Medicines' landmark cancer drug Rasonque. San Diego-based Erasca is buying the global rights to a PRMT5 inhibitor from Shanghai's Apeiron Therapeutics, Erasca"
+        },
+        {
           "title": "AstraZeneca to buy Rhythm and its rare obesity drug for $10.1B upfront",
           "link": "https://endpoints.news/astrazeneca-to-buy-rhythm-and-its-rare-obesity-drug-for-10-1b-upfront/",
           "pubDate": "2026-12-15T07:47:42.000Z",
           "description": "AstraZeneca said Tuesday it will acquire Rhythm Pharmaceuticals in a deal worth up to $11.2 billion to expand its rare disease offering and help it reach $80 billion ..."
         },
         {
-          "title": "#ASH26: Relay touts plan for accelerated approval of vascular anomalies drug",
+          "title": "#ASH26: Relay confirms plan for accelerated approval of vascular anomalies drug",
           "link": "https://endpoints.news/ash26-relay-touts-plan-for-accelerated-approval-of-vascular-anomalies-drug/",
           "pubDate": "2026-12-14T21:00:18.000Z",
           "description": "NEW ORLEANS — Relay Therapeutics said Monday it has reached an agreement with the FDA on an expedited path to approval for its rare disease drug zovegalisib, allowing it to convert an ongoing mid-stage trial into ..."
@@ -86,18 +98,6 @@
           "link": "https://endpoints.news/ash26-jj-touts-talvey-tecvayli-combination-data-in-earlier-line-multiple-myeloma/",
           "pubDate": "2026-12-12T15:20:36.000Z",
           "description": "NEW ORLEANS — Johnson & Johnson says that its bispecific T cell engagers Talvey and Tecvayli are strong options for two groups of patients with earlier-line multiple myeloma, continuing the company’s winning streak in the ..."
-        },
-        {
-          "title": "#ASH26: BeOne outlines Phase 3 win for Brukinsa in mantle cell lymphoma",
-          "link": "https://endpoints.news/ash26-beone-outlines-phase-3-win-for-brukinsa-in-mantle-cell-lymphoma/",
-          "pubDate": "2026-12-12T13:01:23.000Z",
-          "description": "BeOne Medicines detailed its Phase 3 win for a new Brukinsa combination on Saturday as the company gears up for another potential approval in patients not eligible for a stem cell transplant. In the first-line ..."
-        },
-        {
-          "title": "Sanofi's shakeup; Lilly's patent cliff plans; and more",
-          "link": "https://endpoints.news/sanofis-shakeup-lillys-patent-cliff-plans-and-more/",
-          "pubDate": "2026-12-12T11:00:38.000Z",
-          "description": "Welcome back to another edition of Endpoints Weekly! We're fast approaching the new year but that doesn't mean the news is slowing down. Make sure to keep it locked in at Endpoints for all the ..."
         }
       ]
     },
@@ -200,7 +200,7 @@
       "name": "BioPharma Dive",
       "items": [
         {
-          "title": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing",
+          "title": "Oruka hits ‘home run’ as psoriasis drug show potential for once-yearly dosing",
           "link": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
           "pubDate": "2026-12-14T20:05:00.000Z",
           "description": "New study results surpassed Wall Street expectations as well as benchmarks associated with AbbVie&rsquo;s blockbuster biologic Skyrizi, lifting Oruka&rsquo;s market value past $7 billion."
@@ -330,6 +330,12 @@
       "name": "Labiotech",
       "items": [
         {
+          "title": "Vertex’s pipeline strategy: Continuing to expand beyond its cystic fibrosis stronghold",
+          "link": "https://www.labiotech.eu/top-pharma-strategy/vertex-pipeline-strategy/",
+          "pubDate": "2026-12-15T14:00:00.000Z",
+          "description": "Discover Vertex's current pipeline strategy as it continues to expand beyond its core area of cystic fibrosis into several other indications. The post Vertex’s pipeline strategy: Continuing to expand beyond its cystic fibrosis stronghold appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from "
+        },
+        {
           "title": "15 biotech companies we are betting on for 2027",
           "link": "https://www.labiotech.eu/best-biotech/biotech-companies-to-watch-2027/",
           "pubDate": "2026-12-14T14:00:00.000Z",
@@ -394,12 +400,6 @@
           "link": "https://www.labiotech.eu/best-biotech/biotech-companies-belgium/",
           "pubDate": "2026-12-02T09:00:00.000Z",
           "description": "Meet promising clinical-stage biotechs in Belgium, a country that makes a huge contribution to the biotech industry. The post Six biotechs in Belgium making leaps in the clinic appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly prohibited. Excer"
-        },
-        {
-          "title": "Boehringer Ingelheim’s pipeline strategy in 2026: Building on last year’s ambitions",
-          "link": "https://www.labiotech.eu/top-pharma-strategy/boehringer-ingelheim-pipeline-2026/",
-          "pubDate": "2026-12-01T14:00:00.000Z",
-          "description": "It was more of the same for Boehringer Ingelheim’s pipeline strategy in 2026, as we look at its expanding pipeline and current focus areas. The post Boehringer Ingelheim’s pipeline strategy in 2026: Building on last year’s ambitions appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this "
         }
       ]
     }

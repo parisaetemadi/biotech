@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:18:36.564Z",
+  "generatedAt": "2026-12-15T14:46:29.512Z",
   "date": "2026-12-15",
   "counts": {
     "headlines": 62,
@@ -8,8 +8,8 @@
     "multiOutlet": 4
   },
   "window": {
-    "from": "2026-12-01T14:00:00.000Z",
-    "to": "2026-12-15T07:47:42.000Z"
+    "from": "2026-12-02T09:00:00.000Z",
+    "to": "2026-12-15T14:00:35.000Z"
   },
   "buckets": [
     {
@@ -25,28 +25,28 @@
       "share": 25
     },
     {
-      "id": "regulatory",
-      "label": "Regulatory",
-      "count": 6,
-      "share": 12
-    },
-    {
       "id": "deal",
       "label": "Deals & M&A",
-      "count": 6,
-      "share": 12
+      "count": 7,
+      "share": 13
     },
     {
-      "id": "setback",
-      "label": "Cuts & setbacks",
+      "id": "regulatory",
+      "label": "Regulatory",
       "count": 5,
       "share": 10
     },
     {
       "id": "funding",
       "label": "Funding & IPOs",
-      "count": 3,
-      "share": 6
+      "count": 4,
+      "share": 8
+    },
+    {
+      "id": "setback",
+      "label": "Cuts & setbacks",
+      "count": 4,
+      "share": 8
     },
     {
       "id": "people",
@@ -87,7 +87,7 @@
       ],
       "merged": [
         {
-          "title": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing",
+          "title": "Oruka hits ‘home run’ as psoriasis drug show potential for once-yearly dosing",
           "link": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
           "source": "BioPharma Dive"
         },
@@ -190,27 +190,26 @@
       "score": 8
     },
     {
-      "title": "AstraZeneca to buy Rhythm and its rare obesity drug for $10.1B upfront",
-      "link": "https://endpoints.news/astrazeneca-to-buy-rhythm-and-its-rare-obesity-drug-for-10-1b-upfront/",
-      "pubDate": "2026-12-15T07:47:42.000Z",
-      "summary": "AstraZeneca said Tuesday it will acquire Rhythm Pharmaceuticals in a deal worth up to $11.2 billion to expand its rare disease offering and help it reach $80 billion ...",
+      "title": "Erasca licenses PRMT5 drug from China, raises $400M",
+      "link": "https://endpoints.news/erasca-licenses-prmt5-drug-from-china-raises-400m/",
+      "pubDate": "2026-12-15T10:42:24.000Z",
+      "summary": "Erasca is once again going to a Chinese biotech to chase Revolution Medicines' landmark cancer drug Rasonque. San Diego-based Erasca is buying the global rights to a PRMT5 inhibitor from Shanghai's Apeiron Therapeutics,…",
       "source": "Endpoints News",
       "bucket": "deal",
       "bucketLabel": "Deals & M&A",
       "money": {
-        "raw": "$10.1B",
+        "raw": "$400M",
         "currency": "$",
-        "usdM": 10100
+        "usdM": 400
       },
       "titleMoney": {
-        "raw": "$10.1B",
+        "raw": "$400M",
         "currency": "$",
-        "usdM": 10100
+        "usdM": 400
       },
       "phase": null,
       "companies": [
-        "AstraZeneca",
-        "Rhythm"
+        "Revolution Medicines"
       ],
       "outlets": [
         "Endpoints News"
@@ -245,7 +244,7 @@
       ],
       "merged": [
         {
-          "title": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing",
+          "title": "Oruka hits ‘home run’ as psoriasis drug show potential for once-yearly dosing",
           "link": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
           "source": "BioPharma Dive"
         },
@@ -346,6 +345,34 @@
         }
       ],
       "score": 8
+    },
+    {
+      "title": "Erasca licenses PRMT5 drug from China, raises $400M",
+      "link": "https://endpoints.news/erasca-licenses-prmt5-drug-from-china-raises-400m/",
+      "pubDate": "2026-12-15T10:42:24.000Z",
+      "summary": "Erasca is once again going to a Chinese biotech to chase Revolution Medicines' landmark cancer drug Rasonque. San Diego-based Erasca is buying the global rights to a PRMT5 inhibitor from Shanghai's Apeiron Therapeutics,…",
+      "source": "Endpoints News",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$400M",
+        "currency": "$",
+        "usdM": 400
+      },
+      "titleMoney": {
+        "raw": "$400M",
+        "currency": "$",
+        "usdM": 400
+      },
+      "phase": null,
+      "companies": [
+        "Revolution Medicines"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 6
     },
     {
       "title": "AstraZeneca to buy Rhythm and its rare obesity drug for $10.1B upfront",
@@ -453,7 +480,33 @@
       "score": 6
     },
     {
-      "title": "#ASH26: Relay touts plan for accelerated approval of vascular anomalies drug",
+      "title": "Arul Health raises $2M to build a personal AI assistant for chronic care",
+      "link": "https://endpoints.news/arul-health-raises-2m-to-build-a-personal-ai-assistant-for-chronic-care/",
+      "pubDate": "2026-12-15T14:00:35.000Z",
+      "summary": "Personal AI agents have emerged as a way to help people carry out everyday tasks. One startup that wants to build one for people with chronic illnesses has raised $2.1 million, Endpoints News learned exclusively. ...",
+      "source": "Endpoints News",
+      "bucket": "funding",
+      "bucketLabel": "Funding & IPOs",
+      "money": {
+        "raw": "$2M",
+        "currency": "$",
+        "usdM": 2
+      },
+      "titleMoney": {
+        "raw": "$2M",
+        "currency": "$",
+        "usdM": 2
+      },
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "#ASH26: Relay confirms plan for accelerated approval of vascular anomalies drug",
       "link": "https://endpoints.news/ash26-relay-touts-plan-for-accelerated-approval-of-vascular-anomalies-drug/",
       "pubDate": "2026-12-14T21:00:18.000Z",
       "summary": "NEW ORLEANS — Relay Therapeutics said Monday it has reached an agreement with the FDA on an expedited path to approval for its rare disease drug zovegalisib, allowing it to convert an ongoing mid-stage trial into ...",
@@ -724,24 +777,6 @@
       "score": 5
     },
     {
-      "title": "#ASH26: BeOne outlines Phase 3 win for Brukinsa in mantle cell lymphoma",
-      "link": "https://endpoints.news/ash26-beone-outlines-phase-3-win-for-brukinsa-in-mantle-cell-lymphoma/",
-      "pubDate": "2026-12-12T13:01:23.000Z",
-      "summary": "BeOne Medicines detailed its Phase 3 win for a new Brukinsa combination on Saturday as the company gears up for another potential approval in patients not eligible for a stem cell transplant.",
-      "source": "Endpoints News",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": "Phase 3",
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "Multiomic Study Supports Testing IL-1 Blockade for Lung Precancer",
       "link": "https://www.genengnews.com/topics/cancer/multiomic-study-supports-testing-il-1-blockade-for-lung-precancer/",
       "pubDate": "2026-12-10T22:54:58.000Z",
@@ -814,6 +849,26 @@
       ],
       "merged": [],
       "score": 4
+    },
+    {
+      "title": "Vertex’s pipeline strategy: Continuing to expand beyond its cystic fibrosis stronghold",
+      "link": "https://www.labiotech.eu/top-pharma-strategy/vertex-pipeline-strategy/",
+      "pubDate": "2026-12-15T14:00:00.000Z",
+      "summary": "Discover Vertex's current pipeline strategy as it continues to expand beyond its core area of cystic fibrosis into several other indications.",
+      "source": "Labiotech",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Vertex"
+      ],
+      "outlets": [
+        "Labiotech"
+      ],
+      "merged": [],
+      "score": 3
     },
     {
       "title": "Bristol Myers’ latest setback puts its future in cardiovascular medicine in question",
@@ -988,27 +1043,6 @@
       "score": 3
     },
     {
-      "title": "Sanofi's shakeup; Lilly's patent cliff plans; and more",
-      "link": "https://endpoints.news/sanofis-shakeup-lillys-patent-cliff-plans-and-more/",
-      "pubDate": "2026-12-12T11:00:38.000Z",
-      "summary": "Welcome back to another edition of Endpoints Weekly! We're fast approaching the new year but that doesn't mean the news is slowing down. Make sure to keep it locked in at Endpoints for all the ...",
-      "source": "Endpoints News",
-      "bucket": "setback",
-      "bucketLabel": "Cuts & setbacks",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Lilly",
-        "Sanofi"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 3
-    },
-    {
       "title": "Myeloma researchers are grappling with a word that once felt unreachable: cure",
       "link": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/?utm_campaign=rss",
       "pubDate": "2026-12-12T09:30:00.000Z",
@@ -1061,26 +1095,6 @@
       ],
       "merged": [],
       "score": 3
-    },
-    {
-      "title": "Niroda, a well-funded pain drugmaker, debuts with a plan to challenge Vertex",
-      "link": "https://www.biopharmadive.com/news/niroda-pain-sodium-ion-channels-clive-meanwell/876987/",
-      "pubDate": "2026-12-11T11:30:00.000Z",
-      "summary": "Formed by Clive Meanwell’s firm Population Health Partners, the young biotech has multiple types of non-opioid drugs in development for acute and chronic forms of pain.",
-      "source": "BioPharma Dive",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Vertex"
-      ],
-      "outlets": [
-        "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 3
     }
   ],
   "deals": [
@@ -1107,19 +1121,27 @@
         "Rhythm"
       ],
       "bucketLabel": "Deals & M&A"
+    },
+    {
+      "raw": "$400M",
+      "usdM": 400,
+      "title": "Erasca licenses PRMT5 drug from China, raises $400M",
+      "link": "https://endpoints.news/erasca-licenses-prmt5-drug-from-china-raises-400m/",
+      "source": "Endpoints News",
+      "companies": [],
+      "bucketLabel": "Deals & M&A"
+    },
+    {
+      "raw": "$2M",
+      "usdM": 2,
+      "title": "Arul Health raises $2M to build a personal AI assistant for chronic care",
+      "link": "https://endpoints.news/arul-health-raises-2m-to-build-a-personal-ai-assistant-for-chronic-care/",
+      "source": "Endpoints News",
+      "companies": [],
+      "bucketLabel": "Funding & IPOs"
     }
   ],
   "companies": [
-    {
-      "name": "Sanofi",
-      "mentions": 3,
-      "buckets": [
-        "Deals & M&A",
-        "Cuts & setbacks"
-      ],
-      "title": "How Sanofi and Insmed negotiated their lightning-fast $41B deal",
-      "link": "https://endpoints.news/how-sanofi-and-insmed-negotiated-their-lightning-fast-41-billion-deal/"
-    },
     {
       "name": "Bristol Myers Squibb",
       "mentions": 2,
@@ -1185,8 +1207,26 @@
         "Regulatory",
         "Trial data"
       ],
-      "title": "#ASH26: Relay touts plan for accelerated approval of vascular anomalies drug",
+      "title": "#ASH26: Relay confirms plan for accelerated approval of vascular anomalies drug",
       "link": "https://endpoints.news/ash26-relay-touts-plan-for-accelerated-approval-of-vascular-anomalies-drug/"
+    },
+    {
+      "name": "Sanofi",
+      "mentions": 2,
+      "buckets": [
+        "Deals & M&A"
+      ],
+      "title": "How Sanofi and Insmed negotiated their lightning-fast $41B deal",
+      "link": "https://endpoints.news/how-sanofi-and-insmed-negotiated-their-lightning-fast-41-billion-deal/"
+    },
+    {
+      "name": "Vertex",
+      "mentions": 2,
+      "buckets": [
+        "Everything else"
+      ],
+      "title": "Vertex’s pipeline strategy: Continuing to expand beyond its cystic fibrosis stronghold",
+      "link": "https://www.labiotech.eu/top-pharma-strategy/vertex-pipeline-strategy/"
     },
     {
       "name": "AbbVie",
@@ -1214,15 +1254,6 @@
       ],
       "title": "AstraZeneca to buy Rhythm and its rare obesity drug for $10.1B upfront",
       "link": "https://endpoints.news/astrazeneca-to-buy-rhythm-and-its-rare-obesity-drug-for-10-1b-upfront/"
-    },
-    {
-      "name": "Bayer",
-      "mentions": 1,
-      "buckets": [
-        "Trial data"
-      ],
-      "title": "Next-generation blood thinner from Bristol Myers Squibb, J&J fails another key trial",
-      "link": "https://www.statnews.com/2026/12/14/bristol-myers-squibb-blood-thinner-trial/?utm_campaign=rss"
     }
   ],
   "phases": [
@@ -1232,7 +1263,7 @@
     },
     {
       "phase": "Phase 3",
-      "count": 5
+      "count": 4
     }
   ],
   "history": [
@@ -1424,10 +1455,10 @@
       "buckets": {
         "other": 16,
         "readout": 13,
-        "regulatory": 6,
-        "deal": 6,
-        "setback": 5,
-        "funding": 3,
+        "deal": 7,
+        "regulatory": 5,
+        "funding": 4,
+        "setback": 4,
         "people": 2,
         "science": 1
       }
