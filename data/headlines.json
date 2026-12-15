@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T22:42:54.078Z",
+  "generatedAt": "2026-12-15T10:18:35.937Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -9,6 +9,12 @@
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "AstraZeneca to buy Rhythm and its rare obesity drug for $10.1B upfront",
+          "link": "https://endpoints.news/astrazeneca-to-buy-rhythm-and-its-rare-obesity-drug-for-10-1b-upfront/",
+          "pubDate": "2026-12-15T07:47:42.000Z",
+          "description": "AstraZeneca said Tuesday it will acquire Rhythm Pharmaceuticals in a deal worth up to $11.2 billion to expand its rare disease offering and help it reach $80 billion ..."
+        },
         {
           "title": "#ASH26: Relay touts plan for accelerated approval of vascular anomalies drug",
           "link": "https://endpoints.news/ash26-relay-touts-plan-for-accelerated-approval-of-vascular-anomalies-drug/",
@@ -92,12 +98,6 @@
           "link": "https://endpoints.news/sanofis-shakeup-lillys-patent-cliff-plans-and-more/",
           "pubDate": "2026-12-12T11:00:38.000Z",
           "description": "Welcome back to another edition of Endpoints Weekly! We're fast approaching the new year but that doesn't mean the news is slowing down. Make sure to keep it locked in at Endpoints for all the ..."
-        },
-        {
-          "title": "Takeda outlines ambitions to maintain leadership in orexin space",
-          "link": "https://endpoints.news/takeda-outlines-ambitions-to-maintain-leadership-in-orexin-space/",
-          "pubDate": "2026-12-11T20:09:57.000Z",
-          "description": "Takeda on Thursday touted strong early demand for its narcolepsy drug Orzeyful and laid out a plan to maintain its lead in the increasingly competitive field. Since 2024, Takeda has been attempting ..."
         }
       ]
     },

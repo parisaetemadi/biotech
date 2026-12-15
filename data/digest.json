@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T22:42:55.001Z",
-  "date": "2026-12-14",
+  "generatedAt": "2026-12-15T10:18:36.564Z",
+  "date": "2026-12-15",
   "counts": {
     "headlines": 62,
     "stories": 52,
@@ -9,14 +9,14 @@
   },
   "window": {
     "from": "2026-12-01T14:00:00.000Z",
-    "to": "2026-12-14T21:20:00.000Z"
+    "to": "2026-12-15T07:47:42.000Z"
   },
   "buckets": [
     {
       "id": "other",
       "label": "Everything else",
-      "count": 17,
-      "share": 33
+      "count": 16,
+      "share": 31
     },
     {
       "id": "readout",
@@ -33,8 +33,8 @@
     {
       "id": "deal",
       "label": "Deals & M&A",
-      "count": 5,
-      "share": 10
+      "count": 6,
+      "share": 12
     },
     {
       "id": "setback",
@@ -190,27 +190,27 @@
       "score": 8
     },
     {
-      "title": "How Sanofi and Insmed negotiated their lightning-fast $41B deal",
-      "link": "https://endpoints.news/how-sanofi-and-insmed-negotiated-their-lightning-fast-41-billion-deal/",
-      "pubDate": "2026-12-14T19:34:13.000Z",
-      "summary": "It took Sanofi just six weeks to lock up biopharma’s biggest deal in more than three years. Financial documents filed on Monday show how Sanofi’s new CEO Belén Garijo went from a dinner in Paris ...",
+      "title": "AstraZeneca to buy Rhythm and its rare obesity drug for $10.1B upfront",
+      "link": "https://endpoints.news/astrazeneca-to-buy-rhythm-and-its-rare-obesity-drug-for-10-1b-upfront/",
+      "pubDate": "2026-12-15T07:47:42.000Z",
+      "summary": "AstraZeneca said Tuesday it will acquire Rhythm Pharmaceuticals in a deal worth up to $11.2 billion to expand its rare disease offering and help it reach $80 billion ...",
       "source": "Endpoints News",
       "bucket": "deal",
       "bucketLabel": "Deals & M&A",
       "money": {
-        "raw": "$41B",
+        "raw": "$10.1B",
         "currency": "$",
-        "usdM": 41000
+        "usdM": 10100
       },
       "titleMoney": {
-        "raw": "$41B",
+        "raw": "$10.1B",
         "currency": "$",
-        "usdM": 41000
+        "usdM": 10100
       },
       "phase": null,
       "companies": [
-        "Insmed",
-        "Sanofi"
+        "AstraZeneca",
+        "Rhythm"
       ],
       "outlets": [
         "Endpoints News"
@@ -346,6 +346,35 @@
         }
       ],
       "score": 8
+    },
+    {
+      "title": "AstraZeneca to buy Rhythm and its rare obesity drug for $10.1B upfront",
+      "link": "https://endpoints.news/astrazeneca-to-buy-rhythm-and-its-rare-obesity-drug-for-10-1b-upfront/",
+      "pubDate": "2026-12-15T07:47:42.000Z",
+      "summary": "AstraZeneca said Tuesday it will acquire Rhythm Pharmaceuticals in a deal worth up to $11.2 billion to expand its rare disease offering and help it reach $80 billion ...",
+      "source": "Endpoints News",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$10.1B",
+        "currency": "$",
+        "usdM": 10100
+      },
+      "titleMoney": {
+        "raw": "$10.1B",
+        "currency": "$",
+        "usdM": 10100
+      },
+      "phase": null,
+      "companies": [
+        "AstraZeneca",
+        "Rhythm"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 6
     },
     {
       "title": "How Sanofi and Insmed negotiated their lightning-fast $41B deal",
@@ -998,26 +1027,6 @@
       "score": 3
     },
     {
-      "title": "Takeda outlines ambitions to maintain leadership in orexin space",
-      "link": "https://endpoints.news/takeda-outlines-ambitions-to-maintain-leadership-in-orexin-space/",
-      "pubDate": "2026-12-11T20:09:57.000Z",
-      "summary": "Takeda on Thursday touted strong early demand for its narcolepsy drug Orzeyful and laid out a plan to maintain its lead in the increasingly competitive field.",
-      "source": "Endpoints News",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Takeda"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 3
-    },
-    {
       "title": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
       "link": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
       "pubDate": "2026-12-11T17:12:00.000Z",
@@ -1084,6 +1093,18 @@
       "companies": [
         "Insmed",
         "Sanofi"
+      ],
+      "bucketLabel": "Deals & M&A"
+    },
+    {
+      "raw": "$10.1B",
+      "usdM": 10100,
+      "title": "AstraZeneca to buy Rhythm and its rare obesity drug for $10.1B upfront",
+      "link": "https://endpoints.news/astrazeneca-to-buy-rhythm-and-its-rare-obesity-drug-for-10-1b-upfront/",
+      "source": "Endpoints News",
+      "companies": [
+        "AstraZeneca",
+        "Rhythm"
       ],
       "bucketLabel": "Deals & M&A"
     }
@@ -1186,6 +1207,15 @@
       "link": "https://endpoints.news/sareptas-muscular-dystrophy-win-and-loss-vandas-crl-drives-down-stock/"
     },
     {
+      "name": "AstraZeneca",
+      "mentions": 1,
+      "buckets": [
+        "Deals & M&A"
+      ],
+      "title": "AstraZeneca to buy Rhythm and its rare obesity drug for $10.1B upfront",
+      "link": "https://endpoints.news/astrazeneca-to-buy-rhythm-and-its-rare-obesity-drug-for-10-1b-upfront/"
+    },
+    {
       "name": "Bayer",
       "mentions": 1,
       "buckets": [
@@ -1193,15 +1223,6 @@
       ],
       "title": "Next-generation blood thinner from Bristol Myers Squibb, J&J fails another key trial",
       "link": "https://www.statnews.com/2026/12/14/bristol-myers-squibb-blood-thinner-trial/?utm_campaign=rss"
-    },
-    {
-      "name": "Beam",
-      "mentions": 1,
-      "buckets": [
-        "Trial data"
-      ],
-      "title": "At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
-      "link": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss"
     }
   ],
   "phases": [
@@ -1215,20 +1236,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-12-01",
-      "stories": 66,
-      "buckets": {
-        "other": 16,
-        "regulatory": 13,
-        "readout": 11,
-        "deal": 11,
-        "people": 8,
-        "science": 4,
-        "setback": 2,
-        "funding": 1
-      }
-    },
     {
       "date": "2026-12-02",
       "stories": 67,
@@ -1405,6 +1412,20 @@
         "readout": 13,
         "regulatory": 6,
         "deal": 5,
+        "setback": 5,
+        "funding": 3,
+        "people": 2,
+        "science": 1
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "stories": 52,
+      "buckets": {
+        "other": 16,
+        "readout": 13,
+        "regulatory": 6,
+        "deal": 6,
         "setback": 5,
         "funding": 3,
         "people": 2,
