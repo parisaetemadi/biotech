@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:58:19.906Z",
+  "generatedAt": "2026-12-16T15:59:06.316Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -10,7 +10,37 @@
       "name": "Endpoints News",
       "items": [
         {
-          "title": "How a top FDA official talks about CDER's new trials modernization office",
+          "title": "Harmony to buy Neurelis and commercial epilepsy drug for $585M upfront",
+          "link": "https://endpoints.news/harmony-to-buy-neurelis-and-commercial-epilepsy-drug-for-585m-upfront/",
+          "pubDate": "2026-12-16T15:52:46.000Z",
+          "description": "Harmony Biosciences is adding a commercial-stage epilepsy medication to its portfolio in a $585 million upfront cash acquisition of Neurelis. Wednesday's move gives Harmony control of a private biotech that had ..."
+        },
+        {
+          "title": "AI bio Terray raises $157M Series C from Nvidia, Jane Street",
+          "link": "https://endpoints.news/ai-bio-terray-raises-157m-series-c-from-nvidia-jane-street/",
+          "pubDate": "2026-12-16T13:00:24.000Z",
+          "description": "Terray Therapeutics, whose nickel-sized chemical chips can measure millions of molecules at once, has raised a $157 million Series C to test its technology in the clinic next year. Los Angeles-based Terray was co-founded in ..."
+        },
+        {
+          "title": "Alkermes says it is Phase 3-ready as orexin drug cuts sleepiness in idiopathic hypersomnia",
+          "link": "https://endpoints.news/alkermes-says-it-is-phase-3-ready-as-orexin-drug-cuts-sleepiness-in-idiopathic-hypersomnia/",
+          "pubDate": "2026-12-16T12:02:53.000Z",
+          "description": "Alkermes said its orexin 2 receptor agonist reduced excessive daytime sleepiness in a chronic neurological sleep disorder, supporting the launch of a Phase 3 trial next year. The candidate, alixorexton, is one of the first ..."
+        },
+        {
+          "title": "AI bio Polyphron raises $82M Series A for human tissue platform",
+          "link": "https://endpoints.news/exclusive-ai-bio-polyphron-raises-82m-series-a-for-human-tissue-platform/",
+          "pubDate": "2026-12-16T12:00:37.000Z",
+          "description": "AI bio startup Polyphron has closed an $81.5 million Series A round, CEO Matthew Osman exclusively told Endpoints News. The New York-based startup, founded in late 2025, has now raised just over $100 million. It ..."
+        },
+        {
+          "title": "Bayer ramps up cardio R&D, striking multiprogram siRNA deal with Ribo",
+          "link": "https://endpoints.news/bayer-ramps-up-cardio-rd-striking-multiprogram-sirna-deal-with-ribo/",
+          "pubDate": "2026-12-16T09:03:06.000Z",
+          "description": "Bayer has signed its second China collaboration in as many months, tapping into additional preclinical R&D as the German conglomerate builds its pipeline in cardiovascular disease. The company ..."
+        },
+        {
+          "title": "How a top FDA official talks about CDER's new trial modernization office",
           "link": "https://endpoints.news/how-a-top-fda-official-talks-about-cders-new-trials-modernization-office/",
           "pubDate": "2026-12-16T00:07:24.000Z",
           "description": "A senior FDA official provided the first glimpse of how a new clinical trial modernization office will operate and what will constitute success, as the agency broadly pushes for reforms to speed up trials. The ..."
@@ -28,7 +58,7 @@
           "description": "The FDA on Tuesday approved Novartis' treatment for Sjögren’s disease, making it the first targeted FDA-approved treatment for the autoimmune condition. Branded as Khondaya, ianalumab is a once-a-month injection that targets B cells that attack ..."
         },
         {
-          "title": "More than 1M Medicare users got GLP-1s under US weight-loss access program",
+          "title": "More than 1M Medicare users got GLP-1s under US weight loss access program",
           "link": "https://endpoints.news/more-than-1-million-medicare-users-got-glp-1s-under-us-weight-loss-access-program/",
           "pubDate": "2026-12-15T19:46:41.000Z",
           "description": "About 1.1 million people got prescriptions for Eli Lilly’s or Novo Nordisk’s GLP-1s for weight loss in the first five months of Medicare’s new Bridge program, according to federal data. The data, covering more than ..."
@@ -68,42 +98,36 @@
           "link": "https://endpoints.news/kodiak-gets-another-late-stage-eye-disease-win-but-the-low-dose-beats-the-high/",
           "pubDate": "2026-12-15T16:27:02.000Z",
           "description": "Kodiak Sciences’ IL-6xVEGF bispecific has shown initial success by improving patients’ vision in a late-stage trial. However, there was an intriguing lack of a dose-response, with the lower dose outperforming the higher one."
-        },
-        {
-          "title": "'Wegovy Plus'? Novo may lean into branding for CagriSema launch",
-          "link": "https://endpoints.news/wegovy-plus-novo-may-lean-into-branding-for-cagrisema-launch/",
-          "pubDate": "2026-12-15T15:54:34.000Z",
-          "description": "The obesity therapy whose disappointing Phase 3 results were responsible for wiping roughly $100 billion off Novo’s market cap will soon get an approval decision from the FDA. The verdict for CagriSema is expected to ..."
-        },
-        {
-          "title": "AMA chimes in on AI sandboxes",
-          "link": "https://endpoints.news/ama-chimes-in-on-ai-sandboxes/",
-          "pubDate": "2026-12-15T15:54:14.000Z",
-          "description": "Plenty of unanswered questions surround clinical AI tools. Perhaps one of the most important: Do they work? State regulatory sandboxes have become one mechanism to answer that question. Most notably, Utah has waived certain laws ..."
-        },
-        {
-          "title": "Merck's anti-TL1A drug succeeds in Phase 3 UC study, fails mid-stage arthritis trial",
-          "link": "https://endpoints.news/mercks-anti-tl1a-drug-succeeds-in-phase-3-uc-study-fails-mid-stage-arthritis-trial/",
-          "pubDate": "2026-12-15T15:35:23.000Z",
-          "description": "The centerpiece of Merck’s $10.8 billion Prometheus buyout succeeded in a key pivotal IBD trial, the company said Tuesday morning, while also failing a mid-stage study for rheumatoid arthritis. Patients with ulcerative colitis responded to ..."
-        },
-        {
-          "title": "J&J debuts CALR drug; Immunome slips; Oruka's $500M offering",
-          "link": "https://endpoints.news/j-immunome-slips-orukas-500m-offering/",
-          "pubDate": "2026-12-15T15:20:23.000Z",
-          "description": "J&J’s early results for T cell engager that targets mutant CALR and CD3: The company presented data at ASH from a Phase 1 trial that recruited patients with essential thrombocythemia ..."
-        },
-        {
-          "title": "Arul Health raises $2M to build a personal AI assistant for chronic care",
-          "link": "https://endpoints.news/arul-health-raises-2m-to-build-a-personal-ai-assistant-for-chronic-care/",
-          "pubDate": "2026-12-15T14:00:35.000Z",
-          "description": "Personal AI agents have emerged as a way to help people carry out everyday tasks. One startup that wants to build one for people with chronic illnesses has raised $2.1 million, Endpoints News learned exclusively. ..."
         }
       ]
     },
     "statnews": {
       "name": "STAT News (Biotech)",
       "items": [
+        {
+          "title": "STAT+: Medicare’s obesity drug pilot is taking off, but unequally",
+          "link": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss",
+          "pubDate": "2026-12-16T14:40:48.000Z",
+          "description": "From July until the end of November, 1.1 million seniors filled 3.6 million prescriptions for GLP-1 weight loss drugs, according to the new data."
+        },
+        {
+          "title": "STAT+: GSK, hungry for data to fuel AI models of the immune system, strikes deal with Onyx Bio",
+          "link": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/?utm_campaign=rss",
+          "pubDate": "2026-12-16T12:00:00.000Z",
+          "description": "GSK has signed a data license deal with Onyx Bio that gives it access to data on the immune responses of healthy people and autoimmune patients"
+        },
+        {
+          "title": "STAT+: Best Biopharma CEO of 2026? It’s no contest",
+          "link": "https://www.statnews.com/2026/12/16/best-biopharma-ceo-of-2026-its-no-contest/?utm_campaign=rss",
+          "pubDate": "2026-12-16T09:30:00.000Z",
+          "description": "A new pancreatic cancer drug was biotech's biggest story this year. It's also why the CEO of the company that developed it was Adam Feuerstein's 2026 Best Biopharma CEO."
+        },
+        {
+          "title": "STAT+: Researchers lay bare AI’s limitations in biology at an international machine learning conference",
+          "link": "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/?utm_campaign=rss",
+          "pubDate": "2026-12-16T09:30:00.000Z",
+          "description": "Researchers at a machine-learning conference showed how AI models struggle with understanding biology and biological data."
+        },
         {
           "title": "STAT+: ASH highlights: AstraZeneca aims to help CAR-T reach its potential, and Novo sickle cell drug shows promise",
           "link": "https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/?utm_campaign=rss",
@@ -169,36 +193,18 @@
           "link": "https://www.statnews.com/2026/12/14/cabaletta-bio-car-t-patient-death-autoimmune-disease-study/?utm_campaign=rss",
           "pubDate": "2026-12-14T13:37:51.000Z",
           "description": "A patient with an autoimmune disease died after receiving a CAR-T therapy made by Cabaletta Bio, the latest safety issue in studies testing the approach."
-        },
-        {
-          "title": "STAT+: Next-generation blood thinner from Bristol Myers Squibb, J&J fails another key trial",
-          "link": "https://www.statnews.com/2026/12/14/bristol-myers-squibb-blood-thinner-trial/?utm_campaign=rss",
-          "pubDate": "2026-12-14T13:04:44.000Z",
-          "description": "Bristol Myers Squibb said its closely watched experimental blood thinner failed in a large Phase 3 trial."
-        },
-        {
-          "title": "STAT+: Oruka Therapeutics’ psoriasis drug succeeds in key study, setting it up to potentially rival Skyrizi",
-          "link": "https://www.statnews.com/2026/12/14/oruka-therapeutics-psoriasis-drug-trial/?utm_campaign=rss",
-          "pubDate": "2026-12-14T12:52:28.000Z",
-          "description": "A once-yearly psoriasis drug developed by Oruka Therapeutics was effective in a mid-stage study, setting the experimental treatment up as a serious challenger to AbbVie’s Skyrizi."
-        },
-        {
-          "title": "STAT+: From two investors, a look at the future of medical data",
-          "link": "https://www.statnews.com/2026/12/14/highlander-health-amy-abernethy-invest-clinical-trials-medical-data/?utm_campaign=rss",
-          "pubDate": "2026-12-14T12:00:00.000Z",
-          "description": "Amy Abernethy and Brad Hirsch of Highlander Health are pursuing multiple ways of speeding clinical trials to keep drug development competitive with China."
-        },
-        {
-          "title": "Opinion: Invivyd CEO: The measles discussion-to-innovation ratio is all wrong",
-          "link": "https://www.statnews.com/2026/12/14/measles-vaccine-alternatives-monoclonal-antibodies-invivyd-oped/?utm_campaign=rss",
-          "pubDate": "2026-12-14T09:30:00.000Z",
-          "description": "“Let’s start arguing less about vaccines, and start innovating more for the benefit of human health,” writes Invivyd’s Marc Elia."
         }
       ]
     },
     "biopharmadive": {
       "name": "BioPharma Dive",
       "items": [
+        {
+          "title": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns",
+          "link": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/",
+          "pubDate": "2026-12-16T15:13:00.000Z",
+          "description": "An AI-designed drug demonstrated &ldquo;proof-of-concept&rdquo; in pattern baldness, but left investors skeptical. Elsewhere, a narrower-than-expected Novartis approval left the door open for competitors."
+        },
         {
           "title": "AstraZeneca, with $10B Rhythm buy, doubles down on rare disease",
           "link": "https://www.biopharmadive.com/news/astrazeneca-rhythm-acquisition-rare-disease-drugs-deal/877343/",
@@ -252,12 +258,6 @@
           "link": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
           "pubDate": "2026-12-11T17:12:00.000Z",
           "description": "The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. Elsewhere, Alumis turned to layoffs while MBX scored with its monthly obesity drug."
-        },
-        {
-          "title": "Epicrispr, an epigenetics company, to go public via SPAC deal",
-          "link": "https://www.biopharmadive.com/news/epicrispr-spac-deal-rainier-epigenetic-muscular-dystrophy/877067/",
-          "pubDate": "2026-12-11T16:32:00.000Z",
-          "description": "The deal will stock the startup with $202 million to advance a one-time genetic medicine for a common form of muscular dystrophy."
         }
       ]
     },
@@ -280,7 +280,7 @@
           "title": "Immune Cell Triads Linked with Clinical Response to Glioma Virotherapy",
           "link": "https://www.genengnews.com/topics/cancer/immune-cell-triads-linked-with-clinical-response-to-glioma-virotherapy/",
           "pubDate": "2026-12-15T19:32:27.000Z",
-          "description": "Researchers found that organized clusters of three immune cells – called triads – formed shortly after virotherapy targeting glioma, with study results suggesting that these triads play an important role in coordinating antitumor responses. The post Immune Cell Triads Linked with Clinical Response to Glioma Virotherapy appeared first on GEN - Genetic Engineering and Biotechnology News."
+          "description": "Researchers found that organized clusters of three immune cells—called triads—formed shortly after virotherapy targeting glioma, with study results suggesting that these triads play an important role in coordinating antitumor responses. The post Immune Cell Triads Linked with Clinical Response to Glioma Virotherapy appeared first on GEN - Genetic Engineering and Biotechnology News."
         },
         {
           "title": "Cabaletta Pauses Clinical Program After Patient Dies Following Treatment with Lead CAR T-Cell Candidate",
@@ -329,6 +329,18 @@
     "labiotech": {
       "name": "Labiotech",
       "items": [
+        {
+          "title": "Biotech in 2026: A retrospective",
+          "link": "https://www.labiotech.eu/trends-news/biotech-2026-retrospective/",
+          "pubDate": "2026-12-16T14:00:00.000Z",
+          "description": "As 2026 comes to an end, we wanted to take a look at how the biotech industry has evolved over the past 12 months. The post Biotech in 2026: A retrospective appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly prohibited. Excerpts and links may be"
+        },
+        {
+          "title": "Oncology biotech news: Key moves to watch in December 2026",
+          "link": "https://www.labiotech.eu/trends-news/oncology-biotech-news-key-move-december-2026/",
+          "pubDate": "2026-12-16T09:00:00.000Z",
+          "description": "As the ASH conference in New Orleans ended yesterday, oncology news in December include highlights from ASH, deals, and more. The post Oncology biotech news: Key moves to watch in December 2026 appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly "
+        },
         {
           "title": "Vertex’s pipeline strategy: Continuing to expand beyond its cystic fibrosis stronghold",
           "link": "https://www.labiotech.eu/top-pharma-strategy/vertex-pipeline-strategy/",
@@ -388,18 +400,6 @@
           "link": "https://www.labiotech.eu/podcast/provirex-the-german-biotech-pursuing-a-first-in-class-hiv-cure/",
           "pubDate": "2026-12-04T09:00:00.000Z",
           "description": "Our guest is Provirex CEO Dr Jan Claas-von Jachmann. We talk about what a functional cure means, and whether a therapy like this can ever reach the people who need it most. The post Provirex: The German biotech pursuing a first-in-class HIV cure appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permissi"
-        },
-        {
-          "title": "The biggest biotech funding rounds in November 2026",
-          "link": "https://www.labiotech.eu/in-depth/biotech-funding-rounds-november-2026/",
-          "pubDate": "2026-12-02T14:00:37.000Z",
-          "description": "The companies Isomorphic Labs, Kymera Therapeutics, and Windward Bio bagged the biggest biotech funding rounds overall in November 2026. The post The biggest biotech funding rounds in November 2026 appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is stric"
-        },
-        {
-          "title": "Six biotechs in Belgium making leaps in the clinic",
-          "link": "https://www.labiotech.eu/best-biotech/biotech-companies-belgium/",
-          "pubDate": "2026-12-02T09:00:00.000Z",
-          "description": "Meet promising clinical-stage biotechs in Belgium, a country that makes a huge contribution to the biotech industry. The post Six biotechs in Belgium making leaps in the clinic appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly prohibited. Excer"
         }
       ]
     }
