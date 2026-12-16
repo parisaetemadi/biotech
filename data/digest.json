@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-16T15:59:07.020Z",
+  "generatedAt": "2026-12-16T21:22:40.765Z",
   "date": "2026-12-16",
   "counts": {
     "headlines": 62,
     "stories": 56,
     "sources": 6,
-    "multiOutlet": 3
+    "multiOutlet": 5
   },
   "window": {
     "from": "2026-12-04T09:00:00.000Z",
-    "to": "2026-12-16T15:52:46.000Z"
+    "to": "2026-12-16T21:05:16.000Z"
   },
   "buckets": [
     {
-      "id": "readout",
-      "label": "Trial data",
-      "count": 15,
-      "share": 27
-    },
-    {
       "id": "other",
       "label": "Everything else",
-      "count": 12,
-      "share": 21
+      "count": 14,
+      "share": 25
     },
     {
-      "id": "regulatory",
-      "label": "Regulatory",
-      "count": 8,
-      "share": 14
+      "id": "readout",
+      "label": "Trial data",
+      "count": 13,
+      "share": 23
     },
     {
       "id": "deal",
       "label": "Deals & M&A",
-      "count": 6,
-      "share": 11
+      "count": 9,
+      "share": 16
+    },
+    {
+      "id": "regulatory",
+      "label": "Regulatory",
+      "count": 7,
+      "share": 13
     },
     {
       "id": "people",
@@ -43,22 +43,22 @@
       "share": 11
     },
     {
-      "id": "setback",
-      "label": "Cuts & setbacks",
-      "count": 4,
-      "share": 7
+      "id": "science",
+      "label": "Science & tools",
+      "count": 5,
+      "share": 9
     },
     {
       "id": "funding",
       "label": "Funding & IPOs",
-      "count": 3,
-      "share": 5
+      "count": 1,
+      "share": 2
     },
     {
-      "id": "science",
-      "label": "Science & tools",
-      "count": 2,
-      "share": 4
+      "id": "setback",
+      "label": "Cuts & setbacks",
+      "count": 1,
+      "share": 2
     }
   ],
   "leads": [
@@ -99,26 +99,80 @@
       "score": 9
     },
     {
-      "title": "FDA grants broad approval to Grail’s cancer detection blood test",
-      "link": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
-      "pubDate": "2026-12-15T16:45:31.000Z",
-      "summary": "Grail’s multi-cancer detection test earned an FDA approval on Tuesday, paving the way for Medicare coverage and broader adoption. This is the first time the FDA has approved a test that can screen for multiple ...",
-      "source": "STAT News (Biotech)",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
+      "title": "Xenon soars on late-stage depression win despite high dropout rate",
+      "link": "https://endpoints.news/xenon-soars-on-late-stage-depression-win-despite-high-dropout-rate/",
+      "pubDate": "2026-12-16T16:50:00.000Z",
+      "summary": "Xenon Pharmaceuticals’ potassium channel drug azetukalner has achieved something rare: a success in a late-stage depression trial. The win, reported Wednesday, was unexpected — and Xenon may be able to file partly based on the data ...",
+      "source": "Endpoints News",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Xenon"
+      ],
+      "outlets": [
+        "BioPharma Dive",
+        "Endpoints News"
+      ],
+      "merged": [
+        {
+          "title": "Xenon bounces back with surprise win in depression study",
+          "link": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/",
+          "source": "BioPharma Dive"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "Annexon's readout postponed; Adicet, EyePoint slash staff",
+      "link": "https://endpoints.news/annexons-readout-postponed-adicet-eyepoint-slash-staff/",
+      "pubDate": "2026-12-16T16:31:48.000Z",
+      "summary": "Annexon pushes efficacy readout to next year: The latest update on Annexon's geographic atrophy treatment vonaprument prompted a selloff, with shares {$ANNX} down 40% by Wednesday morning.",
+      "source": "Endpoints News",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
       "money": null,
       "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
-        "STAT News (Biotech)",
-        "Endpoints News"
+        "Endpoints News",
+        "BioPharma Dive"
       ],
       "merged": [
         {
-          "title": "FDA approves Grail's multi-cancer test",
-          "link": "https://endpoints.news/fda-approves-grails-multi-cancer-test/",
-          "source": "Endpoints News"
+          "title": "Adicet cuts staff, gives up on autoimmune cell therapy",
+          "link": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
+          "source": "BioPharma Dive"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "FDA approves Novartis' targeted Sjögren’s disease treatment",
+      "link": "https://endpoints.news/fda-approves-novartis-targeted-sjogrens-disease-treatment/",
+      "pubDate": "2026-12-15T19:50:44.000Z",
+      "summary": "The FDA on Tuesday approved Novartis' treatment for Sjögren’s disease, making it the first targeted FDA-approved treatment for the autoimmune condition.",
+      "source": "Endpoints News",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Novartis"
+      ],
+      "outlets": [
+        "Endpoints News",
+        "STAT News (Biotech)"
+      ],
+      "merged": [
+        {
+          "title": "Novartis drug cleared for severe autoimmune disease",
+          "link": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss",
+          "source": "STAT News (Biotech)"
         }
       ],
       "score": 8
@@ -146,57 +200,6 @@
       ],
       "merged": [],
       "score": 7
-    },
-    {
-      "title": "Harmony to buy Neurelis and commercial epilepsy drug for $585M upfront",
-      "link": "https://endpoints.news/harmony-to-buy-neurelis-and-commercial-epilepsy-drug-for-585m-upfront/",
-      "pubDate": "2026-12-16T15:52:46.000Z",
-      "summary": "Harmony Biosciences is adding a commercial-stage epilepsy medication to its portfolio in a $585 million upfront cash acquisition of Neurelis. Wednesday's move gives Harmony control of a private biotech that had ...",
-      "source": "Endpoints News",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$585M",
-        "currency": "$",
-        "usdM": 585
-      },
-      "titleMoney": {
-        "raw": "$585M",
-        "currency": "$",
-        "usdM": 585
-      },
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 6
-    },
-    {
-      "title": "Cabaletta halts testing of autoimmune cell therapy after patient death",
-      "link": "https://www.biopharmadive.com/news/cabaletta-patient-death-autoimmune-car-t-rese-cel/877229/",
-      "pubDate": "2026-12-14T17:13:00.000Z",
-      "summary": "A patient with an autoimmune disease died after receiving a CAR-T therapy made by Cabaletta Bio, the latest safety issue in studies testing the approach.",
-      "source": "BioPharma Dive",
-      "bucket": "setback",
-      "bucketLabel": "Cuts & setbacks",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "BioPharma Dive",
-        "STAT News (Biotech)"
-      ],
-      "merged": [
-        {
-          "title": "Cabaletta Bio pauses CAR-T trials after death in autoimmune study",
-          "link": "https://www.statnews.com/2026/12/14/cabaletta-bio-car-t-patient-death-autoimmune-disease-study/?utm_campaign=rss",
-          "source": "STAT News (Biotech)"
-        }
-      ],
-      "score": 6
     }
   ],
   "stories": [
@@ -237,26 +240,80 @@
       "score": 9
     },
     {
-      "title": "FDA grants broad approval to Grail’s cancer detection blood test",
-      "link": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
-      "pubDate": "2026-12-15T16:45:31.000Z",
-      "summary": "Grail’s multi-cancer detection test earned an FDA approval on Tuesday, paving the way for Medicare coverage and broader adoption. This is the first time the FDA has approved a test that can screen for multiple ...",
-      "source": "STAT News (Biotech)",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
+      "title": "Xenon soars on late-stage depression win despite high dropout rate",
+      "link": "https://endpoints.news/xenon-soars-on-late-stage-depression-win-despite-high-dropout-rate/",
+      "pubDate": "2026-12-16T16:50:00.000Z",
+      "summary": "Xenon Pharmaceuticals’ potassium channel drug azetukalner has achieved something rare: a success in a late-stage depression trial. The win, reported Wednesday, was unexpected — and Xenon may be able to file partly based on the data ...",
+      "source": "Endpoints News",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Xenon"
+      ],
+      "outlets": [
+        "BioPharma Dive",
+        "Endpoints News"
+      ],
+      "merged": [
+        {
+          "title": "Xenon bounces back with surprise win in depression study",
+          "link": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/",
+          "source": "BioPharma Dive"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "Annexon's readout postponed; Adicet, EyePoint slash staff",
+      "link": "https://endpoints.news/annexons-readout-postponed-adicet-eyepoint-slash-staff/",
+      "pubDate": "2026-12-16T16:31:48.000Z",
+      "summary": "Annexon pushes efficacy readout to next year: The latest update on Annexon's geographic atrophy treatment vonaprument prompted a selloff, with shares {$ANNX} down 40% by Wednesday morning.",
+      "source": "Endpoints News",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
       "money": null,
       "titleMoney": null,
       "phase": null,
       "companies": [],
       "outlets": [
-        "STAT News (Biotech)",
-        "Endpoints News"
+        "Endpoints News",
+        "BioPharma Dive"
       ],
       "merged": [
         {
-          "title": "FDA approves Grail's multi-cancer test",
-          "link": "https://endpoints.news/fda-approves-grails-multi-cancer-test/",
-          "source": "Endpoints News"
+          "title": "Adicet cuts staff, gives up on autoimmune cell therapy",
+          "link": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
+          "source": "BioPharma Dive"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "FDA approves Novartis' targeted Sjögren’s disease treatment",
+      "link": "https://endpoints.news/fda-approves-novartis-targeted-sjogrens-disease-treatment/",
+      "pubDate": "2026-12-15T19:50:44.000Z",
+      "summary": "The FDA on Tuesday approved Novartis' treatment for Sjögren’s disease, making it the first targeted FDA-approved treatment for the autoimmune condition.",
+      "source": "Endpoints News",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Novartis"
+      ],
+      "outlets": [
+        "Endpoints News",
+        "STAT News (Biotech)"
+      ],
+      "merged": [
+        {
+          "title": "Novartis drug cleared for severe autoimmune disease",
+          "link": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss",
+          "source": "STAT News (Biotech)"
         }
       ],
       "score": 8
@@ -284,6 +341,82 @@
       ],
       "merged": [],
       "score": 7
+    },
+    {
+      "title": "GSK signs $1.4B deal for COPD, asthma biotech Clement in 4th acquisition of 2026",
+      "link": "https://endpoints.news/gsk-signs-1-4b-deal-for-copd-asthma-biotech-clement-in-4th-acquisition-of-2026/",
+      "pubDate": "2026-12-16T21:05:16.000Z",
+      "summary": "GSK has long prioritized drugs for asthma and chronic obstructive pulmonary disease, and now it's spending as much as $1.4 billion to expand that investment.",
+      "source": "Endpoints News",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$1.4B",
+        "currency": "$",
+        "usdM": 1400
+      },
+      "titleMoney": {
+        "raw": "$1.4B",
+        "currency": "$",
+        "usdM": 1400
+      },
+      "phase": null,
+      "companies": [
+        "GSK"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 6
+    },
+    {
+      "title": "GSK gains COPD drug in buyout of stealthy startup",
+      "link": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
+      "pubDate": "2026-12-16T21:00:00.000Z",
+      "summary": "A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets.",
+      "source": "BioPharma Dive",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$1.4 billion",
+        "currency": "$",
+        "usdM": 1400
+      },
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "GSK"
+      ],
+      "outlets": [
+        "BioPharma Dive"
+      ],
+      "merged": [],
+      "score": 6
+    },
+    {
+      "title": "Lilly devoted billions to M&A this year. The hard part is yet to come",
+      "link": "https://endpoints.news/lilly-devoted-billions-to-ma-this-year-the-hard-part-is-yet-to-come/",
+      "pubDate": "2026-12-16T20:00:17.000Z",
+      "summary": "Eli Lilly’s buying spree is easy to quantify in terms of spending: The company has promised up to $34 billion this year on acquisitions, pushing it far ahead of most of its rivals.",
+      "source": "Endpoints News",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$34 billion",
+        "currency": "$",
+        "usdM": 34000
+      },
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Eli Lilly"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 6
     },
     {
       "title": "Harmony to buy Neurelis and commercial epilepsy drug for $585M upfront",
@@ -362,6 +495,44 @@
       "score": 6
     },
     {
+      "title": "Landmark Study Reveals Most Detailed Whole-Brain Blueprint of Neuronal Connectivity",
+      "link": "https://www.genengnews.com/topics/translational-medicine/landmark-study-reveals-most-detailed-whole-brain-blueprint-of-neuronal-connectivity/",
+      "pubDate": "2026-12-16T20:39:01.000Z",
+      "summary": "Researchers have created the most comprehensive blueprint of neuronal connectivity in mouse brains, revealing intricate circuit architecture and providing an unprecedented open-access resource for advancing neuroscience, medicine, and artificial intelligence.",
+      "source": "GEN",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Alkermes pops on new data for sleep drug",
+      "link": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
+      "pubDate": "2026-12-16T17:14:00.000Z",
+      "summary": "Results from a study focused on \"idiopathic hypersomnia\" reinforced, at least to some analysts, that Alkermes is the leading developer in a market labeled as a multibillion-dollar opportunity.",
+      "source": "BioPharma Dive",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Alkermes"
+      ],
+      "outlets": [
+        "BioPharma Dive"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
       "title": "AI bio Polyphron raises $82M Series A for human tissue platform",
       "link": "https://endpoints.news/exclusive-ai-bio-polyphron-raises-82m-series-a-for-human-tissue-platform/",
       "pubDate": "2026-12-16T13:00:24.000Z",
@@ -397,7 +568,7 @@
       "title": "Alkermes says it is Phase 3-ready as orexin drug cuts sleepiness in idiopathic hypersomnia",
       "link": "https://endpoints.news/alkermes-says-it-is-phase-3-ready-as-orexin-drug-cuts-sleepiness-in-idiopathic-hypersomnia/",
       "pubDate": "2026-12-16T12:02:53.000Z",
-      "summary": "Alkermes said its orexin 2 receptor agonist reduced excessive daytime sleepiness in a chronic neurological sleep disorder, supporting the launch of a Phase 3 trial next year.",
+      "summary": "Alkermes said its orexin 2 receptor agonist reduced excessive daytime sleepiness in a chronic sleep disorder study, supporting the launch of a Phase 3 trial next year.",
       "source": "Endpoints News",
       "bucket": "readout",
       "bucketLabel": "Trial data",
@@ -486,47 +657,21 @@
       "score": 5
     },
     {
-      "title": "FDA approves Novartis' targeted Sjögren’s disease treatment",
-      "link": "https://endpoints.news/fda-approves-novartis-targeted-sjogrens-disease-treatment/",
-      "pubDate": "2026-12-15T19:50:44.000Z",
-      "summary": "The FDA on Tuesday approved Novartis' treatment for Sjögren’s disease, making it the first targeted FDA-approved treatment for the autoimmune condition.",
-      "source": "Endpoints News",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Novartis"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Cabaletta Pauses Clinical Program After Patient Dies Following Treatment with Lead CAR T-Cell Candidate",
-      "link": "https://www.genengnews.com/topics/genome-editing/cabaletta-pauses-clinical-program-after-patient-dies-following-treatment-with-lead-car-t-cell-candidate/",
+      "title": "Immune Cell Triads Linked with Clinical Response to Glioma Virotherapy",
+      "link": "https://www.genengnews.com/topics/cancer/immune-cell-triads-linked-with-clinical-response-to-glioma-virotherapy/",
       "pubDate": "2026-12-15T19:32:27.000Z",
-      "summary": "An adult patient in the Phase I/II RESET-Myositis® trial (NCT06154252), whose gender and age were not disclosed, developed Grade 1 cytokine release syndrome (CRS), then immune effector cell-associated neurotoxicity syndrome (ICANS) nine days following…",
+      "summary": "Researchers found that organized clusters of three immune cells—called triads—formed shortly after virotherapy targeting glioma, with study results suggesting that these triads play an important role in coordinating antitumor responses.",
       "source": "GEN",
       "bucket": "readout",
       "bucketLabel": "Trial data",
       "money": null,
       "titleMoney": null,
-      "phase": "Phase 1/2",
+      "phase": null,
       "companies": [],
       "outlets": [
         "GEN"
       ],
-      "merged": [
-        {
-          "title": "Immune Cell Triads Linked with Clinical Response to Glioma Virotherapy",
-          "link": "https://www.genengnews.com/topics/cancer/immune-cell-triads-linked-with-clinical-response-to-glioma-virotherapy/",
-          "source": "GEN"
-        }
-      ],
+      "merged": [],
       "score": 5
     },
     {
@@ -543,60 +688,6 @@
       "companies": [],
       "outlets": [
         "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Shine raises $310M to bet on fusion tech for isotope manufacturing",
-      "link": "https://endpoints.news/shine-raises-310-million-to-bet-on-fusion-tech-for-isotope-manufacturing/",
-      "pubDate": "2026-12-15T18:01:38.000Z",
-      "summary": "Shine Technologies has raised $310 million to bring its fusion technology for radioisotope production to commercialization. The raise was made up of roughly $180 million in a Series F round and $130 million in credit ...",
-      "source": "Endpoints News",
-      "bucket": "funding",
-      "bucketLabel": "Funding & IPOs",
-      "money": {
-        "raw": "$310M",
-        "currency": "$",
-        "usdM": 310
-      },
-      "titleMoney": {
-        "raw": "$310M",
-        "currency": "$",
-        "usdM": 310
-      },
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Pfizer's patent cliff gets steeper with $12.5B hit through 2028",
-      "link": "https://endpoints.news/pfizers-patent-cliff-gets-steeper-with-12-5b-hit-through-2028/",
-      "pubDate": "2026-12-15T17:30:51.000Z",
-      "summary": "Pfizer expects a $12.5 billion revenue hit from losses of drug exclusivity over the next two years as the company laid out the scale of the financial pain it faces before an anticipated return to ...",
-      "source": "Endpoints News",
-      "bucket": "setback",
-      "bucketLabel": "Cuts & setbacks",
-      "money": {
-        "raw": "$12.5B",
-        "currency": "$",
-        "usdM": 12500
-      },
-      "titleMoney": {
-        "raw": "$12.5B",
-        "currency": "$",
-        "usdM": 12500
-      },
-      "phase": null,
-      "companies": [
-        "Pfizer"
-      ],
-      "outlets": [
-        "Endpoints News"
       ],
       "merged": [],
       "score": 5
@@ -622,57 +713,37 @@
       "score": 5
     },
     {
-      "title": "Absci shares surge, then fall off a cliff, after early look at baldness results",
-      "link": "https://endpoints.news/absci-shares-surge-then-fall-off-a-cliff-after-early-look-at-baldness-results/",
-      "pubDate": "2026-12-15T16:31:24.000Z",
-      "summary": "Absci’s Tuesday trial readout advertised two of the buzziest topics in biotech: pattern baldness and AI. But when the dust settled a few hours after the data release, its shares {$ABSI} were in tatters, turning ...",
-      "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Kodiak gets another late-stage eye disease win, but the low dose beats the high",
-      "link": "https://endpoints.news/kodiak-gets-another-late-stage-eye-disease-win-but-the-low-dose-beats-the-high/",
-      "pubDate": "2026-12-15T16:27:02.000Z",
-      "summary": "Kodiak Sciences’ IL-6xVEGF bispecific has shown initial success by improving patients’ vision in a late-stage trial. However, there was an intriguing lack of a dose-response, with the lower dose outperforming the higher one.",
-      "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Novartis drug cleared for severe autoimmune disease",
-      "link": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss",
-      "pubDate": "2026-12-15T15:28:47.000Z",
-      "summary": "Novartis's drug Khondaya has won FDA approval as a treatment for Sjögren's disease, becoming the first targeted drug for the autoimmune condition.",
+      "title": "FDA grants broad approval to Grail’s cancer detection blood test",
+      "link": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
+      "pubDate": "2026-12-15T16:45:31.000Z",
+      "summary": "The FDA for the first time has approved a test meant to screen for multiple types of cancer, green-lighting the Galleri test developed by Grail.",
       "source": "STAT News (Biotech)",
       "bucket": "regulatory",
       "bucketLabel": "Regulatory",
       "money": null,
       "titleMoney": null,
       "phase": null,
-      "companies": [
-        "Novartis"
-      ],
+      "companies": [],
       "outlets": [
         "STAT News (Biotech)"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Cabaletta Pauses Clinical Program After Patient Dies Following Treatment with Lead CAR T-Cell Candidate",
+      "link": "https://www.genengnews.com/topics/genome-editing/cabaletta-pauses-clinical-program-after-patient-dies-following-treatment-with-lead-car-t-cell-candidate/",
+      "pubDate": "2026-12-15T16:16:03.000Z",
+      "summary": "An adult patient in the Phase I/II RESET-Myositis® trial (NCT06154252), whose gender and age were not disclosed, developed Grade 1 cytokine release syndrome (CRS), then immune effector cell-associated neurotoxicity syndrome (ICANS) nine days following…",
+      "source": "GEN",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": "Phase 1/2",
+      "companies": [],
+      "outlets": [
+        "GEN"
       ],
       "merged": [],
       "score": 5
@@ -718,30 +789,6 @@
       "score": 5
     },
     {
-      "title": "Parkinson’s-Related Protein Changes Linked to Early Cognitive Decline and Potential Drug Targets",
-      "link": "https://www.genengnews.com/topics/translational-medicine/parkinsons-related-protein-changes-linked-to-early-cognitive-decline-and-potential-drug-targets/",
-      "pubDate": "2026-12-14T17:45:38.000Z",
-      "summary": "Preclinical study results indicate that Parkinson’s disease may be altering around 1,000 proteins involved in how neurons fire electrical signals in the brain’s cortex to cause cortical dysfunction, identifying links with kinase enzymes and pointing to…",
-      "source": "GEN",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "GEN"
-      ],
-      "merged": [
-        {
-          "title": "Gut Microbiome Changes Linked to Brain Aging and Neurodegeneration in Preclinical Study",
-          "link": "https://www.genengnews.com/topics/translational-medicine/gut-microbiome-changes-linked-to-brain-aging-and-neurodegeneration-in-preclinical-study/",
-          "source": "GEN"
-        }
-      ],
-      "score": 5
-    },
-    {
       "title": "Bristol Myers, J&J blood thinner suffers ‘stunning’ failure in stroke study",
       "link": "https://www.biopharmadive.com/news/bristol-myers-milvexian-fail-secondary-stroke-prevention-study-results/877191/",
       "pubDate": "2026-12-14T16:34:00.000Z",
@@ -775,78 +822,6 @@
       "companies": [],
       "outlets": [
         "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "New Vivax Malaria Research Model Paves the Way to Test Vaccines and Treatments",
-      "link": "https://www.genengnews.com/topics/infectious-diseases/new-vivax-malaria-research-model-paves-the-way-to-test-vaccines-and-treatments/",
-      "pubDate": "2026-12-14T11:28:04.000Z",
-      "summary": "Scientists at Oxford and Radboud University have developed new experimental models to study vivax malaria infection, transmission, and relapse, creating opportunities to accelerate vaccine and treatment development.",
-      "source": "GEN",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "GEN"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "The expanding role of testing in clinical trial design",
-      "link": "https://www.biopharmadive.com/spons/the-expanding-role-of-testing-in-clinical-trial-design/876521/",
-      "pubDate": "2026-12-14T10:00:00.000Z",
-      "summary": "Clinical trials are evolving fast. Is your testing strategy keeping up?",
-      "source": "BioPharma Dive",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "StockWatch: Inventiva Shares Crater as Readability Setback Pushes Back Timing of Topline Data",
-      "link": "https://www.genengnews.com/topics/translational-medicine/stockwatch-inventiva-shares-crater-as-readability-setback-pushes-back-timing-of-topline-data/",
-      "pubDate": "2026-12-13T21:22:19.000Z",
-      "summary": "Inventiva said it will push back the scheduled readout of topline results from its Phase III NATiV3 trial (NCT04849728) to the first quarter of 2027 and seek an urgent meeting with regulators to hammer out an alternative data readout method.",
-      "source": "GEN",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": "Phase 3",
-      "companies": [],
-      "outlets": [
-        "GEN"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Red Wave: New Study Shows Blood Exchange Benefits Adults with Sickle Cell Disease",
-      "link": "https://www.genengnews.com/topics/genome-editing/red-wave-new-study-shows-blood-exchange-benefits-adults-with-sickle-cell-disease/",
-      "pubDate": "2026-12-12T15:00:05.000Z",
-      "summary": "About one-third of adults with SCD develop pulmonary hypertension, chronic kidney disease, or both, which puts them at higher risk of hospitalization and death.",
-      "source": "GEN",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "GEN"
       ],
       "merged": [],
       "score": 5
@@ -912,10 +887,136 @@
       "score": 4
     },
     {
+      "title": "Pneumococcal Gene Discoveries Reveal New Ways to Increase Antibiotic Sensitivity and Effectiveness",
+      "link": "https://www.genengnews.com/topics/infectious-diseases/pneumococcal-gene-discoveries-reveal-new-ways-to-increase-antibiotic-sensitivity-and-effectiveness/",
+      "pubDate": "2026-12-16T20:47:03.000Z",
+      "summary": "Using CRISPRi-seq technology, researchers studied how different variants of pneumococcus respond to antibiotics, revealing shared weak spots that could guide the development of treatments to make these bacteria more sensitive to existing drugs.",
+      "source": "GEN",
+      "bucket": "science",
+      "bucketLabel": "Science & tools",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "Elevance introduces new health plan that ditches deductibles and copays",
+      "link": "https://endpoints.news/elevance-introduces-new-health-plan-that-ditches-deductibles-and-copays/",
+      "pubDate": "2026-12-16T20:32:31.000Z",
+      "summary": "Elevance Health is pushing deeper into alternative health plans with a new offering that does away with the trappings of traditional employer coverage, including deductibles and copays.",
+      "source": "Endpoints News",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "The Senate’s healthcare deadline",
+      "link": "https://endpoints.news/the-senates-healthcare-deadline/",
+      "pubDate": "2026-12-16T19:05:44.000Z",
+      "summary": "Everyone in the DC health world is waiting to see whether the Senate will pass a healthcare package before skipping town at the end of the week. The House of Representatives on Monday…",
+      "source": "Endpoints News",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "Earthworm Drugs Hinge on Better Bioprocessing",
+      "link": "https://www.genengnews.com/topics/bioprocessing/earthworm-drugs-hinge-on-better-bioprocessing/",
+      "pubDate": "2026-12-16T17:00:59.000Z",
+      "summary": "A new systematic review of 41 studies finds earthworm-derived compounds show antimicrobial, anti-inflammatory, and clot-busting promise, but none have been tested in humans, and inconsistent extraction and purification methods are still holding the field back.",
+      "source": "GEN",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "Using Wearable Tech and AI to Model Biologics Production",
+      "link": "https://www.genengnews.com/topics/bioprocessing/using-wearable-tech-and-ai-to-model-biologics-production/",
+      "pubDate": "2026-12-16T17:00:53.000Z",
+      "summary": "Technology firm Fourplus Immersive and CGT contractor eXmoor Pharma will use wearable technology and AI to model how advanced medicines are manufactured.",
+      "source": "GEN",
+      "bucket": "science",
+      "bucketLabel": "Science & tools",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "Three Strategies That Improve Downstream Productivity",
+      "link": "https://www.genengnews.com/topics/bioprocessing/three-strategies-that-improve-downstream-productivity/",
+      "pubDate": "2026-12-16T17:00:49.000Z",
+      "summary": "Changing mindsets and metrics—as well as technology—can yield sizeable gains in downstream processing productivity for new classes of therapeutics as biomanufacturers scale up production.",
+      "source": "GEN",
+      "bucket": "science",
+      "bucketLabel": "Science & tools",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "T Cell Receptor Therapy Developer Balances Scalability with Manufacturability",
+      "link": "https://www.genengnews.com/topics/bioprocessing/t-cell-receptor-therapy-developer-balances-scalability-with-manufacturability/",
+      "pubDate": "2026-12-16T17:00:17.000Z",
+      "summary": "A developer of T cell receptor–based therapies has invested in in-house manufacturing facilities and is moving away from lentivirus-based gene editing to aid its early-phase production before producing product at scale.",
+      "source": "GEN",
+      "bucket": "science",
+      "bucketLabel": "Science & tools",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
       "title": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns",
       "link": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/",
       "pubDate": "2026-12-16T15:13:00.000Z",
-      "summary": "An AI-designed drug demonstrated \"proof-of-concept\" in pattern baldness, but left investors skeptical. Elsewhere, a narrower-than-expected Novartis approval left the door open for competitors.",
+      "summary": "An AI-designed drug demonstrated \"proof-of-concept\" in pattern baldness, but left investors skeptical. Elsewhere, a narrower-than-expected Novartis approval opened the door for competitors.",
       "source": "BioPharma Dive",
       "bucket": "people",
       "bucketLabel": "People & policy",
@@ -948,101 +1049,6 @@
       ],
       "merged": [],
       "score": 3
-    },
-    {
-      "title": "Biotech in 2026: A retrospective",
-      "link": "https://www.labiotech.eu/trends-news/biotech-2026-retrospective/",
-      "pubDate": "2026-12-16T14:00:00.000Z",
-      "summary": "As 2026 comes to an end, we wanted to take a look at how the biotech industry has evolved over the past 12 months. The post Biotech in 2026: A retrospective appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu.",
-      "source": "Labiotech",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Labiotech"
-      ],
-      "merged": [],
-      "score": 3
-    },
-    {
-      "title": "Best Biopharma CEO of 2026? It’s no contest",
-      "link": "https://www.statnews.com/2026/12/16/best-biopharma-ceo-of-2026-its-no-contest/?utm_campaign=rss",
-      "pubDate": "2026-12-16T09:30:00.000Z",
-      "summary": "A new pancreatic cancer drug was biotech's biggest story this year. It's also why the CEO of the company that developed it was Adam Feuerstein's 2026 Best Biopharma CEO.",
-      "source": "STAT News (Biotech)",
-      "bucket": "people",
-      "bucketLabel": "People & policy",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 3
-    },
-    {
-      "title": "Oncology biotech news: Key moves to watch in December 2026",
-      "link": "https://www.labiotech.eu/trends-news/oncology-biotech-news-key-move-december-2026/",
-      "pubDate": "2026-12-16T09:00:00.000Z",
-      "summary": "As the ASH conference in New Orleans ended yesterday, oncology news in December include highlights from ASH, deals, and more. The post Oncology biotech news: Key moves to watch in December 2026 appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu.",
-      "source": "Labiotech",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Labiotech"
-      ],
-      "merged": [],
-      "score": 3
-    },
-    {
-      "title": "ASH highlights: AstraZeneca aims to help CAR-T reach its potential, and Novo sickle cell drug shows promise",
-      "link": "https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/?utm_campaign=rss",
-      "pubDate": "2026-12-15T20:29:15.000Z",
-      "summary": "Highlights from the biggest hematology meeting of the year.",
-      "source": "STAT News (Biotech)",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "AstraZeneca"
-      ],
-      "outlets": [
-        "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 3
-    },
-    {
-      "title": "More than 1M Medicare users got GLP-1s under US weight loss access program",
-      "link": "https://endpoints.news/more-than-1-million-medicare-users-got-glp-1s-under-us-weight-loss-access-program/",
-      "pubDate": "2026-12-15T19:46:41.000Z",
-      "summary": "About 1.1 million people got prescriptions for Eli Lilly’s or Novo Nordisk’s GLP-1s for weight loss in the first five months of Medicare’s new Bridge program, according to federal data.",
-      "source": "Endpoints News",
-      "bucket": "people",
-      "bucketLabel": "People & policy",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Eli Lilly",
-        "Novo Nordisk"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 3
     }
   ],
   "deals": [
@@ -1059,6 +1065,17 @@
       "bucketLabel": "Deals & M&A"
     },
     {
+      "raw": "$1.4B",
+      "usdM": 1400,
+      "title": "GSK signs $1.4B deal for COPD, asthma biotech Clement in 4th acquisition of 2026",
+      "link": "https://endpoints.news/gsk-signs-1-4b-deal-for-copd-asthma-biotech-clement-in-4th-acquisition-of-2026/",
+      "source": "Endpoints News",
+      "companies": [
+        "GSK"
+      ],
+      "bucketLabel": "Deals & M&A"
+    },
+    {
       "raw": "$585M",
       "usdM": 585,
       "title": "Harmony to buy Neurelis and commercial epilepsy drug for $585M upfront",
@@ -1066,15 +1083,6 @@
       "source": "Endpoints News",
       "companies": [],
       "bucketLabel": "Deals & M&A"
-    },
-    {
-      "raw": "$310M",
-      "usdM": 310,
-      "title": "Shine raises $310M to bet on fusion tech for isotope manufacturing",
-      "link": "https://endpoints.news/shine-raises-310-million-to-bet-on-fusion-tech-for-isotope-manufacturing/",
-      "source": "Endpoints News",
-      "companies": [],
-      "bucketLabel": "Funding & IPOs"
     },
     {
       "raw": "$82M",
@@ -1088,14 +1096,33 @@
   ],
   "companies": [
     {
-      "name": "Novartis",
+      "name": "Eli Lilly",
       "mentions": 3,
       "buckets": [
+        "Deals & M&A",
         "Regulatory",
         "People & policy"
       ],
-      "title": "FDA approves Novartis' targeted Sjögren’s disease treatment",
-      "link": "https://endpoints.news/fda-approves-novartis-targeted-sjogrens-disease-treatment/"
+      "title": "Lilly devoted billions to M&A this year. The hard part is yet to come",
+      "link": "https://endpoints.news/lilly-devoted-billions-to-ma-this-year-the-hard-part-is-yet-to-come/"
+    },
+    {
+      "name": "GSK",
+      "mentions": 3,
+      "buckets": [
+        "Deals & M&A"
+      ],
+      "title": "GSK signs $1.4B deal for COPD, asthma biotech Clement in 4th acquisition of 2026",
+      "link": "https://endpoints.news/gsk-signs-1-4b-deal-for-copd-asthma-biotech-clement-in-4th-acquisition-of-2026/"
+    },
+    {
+      "name": "Alkermes",
+      "mentions": 2,
+      "buckets": [
+        "Trial data"
+      ],
+      "title": "Alkermes pops on new data for sleep drug",
+      "link": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/"
     },
     {
       "name": "AstraZeneca",
@@ -1118,16 +1145,6 @@
       "link": "https://www.biopharmadive.com/news/bristol-myers-milvexian-fail-secondary-stroke-prevention-study-results/877191/"
     },
     {
-      "name": "Eli Lilly",
-      "mentions": 2,
-      "buckets": [
-        "Regulatory",
-        "People & policy"
-      ],
-      "title": "Lilly’s GLP-1 pill wins another FDA approval",
-      "link": "https://www.statnews.com/2026/12/14/biotech-news-eli-lilly-glp-1-pill-wins-another-fda-approval/?utm_campaign=rss"
-    },
-    {
       "name": "Merck",
       "mentions": 2,
       "buckets": [
@@ -1138,6 +1155,16 @@
       "link": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/"
     },
     {
+      "name": "Novartis",
+      "mentions": 2,
+      "buckets": [
+        "Regulatory",
+        "People & policy"
+      ],
+      "title": "FDA approves Novartis' targeted Sjögren’s disease treatment",
+      "link": "https://endpoints.news/fda-approves-novartis-targeted-sjogrens-disease-treatment/"
+    },
+    {
       "name": "AbbVie",
       "mentions": 1,
       "buckets": [
@@ -1145,33 +1172,6 @@
       ],
       "title": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing",
       "link": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/"
-    },
-    {
-      "name": "Alkermes",
-      "mentions": 1,
-      "buckets": [
-        "Trial data"
-      ],
-      "title": "Alkermes says it is Phase 3-ready as orexin drug cuts sleepiness in idiopathic hypersomnia",
-      "link": "https://endpoints.news/alkermes-says-it-is-phase-3-ready-as-orexin-drug-cuts-sleepiness-in-idiopathic-hypersomnia/"
-    },
-    {
-      "name": "Gilead",
-      "mentions": 1,
-      "buckets": [
-        "Everything else"
-      ],
-      "title": "ASH ‘26: Carvykti’s edge, Disc’s second act and a Jakafi successor",
-      "link": "https://www.biopharmadive.com/news/ash-2026-results-gilead-disc-incyte-myeloma-myelofibrosis/877171/"
-    },
-    {
-      "name": "GSK",
-      "mentions": 1,
-      "buckets": [
-        "Deals & M&A"
-      ],
-      "title": "GSK, hungry for data to fuel AI models of the immune system, strikes deal with Onyx Bio",
-      "link": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/?utm_campaign=rss"
     },
     {
       "name": "Insmed",
@@ -1192,13 +1192,22 @@
       "link": "https://endpoints.news/more-than-1-million-medicare-users-got-glp-1s-under-us-weight-loss-access-program/"
     },
     {
-      "name": "Pfizer",
+      "name": "Relay",
       "mentions": 1,
       "buckets": [
-        "Cuts & setbacks"
+        "Trial data"
       ],
-      "title": "Pfizer's patent cliff gets steeper with $12.5B hit through 2028",
-      "link": "https://endpoints.news/pfizers-patent-cliff-gets-steeper-with-12-5b-hit-through-2028/"
+      "title": "Relay Therapeutics drug shrinks lesions in patients with rare blood vessel disorder",
+      "link": "https://www.statnews.com/2026/12/14/vascular-anomalies-blood-vessels-relay-therapeutics-zovegalisib-ash/?utm_campaign=rss"
+    },
+    {
+      "name": "Rhythm",
+      "mentions": 1,
+      "buckets": [
+        "Deals & M&A"
+      ],
+      "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals",
+      "link": "https://www.genengnews.com/topics/drug-discovery/astrazeneca-adds-rare-obesity-franchise-with-up-to-11-2b-deal-to-acquire-rhythm-pharmaceuticals/"
     }
   ],
   "phases": [
@@ -1208,7 +1217,7 @@
     },
     {
       "phase": "Phase 3",
-      "count": 3
+      "count": 2
     }
   ],
   "history": [
@@ -1398,14 +1407,14 @@
       "date": "2026-12-16",
       "stories": 56,
       "buckets": {
-        "readout": 15,
-        "other": 12,
-        "regulatory": 8,
-        "deal": 6,
+        "other": 14,
+        "readout": 13,
+        "deal": 9,
+        "regulatory": 7,
         "people": 6,
-        "setback": 4,
-        "funding": 3,
-        "science": 2
+        "science": 5,
+        "funding": 1,
+        "setback": 1
       }
     }
   ]

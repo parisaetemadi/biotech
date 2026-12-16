@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:59:06.316Z",
+  "generatedAt": "2026-12-16T21:22:39.552Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -9,6 +9,42 @@
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "GSK signs $1.4B deal for COPD, asthma biotech Clement in 4th acquisition of 2026",
+          "link": "https://endpoints.news/gsk-signs-1-4b-deal-for-copd-asthma-biotech-clement-in-4th-acquisition-of-2026/",
+          "pubDate": "2026-12-16T21:05:16.000Z",
+          "description": "GSK has long prioritized drugs for asthma and chronic obstructive pulmonary disease, and now it's spending as much as $1.4 billion to expand that investment. The UK drugmaker is acquiring Clement Therapeutics and its long-acting ..."
+        },
+        {
+          "title": "Elevance introduces new health plan that ditches deductibles and copays",
+          "link": "https://endpoints.news/elevance-introduces-new-health-plan-that-ditches-deductibles-and-copays/",
+          "pubDate": "2026-12-16T20:32:31.000Z",
+          "description": "Elevance Health is pushing deeper into alternative health plans with a new offering that does away with the trappings of traditional employer coverage, including deductibles and copays. Under the new plan, which the health insurer ..."
+        },
+        {
+          "title": "Lilly devoted billions to M&A this year. The hard part is yet to come",
+          "link": "https://endpoints.news/lilly-devoted-billions-to-ma-this-year-the-hard-part-is-yet-to-come/",
+          "pubDate": "2026-12-16T20:00:17.000Z",
+          "description": "Eli Lilly’s buying spree is easy to quantify in terms of spending: The company has promised up to $34 billion this year on acquisitions, pushing it far ahead of most of its rivals. Harder to ..."
+        },
+        {
+          "title": "The Senate’s healthcare deadline",
+          "link": "https://endpoints.news/the-senates-healthcare-deadline/",
+          "pubDate": "2026-12-16T19:05:44.000Z",
+          "description": "Everyone in the DC health world is waiting to see whether the Senate will pass a healthcare package before skipping town at the end of the week. The House of Representatives on Monday passed"
+        },
+        {
+          "title": "Annexon's readout postponed; Adicet, EyePoint slash staff",
+          "link": "https://endpoints.news/annexons-readout-postponed-adicet-eyepoint-slash-staff/",
+          "pubDate": "2026-12-16T16:31:48.000Z",
+          "description": "Annexon pushes efficacy readout to next year: The latest update on Annexon's geographic atrophy treatment vonaprument prompted a selloff, with shares {$ANNX} down 40% by Wednesday morning. The biotech said ..."
+        },
+        {
+          "title": "Xenon soars on late-stage depression win despite high dropout rate",
+          "link": "https://endpoints.news/xenon-soars-on-late-stage-depression-win-despite-high-dropout-rate/",
+          "pubDate": "2026-12-16T16:14:57.000Z",
+          "description": "Xenon Pharmaceuticals’ potassium channel drug azetukalner has achieved something rare: a success in a late-stage depression trial. The win, reported Wednesday, was unexpected — and Xenon may be able to file partly based on the data ..."
+        },
         {
           "title": "Harmony to buy Neurelis and commercial epilepsy drug for $585M upfront",
           "link": "https://endpoints.news/harmony-to-buy-neurelis-and-commercial-epilepsy-drug-for-585m-upfront/",
@@ -25,7 +61,7 @@
           "title": "Alkermes says it is Phase 3-ready as orexin drug cuts sleepiness in idiopathic hypersomnia",
           "link": "https://endpoints.news/alkermes-says-it-is-phase-3-ready-as-orexin-drug-cuts-sleepiness-in-idiopathic-hypersomnia/",
           "pubDate": "2026-12-16T12:02:53.000Z",
-          "description": "Alkermes said its orexin 2 receptor agonist reduced excessive daytime sleepiness in a chronic neurological sleep disorder, supporting the launch of a Phase 3 trial next year. The candidate, alixorexton, is one of the first ..."
+          "description": "Alkermes said its orexin 2 receptor agonist reduced excessive daytime sleepiness in a chronic sleep disorder study, supporting the launch of a Phase 3 trial next year. The candidate, alixorexton, is ..."
         },
         {
           "title": "AI bio Polyphron raises $82M Series A for human tissue platform",
@@ -62,42 +98,6 @@
           "link": "https://endpoints.news/more-than-1-million-medicare-users-got-glp-1s-under-us-weight-loss-access-program/",
           "pubDate": "2026-12-15T19:46:41.000Z",
           "description": "About 1.1 million people got prescriptions for Eli Lilly’s or Novo Nordisk’s GLP-1s for weight loss in the first five months of Medicare’s new Bridge program, according to federal data. The data, covering more than ..."
-        },
-        {
-          "title": "AI audit raises concerns over research from Nobel laureate David Baker's lab",
-          "link": "https://endpoints.news/ai-audit-raises-concerns-over-research-from-nobel-laureate-david-bakers-lab/",
-          "pubDate": "2026-12-15T19:30:07.000Z",
-          "description": "David Baker, who won a Nobel Prize in 2024 for generating proteins with artificial intelligence, is now caught in a controversy over claims that his lab may have also generated made-up numbers in a recently ..."
-        },
-        {
-          "title": "Shine raises $310M to bet on fusion tech for isotope manufacturing",
-          "link": "https://endpoints.news/shine-raises-310-million-to-bet-on-fusion-tech-for-isotope-manufacturing/",
-          "pubDate": "2026-12-15T18:01:38.000Z",
-          "description": "Shine Technologies has raised $310 million to bring its fusion technology for radioisotope production to commercialization. The raise was made up of roughly $180 million in a Series F round and $130 million in credit ..."
-        },
-        {
-          "title": "Pfizer's patent cliff gets steeper with $12.5B hit through 2028",
-          "link": "https://endpoints.news/pfizers-patent-cliff-gets-steeper-with-12-5b-hit-through-2028/",
-          "pubDate": "2026-12-15T17:30:51.000Z",
-          "description": "Pfizer expects a $12.5 billion revenue hit from losses of drug exclusivity over the next two years as the company laid out the scale of the financial pain it faces before an anticipated return to ..."
-        },
-        {
-          "title": "FDA approves Grail's multi-cancer test",
-          "link": "https://endpoints.news/fda-approves-grails-multi-cancer-test/",
-          "pubDate": "2026-12-15T16:43:49.000Z",
-          "description": "Grail’s multi-cancer detection test earned an FDA approval on Tuesday, paving the way for Medicare coverage and broader adoption. This is the first time the FDA has approved a test that can screen for multiple ..."
-        },
-        {
-          "title": "Absci shares surge, then fall off a cliff, after early look at baldness results",
-          "link": "https://endpoints.news/absci-shares-surge-then-fall-off-a-cliff-after-early-look-at-baldness-results/",
-          "pubDate": "2026-12-15T16:31:24.000Z",
-          "description": "Absci’s Tuesday trial readout advertised two of the buzziest topics in biotech: pattern baldness and AI. But when the dust settled a few hours after the data release, its shares {$ABSI} were in tatters, turning ..."
-        },
-        {
-          "title": "Kodiak gets another late-stage eye disease win, but the low dose beats the high",
-          "link": "https://endpoints.news/kodiak-gets-another-late-stage-eye-disease-win-but-the-low-dose-beats-the-high/",
-          "pubDate": "2026-12-15T16:27:02.000Z",
-          "description": "Kodiak Sciences’ IL-6xVEGF bispecific has shown initial success by improving patients’ vision in a late-stage trial. However, there was an intriguing lack of a dose-response, with the lower dose outperforming the higher one."
         }
       ]
     },
@@ -117,16 +117,16 @@
           "description": "GSK has signed a data license deal with Onyx Bio that gives it access to data on the immune responses of healthy people and autoimmune patients"
         },
         {
-          "title": "STAT+: Best Biopharma CEO of 2026? It’s no contest",
-          "link": "https://www.statnews.com/2026/12/16/best-biopharma-ceo-of-2026-its-no-contest/?utm_campaign=rss",
-          "pubDate": "2026-12-16T09:30:00.000Z",
-          "description": "A new pancreatic cancer drug was biotech's biggest story this year. It's also why the CEO of the company that developed it was Adam Feuerstein's 2026 Best Biopharma CEO."
-        },
-        {
           "title": "STAT+: Researchers lay bare AI’s limitations in biology at an international machine learning conference",
           "link": "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/?utm_campaign=rss",
           "pubDate": "2026-12-16T09:30:00.000Z",
           "description": "Researchers at a machine-learning conference showed how AI models struggle with understanding biology and biological data."
+        },
+        {
+          "title": "STAT+: Best Biopharma CEO of 2026? It’s no contest",
+          "link": "https://www.statnews.com/2026/12/16/best-biopharma-ceo-of-2026-its-no-contest/?utm_campaign=rss",
+          "pubDate": "2026-12-16T09:30:00.000Z",
+          "description": "A new pancreatic cancer drug was biotech's biggest story this year. It's also why the CEO of the company that developed it was Adam Feuerstein's 2026 Best Biopharma CEO."
         },
         {
           "title": "STAT+: ASH highlights: AstraZeneca aims to help CAR-T reach its potential, and Novo sickle cell drug shows promise",
@@ -200,10 +200,34 @@
       "name": "BioPharma Dive",
       "items": [
         {
+          "title": "GSK gains COPD drug in buyout of stealthy startup",
+          "link": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
+          "pubDate": "2026-12-16T21:00:00.000Z",
+          "description": "A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets."
+        },
+        {
+          "title": "Alkermes pops on new data for sleep drug",
+          "link": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
+          "pubDate": "2026-12-16T17:14:00.000Z",
+          "description": "Results from a study focused on &ldquo;idiopathic hypersomnia&rdquo; reinforced, at least to some analysts, that Alkermes is the leading developer in a market labeled as a multibillion-dollar opportunity."
+        },
+        {
+          "title": "Xenon bounces back with surprise win in depression study",
+          "link": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/",
+          "pubDate": "2026-12-16T16:50:00.000Z",
+          "description": "A drug program recently slowed by safety concerns produced benefits in a late-stage trial that surpassed investor expectations and calmed some fears about its future."
+        },
+        {
+          "title": "Adicet cuts staff, gives up on autoimmune cell therapy",
+          "link": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
+          "pubDate": "2026-12-16T16:27:35.000Z",
+          "description": "Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on &ldquo;in vivo&rdquo; cancer cell therapies not yet in the clinic."
+        },
+        {
           "title": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns",
           "link": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/",
           "pubDate": "2026-12-16T15:13:00.000Z",
-          "description": "An AI-designed drug demonstrated &ldquo;proof-of-concept&rdquo; in pattern baldness, but left investors skeptical. Elsewhere, a narrower-than-expected Novartis approval left the door open for competitors."
+          "description": "An AI-designed drug demonstrated &ldquo;proof-of-concept&rdquo; in pattern baldness, but left investors skeptical. Elsewhere, a narrower-than-expected Novartis approval opened the door for competitors."
         },
         {
           "title": "AstraZeneca, with $10B Rhythm buy, doubles down on rare disease",
@@ -234,36 +258,48 @@
           "link": "https://www.biopharmadive.com/news/bristol-myers-milvexian-fail-secondary-stroke-prevention-study-results/877191/",
           "pubDate": "2026-12-14T16:34:00.000Z",
           "description": "Milvexian&rsquo;s second negative readout in a large trial sparked a share sell-off and surprised some analysts, as a rival Bayer drug recently approved by U.S. regulators succeeded in a similar setting.&nbsp;"
-        },
-        {
-          "title": "ASH ‘26: Carvykti’s edge, Disc’s second act and a Jakafi successor",
-          "link": "https://www.biopharmadive.com/news/ash-2026-results-gilead-disc-incyte-myeloma-myelofibrosis/877171/",
-          "pubDate": "2026-12-14T14:17:00.000Z",
-          "description": "Some analysts came away from ASH skeptical a Gilead&nbsp;drug can compete with the leading multiple myeloma cell therapy. Meanwhile, a few emerging medicines could change how myelofibrosis is treated."
-        },
-        {
-          "title": "The expanding role of testing in clinical trial design",
-          "link": "https://www.biopharmadive.com/spons/the-expanding-role-of-testing-in-clinical-trial-design/876521/",
-          "pubDate": "2026-12-14T10:00:00.000Z",
-          "description": "Clinical trials are evolving fast. Is your testing strategy keeping up?"
-        },
-        {
-          "title": "From risk to readiness: Building safety evidence before submission",
-          "link": "https://www.biopharmadive.com/spons/from-risk-to-readiness-building-safety-evidence-before-submission/876637/",
-          "pubDate": "2026-12-14T10:00:00.000Z",
-          "description": "How early risk assessments can help cell and gene therapy developers avoid regulatory delays."
-        },
-        {
-          "title": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
-          "link": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
-          "pubDate": "2026-12-11T17:12:00.000Z",
-          "description": "The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. Elsewhere, Alumis turned to layoffs while MBX scored with its monthly obesity drug."
         }
       ]
     },
     "gen": {
       "name": "GEN",
       "items": [
+        {
+          "title": "Pneumococcal Gene Discoveries Reveal New Ways to Increase Antibiotic Sensitivity and Effectiveness",
+          "link": "https://www.genengnews.com/topics/infectious-diseases/pneumococcal-gene-discoveries-reveal-new-ways-to-increase-antibiotic-sensitivity-and-effectiveness/",
+          "pubDate": "2026-12-16T20:47:03.000Z",
+          "description": "Using CRISPRi-seq technology, researchers studied how different variants of pneumococcus respond to antibiotics, revealing shared weak spots that could guide the development of treatments to make these bacteria more sensitive to existing drugs. The post Pneumococcal Gene Discoveries Reveal New Ways to Increase Antibiotic Sensitivity and Effectiveness appeared first on GEN - Genetic Engineering and"
+        },
+        {
+          "title": "Landmark Study Reveals Most Detailed Whole-Brain Blueprint of Neuronal Connectivity",
+          "link": "https://www.genengnews.com/topics/translational-medicine/landmark-study-reveals-most-detailed-whole-brain-blueprint-of-neuronal-connectivity/",
+          "pubDate": "2026-12-16T20:39:01.000Z",
+          "description": "Researchers have created the most comprehensive blueprint of neuronal connectivity in mouse brains, revealing intricate circuit architecture and providing an unprecedented open-access resource for advancing neuroscience, medicine, and artificial intelligence. The post Landmark Study Reveals Most Detailed Whole-Brain Blueprint of Neuronal Connectivity appeared first on GEN - Genetic Engineering and"
+        },
+        {
+          "title": "Earthworm Drugs Hinge on Better Bioprocessing",
+          "link": "https://www.genengnews.com/topics/bioprocessing/earthworm-drugs-hinge-on-better-bioprocessing/",
+          "pubDate": "2026-12-16T17:00:59.000Z",
+          "description": "A new systematic review of 41 studies finds earthworm-derived compounds show antimicrobial, anti-inflammatory, and clot-busting promise, but none have been tested in humans, and inconsistent extraction and purification methods are still holding the field back. The post Earthworm Drugs Hinge on Better Bioprocessing appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
+        {
+          "title": "Using Wearable Tech and AI to Model Biologics Production",
+          "link": "https://www.genengnews.com/topics/bioprocessing/using-wearable-tech-and-ai-to-model-biologics-production/",
+          "pubDate": "2026-12-16T17:00:53.000Z",
+          "description": "Technology firm Fourplus Immersive and CGT contractor eXmoor Pharma will use wearable technology and AI to model how advanced medicines are manufactured. They will be used to train and support operators to improve consistency. The post Using Wearable Tech and AI to Model Biologics Production appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
+        {
+          "title": "Three Strategies That Improve Downstream Productivity",
+          "link": "https://www.genengnews.com/topics/bioprocessing/three-strategies-that-improve-downstream-productivity/",
+          "pubDate": "2026-12-16T17:00:49.000Z",
+          "description": "Changing mindsets and metrics—as well as technology—can yield sizeable gains in downstream processing productivity for new classes of therapeutics as biomanufacturers scale up production. The post Three Strategies That Improve Downstream Productivity appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
+        {
+          "title": "T Cell Receptor Therapy Developer Balances Scalability with Manufacturability",
+          "link": "https://www.genengnews.com/topics/bioprocessing/t-cell-receptor-therapy-developer-balances-scalability-with-manufacturability/",
+          "pubDate": "2026-12-16T17:00:17.000Z",
+          "description": "A developer of T cell receptor–based therapies has invested in in-house manufacturing facilities and is moving away from lentivirus-based gene editing to aid its early-phase production before producing product at scale. The post T Cell Receptor Therapy Developer Balances Scalability with Manufacturability appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
         {
           "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals",
           "link": "https://www.genengnews.com/topics/drug-discovery/astrazeneca-adds-rare-obesity-franchise-with-up-to-11-2b-deal-to-acquire-rhythm-pharmaceuticals/",
@@ -287,42 +323,6 @@
           "link": "https://www.genengnews.com/topics/genome-editing/cabaletta-pauses-clinical-program-after-patient-dies-following-treatment-with-lead-car-t-cell-candidate/",
           "pubDate": "2026-12-15T16:16:03.000Z",
           "description": "An adult patient in the Phase I/II RESET-Myositis® trial (NCT06154252), whose gender and age were not disclosed, developed Grade 1 cytokine release syndrome (CRS), then immune effector cell-associated neurotoxicity syndrome (ICANS) nine days following infusion with rese-cel after a preconditioning regimen. The post Cabaletta Pauses Clinical Program After Patient Dies Following Treatment with Lead "
-        },
-        {
-          "title": "Neural Organoids Reveal New Insights Into Rare Genetic Parkinsonism",
-          "link": "https://www.genengnews.com/topics/translational-medicine/neural-organoids-reveal-new-insights-into-rare-genetic-parkinsonism/",
-          "pubDate": "2026-12-15T15:00:38.000Z",
-          "description": "Researchers used patient-derived neural organoids to uncover disease mechanisms in DHDDS-related juvenile parkinsonism, identifying cellular changes and exploring NMN as a potential treatment now undergoing early clinical testing. The post Neural Organoids Reveal New Insights Into Rare Genetic Parkinsonism appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "Gut Microbiome Changes Linked to Brain Aging and Neurodegeneration in Preclinical Study",
-          "link": "https://www.genengnews.com/topics/translational-medicine/gut-microbiome-changes-linked-to-brain-aging-and-neurodegeneration-in-preclinical-study/",
-          "pubDate": "2026-12-14T17:45:38.000Z",
-          "description": "Study findings suggest that age-related changes in molecules produced by the gut microbiome impact on RNA splicing and chromatin accessibility in the mouse brain and may play a role in normal brain aging and in common neurodegenerative diseases. The post Gut Microbiome Changes Linked to Brain Aging and Neurodegeneration in Preclinical Study appeared first on GEN - Genetic Engineering and Biotechno"
-        },
-        {
-          "title": "New Vivax Malaria Research Model Paves the Way to Test Vaccines and Treatments",
-          "link": "https://www.genengnews.com/topics/infectious-diseases/new-vivax-malaria-research-model-paves-the-way-to-test-vaccines-and-treatments/",
-          "pubDate": "2026-12-14T11:28:04.000Z",
-          "description": "Scientists at Oxford and Radboud University have developed new experimental models to study vivax malaria infection, transmission, and relapse, creating opportunities to accelerate vaccine and treatment development. The post New Vivax Malaria Research Model Paves the Way to Test Vaccines and Treatments appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "StockWatch: Inventiva Shares Crater as Readability Setback Pushes Back Timing of Topline Data",
-          "link": "https://www.genengnews.com/topics/translational-medicine/stockwatch-inventiva-shares-crater-as-readability-setback-pushes-back-timing-of-topline-data/",
-          "pubDate": "2026-12-13T21:22:19.000Z",
-          "description": "Inventiva said it will push back the scheduled readout of topline results from its Phase III NATiV3 trial (NCT04849728) to the first quarter of 2027 and seek an urgent meeting with regulators to hammer out an alternative data readout method. The post StockWatch: Inventiva Shares Crater as Readability Setback Pushes Back Timing of Topline Data appeared first on GEN - Genetic Engineering and Biotech"
-        },
-        {
-          "title": "Red Wave: New Study Shows Blood Exchange Benefits Adults with Sickle Cell Disease",
-          "link": "https://www.genengnews.com/topics/genome-editing/red-wave-new-study-shows-blood-exchange-benefits-adults-with-sickle-cell-disease/",
-          "pubDate": "2026-12-12T15:00:05.000Z",
-          "description": "About one-third of adults with SCD develop pulmonary hypertension, chronic kidney disease, or both, which puts them at higher risk of hospitalization and death. Led by investigators at the University of Maryland School of Medicine, the study reports a 34% reduction in hospitalizations, deaths, and emergency care among seriously ill SCD adults with lung conditions or kidney disease. The post Red Wa"
-        },
-        {
-          "title": "Parkinson’s-Related Protein Changes Linked to Early Cognitive Decline and Potential Drug Targets",
-          "link": "https://www.genengnews.com/topics/translational-medicine/parkinsons-related-protein-changes-linked-to-early-cognitive-decline-and-potential-drug-targets/",
-          "pubDate": "2026-12-11T16:51:15.000Z",
-          "description": "Preclinical study results indicate that Parkinson’s disease may be altering around 1,000 proteins involved in how neurons fire electrical signals in the brain’s cortex to cause cortical dysfunction, identifying links with kinase enzymes and pointing to potential therapeutic targets. The post Parkinson’s-Related Protein Changes Linked to Early Cognitive Decline and Potential Drug Targets appeared f"
         }
       ]
     },
