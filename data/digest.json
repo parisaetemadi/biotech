@@ -1,58 +1,58 @@
 {
-  "generatedAt": "2026-12-17T18:02:50.776Z",
+  "generatedAt": "2026-12-17T22:57:58.429Z",
   "date": "2026-12-17",
   "counts": {
     "headlines": 62,
-    "stories": 56,
+    "stories": 59,
     "sources": 6,
-    "multiOutlet": 5
+    "multiOutlet": 2
   },
   "window": {
     "from": "2026-12-04T09:00:00.000Z",
-    "to": "2026-12-17T17:48:09.000Z"
+    "to": "2026-12-17T22:48:45.000Z"
   },
   "buckets": [
     {
       "id": "other",
       "label": "Everything else",
-      "count": 18,
+      "count": 19,
       "share": 32
     },
     {
       "id": "readout",
       "label": "Trial data",
-      "count": 12,
-      "share": 21
+      "count": 11,
+      "share": 19
     },
     {
       "id": "deal",
       "label": "Deals & M&A",
-      "count": 10,
-      "share": 18
+      "count": 11,
+      "share": 19
     },
     {
       "id": "people",
       "label": "People & policy",
       "count": 6,
-      "share": 11
+      "share": 10
     },
     {
       "id": "science",
       "label": "Science & tools",
-      "count": 5,
-      "share": 9
+      "count": 6,
+      "share": 10
     },
     {
       "id": "regulatory",
       "label": "Regulatory",
-      "count": 3,
-      "share": 5
+      "count": 4,
+      "share": 7
     },
     {
       "id": "funding",
       "label": "Funding & IPOs",
       "count": 2,
-      "share": 4
+      "share": 3
     }
   ],
   "leads": [
@@ -91,42 +91,6 @@
       "score": 11
     },
     {
-      "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals",
-      "link": "https://www.genengnews.com/topics/drug-discovery/astrazeneca-adds-rare-obesity-franchise-with-up-to-11-2b-deal-to-acquire-rhythm-pharmaceuticals/",
-      "pubDate": "2026-12-16T00:00:42.000Z",
-      "summary": "Rhythm’s pipeline includes development programs to treat a variety of rare obesity indications starting with potential additional indications for setmelanotide, an MC4 receptor agonist that has been assessed in three completed clinical studies.",
-      "source": "GEN",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$11.2B",
-        "currency": "$",
-        "usdM": 11200
-      },
-      "titleMoney": {
-        "raw": "$11.2B",
-        "currency": "$",
-        "usdM": 11200
-      },
-      "phase": null,
-      "companies": [
-        "AstraZeneca",
-        "Rhythm"
-      ],
-      "outlets": [
-        "GEN",
-        "BioPharma Dive"
-      ],
-      "merged": [
-        {
-          "title": "AstraZeneca, with $10B Rhythm buy, doubles down on rare disease",
-          "link": "https://www.biopharmadive.com/news/astrazeneca-rhythm-acquisition-rare-disease-drugs-deal/877343/",
-          "source": "BioPharma Dive"
-        }
-      ],
-      "score": 9
-    },
-    {
       "title": "Airfield launches with $285M, a TSLPxIL-33 bispecific from China and Chip Baird at the helm",
       "link": "https://endpoints.news/airfield-launches-with-285m-a-tslpxil-33-bispecific-from-china-and-chip-baird-at-the-helm/",
       "pubDate": "2026-12-17T16:04:00.000Z",
@@ -160,56 +124,80 @@
       "score": 8
     },
     {
-      "title": "Xenon soars on late-stage depression win despite high dropout rate",
-      "link": "https://endpoints.news/xenon-soars-on-late-stage-depression-win-despite-high-dropout-rate/",
-      "pubDate": "2026-12-16T16:50:00.000Z",
-      "summary": "Xenon Pharmaceuticals’ potassium channel drug azetukalner has achieved something rare: a success in a late-stage depression trial. The win, reported Wednesday, was unexpected — and Xenon may be able to file partly based on the data ...",
-      "source": "Endpoints News",
+      "title": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing",
+      "link": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
+      "pubDate": "2026-12-14T20:05:00.000Z",
+      "summary": "New study results surpassed Wall Street expectations as well as benchmarks associated with AbbVie’s blockbuster biologic Skyrizi, lifting Oruka’s market value past $7 billion.",
+      "source": "BioPharma Dive",
       "bucket": "readout",
       "bucketLabel": "Trial data",
-      "money": null,
+      "money": {
+        "raw": "$7 billion",
+        "currency": "$",
+        "usdM": 7000
+      },
       "titleMoney": null,
       "phase": null,
       "companies": [
-        "Xenon"
+        "AbbVie"
       ],
       "outlets": [
-        "BioPharma Dive",
-        "Endpoints News"
-      ],
-      "merged": [
-        {
-          "title": "Xenon bounces back with surprise win in depression study",
-          "link": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/",
-          "source": "BioPharma Dive"
-        }
-      ],
-      "score": 8
-    },
-    {
-      "title": "Annexon's readout postponed; Adicet, EyePoint slash staff",
-      "link": "https://endpoints.news/annexons-readout-postponed-adicet-eyepoint-slash-staff/",
-      "pubDate": "2026-12-16T16:31:48.000Z",
-      "summary": "Annexon pushes efficacy readout to next year: The latest update on Annexon's geographic atrophy treatment vonaprument prompted a selloff, with shares {$ANNX} down 40% by Wednesday morning.",
-      "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News",
         "BioPharma Dive"
       ],
-      "merged": [
-        {
-          "title": "Adicet cuts staff, gives up on autoimmune cell therapy",
-          "link": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
-          "source": "BioPharma Dive"
-        }
+      "merged": [],
+      "score": 7
+    },
+    {
+      "title": "GSK signs $1.4B deal for COPD, asthma biotech Clement in 4th acquisition of 2026",
+      "link": "https://endpoints.news/gsk-signs-1-4b-deal-for-copd-asthma-biotech-clement-in-4th-acquisition-of-2026/",
+      "pubDate": "2026-12-16T21:05:16.000Z",
+      "summary": "GSK has long prioritized drugs for asthma and chronic obstructive pulmonary disease, and now it's spending as much as $1.4 billion to expand that investment.",
+      "source": "Endpoints News",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$1.4B",
+        "currency": "$",
+        "usdM": 1400
+      },
+      "titleMoney": {
+        "raw": "$1.4B",
+        "currency": "$",
+        "usdM": 1400
+      },
+      "phase": null,
+      "companies": [
+        "GSK"
       ],
-      "score": 8
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 6
+    },
+    {
+      "title": "GSK gains COPD drug in buyout of stealthy startup",
+      "link": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
+      "pubDate": "2026-12-16T21:00:00.000Z",
+      "summary": "A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets.",
+      "source": "BioPharma Dive",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$1.4 billion",
+        "currency": "$",
+        "usdM": 1400
+      },
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "GSK"
+      ],
+      "outlets": [
+        "BioPharma Dive"
+      ],
+      "merged": [],
+      "score": 6
     }
   ],
   "stories": [
@@ -248,42 +236,6 @@
       "score": 11
     },
     {
-      "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals",
-      "link": "https://www.genengnews.com/topics/drug-discovery/astrazeneca-adds-rare-obesity-franchise-with-up-to-11-2b-deal-to-acquire-rhythm-pharmaceuticals/",
-      "pubDate": "2026-12-16T00:00:42.000Z",
-      "summary": "Rhythm’s pipeline includes development programs to treat a variety of rare obesity indications starting with potential additional indications for setmelanotide, an MC4 receptor agonist that has been assessed in three completed clinical studies.",
-      "source": "GEN",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$11.2B",
-        "currency": "$",
-        "usdM": 11200
-      },
-      "titleMoney": {
-        "raw": "$11.2B",
-        "currency": "$",
-        "usdM": 11200
-      },
-      "phase": null,
-      "companies": [
-        "AstraZeneca",
-        "Rhythm"
-      ],
-      "outlets": [
-        "GEN",
-        "BioPharma Dive"
-      ],
-      "merged": [
-        {
-          "title": "AstraZeneca, with $10B Rhythm buy, doubles down on rare disease",
-          "link": "https://www.biopharmadive.com/news/astrazeneca-rhythm-acquisition-rare-disease-drugs-deal/877343/",
-          "source": "BioPharma Dive"
-        }
-      ],
-      "score": 9
-    },
-    {
       "title": "Airfield launches with $285M, a TSLPxIL-33 bispecific from China and Chip Baird at the helm",
       "link": "https://endpoints.news/airfield-launches-with-285m-a-tslpxil-33-bispecific-from-china-and-chip-baird-at-the-helm/",
       "pubDate": "2026-12-17T16:04:00.000Z",
@@ -311,58 +263,6 @@
         {
           "title": "Airfield, backed by J&J, starts up with $285M and a lung drug from China",
           "link": "https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150/",
-          "source": "BioPharma Dive"
-        }
-      ],
-      "score": 8
-    },
-    {
-      "title": "Xenon soars on late-stage depression win despite high dropout rate",
-      "link": "https://endpoints.news/xenon-soars-on-late-stage-depression-win-despite-high-dropout-rate/",
-      "pubDate": "2026-12-16T16:50:00.000Z",
-      "summary": "Xenon Pharmaceuticals’ potassium channel drug azetukalner has achieved something rare: a success in a late-stage depression trial. The win, reported Wednesday, was unexpected — and Xenon may be able to file partly based on the data ...",
-      "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Xenon"
-      ],
-      "outlets": [
-        "BioPharma Dive",
-        "Endpoints News"
-      ],
-      "merged": [
-        {
-          "title": "Xenon bounces back with surprise win in depression study",
-          "link": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/",
-          "source": "BioPharma Dive"
-        }
-      ],
-      "score": 8
-    },
-    {
-      "title": "Annexon's readout postponed; Adicet, EyePoint slash staff",
-      "link": "https://endpoints.news/annexons-readout-postponed-adicet-eyepoint-slash-staff/",
-      "pubDate": "2026-12-16T16:31:48.000Z",
-      "summary": "Annexon pushes efficacy readout to next year: The latest update on Annexon's geographic atrophy treatment vonaprument prompted a selloff, with shares {$ANNX} down 40% by Wednesday morning.",
-      "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News",
-        "BioPharma Dive"
-      ],
-      "merged": [
-        {
-          "title": "Adicet cuts staff, gives up on autoimmune cell therapy",
-          "link": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
           "source": "BioPharma Dive"
         }
       ],
@@ -469,27 +369,30 @@
       "score": 6
     },
     {
-      "title": "Harmony to buy Neurelis and commercial epilepsy drug for $585M upfront",
-      "link": "https://endpoints.news/harmony-to-buy-neurelis-and-commercial-epilepsy-drug-for-585m-upfront/",
-      "pubDate": "2026-12-16T15:52:46.000Z",
-      "summary": "Harmony Biosciences is adding a commercial-stage epilepsy medication to its portfolio in a $585 million upfront cash acquisition of Neurelis. Wednesday's move gives Harmony control of a private biotech that had ...",
-      "source": "Endpoints News",
+      "title": "AstraZeneca, with $10B Rhythm buy, doubles down on rare disease",
+      "link": "https://www.biopharmadive.com/news/astrazeneca-rhythm-acquisition-rare-disease-drugs-deal/877343/",
+      "pubDate": "2026-12-15T17:17:00.000Z",
+      "summary": "The acquisition hands AstraZeneca a drug franchise that builds upon a 2020 buyout of Alexion and could generate more than $5 billion in yearly sales, executives said on a conference call.",
+      "source": "BioPharma Dive",
       "bucket": "deal",
       "bucketLabel": "Deals & M&A",
       "money": {
-        "raw": "$585M",
+        "raw": "$10B",
         "currency": "$",
-        "usdM": 585
+        "usdM": 10000
       },
       "titleMoney": {
-        "raw": "$585M",
+        "raw": "$10B",
         "currency": "$",
-        "usdM": 585
+        "usdM": 10000
       },
       "phase": null,
-      "companies": [],
+      "companies": [
+        "AstraZeneca",
+        "Rhythm"
+      ],
       "outlets": [
-        "Endpoints News"
+        "BioPharma Dive"
       ],
       "merged": [],
       "score": 6
@@ -518,6 +421,42 @@
       ],
       "merged": [],
       "score": 6
+    },
+    {
+      "title": "Novo wins approval for CagriSema, first in new class of weight-loss drugs",
+      "link": "https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/",
+      "pubDate": "2026-12-17T22:48:45.000Z",
+      "summary": "The FDA approved Novo's new weight-loss drug CagriSema, which adds a new mechanism of action to its existing blockbuster semaglutide. The drug will be sold as Glemway, Novo said in a press release Thursday.",
+      "source": "Endpoints News",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Mice Share Some Genes That Axolotls Use to Regenerate Limbs",
+      "link": "https://www.genengnews.com/topics/translational-medicine/mice-share-some-genes-that-axolotls-use-to-regenerate-limbs/",
+      "pubDate": "2026-12-17T18:03:40.000Z",
+      "summary": "The results of a study through which researchers created maps of gene activity across the adult limbs of axolotls and mice indicate that the two species may share more of the molecular instructions for building and organizing limbs than their very different…",
+      "source": "GEN",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 5
     },
     {
       "title": "#ASH26: Engineered viruses from Umoja and Legend fight cancer from the inside",
@@ -628,6 +567,44 @@
       "score": 5
     },
     {
+      "title": "Xenon bounces back with surprise win in depression study",
+      "link": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/",
+      "pubDate": "2026-12-16T16:50:00.000Z",
+      "summary": "A drug program recently slowed by safety concerns produced benefits in a late-stage trial that surpassed investor expectations and calmed some fears about its future.",
+      "source": "BioPharma Dive",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Xenon"
+      ],
+      "outlets": [
+        "BioPharma Dive"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Adicet cuts staff, gives up on autoimmune cell therapy",
+      "link": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
+      "pubDate": "2026-12-16T16:27:35.000Z",
+      "summary": "Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on \"in vivo\" cancer cell therapies not yet in the clinic.",
+      "source": "BioPharma Dive",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "BioPharma Dive"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
       "title": "Researchers lay bare AI’s limitations in biology at an international machine learning conference",
       "link": "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/?utm_campaign=rss",
       "pubDate": "2026-12-16T09:30:00.000Z",
@@ -641,42 +618,6 @@
       "companies": [],
       "outlets": [
         "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Diabetes-Associated Microbiota Blunt Alveolar Macrophage Influenza Defense in Mice",
-      "link": "https://www.genengnews.com/topics/translational-medicine/diabetes-associated-microbiota-blunt-alveolar-macrophage-influenza-defense-in-mice/",
-      "pubDate": "2026-12-15T22:16:25.000Z",
-      "summary": "Trillions of microbes in the gut help shape the immune defenses that protect distant organs, including the lungs. A new mouse study shows that diabetes can upset that balance and leave the body less able to fight influenza.",
-      "source": "GEN",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "GEN"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Immune Cell Triads Linked with Clinical Response to Glioma Virotherapy",
-      "link": "https://www.genengnews.com/topics/cancer/immune-cell-triads-linked-with-clinical-response-to-glioma-virotherapy/",
-      "pubDate": "2026-12-15T19:32:27.000Z",
-      "summary": "Researchers found that organized clusters of three immune cells—called triads—formed shortly after virotherapy targeting glioma, with study results suggesting that these triads play an important role in coordinating antitumor responses.",
-      "source": "GEN",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "GEN"
       ],
       "merged": [],
       "score": 5
@@ -778,6 +719,42 @@
       "score": 5
     },
     {
+      "title": "Q&A: As M&A Activity Grows, How Can Biopharmas Make Sure They’re Making the Right Deal?",
+      "link": "https://www.genengnews.com/topics/translational-medicine/qa-as-ma-activity-grows-how-can-biopharmas-make-sure-theyre-making-the-right-deal/",
+      "pubDate": "2026-12-17T22:23:22.000Z",
+      "summary": "2026 has shaped up into a comeback year for merger and acquisition (M&A) activity within biopharma, as biotech and pharma giants have scrambled to replenish their pipelines to recoup sales lost or soon to be lost as aging blockbusters lose U.S. patent…",
+      "source": "GEN",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 4
+    },
+    {
+      "title": "Immunai, Crohn’s & Colitis Foundation Partner to Create Single-Cell IBD Map",
+      "link": "https://www.genengnews.com/topics/omics/immunai-crohns-colitis-foundation-partner-to-create-single-cell-ibd-map/",
+      "pubDate": "2026-12-17T18:12:33.000Z",
+      "summary": "The collaboration aims to generate what the partners claim will be the largest single-cell inflammatory bowel disease dataset to deepen understanding of the cellular and molecular mechanisms underlying the condition and inform future research into…",
+      "source": "GEN",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 4
+    },
+    {
       "title": "Former Novo manufacturing chief to advise Thermo; Lonza acquires ADC tech",
       "link": "https://endpoints.news/former-novo-manufacturing-chief-to-advise-thermo-lonza-acquires-adc-tech/",
       "pubDate": "2026-12-17T16:17:38.000Z",
@@ -859,6 +836,45 @@
       ],
       "merged": [],
       "score": 4
+    },
+    {
+      "title": "HHS cracks down on clinics' 340B eligibility",
+      "link": "https://endpoints.news/hhs-cracks-down-on-clinics-340b-eligibility/",
+      "pubDate": "2026-12-17T22:22:45.000Z",
+      "summary": "Clinics that care for patients with sexually transmitted diseases or tuberculosis will now face tighter eligibility rules for participating in the 340B drug purchasing program, the Trump administration announced Thursday.",
+      "source": "Endpoints News",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "Merck and Moderna’s cancer vaccine is working. The next hurdle is making enough of it",
+      "link": "https://endpoints.news/merck-and-modernas-vaccine-is-working-the-next-hurdle-is-making-enough-of-it/",
+      "pubDate": "2026-12-17T20:14:15.000Z",
+      "summary": "MARLBOROUGH, MA — Most of Moderna’s new manufacturing site is empty by design. The 200,000-square-foot site has a production unit where, behind a glass window, boxy refrigerator-sized machines produce and purify mRNA.",
+      "source": "Endpoints News",
+      "bucket": "science",
+      "bucketLabel": "Science & tools",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Merck",
+        "Moderna"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 3
     },
     {
       "title": "CAR-DC1 Therapy Triggers Broad Immune Response Against Solid Tumors in Mice",
@@ -1021,69 +1037,15 @@
       ],
       "merged": [],
       "score": 3
-    },
-    {
-      "title": "Using Wearable Tech and AI to Model Biologics Production",
-      "link": "https://www.genengnews.com/topics/bioprocessing/using-wearable-tech-and-ai-to-model-biologics-production/",
-      "pubDate": "2026-12-16T17:00:53.000Z",
-      "summary": "Technology firm Fourplus Immersive and CGT contractor eXmoor Pharma will use wearable technology and AI to model how advanced medicines are manufactured.",
-      "source": "GEN",
-      "bucket": "science",
-      "bucketLabel": "Science & tools",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "GEN"
-      ],
-      "merged": [],
-      "score": 3
-    },
-    {
-      "title": "Three Strategies That Improve Downstream Productivity",
-      "link": "https://www.genengnews.com/topics/bioprocessing/three-strategies-that-improve-downstream-productivity/",
-      "pubDate": "2026-12-16T17:00:49.000Z",
-      "summary": "Changing mindsets and metrics—as well as technology—can yield sizeable gains in downstream processing productivity for new classes of therapeutics as biomanufacturers scale up production.",
-      "source": "GEN",
-      "bucket": "science",
-      "bucketLabel": "Science & tools",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "GEN"
-      ],
-      "merged": [],
-      "score": 3
-    },
-    {
-      "title": "T Cell Receptor Therapy Developer Balances Scalability with Manufacturability",
-      "link": "https://www.genengnews.com/topics/bioprocessing/t-cell-receptor-therapy-developer-balances-scalability-with-manufacturability/",
-      "pubDate": "2026-12-16T17:00:17.000Z",
-      "summary": "A developer of T cell receptor–based therapies has invested in in-house manufacturing facilities and is moving away from lentivirus-based gene editing to aid its early-phase production before producing product at scale.",
-      "source": "GEN",
-      "bucket": "science",
-      "bucketLabel": "Science & tools",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "GEN"
-      ],
-      "merged": [],
-      "score": 3
     }
   ],
   "deals": [
     {
-      "raw": "$11.2B",
-      "usdM": 11200,
-      "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals",
-      "link": "https://www.genengnews.com/topics/drug-discovery/astrazeneca-adds-rare-obesity-franchise-with-up-to-11-2b-deal-to-acquire-rhythm-pharmaceuticals/",
-      "source": "GEN",
+      "raw": "$10B",
+      "usdM": 10000,
+      "title": "AstraZeneca, with $10B Rhythm buy, doubles down on rare disease",
+      "link": "https://www.biopharmadive.com/news/astrazeneca-rhythm-acquisition-rare-disease-drugs-deal/877343/",
+      "source": "BioPharma Dive",
       "companies": [
         "AstraZeneca",
         "Rhythm"
@@ -1111,15 +1073,6 @@
       "bucketLabel": "Deals & M&A"
     },
     {
-      "raw": "$585M",
-      "usdM": 585,
-      "title": "Harmony to buy Neurelis and commercial epilepsy drug for $585M upfront",
-      "link": "https://endpoints.news/harmony-to-buy-neurelis-and-commercial-epilepsy-drug-for-585m-upfront/",
-      "source": "Endpoints News",
-      "companies": [],
-      "bucketLabel": "Deals & M&A"
-    },
-    {
       "raw": "$285M",
       "usdM": 285,
       "title": "Airfield launches with $285M, a TSLPxIL-33 bispecific from China and Chip Baird at the helm",
@@ -1142,10 +1095,11 @@
     },
     {
       "name": "Merck",
-      "mentions": 3,
+      "mentions": 4,
       "buckets": [
         "Trial data",
-        "Deals & M&A"
+        "Deals & M&A",
+        "Science & tools"
       ],
       "title": "mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
       "link": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss"
@@ -1157,8 +1111,8 @@
         "Deals & M&A",
         "Everything else"
       ],
-      "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals",
-      "link": "https://www.genengnews.com/topics/drug-discovery/astrazeneca-adds-rare-obesity-franchise-with-up-to-11-2b-deal-to-acquire-rhythm-pharmaceuticals/"
+      "title": "AstraZeneca, with $10B Rhythm buy, doubles down on rare disease",
+      "link": "https://www.biopharmadive.com/news/astrazeneca-rhythm-acquisition-rare-disease-drugs-deal/877343/"
     },
     {
       "name": "Eli Lilly",
@@ -1168,6 +1122,16 @@
       ],
       "title": "Lilly devoted billions to M&A this year. The hard part is yet to come",
       "link": "https://endpoints.news/lilly-devoted-billions-to-ma-this-year-the-hard-part-is-yet-to-come/"
+    },
+    {
+      "name": "Moderna",
+      "mentions": 2,
+      "buckets": [
+        "Trial data",
+        "Science & tools"
+      ],
+      "title": "mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
+      "link": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss"
     },
     {
       "name": "Novartis",
@@ -1232,15 +1196,6 @@
       ],
       "title": "Top biotech deals in November 2026",
       "link": "https://www.labiotech.eu/trends-news/biotech-deals-november-2026/"
-    },
-    {
-      "name": "Legend Biotech",
-      "mentions": 1,
-      "buckets": [
-        "Trial data"
-      ],
-      "title": "#ASH26: Engineered viruses from Umoja and Legend fight cancer from the inside",
-      "link": "https://endpoints.news/ash26-engineered-viruses-from-umoja-and-legend-fight-cancer-from-the-inside/"
     }
   ],
   "phases": [
@@ -1434,14 +1389,14 @@
     },
     {
       "date": "2026-12-17",
-      "stories": 56,
+      "stories": 59,
       "buckets": {
-        "other": 18,
-        "readout": 12,
-        "deal": 10,
+        "other": 19,
+        "readout": 11,
+        "deal": 11,
         "people": 6,
-        "science": 5,
-        "regulatory": 3,
+        "science": 6,
+        "regulatory": 4,
         "funding": 2
       }
     }

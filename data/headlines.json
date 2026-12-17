@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:02:49.836Z",
+  "generatedAt": "2026-12-17T22:57:57.544Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -9,6 +9,24 @@
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "Novo wins approval for CagriSema, first in new class of weight-loss drugs",
+          "link": "https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/",
+          "pubDate": "2026-12-17T22:48:45.000Z",
+          "description": "The FDA approved Novo's new weight-loss drug CagriSema, which adds a new mechanism of action to its existing blockbuster semaglutide. The drug will be sold as Glemway, Novo said in a press release Thursday. The ..."
+        },
+        {
+          "title": "HHS cracks down on clinics' 340B eligibility",
+          "link": "https://endpoints.news/hhs-cracks-down-on-clinics-340b-eligibility/",
+          "pubDate": "2026-12-17T22:22:45.000Z",
+          "description": "Clinics that care for patients with sexually transmitted diseases or tuberculosis will now face tighter eligibility rules for participating in the 340B drug purchasing program, the Trump administration announced Thursday. The decision is the latest ..."
+        },
+        {
+          "title": "Merck and Moderna’s cancer vaccine is working. The next hurdle is making enough of it",
+          "link": "https://endpoints.news/merck-and-modernas-vaccine-is-working-the-next-hurdle-is-making-enough-of-it/",
+          "pubDate": "2026-12-17T20:14:15.000Z",
+          "description": "MARLBOROUGH, MA — Most of Moderna’s new manufacturing site is empty by design. The 200,000-square-foot site has a production unit where, behind a glass window, boxy refrigerator-sized machines produce and purify mRNA. In an adjoining room ..."
+        },
         {
           "title": "Anthropic launches Claude Conjectures, AI-made catalog of research ideas",
           "link": "https://endpoints.news/anthropic-launches-claude-conjectures-ai-made-catalog-of-research-ideas/",
@@ -80,24 +98,6 @@
           "link": "https://endpoints.news/the-senates-healthcare-deadline/",
           "pubDate": "2026-12-16T19:05:44.000Z",
           "description": "Everyone in the DC health world is waiting to see whether the Senate will pass a healthcare package before skipping town at the end of the week. The House of Representatives on Monday passed"
-        },
-        {
-          "title": "Annexon's readout postponed; Adicet, EyePoint slash staff",
-          "link": "https://endpoints.news/annexons-readout-postponed-adicet-eyepoint-slash-staff/",
-          "pubDate": "2026-12-16T16:31:48.000Z",
-          "description": "Annexon pushes efficacy readout to next year: The latest update on Annexon's geographic atrophy treatment vonaprument prompted a selloff, with shares {$ANNX} down 40% by Wednesday morning. The biotech said ..."
-        },
-        {
-          "title": "Xenon soars on late-stage depression win despite high dropout rate",
-          "link": "https://endpoints.news/xenon-soars-on-late-stage-depression-win-despite-high-dropout-rate/",
-          "pubDate": "2026-12-16T16:14:57.000Z",
-          "description": "Xenon Pharmaceuticals’ potassium channel drug azetukalner has achieved something rare: a success in a late-stage depression trial. The win, reported Wednesday, was unexpected — and Xenon may be able to file partly based on the data ..."
-        },
-        {
-          "title": "Harmony to buy Neurelis and commercial epilepsy drug for $585M upfront",
-          "link": "https://endpoints.news/harmony-to-buy-neurelis-and-commercial-epilepsy-drug-for-585m-upfront/",
-          "pubDate": "2026-12-16T15:52:46.000Z",
-          "description": "Harmony Biosciences is adding a commercial-stage epilepsy medication to its portfolio in a $585 million upfront cash acquisition of Neurelis. Wednesday's move gives Harmony control of a private biotech that had ..."
         }
       ]
     },
@@ -265,6 +265,24 @@
       "name": "GEN",
       "items": [
         {
+          "title": "Q&A: As M&A Activity Grows, How Can Biopharmas Make Sure They’re Making the Right Deal?",
+          "link": "https://www.genengnews.com/topics/translational-medicine/qa-as-ma-activity-grows-how-can-biopharmas-make-sure-theyre-making-the-right-deal/",
+          "pubDate": "2026-12-17T22:23:22.000Z",
+          "description": "2026 has shaped up into a comeback year for merger and acquisition (M&A) activity within biopharma, as biotech and pharma giants have scrambled to replenish their pipelines to recoup sales lost or soon to be lost as aging blockbusters lose U.S. patent exclusivity. The post Q&A: As M&A Activity Grows, How Can Biopharmas Make Sure They’re Making the Right Deal? appeared first on GEN - Genetic Engine"
+        },
+        {
+          "title": "Immunai, Crohn’s & Colitis Foundation Partner to Create Single-Cell IBD Map",
+          "link": "https://www.genengnews.com/topics/omics/immunai-crohns-colitis-foundation-partner-to-create-single-cell-ibd-map/",
+          "pubDate": "2026-12-17T18:12:33.000Z",
+          "description": "The collaboration aims to generate what the partners claim will be the largest single-cell inflammatory bowel disease dataset to deepen understanding of the cellular and molecular mechanisms underlying the condition and inform future research into personalized therapeutic interventions. The post Immunai, Crohn’s & Colitis Foundation Partner to Create Single-Cell IBD Map appeared first on GEN - Gen"
+        },
+        {
+          "title": "Mice Share Some Genes That Axolotls Use to Regenerate Limbs",
+          "link": "https://www.genengnews.com/topics/translational-medicine/mice-share-some-genes-that-axolotls-use-to-regenerate-limbs/",
+          "pubDate": "2026-12-17T18:03:40.000Z",
+          "description": "The results of a study through which researchers created maps of gene activity across the adult limbs of axolotls and mice indicate that the two species may share more of the molecular instructions for building and organizing limbs than their very different regenerative abilities might suggest. The post Mice Share Some Genes That Axolotls Use to Regenerate Limbs appeared first on GEN - Genetic Eng"
+        },
+        {
           "title": "CAR-DC1 Therapy Triggers Broad Immune Response Against Solid Tumors in Mice",
           "link": "https://www.genengnews.com/topics/cancer/car-dc1-therapy-triggers-broad-immune-response-against-solid-tumors-in-mice/",
           "pubDate": "2026-12-17T17:48:09.000Z",
@@ -305,24 +323,6 @@
           "link": "https://www.genengnews.com/topics/bioprocessing/t-cell-receptor-therapy-developer-balances-scalability-with-manufacturability/",
           "pubDate": "2026-12-16T17:00:17.000Z",
           "description": "A developer of T cell receptor–based therapies has invested in in-house manufacturing facilities and is moving away from lentivirus-based gene editing to aid its early-phase production before producing product at scale. The post T Cell Receptor Therapy Developer Balances Scalability with Manufacturability appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals",
-          "link": "https://www.genengnews.com/topics/drug-discovery/astrazeneca-adds-rare-obesity-franchise-with-up-to-11-2b-deal-to-acquire-rhythm-pharmaceuticals/",
-          "pubDate": "2026-12-16T00:00:42.000Z",
-          "description": "Rhythm’s pipeline includes development programs to treat a variety of rare obesity indications starting with potential additional indications for setmelanotide, an MC4 receptor agonist that has been assessed in three completed clinical studies. The post AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals appeared first on GEN - Genetic Engineering and B"
-        },
-        {
-          "title": "Diabetes-Associated Microbiota Blunt Alveolar Macrophage Influenza Defense in Mice",
-          "link": "https://www.genengnews.com/topics/translational-medicine/diabetes-associated-microbiota-blunt-alveolar-macrophage-influenza-defense-in-mice/",
-          "pubDate": "2026-12-15T22:16:25.000Z",
-          "description": "Trillions of microbes in the gut help shape the immune defenses that protect distant organs, including the lungs. A new mouse study shows that diabetes can upset that balance and leave the body less able to fight influenza. The post Diabetes-Associated Microbiota Blunt Alveolar Macrophage Influenza Defense in Mice appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "Immune Cell Triads Linked with Clinical Response to Glioma Virotherapy",
-          "link": "https://www.genengnews.com/topics/cancer/immune-cell-triads-linked-with-clinical-response-to-glioma-virotherapy/",
-          "pubDate": "2026-12-15T19:32:27.000Z",
-          "description": "Researchers found that organized clusters of three immune cells—called triads—formed shortly after virotherapy targeting glioma, with study results suggesting that these triads play an important role in coordinating antitumor responses. The post Immune Cell Triads Linked with Clinical Response to Glioma Virotherapy appeared first on GEN - Genetic Engineering and Biotechnology News."
         }
       ]
     },
