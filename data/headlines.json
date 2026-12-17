@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:59:36.100Z",
+  "generatedAt": "2026-12-17T11:42:15.418Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -105,6 +105,12 @@
       "name": "STAT News (Biotech)",
       "items": [
         {
+          "title": "STAT+: The Worst Biopharma CEO of 2026 lost her job, and for good reason",
+          "link": "https://www.statnews.com/2026/12/17/the-worst-biopharma-ceo-of-2026-plus-runners-up/?utm_campaign=rss",
+          "pubDate": "2026-12-17T09:30:00.000Z",
+          "description": "The Worst Biopharma CEO of 2026? There's a clear winner, STAT's Adam Feuerstein writes, and some clear runners-up, too."
+        },
+        {
           "title": "STAT+: Medicare’s obesity drug pilot is taking off, but unequally",
           "link": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss",
           "pubDate": "2026-12-16T14:40:48.000Z",
@@ -187,12 +193,6 @@
           "link": "https://www.statnews.com/2026/12/14/capricor-therapeutics-replaces-ceo-following-fda-rejection/?utm_campaign=rss",
           "pubDate": "2026-12-14T15:01:46.000Z",
           "description": "The CEO of the embattled biotech Capricor Therapeutics is out, following last month’s rejection of the company’s Duchenne muscular dystrophy treatment by the FDA."
-        },
-        {
-          "title": "STAT+: Cabaletta Bio pauses CAR-T trials after death in autoimmune study",
-          "link": "https://www.statnews.com/2026/12/14/cabaletta-bio-car-t-patient-death-autoimmune-disease-study/?utm_campaign=rss",
-          "pubDate": "2026-12-14T13:37:51.000Z",
-          "description": "A patient with an autoimmune disease died after receiving a CAR-T therapy made by Cabaletta Bio, the latest safety issue in studies testing the approach."
         }
       ]
     },

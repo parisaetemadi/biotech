@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-17T00:59:36.989Z",
+  "generatedAt": "2026-12-17T11:42:15.952Z",
   "date": "2026-12-17",
   "counts": {
     "headlines": 62,
-    "stories": 56,
+    "stories": 57,
     "sources": 6,
-    "multiOutlet": 5
+    "multiOutlet": 4
   },
   "window": {
     "from": "2026-12-04T09:00:00.000Z",
-    "to": "2026-12-16T21:05:16.000Z"
+    "to": "2026-12-17T09:30:00.000Z"
   },
   "buckets": [
     {
@@ -34,13 +34,13 @@
       "id": "regulatory",
       "label": "Regulatory",
       "count": 7,
-      "share": 13
+      "share": 12
     },
     {
       "id": "people",
       "label": "People & policy",
-      "count": 6,
-      "share": 11
+      "count": 7,
+      "share": 12
     },
     {
       "id": "science",
@@ -442,31 +442,6 @@
         "Endpoints News"
       ],
       "merged": [],
-      "score": 6
-    },
-    {
-      "title": "Cabaletta halts testing of autoimmune cell therapy after patient death",
-      "link": "https://www.biopharmadive.com/news/cabaletta-patient-death-autoimmune-car-t-rese-cel/877229/",
-      "pubDate": "2026-12-14T17:13:00.000Z",
-      "summary": "A patient with an autoimmune disease died after receiving a CAR-T therapy made by Cabaletta Bio, the latest safety issue in studies testing the approach.",
-      "source": "BioPharma Dive",
-      "bucket": "setback",
-      "bucketLabel": "Cuts & setbacks",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "BioPharma Dive",
-        "STAT News (Biotech)"
-      ],
-      "merged": [
-        {
-          "title": "Cabaletta Bio pauses CAR-T trials after death in autoimmune study",
-          "link": "https://www.statnews.com/2026/12/14/cabaletta-bio-car-t-patient-death-autoimmune-disease-study/?utm_campaign=rss",
-          "source": "STAT News (Biotech)"
-        }
-      ],
       "score": 6
     },
     {
@@ -885,6 +860,24 @@
       ],
       "merged": [],
       "score": 4
+    },
+    {
+      "title": "The Worst Biopharma CEO of 2026 lost her job, and for good reason",
+      "link": "https://www.statnews.com/2026/12/17/the-worst-biopharma-ceo-of-2026-plus-runners-up/?utm_campaign=rss",
+      "pubDate": "2026-12-17T09:30:00.000Z",
+      "summary": "The Worst Biopharma CEO of 2026? There's a clear winner, STAT's Adam Feuerstein writes, and some clear runners-up, too.",
+      "source": "STAT News (Biotech)",
+      "bucket": "people",
+      "bucketLabel": "People & policy",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "STAT News (Biotech)"
+      ],
+      "merged": [],
+      "score": 3
     },
     {
       "title": "Pneumococcal Gene Discoveries Reveal New Ways to Increase Antibiotic Sensitivity and Effectiveness",
@@ -1405,13 +1398,13 @@
     },
     {
       "date": "2026-12-17",
-      "stories": 56,
+      "stories": 57,
       "buckets": {
         "other": 14,
         "readout": 13,
         "deal": 9,
         "regulatory": 7,
-        "people": 6,
+        "people": 7,
         "science": 5,
         "funding": 1,
         "setback": 1
