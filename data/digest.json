@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T21:22:40.765Z",
-  "date": "2026-12-16",
+  "generatedAt": "2026-12-17T00:59:36.989Z",
+  "date": "2026-12-17",
   "counts": {
     "headlines": 62,
     "stories": 56,
@@ -1222,20 +1222,6 @@
   ],
   "history": [
     {
-      "date": "2026-12-03",
-      "stories": 71,
-      "buckets": {
-        "other": 21,
-        "regulatory": 11,
-        "readout": 11,
-        "funding": 10,
-        "deal": 6,
-        "people": 6,
-        "setback": 4,
-        "science": 2
-      }
-    },
-    {
       "date": "2026-12-04",
       "stories": 68,
       "buckets": {
@@ -1405,6 +1391,20 @@
     },
     {
       "date": "2026-12-16",
+      "stories": 56,
+      "buckets": {
+        "other": 14,
+        "readout": 13,
+        "deal": 9,
+        "regulatory": 7,
+        "people": 6,
+        "science": 5,
+        "funding": 1,
+        "setback": 1
+      }
+    },
+    {
+      "date": "2026-12-17",
       "stories": 56,
       "buckets": {
         "other": 14,
