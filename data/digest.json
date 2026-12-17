@@ -1,46 +1,40 @@
 {
-  "generatedAt": "2026-12-17T11:42:15.952Z",
+  "generatedAt": "2026-12-17T18:02:50.776Z",
   "date": "2026-12-17",
   "counts": {
     "headlines": 62,
-    "stories": 57,
+    "stories": 56,
     "sources": 6,
-    "multiOutlet": 4
+    "multiOutlet": 5
   },
   "window": {
     "from": "2026-12-04T09:00:00.000Z",
-    "to": "2026-12-17T09:30:00.000Z"
+    "to": "2026-12-17T17:48:09.000Z"
   },
   "buckets": [
     {
       "id": "other",
       "label": "Everything else",
-      "count": 14,
-      "share": 25
+      "count": 18,
+      "share": 32
     },
     {
       "id": "readout",
       "label": "Trial data",
-      "count": 13,
-      "share": 23
+      "count": 12,
+      "share": 21
     },
     {
       "id": "deal",
       "label": "Deals & M&A",
-      "count": 9,
-      "share": 16
-    },
-    {
-      "id": "regulatory",
-      "label": "Regulatory",
-      "count": 7,
-      "share": 12
+      "count": 10,
+      "share": 18
     },
     {
       "id": "people",
       "label": "People & policy",
-      "count": 7,
-      "share": 12
+      "count": 6,
+      "share": 11
     },
     {
       "id": "science",
@@ -49,20 +43,54 @@
       "share": 9
     },
     {
-      "id": "funding",
-      "label": "Funding & IPOs",
-      "count": 1,
-      "share": 2
+      "id": "regulatory",
+      "label": "Regulatory",
+      "count": 3,
+      "share": 5
     },
     {
-      "id": "setback",
-      "label": "Cuts & setbacks",
-      "count": 1,
-      "share": 2
+      "id": "funding",
+      "label": "Funding & IPOs",
+      "count": 2,
+      "share": 4
     }
   ],
   "leads": [
     {
+      "title": "mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
+      "link": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss",
+      "pubDate": "2026-12-17T17:13:00.000Z",
+      "summary": "Merck and Moderna’s mRNA cancer vaccine intismeran autogene met the interim efficacy threshold for the disease-free survival primary endpoint of a mid-stage bladder cancer trial, the companies said Thursday.",
+      "source": "STAT News (Biotech)",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": "Phase 3",
+      "companies": [
+        "Merck",
+        "Moderna"
+      ],
+      "outlets": [
+        "BioPharma Dive",
+        "Endpoints News",
+        "STAT News (Biotech)"
+      ],
+      "merged": [
+        {
+          "title": "Merck, Moderna push mRNA vaccine further into bladder cancer",
+          "link": "https://endpoints.news/merck-moderna-push-mrna-vaccine-further-into-bladder-cancer/",
+          "source": "Endpoints News"
+        },
+        {
+          "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
+          "link": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
+          "source": "BioPharma Dive"
+        }
+      ],
+      "score": 11
+    },
+    {
       "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals",
       "link": "https://www.genengnews.com/topics/drug-discovery/astrazeneca-adds-rare-obesity-franchise-with-up-to-11-2b-deal-to-acquire-rhythm-pharmaceuticals/",
       "pubDate": "2026-12-16T00:00:42.000Z",
@@ -97,6 +125,39 @@
         }
       ],
       "score": 9
+    },
+    {
+      "title": "Airfield launches with $285M, a TSLPxIL-33 bispecific from China and Chip Baird at the helm",
+      "link": "https://endpoints.news/airfield-launches-with-285m-a-tslpxil-33-bispecific-from-china-and-chip-baird-at-the-helm/",
+      "pubDate": "2026-12-17T16:04:00.000Z",
+      "summary": "While Poplar Therapeutics shut down less than 12 months after extending its Series A, some of the main executives behind that startup have quickly reunited in a new venture ...",
+      "source": "Endpoints News",
+      "bucket": "funding",
+      "bucketLabel": "Funding & IPOs",
+      "money": {
+        "raw": "$285M",
+        "currency": "$",
+        "usdM": 285
+      },
+      "titleMoney": {
+        "raw": "$285M",
+        "currency": "$",
+        "usdM": 285
+      },
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "BioPharma Dive",
+        "Endpoints News"
+      ],
+      "merged": [
+        {
+          "title": "Airfield, backed by J&J, starts up with $285M and a lung drug from China",
+          "link": "https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150/",
+          "source": "BioPharma Dive"
+        }
+      ],
+      "score": 8
     },
     {
       "title": "Xenon soars on late-stage depression win despite high dropout rate",
@@ -149,61 +210,44 @@
         }
       ],
       "score": 8
-    },
-    {
-      "title": "FDA approves Novartis' targeted Sjögren’s disease treatment",
-      "link": "https://endpoints.news/fda-approves-novartis-targeted-sjogrens-disease-treatment/",
-      "pubDate": "2026-12-15T19:50:44.000Z",
-      "summary": "The FDA on Tuesday approved Novartis' treatment for Sjögren’s disease, making it the first targeted FDA-approved treatment for the autoimmune condition.",
-      "source": "Endpoints News",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Novartis"
-      ],
-      "outlets": [
-        "Endpoints News",
-        "STAT News (Biotech)"
-      ],
-      "merged": [
-        {
-          "title": "Novartis drug cleared for severe autoimmune disease",
-          "link": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss",
-          "source": "STAT News (Biotech)"
-        }
-      ],
-      "score": 8
-    },
-    {
-      "title": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing",
-      "link": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
-      "pubDate": "2026-12-14T20:05:00.000Z",
-      "summary": "New study results surpassed Wall Street expectations as well as benchmarks associated with AbbVie’s blockbuster biologic Skyrizi, lifting Oruka’s market value past $7 billion.",
-      "source": "BioPharma Dive",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": {
-        "raw": "$7 billion",
-        "currency": "$",
-        "usdM": 7000
-      },
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "AbbVie"
-      ],
-      "outlets": [
-        "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 7
     }
   ],
   "stories": [
     {
+      "title": "mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
+      "link": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss",
+      "pubDate": "2026-12-17T17:13:00.000Z",
+      "summary": "Merck and Moderna’s mRNA cancer vaccine intismeran autogene met the interim efficacy threshold for the disease-free survival primary endpoint of a mid-stage bladder cancer trial, the companies said Thursday.",
+      "source": "STAT News (Biotech)",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": "Phase 3",
+      "companies": [
+        "Merck",
+        "Moderna"
+      ],
+      "outlets": [
+        "BioPharma Dive",
+        "Endpoints News",
+        "STAT News (Biotech)"
+      ],
+      "merged": [
+        {
+          "title": "Merck, Moderna push mRNA vaccine further into bladder cancer",
+          "link": "https://endpoints.news/merck-moderna-push-mrna-vaccine-further-into-bladder-cancer/",
+          "source": "Endpoints News"
+        },
+        {
+          "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
+          "link": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
+          "source": "BioPharma Dive"
+        }
+      ],
+      "score": 11
+    },
+    {
       "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals",
       "link": "https://www.genengnews.com/topics/drug-discovery/astrazeneca-adds-rare-obesity-franchise-with-up-to-11-2b-deal-to-acquire-rhythm-pharmaceuticals/",
       "pubDate": "2026-12-16T00:00:42.000Z",
@@ -238,6 +282,39 @@
         }
       ],
       "score": 9
+    },
+    {
+      "title": "Airfield launches with $285M, a TSLPxIL-33 bispecific from China and Chip Baird at the helm",
+      "link": "https://endpoints.news/airfield-launches-with-285m-a-tslpxil-33-bispecific-from-china-and-chip-baird-at-the-helm/",
+      "pubDate": "2026-12-17T16:04:00.000Z",
+      "summary": "While Poplar Therapeutics shut down less than 12 months after extending its Series A, some of the main executives behind that startup have quickly reunited in a new venture ...",
+      "source": "Endpoints News",
+      "bucket": "funding",
+      "bucketLabel": "Funding & IPOs",
+      "money": {
+        "raw": "$285M",
+        "currency": "$",
+        "usdM": 285
+      },
+      "titleMoney": {
+        "raw": "$285M",
+        "currency": "$",
+        "usdM": 285
+      },
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "BioPharma Dive",
+        "Endpoints News"
+      ],
+      "merged": [
+        {
+          "title": "Airfield, backed by J&J, starts up with $285M and a lung drug from China",
+          "link": "https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150/",
+          "source": "BioPharma Dive"
+        }
+      ],
+      "score": 8
     },
     {
       "title": "Xenon soars on late-stage depression win despite high dropout rate",
@@ -287,33 +364,6 @@
           "title": "Adicet cuts staff, gives up on autoimmune cell therapy",
           "link": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
           "source": "BioPharma Dive"
-        }
-      ],
-      "score": 8
-    },
-    {
-      "title": "FDA approves Novartis' targeted Sjögren’s disease treatment",
-      "link": "https://endpoints.news/fda-approves-novartis-targeted-sjogrens-disease-treatment/",
-      "pubDate": "2026-12-15T19:50:44.000Z",
-      "summary": "The FDA on Tuesday approved Novartis' treatment for Sjögren’s disease, making it the first targeted FDA-approved treatment for the autoimmune condition.",
-      "source": "Endpoints News",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Novartis"
-      ],
-      "outlets": [
-        "Endpoints News",
-        "STAT News (Biotech)"
-      ],
-      "merged": [
-        {
-          "title": "Novartis drug cleared for severe autoimmune disease",
-          "link": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss",
-          "source": "STAT News (Biotech)"
         }
       ],
       "score": 8
@@ -470,6 +520,76 @@
       "score": 6
     },
     {
+      "title": "#ASH26: Engineered viruses from Umoja and Legend fight cancer from the inside",
+      "link": "https://endpoints.news/ash26-engineered-viruses-from-umoja-and-legend-fight-cancer-from-the-inside/",
+      "pubDate": "2026-12-17T15:50:57.000Z",
+      "summary": "Umoja Biopharma and Legend Biotech have revealed promising clinical results from in vivo CAR-T, the burgeoning field in which engineered viruses reprogram a patient’s immune cells to fight cancer inside their body.",
+      "source": "Endpoints News",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Legend Biotech"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "GSK, RA Capital’s China ‘NewCo’ bet on competing lung disease molecules",
+      "link": "https://www.statnews.com/2026/12/17/biotech-news-gsk-ra-capital-china-newco-bet-on-competing-lung-disease-molecules/?utm_campaign=rss",
+      "pubDate": "2026-12-17T14:40:01.000Z",
+      "summary": "GSK announced yesterday afternoon it was buying Clement Therapeutics. The buyout is worth up to $1.4 billion, and will give GSK global rights to a respiratory drug called CMT-133.",
+      "source": "STAT News (Biotech)",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": {
+        "raw": "$1.4 billion",
+        "currency": "$",
+        "usdM": 1400
+      },
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "GSK"
+      ],
+      "outlets": [
+        "STAT News (Biotech)"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Perceptive Advisors builds $1.9B credit fund to help bring drugs to market",
+      "link": "https://endpoints.news/perceptive-advisors-builds-1-9b-credit-fund-to-help-bring-drugs-to-market/",
+      "pubDate": "2026-12-17T12:00:03.000Z",
+      "summary": "Perceptive Advisors has reeled in $1.9 billion for the firm's fifth credit opportunities fund, surpassing its target by $400 million in a sign of investor appetite for debt and royalty financings.",
+      "source": "Endpoints News",
+      "bucket": "funding",
+      "bucketLabel": "Funding & IPOs",
+      "money": {
+        "raw": "$1.9B",
+        "currency": "$",
+        "usdM": 1900
+      },
+      "titleMoney": {
+        "raw": "$1.9B",
+        "currency": "$",
+        "usdM": 1900
+      },
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
       "title": "Landmark Study Reveals Most Detailed Whole-Brain Blueprint of Neuronal Connectivity",
       "link": "https://www.genengnews.com/topics/translational-medicine/landmark-study-reveals-most-detailed-whole-brain-blueprint-of-neuronal-connectivity/",
       "pubDate": "2026-12-16T20:39:01.000Z",
@@ -508,58 +628,6 @@
       "score": 5
     },
     {
-      "title": "AI bio Polyphron raises $82M Series A for human tissue platform",
-      "link": "https://endpoints.news/exclusive-ai-bio-polyphron-raises-82m-series-a-for-human-tissue-platform/",
-      "pubDate": "2026-12-16T13:00:24.000Z",
-      "summary": "AI bio startup Polyphron has closed an $81.5 million Series A round, CEO Matthew Osman exclusively told Endpoints News. The New York-based startup, founded in late 2025, has now raised just over $100 million.",
-      "source": "Endpoints News",
-      "bucket": "funding",
-      "bucketLabel": "Funding & IPOs",
-      "money": {
-        "raw": "$157M",
-        "currency": "$",
-        "usdM": 157
-      },
-      "titleMoney": {
-        "raw": "$82M",
-        "currency": "$",
-        "usdM": 82
-      },
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [
-        {
-          "title": "AI bio Terray raises $157M Series C from Nvidia, Jane Street",
-          "link": "https://endpoints.news/ai-bio-terray-raises-157m-series-c-from-nvidia-jane-street/",
-          "source": "Endpoints News"
-        }
-      ],
-      "score": 5
-    },
-    {
-      "title": "Alkermes says it is Phase 3-ready as orexin drug cuts sleepiness in idiopathic hypersomnia",
-      "link": "https://endpoints.news/alkermes-says-it-is-phase-3-ready-as-orexin-drug-cuts-sleepiness-in-idiopathic-hypersomnia/",
-      "pubDate": "2026-12-16T12:02:53.000Z",
-      "summary": "Alkermes said its orexin 2 receptor agonist reduced excessive daytime sleepiness in a chronic sleep disorder study, supporting the launch of a Phase 3 trial next year.",
-      "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": "Phase 3",
-      "companies": [
-        "Alkermes"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "Researchers lay bare AI’s limitations in biology at an international machine learning conference",
       "link": "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/?utm_campaign=rss",
       "pubDate": "2026-12-16T09:30:00.000Z",
@@ -573,42 +641,6 @@
       "companies": [],
       "outlets": [
         "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "How a top FDA official talks about CDER's new trial modernization office",
-      "link": "https://endpoints.news/how-a-top-fda-official-talks-about-cders-new-trials-modernization-office/",
-      "pubDate": "2026-12-16T00:07:24.000Z",
-      "summary": "A senior FDA official provided the first glimpse of how a new clinical trial modernization office will operate and what will constitute success, as the agency broadly pushes for reforms to speed up trials.",
-      "source": "Endpoints News",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "FDA rejects Praxis’ rare epilepsy drug, company says agency 'inaccurate' in reasoning",
-      "link": "https://endpoints.news/fda-rejects-praxis-rare-epilepsy-drug-company-says-agency-inaccurate-in-reasoning/",
-      "pubDate": "2026-12-16T00:02:50.000Z",
-      "summary": "The FDA unexpectedly rejected neuro-focused Praxis Precision Medicines’ application for a rare epilepsy drug that showed promise a year ago. The FDA took issue with the company's study called EMBOLD, Praxis said in a press ...",
-      "source": "Endpoints News",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
       ],
       "merged": [],
       "score": 5
@@ -706,19 +738,21 @@
       "score": 5
     },
     {
-      "title": "Cabaletta Pauses Clinical Program After Patient Dies Following Treatment with Lead CAR T-Cell Candidate",
-      "link": "https://www.genengnews.com/topics/genome-editing/cabaletta-pauses-clinical-program-after-patient-dies-following-treatment-with-lead-car-t-cell-candidate/",
-      "pubDate": "2026-12-15T16:16:03.000Z",
-      "summary": "An adult patient in the Phase I/II RESET-Myositis® trial (NCT06154252), whose gender and age were not disclosed, developed Grade 1 cytokine release syndrome (CRS), then immune effector cell-associated neurotoxicity syndrome (ICANS) nine days following…",
-      "source": "GEN",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
+      "title": "Novartis drug cleared for severe autoimmune disease",
+      "link": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss",
+      "pubDate": "2026-12-15T15:28:47.000Z",
+      "summary": "Novartis's drug Khondaya has won FDA approval as a treatment for Sjögren's disease, becoming the first targeted drug for the autoimmune condition.",
+      "source": "STAT News (Biotech)",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
       "money": null,
       "titleMoney": null,
-      "phase": "Phase 1/2",
-      "companies": [],
+      "phase": null,
+      "companies": [
+        "Novartis"
+      ],
       "outlets": [
-        "GEN"
+        "STAT News (Biotech)"
       ],
       "merged": [],
       "score": 5
@@ -744,62 +778,47 @@
       "score": 5
     },
     {
-      "title": "Lilly’s GLP-1 pill wins another FDA approval",
-      "link": "https://www.statnews.com/2026/12/14/biotech-news-eli-lilly-glp-1-pill-wins-another-fda-approval/?utm_campaign=rss",
-      "pubDate": "2026-12-14T17:53:53.000Z",
-      "summary": "On Friday, the FDA approved Eli Lilly’s GLP-1 pill, Foundayo, for Type 2 diabetes — opening up a massive market for the obesity drug.",
-      "source": "STAT News (Biotech)",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
+      "title": "Former Novo manufacturing chief to advise Thermo; Lonza acquires ADC tech",
+      "link": "https://endpoints.news/former-novo-manufacturing-chief-to-advise-thermo-lonza-acquires-adc-tech/",
+      "pubDate": "2026-12-17T16:17:38.000Z",
+      "summary": "Thermo Fisher taps former Novo exec: Novo’s former manufacturing head Henrik Wulff has joined Thermo Fisher as an advisor. This is one of his first posts after stepping down from his ...",
+      "source": "Endpoints News",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
       "money": null,
       "titleMoney": null,
       "phase": null,
       "companies": [
+        "Thermo Fisher"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 4
+    },
+    {
+      "title": "Zealand halts an obesity trial; Tenaya stops gene therapies; antimicrobial deals",
+      "link": "https://endpoints.news/zealand-halts-an-obesity-trial-tenaya-stops-gene-therapies-antimicrobial-deals/",
+      "pubDate": "2026-12-17T15:21:05.000Z",
+      "summary": "Plus, news about Eli Lilly, PeptiDream, Menarini, Beam Therapeutics, Editas, Rezolute, Rainier Acquisition Corp., Climb Bio, Boehringer Ingelheim, OSE Immunotherapeutics and Damora Therapeutics.",
+      "source": "Endpoints News",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Beam",
+        "Boehringer Ingelheim",
+        "Editas",
         "Eli Lilly"
       ],
       "outlets": [
-        "STAT News (Biotech)"
+        "Endpoints News"
       ],
       "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Bristol Myers, J&J blood thinner suffers ‘stunning’ failure in stroke study",
-      "link": "https://www.biopharmadive.com/news/bristol-myers-milvexian-fail-secondary-stroke-prevention-study-results/877191/",
-      "pubDate": "2026-12-14T16:34:00.000Z",
-      "summary": "Milvexian’s second negative readout in a large trial sparked a share sell-off and surprised some analysts, as a rival Bayer drug recently approved by U.S. regulators succeeded in a similar setting.",
-      "source": "BioPharma Dive",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Bayer"
-      ],
-      "outlets": [
-        "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Capricor Therapeutics replaces CEO following FDA rejection",
-      "link": "https://www.statnews.com/2026/12/14/capricor-therapeutics-replaces-ceo-following-fda-rejection/?utm_campaign=rss",
-      "pubDate": "2026-12-14T15:01:46.000Z",
-      "summary": "The CEO of the embattled biotech Capricor Therapeutics is out, following last month’s rejection of the company’s Duchenne muscular dystrophy treatment by the FDA.",
-      "source": "STAT News (Biotech)",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 5
+      "score": 4
     },
     {
       "title": "GSK, hungry for data to fuel AI models of the immune system, strikes deal with Onyx Bio",
@@ -817,26 +836,6 @@
       ],
       "outlets": [
         "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 4
-    },
-    {
-      "title": "Bayer ramps up cardio R&D, striking multiprogram siRNA deal with Ribo",
-      "link": "https://endpoints.news/bayer-ramps-up-cardio-rd-striking-multiprogram-sirna-deal-with-ribo/",
-      "pubDate": "2026-12-16T09:03:06.000Z",
-      "summary": "Bayer has signed its second China collaboration in as many months, tapping into additional preclinical R&D as the German conglomerate builds its pipeline in cardiovascular disease.",
-      "source": "Endpoints News",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Bayer"
-      ],
-      "outlets": [
-        "Endpoints News"
       ],
       "merged": [],
       "score": 4
@@ -860,6 +859,78 @@
       ],
       "merged": [],
       "score": 4
+    },
+    {
+      "title": "CAR-DC1 Therapy Triggers Broad Immune Response Against Solid Tumors in Mice",
+      "link": "https://www.genengnews.com/topics/cancer/car-dc1-therapy-triggers-broad-immune-response-against-solid-tumors-in-mice/",
+      "pubDate": "2026-12-17T17:48:09.000Z",
+      "summary": "A type of cell-based cancer therapy using CAR-engineered type 1 conventional dendritic cells triggered a broad immune response against solid tumors in preclinical models, without evidence of side effects or treatment resistance.",
+      "source": "GEN",
+      "bucket": "science",
+      "bucketLabel": "Science & tools",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "Anthropic launches Claude Conjectures, AI-made catalog of research ideas",
+      "link": "https://endpoints.news/anthropic-launches-claude-conjectures-ai-made-catalog-of-research-ideas/",
+      "pubDate": "2026-12-17T17:00:37.000Z",
+      "summary": "Anthropic on Thursday released several hundred research ideas generated by AI agents powered by Claude, each sitting somewhere between a preliminary hypothesis and a proven discovery.",
+      "source": "Endpoints News",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "Health Tech’s 2026 superlatives",
+      "link": "https://endpoints.news/health-techs-2026-superlatives/",
+      "pubDate": "2026-12-17T15:42:42.000Z",
+      "summary": "Last year, as an alternative to classic year-end predictions, I decided to assign superlatives to all the news that went down in health tech. Here are this year’s picks from the team: Most hyped: The ...",
+      "source": "Endpoints News",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "Epic’s lobbying over AI laws in its home state",
+      "link": "https://www.statnews.com/2026/12/17/epics-lobbying-over-ai-laws-health-tech/?utm_campaign=rss",
+      "pubDate": "2026-12-17T13:59:57.000Z",
+      "summary": "In this edition of STAT Health Tech: Epic's lobbying in its home state, a closer look at an AI heart analysis tool, and a dispatch from NeurIPS.",
+      "source": "STAT News (Biotech)",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "STAT News (Biotech)"
+      ],
+      "merged": [],
+      "score": 3
     },
     {
       "title": "The Worst Biopharma CEO of 2026 lost her job, and for good reason",
@@ -1004,44 +1075,6 @@
       ],
       "merged": [],
       "score": 3
-    },
-    {
-      "title": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns",
-      "link": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/",
-      "pubDate": "2026-12-16T15:13:00.000Z",
-      "summary": "An AI-designed drug demonstrated \"proof-of-concept\" in pattern baldness, but left investors skeptical. Elsewhere, a narrower-than-expected Novartis approval opened the door for competitors.",
-      "source": "BioPharma Dive",
-      "bucket": "people",
-      "bucketLabel": "People & policy",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Novartis"
-      ],
-      "outlets": [
-        "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 3
-    },
-    {
-      "title": "Medicare’s obesity drug pilot is taking off, but unequally",
-      "link": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss",
-      "pubDate": "2026-12-16T14:40:48.000Z",
-      "summary": "From July until the end of November, 1.1 million seniors filled 3.6 million prescriptions for GLP-1 weight loss drugs, according to the new data.",
-      "source": "STAT News (Biotech)",
-      "bucket": "people",
-      "bucketLabel": "People & policy",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 3
     }
   ],
   "deals": [
@@ -1056,6 +1089,15 @@
         "Rhythm"
       ],
       "bucketLabel": "Deals & M&A"
+    },
+    {
+      "raw": "$1.9B",
+      "usdM": 1900,
+      "title": "Perceptive Advisors builds $1.9B credit fund to help bring drugs to market",
+      "link": "https://endpoints.news/perceptive-advisors-builds-1-9b-credit-fund-to-help-bring-drugs-to-market/",
+      "source": "Endpoints News",
+      "companies": [],
+      "bucketLabel": "Funding & IPOs"
     },
     {
       "raw": "$1.4B",
@@ -1078,10 +1120,10 @@
       "bucketLabel": "Deals & M&A"
     },
     {
-      "raw": "$82M",
-      "usdM": 82,
-      "title": "AI bio Polyphron raises $82M Series A for human tissue platform",
-      "link": "https://endpoints.news/exclusive-ai-bio-polyphron-raises-82m-series-a-for-human-tissue-platform/",
+      "raw": "$285M",
+      "usdM": 285,
+      "title": "Airfield launches with $285M, a TSLPxIL-33 bispecific from China and Chip Baird at the helm",
+      "link": "https://endpoints.news/airfield-launches-with-285m-a-tslpxil-33-bispecific-from-china-and-chip-baird-at-the-helm/",
       "source": "Endpoints News",
       "companies": [],
       "bucketLabel": "Funding & IPOs"
@@ -1089,33 +1131,24 @@
   ],
   "companies": [
     {
-      "name": "Eli Lilly",
-      "mentions": 3,
+      "name": "GSK",
+      "mentions": 4,
       "buckets": [
         "Deals & M&A",
-        "Regulatory",
-        "People & policy"
-      ],
-      "title": "Lilly devoted billions to M&A this year. The hard part is yet to come",
-      "link": "https://endpoints.news/lilly-devoted-billions-to-ma-this-year-the-hard-part-is-yet-to-come/"
-    },
-    {
-      "name": "GSK",
-      "mentions": 3,
-      "buckets": [
-        "Deals & M&A"
+        "Everything else"
       ],
       "title": "GSK signs $1.4B deal for COPD, asthma biotech Clement in 4th acquisition of 2026",
       "link": "https://endpoints.news/gsk-signs-1-4b-deal-for-copd-asthma-biotech-clement-in-4th-acquisition-of-2026/"
     },
     {
-      "name": "Alkermes",
-      "mentions": 2,
+      "name": "Merck",
+      "mentions": 3,
       "buckets": [
-        "Trial data"
+        "Trial data",
+        "Deals & M&A"
       ],
-      "title": "Alkermes pops on new data for sleep drug",
-      "link": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/"
+      "title": "mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
+      "link": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss"
     },
     {
       "name": "AstraZeneca",
@@ -1128,24 +1161,13 @@
       "link": "https://www.genengnews.com/topics/drug-discovery/astrazeneca-adds-rare-obesity-franchise-with-up-to-11-2b-deal-to-acquire-rhythm-pharmaceuticals/"
     },
     {
-      "name": "Bayer",
+      "name": "Eli Lilly",
       "mentions": 2,
       "buckets": [
-        "Trial data",
         "Deals & M&A"
       ],
-      "title": "Bristol Myers, J&J blood thinner suffers ‘stunning’ failure in stroke study",
-      "link": "https://www.biopharmadive.com/news/bristol-myers-milvexian-fail-secondary-stroke-prevention-study-results/877191/"
-    },
-    {
-      "name": "Merck",
-      "mentions": 2,
-      "buckets": [
-        "Trial data",
-        "Deals & M&A"
-      ],
-      "title": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study",
-      "link": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/"
+      "title": "Lilly devoted billions to M&A this year. The hard part is yet to come",
+      "link": "https://endpoints.news/lilly-devoted-billions-to-ma-this-year-the-hard-part-is-yet-to-come/"
     },
     {
       "name": "Novartis",
@@ -1154,8 +1176,8 @@
         "Regulatory",
         "People & policy"
       ],
-      "title": "FDA approves Novartis' targeted Sjögren’s disease treatment",
-      "link": "https://endpoints.news/fda-approves-novartis-targeted-sjogrens-disease-treatment/"
+      "title": "Novartis drug cleared for severe autoimmune disease",
+      "link": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss"
     },
     {
       "name": "AbbVie",
@@ -1167,6 +1189,42 @@
       "link": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/"
     },
     {
+      "name": "Alkermes",
+      "mentions": 1,
+      "buckets": [
+        "Trial data"
+      ],
+      "title": "Alkermes pops on new data for sleep drug",
+      "link": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/"
+    },
+    {
+      "name": "Beam",
+      "mentions": 1,
+      "buckets": [
+        "Deals & M&A"
+      ],
+      "title": "Zealand halts an obesity trial; Tenaya stops gene therapies; antimicrobial deals",
+      "link": "https://endpoints.news/zealand-halts-an-obesity-trial-tenaya-stops-gene-therapies-antimicrobial-deals/"
+    },
+    {
+      "name": "Boehringer Ingelheim",
+      "mentions": 1,
+      "buckets": [
+        "Deals & M&A"
+      ],
+      "title": "Zealand halts an obesity trial; Tenaya stops gene therapies; antimicrobial deals",
+      "link": "https://endpoints.news/zealand-halts-an-obesity-trial-tenaya-stops-gene-therapies-antimicrobial-deals/"
+    },
+    {
+      "name": "Editas",
+      "mentions": 1,
+      "buckets": [
+        "Deals & M&A"
+      ],
+      "title": "Zealand halts an obesity trial; Tenaya stops gene therapies; antimicrobial deals",
+      "link": "https://endpoints.news/zealand-halts-an-obesity-trial-tenaya-stops-gene-therapies-antimicrobial-deals/"
+    },
+    {
       "name": "Insmed",
       "mentions": 1,
       "buckets": [
@@ -1176,38 +1234,16 @@
       "link": "https://www.labiotech.eu/trends-news/biotech-deals-november-2026/"
     },
     {
-      "name": "Novo Nordisk",
-      "mentions": 1,
-      "buckets": [
-        "People & policy"
-      ],
-      "title": "More than 1M Medicare users got GLP-1s under US weight loss access program",
-      "link": "https://endpoints.news/more-than-1-million-medicare-users-got-glp-1s-under-us-weight-loss-access-program/"
-    },
-    {
-      "name": "Relay",
+      "name": "Legend Biotech",
       "mentions": 1,
       "buckets": [
         "Trial data"
       ],
-      "title": "Relay Therapeutics drug shrinks lesions in patients with rare blood vessel disorder",
-      "link": "https://www.statnews.com/2026/12/14/vascular-anomalies-blood-vessels-relay-therapeutics-zovegalisib-ash/?utm_campaign=rss"
-    },
-    {
-      "name": "Rhythm",
-      "mentions": 1,
-      "buckets": [
-        "Deals & M&A"
-      ],
-      "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals",
-      "link": "https://www.genengnews.com/topics/drug-discovery/astrazeneca-adds-rare-obesity-franchise-with-up-to-11-2b-deal-to-acquire-rhythm-pharmaceuticals/"
+      "title": "#ASH26: Engineered viruses from Umoja and Legend fight cancer from the inside",
+      "link": "https://endpoints.news/ash26-engineered-viruses-from-umoja-and-legend-fight-cancer-from-the-inside/"
     }
   ],
   "phases": [
-    {
-      "phase": "Phase 1/2",
-      "count": 1
-    },
     {
       "phase": "Phase 3",
       "count": 2
@@ -1398,16 +1434,15 @@
     },
     {
       "date": "2026-12-17",
-      "stories": 57,
+      "stories": 56,
       "buckets": {
-        "other": 14,
-        "readout": 13,
-        "deal": 9,
-        "regulatory": 7,
-        "people": 7,
+        "other": 18,
+        "readout": 12,
+        "deal": 10,
+        "people": 6,
         "science": 5,
-        "funding": 1,
-        "setback": 1
+        "regulatory": 3,
+        "funding": 2
       }
     }
   ]
