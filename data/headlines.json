@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:52:53.687Z",
+  "generatedAt": "2026-12-18T22:58:54.367Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -9,6 +9,24 @@
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "Praxis stopped a trial early for efficacy. The FDA says the call was ripe for bias",
+          "link": "https://endpoints.news/praxis-stopped-a-trial-early-for-efficacy-the-fda-says-the-call-was-ripe-for-bias/",
+          "pubDate": "2026-12-18T18:39:39.000Z",
+          "description": "A group of observers who recommended stopping a trial of Praxis Precision Medicines' drug because it worked so well was made up mostly of company employees, the FDA said in a letter released Friday. The ..."
+        },
+        {
+          "title": "FDA proposes streamlined clinical-trials paperwork, new quality rules",
+          "link": "https://endpoints.news/fda-proposes-streamlined-clinical-trials-paperwork-new-quality-rules/",
+          "pubDate": "2026-12-18T18:31:34.000Z",
+          "description": "The FDA wants to scrap some paperwork requirements and add new quality management rules for clinical trial sponsors, according to a proposed policy change released Friday. The major overhaul of clinical trial regulations would be ..."
+        },
+        {
+          "title": "Germany takes a step to make its drug market more appealing to pharma companies",
+          "link": "https://endpoints.news/germany-takes-a-step-to-make-its-drug-market-more-appealing-to-pharma-companies/",
+          "pubDate": "2026-12-18T18:17:08.000Z",
+          "description": "The German government is looking to reimburse drugmakers, in a potential win for pharma companies that have been lobbying for the country to improve its drug pricing system. Germany revealed changes to how it pays ..."
+        },
         {
           "title": "Behind the China-Sweden siRNA biotech that landed $8.7B in biobucks in six days",
           "link": "https://endpoints.news/behind-the-china-sweden-sirna-biotech-that-landed-8-7b-in-biobucks-in-six-days/",
@@ -80,24 +98,6 @@
           "link": "https://endpoints.news/health-techs-2026-superlatives/",
           "pubDate": "2026-12-17T15:42:42.000Z",
           "description": "Last year, as an alternative to classic year-end predictions, I decided to assign superlatives to all the news that went down in health tech. Here are this year’s picks from the team: Most hyped: The ..."
-        },
-        {
-          "title": "Zealand halts an obesity trial; Tenaya stops gene therapies; antimicrobial deals",
-          "link": "https://endpoints.news/zealand-halts-an-obesity-trial-tenaya-stops-gene-therapies-antimicrobial-deals/",
-          "pubDate": "2026-12-17T15:21:05.000Z",
-          "description": "Plus, news about Eli Lilly, PeptiDream, Menarini, Beam Therapeutics, Editas, Rezolute, Rainier Acquisition Corp., Climb Bio, Boehringer Ingelheim, OSE Immunotherapeutics and Damora Therapeutics. Zealand Pharma halts Phase 1 obesity trial: The pharmaceutical company has temporarily ..."
-        },
-        {
-          "title": "Merck, Moderna push mRNA vaccine further into bladder cancer",
-          "link": "https://endpoints.news/merck-moderna-push-mrna-vaccine-further-into-bladder-cancer/",
-          "pubDate": "2026-12-17T12:18:56.000Z",
-          "description": "Merck and Moderna’s mRNA cancer vaccine intismeran autogene met the interim efficacy threshold for the disease-free survival primary endpoint of a mid-stage bladder cancer trial, the companies said Thursday. They did ..."
-        },
-        {
-          "title": "Airfield launches with $285M, a TSLPxIL-33 bispecific from China and Chip Baird at the helm",
-          "link": "https://endpoints.news/airfield-launches-with-285m-a-tslpxil-33-bispecific-from-china-and-chip-baird-at-the-helm/",
-          "pubDate": "2026-12-17T12:00:46.000Z",
-          "description": "While Poplar Therapeutics shut down less than 12 months after extending its Series A, some of the main executives behind that startup have quickly reunited in a new venture ..."
         }
       ]
     },
@@ -153,16 +153,16 @@
           "description": "GSK has signed a data license deal with Onyx Bio that gives it access to data on the immune responses of healthy people and autoimmune patients"
         },
         {
-          "title": "STAT+: Best Biopharma CEO of 2026? It’s no contest",
-          "link": "https://www.statnews.com/2026/12/16/best-biopharma-ceo-of-2026-its-no-contest/?utm_campaign=rss",
-          "pubDate": "2026-12-16T09:30:00.000Z",
-          "description": "A new pancreatic cancer drug was biotech's biggest story this year. It's also why the CEO of the company that developed it was Adam Feuerstein's 2026 Best Biopharma CEO."
-        },
-        {
           "title": "STAT+: Researchers lay bare AI’s limitations in biology at an international machine learning conference",
           "link": "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/?utm_campaign=rss",
           "pubDate": "2026-12-16T09:30:00.000Z",
           "description": "Researchers at a machine-learning conference showed how AI models struggle with understanding biology and biological data."
+        },
+        {
+          "title": "STAT+: Best Biopharma CEO of 2026? It’s no contest",
+          "link": "https://www.statnews.com/2026/12/16/best-biopharma-ceo-of-2026-its-no-contest/?utm_campaign=rss",
+          "pubDate": "2026-12-16T09:30:00.000Z",
+          "description": "A new pancreatic cancer drug was biotech's biggest story this year. It's also why the CEO of the company that developed it was Adam Feuerstein's 2026 Best Biopharma CEO."
         },
         {
           "title": "STAT+: ASH highlights: AstraZeneca aims to help CAR-T reach its potential, and Novo sickle cell drug shows promise",
