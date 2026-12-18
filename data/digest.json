@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:20:58.597Z",
+  "generatedAt": "2026-12-18T17:52:54.737Z",
   "date": "2026-12-18",
   "counts": {
     "headlines": 62,
@@ -8,15 +8,15 @@
     "multiOutlet": 2
   },
   "window": {
-    "from": "2026-12-04T09:00:00.000Z",
-    "to": "2026-12-18T11:00:02.000Z"
+    "from": "2026-12-07T14:00:00.000Z",
+    "to": "2026-12-18T17:21:39.000Z"
   },
   "buckets": [
     {
       "id": "other",
       "label": "Everything else",
-      "count": 18,
-      "share": 31
+      "count": 21,
+      "share": 36
     },
     {
       "id": "readout",
@@ -25,20 +25,20 @@
       "share": 20
     },
     {
+      "id": "regulatory",
+      "label": "Regulatory",
+      "count": 7,
+      "share": 12
+    },
+    {
       "id": "deal",
       "label": "Deals & M&A",
-      "count": 11,
-      "share": 19
+      "count": 7,
+      "share": 12
     },
     {
       "id": "people",
       "label": "People & policy",
-      "count": 6,
-      "share": 10
-    },
-    {
-      "id": "regulatory",
-      "label": "Regulatory",
       "count": 5,
       "share": 8
     },
@@ -51,8 +51,14 @@
     {
       "id": "funding",
       "label": "Funding & IPOs",
-      "count": 2,
-      "share": 3
+      "count": 1,
+      "share": 2
+    },
+    {
+      "id": "setback",
+      "label": "Cuts & setbacks",
+      "count": 1,
+      "share": 2
     }
   ],
   "leads": [
@@ -124,34 +130,6 @@
       "score": 8
     },
     {
-      "title": "GSK signs $1.4B deal for COPD, asthma biotech Clement in 4th acquisition of 2026",
-      "link": "https://endpoints.news/gsk-signs-1-4b-deal-for-copd-asthma-biotech-clement-in-4th-acquisition-of-2026/",
-      "pubDate": "2026-12-16T21:05:16.000Z",
-      "summary": "GSK has long prioritized drugs for asthma and chronic obstructive pulmonary disease, and now it's spending as much as $1.4 billion to expand that investment.",
-      "source": "Endpoints News",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$1.4B",
-        "currency": "$",
-        "usdM": 1400
-      },
-      "titleMoney": {
-        "raw": "$1.4B",
-        "currency": "$",
-        "usdM": 1400
-      },
-      "phase": null,
-      "companies": [
-        "GSK"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 6
-    },
-    {
       "title": "GSK gains COPD drug in buyout of stealthy startup",
       "link": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
       "pubDate": "2026-12-16T21:00:00.000Z",
@@ -176,28 +154,42 @@
       "score": 6
     },
     {
-      "title": "Lilly devoted billions to M&A this year. The hard part is yet to come",
-      "link": "https://endpoints.news/lilly-devoted-billions-to-ma-this-year-the-hard-part-is-yet-to-come/",
-      "pubDate": "2026-12-16T20:00:17.000Z",
-      "summary": "Eli Lilly’s buying spree is easy to quantify in terms of spending: The company has promised up to $34 billion this year on acquisitions, pushing it far ahead of most of its rivals.",
-      "source": "Endpoints News",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$34 billion",
-        "currency": "$",
-        "usdM": 34000
-      },
+      "title": "FDA proposes rule to speed up clinical trials, names participants in pilot program",
+      "link": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
+      "pubDate": "2026-12-18T17:21:39.000Z",
+      "summary": "FDA officials announced a proposed rule on Friday to speed up clinical trials and named nine companies that will participate in a related pilot program.",
+      "source": "STAT News (Biotech)",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "STAT News (Biotech)"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Novo to undercut Lilly on price with new obesity drug",
+      "link": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
+      "pubDate": "2026-12-18T16:53:00.000Z",
+      "summary": "Glemway, which the FDA approved Thursday, couldn’t match Zepbound in a high-stakes head-to-head trial. Novo hopes a lower price will help it gain market share.",
+      "source": "BioPharma Dive",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
       "titleMoney": null,
       "phase": null,
       "companies": [
-        "Eli Lilly"
+        "Lilly"
       ],
       "outlets": [
-        "Endpoints News"
+        "BioPharma Dive"
       ],
       "merged": [],
-      "score": 6
+      "score": 5
     }
   ],
   "stories": [
@@ -269,34 +261,6 @@
       "score": 8
     },
     {
-      "title": "GSK signs $1.4B deal for COPD, asthma biotech Clement in 4th acquisition of 2026",
-      "link": "https://endpoints.news/gsk-signs-1-4b-deal-for-copd-asthma-biotech-clement-in-4th-acquisition-of-2026/",
-      "pubDate": "2026-12-16T21:05:16.000Z",
-      "summary": "GSK has long prioritized drugs for asthma and chronic obstructive pulmonary disease, and now it's spending as much as $1.4 billion to expand that investment.",
-      "source": "Endpoints News",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$1.4B",
-        "currency": "$",
-        "usdM": 1400
-      },
-      "titleMoney": {
-        "raw": "$1.4B",
-        "currency": "$",
-        "usdM": 1400
-      },
-      "phase": null,
-      "companies": [
-        "GSK"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 6
-    },
-    {
       "title": "GSK gains COPD drug in buyout of stealthy startup",
       "link": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
       "pubDate": "2026-12-16T21:00:00.000Z",
@@ -321,82 +285,104 @@
       "score": 6
     },
     {
-      "title": "Lilly devoted billions to M&A this year. The hard part is yet to come",
-      "link": "https://endpoints.news/lilly-devoted-billions-to-ma-this-year-the-hard-part-is-yet-to-come/",
-      "pubDate": "2026-12-16T20:00:17.000Z",
-      "summary": "Eli Lilly’s buying spree is easy to quantify in terms of spending: The company has promised up to $34 billion this year on acquisitions, pushing it far ahead of most of its rivals.",
-      "source": "Endpoints News",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$34 billion",
-        "currency": "$",
-        "usdM": 34000
-      },
+      "title": "FDA proposes rule to speed up clinical trials, names participants in pilot program",
+      "link": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
+      "pubDate": "2026-12-18T17:21:39.000Z",
+      "summary": "FDA officials announced a proposed rule on Friday to speed up clinical trials and named nine companies that will participate in a related pilot program.",
+      "source": "STAT News (Biotech)",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "STAT News (Biotech)"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Novo to undercut Lilly on price with new obesity drug",
+      "link": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
+      "pubDate": "2026-12-18T16:53:00.000Z",
+      "summary": "Glemway, which the FDA approved Thursday, couldn’t match Zepbound in a high-stakes head-to-head trial. Novo hopes a lower price will help it gain market share.",
+      "source": "BioPharma Dive",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
       "titleMoney": null,
       "phase": null,
       "companies": [
-        "Eli Lilly"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 6
-    },
-    {
-      "title": "AstraZeneca, with $10B Rhythm buy, doubles down on rare disease",
-      "link": "https://www.biopharmadive.com/news/astrazeneca-rhythm-acquisition-rare-disease-drugs-deal/877343/",
-      "pubDate": "2026-12-15T17:17:00.000Z",
-      "summary": "The acquisition hands AstraZeneca a drug franchise that builds upon a 2020 buyout of Alexion and could generate more than $5 billion in yearly sales, executives said on a conference call.",
-      "source": "BioPharma Dive",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$10B",
-        "currency": "$",
-        "usdM": 10000
-      },
-      "titleMoney": {
-        "raw": "$10B",
-        "currency": "$",
-        "usdM": 10000
-      },
-      "phase": null,
-      "companies": [
-        "AstraZeneca",
-        "Rhythm"
+        "Lilly"
       ],
       "outlets": [
         "BioPharma Dive"
       ],
       "merged": [],
-      "score": 6
+      "score": 5
     },
     {
-      "title": "Top biotech deals in November 2026",
-      "link": "https://www.labiotech.eu/trends-news/biotech-deals-november-2026/",
-      "pubDate": "2026-12-04T14:00:00.000Z",
-      "summary": "November saw fewer deals in the biotech space but also the priciest pharma acquisition, Sanofi’s $41 billion takeover of Insmed. The post Top biotech deals in November 2026 appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu.",
-      "source": "Labiotech",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$41 billion",
-        "currency": "$",
-        "usdM": 41000
-      },
+      "title": "Claude ‘conjectures’ some very weird biology",
+      "link": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
+      "pubDate": "2026-12-18T15:58:05.000Z",
+      "summary": "Anthropic released a batch of potential discoveries made with its AI model Claude — and the results are, well, weird.",
+      "source": "STAT News (Biotech)",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
       "titleMoney": null,
       "phase": null,
-      "companies": [
-        "Insmed",
-        "Sanofi"
+      "companies": [],
+      "outlets": [
+        "STAT News (Biotech)"
       ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Behind the China-Sweden siRNA biotech that landed $8.7B in biobucks in six days",
+      "link": "https://endpoints.news/behind-the-china-sweden-sirna-biotech-that-landed-8-7b-in-biobucks-in-six-days/",
+      "pubDate": "2026-12-18T15:45:08.000Z",
+      "summary": "A relatively small China-Sweden biotech pulled off an impressive feat in the span of six days this month: signing two sprawling pharma alliances that could pay out as much as $8.7 billion in biobucks across ...",
+      "source": "Endpoints News",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": {
+        "raw": "$8.7B",
+        "currency": "$",
+        "usdM": 8700
+      },
+      "titleMoney": {
+        "raw": "$8.7B",
+        "currency": "$",
+        "usdM": 8700
+      },
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "ESMO Immuno-Oncology 2026: The readouts and innovations to know about",
+      "link": "https://www.labiotech.eu/trends-news/esmo-io-2026-readouts-innovations/",
+      "pubDate": "2026-12-18T14:00:00.000Z",
+      "summary": "As ESMO IO 2026 took place in London from December 14 to 16, we look at some of the key developments that caught our attention at the event.",
+      "source": "Labiotech",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
       "outlets": [
         "Labiotech"
       ],
       "merged": [],
-      "score": 6
+      "score": 5
     },
     {
       "title": "Enveda CEO on Anthropic partnership, using AI in IND filing",
@@ -455,10 +441,10 @@
       "score": 5
     },
     {
-      "title": "Novo wins approval for CagriSema, first in new class of weight loss drugs",
+      "title": "Updated: Novo wins approval for CagriSema, gets aggressive on pricing",
       "link": "https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/",
       "pubDate": "2026-12-17T22:48:45.000Z",
-      "summary": "The FDA approved Novo's new weight loss drug CagriSema, which adds a new mechanism of action to its existing blockbuster semaglutide. The drug will be sold as Glemway, Novo said in a press release Thursday ...",
+      "summary": "Novo’s new obesity drug CagriSema secured FDA approval on Thursday, and the drugmaker is banking on competitive pricing and telehealth providers to kick off the launch.",
       "source": "Endpoints News",
       "bucket": "regulatory",
       "bucketLabel": "Regulatory",
@@ -530,32 +516,6 @@
       ],
       "outlets": [
         "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Perceptive Advisors builds $1.9B credit fund to help bring drugs to market",
-      "link": "https://endpoints.news/perceptive-advisors-builds-1-9b-credit-fund-to-help-bring-drugs-to-market/",
-      "pubDate": "2026-12-17T12:00:03.000Z",
-      "summary": "Perceptive Advisors has reeled in $1.9 billion for the firm's fifth credit opportunities fund, surpassing its target by $400 million in a sign of investor appetite for debt and royalty financings.",
-      "source": "Endpoints News",
-      "bucket": "funding",
-      "bucketLabel": "Funding & IPOs",
-      "money": {
-        "raw": "$1.9B",
-        "currency": "$",
-        "usdM": 1900
-      },
-      "titleMoney": {
-        "raw": "$1.9B",
-        "currency": "$",
-        "usdM": 1900
-      },
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
       ],
       "merged": [],
       "score": 5
@@ -673,26 +633,6 @@
       "score": 5
     },
     {
-      "title": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study",
-      "link": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/",
-      "pubDate": "2026-12-15T16:57:00.000Z",
-      "summary": "While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug’s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease.",
-      "source": "BioPharma Dive",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": "Phase 3",
-      "companies": [
-        "Merck"
-      ],
-      "outlets": [
-        "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "FDA grants broad approval to Grail’s cancer detection blood test",
       "link": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
       "pubDate": "2026-12-15T16:45:31.000Z",
@@ -731,24 +671,22 @@
       "score": 5
     },
     {
-      "title": "Relay Therapeutics drug shrinks lesions in patients with rare blood vessel disorder",
-      "link": "https://www.statnews.com/2026/12/14/vascular-anomalies-blood-vessels-relay-therapeutics-zovegalisib-ash/?utm_campaign=rss",
-      "pubDate": "2026-12-14T21:00:00.000Z",
-      "summary": "Vascular anomalies, a rare blood vessel disorder, could get a second treatment if promising data from Relay holds up in an expanded trial.",
-      "source": "STAT News (Biotech)",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
+      "title": "This week in charts: Which biotech VCs team up the most?",
+      "link": "https://www.biopharmadive.com/news/biotech-charts-venture-capital-funding-2026-coinvestors/877282/",
+      "pubDate": "2026-12-18T15:48:00.000Z",
+      "summary": "BioPharma Dive has been tracking investment activity involving 26 prolific firms over the past six years. New visualizations show which investors have most frequently joined forces during that time.",
+      "source": "BioPharma Dive",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
       "money": null,
       "titleMoney": null,
       "phase": null,
-      "companies": [
-        "Relay"
-      ],
+      "companies": [],
       "outlets": [
-        "STAT News (Biotech)"
+        "BioPharma Dive"
       ],
       "merged": [],
-      "score": 5
+      "score": 4
     },
     {
       "title": "Q&A: As M&A Activity Grows, How Can Biopharmas Make Sure They’re Making the Right Deal?",
@@ -850,24 +788,101 @@
       "score": 4
     },
     {
-      "title": "ASH highlights: Data on a drug for a rare blood vessel disorder and a look at ‘financial toxicity’",
-      "link": "https://www.statnews.com/2026/12/14/ash-highlights-relay-therapeutics-financial-toxicity/?utm_campaign=rss",
-      "pubDate": "2026-12-14T21:20:00.000Z",
-      "summary": "Highlights from a hematology meeting include fresh data on a drug for a rare blood vessel disorder and Merck’s acquired treatment for chronic myeloid leukemia.",
-      "source": "STAT News (Biotech)",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
+      "title": "Tenaya to offload gene therapy work; EyePoint cuts more staff",
+      "link": "https://www.biopharmadive.com/news/tenaya-eyepoint-layoffs-merck-lipfendra-novavax-pfizer/886035/",
+      "pubDate": "2026-12-18T15:13:00.000Z",
+      "summary": "Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. Elsewhere, Merck boosted the case for its cholesterol pill and Pfizer again tapped a vaccine technology from Novavax.",
+      "source": "BioPharma Dive",
+      "bucket": "setback",
+      "bucketLabel": "Cuts & setbacks",
       "money": null,
       "titleMoney": null,
       "phase": null,
       "companies": [
-        "Merck"
+        "Merck",
+        "Pfizer"
       ],
       "outlets": [
-        "STAT News (Biotech)"
+        "BioPharma Dive"
       ],
       "merged": [],
-      "score": 4
+      "score": 3
+    },
+    {
+      "title": "Endpoints at JPM: How we're defining the biopharma agenda for 2027",
+      "link": "https://endpoints.news/endpoints-at-jpm-how-were-defining-the-biopharma-agenda-for-2027/",
+      "pubDate": "2026-12-18T14:42:32.000Z",
+      "summary": "This year’s theme for the Endpoints News JPMorgan event is biopharma’s changing balance of power. We’re at a moment when some of the industry’s traditional centers — including large legacy companies as well ...",
+      "source": "Endpoints News",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "The Endpoints winners and losers list: Best and worst of biotech in 2026",
+      "link": "https://endpoints.news/the-endpoints-winners-and-losers-list-best-and-worst-of-biotech-in-2026/",
+      "pubDate": "2026-12-18T13:30:55.000Z",
+      "summary": "Well, well, well. It’s that time of the year, when we drop the mask and tell you what we really think. It’s been a great year for biotech by many measures.",
+      "source": "Endpoints News",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "Sobi taps Alnylam vet to succeed Guido Oelkers; Eisai CEO’s son is next in line",
+      "link": "https://endpoints.news/sobi-taps-alnylam-vet-to-succeed-guido-oelkers-eisai-ceos-son-is-next-in-line/",
+      "pubDate": "2026-12-18T12:00:49.000Z",
+      "summary": "→ Sobi has lined up a replacement for future BioNTech chief Guido Oelkers. Tolga Tanguler will take over as CEO “on or around” Jan. 11, according to the ...",
+      "source": "Endpoints News",
+      "bucket": "people",
+      "bucketLabel": "People & policy",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Alnylam",
+        "BioNTech",
+        "Eisai"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "The future of biotech: What 2026 means for 2027",
+      "link": "https://www.labiotech.eu/podcast/the-future-of-biotech-what-2026-means-for-2027/",
+      "pubDate": "2026-12-18T09:00:00.000Z",
+      "summary": "In our final episode of the year with live guests, we're joined by two partners from global strategy consultancy L.E.K. Consulting, who advise pharma, biotech and investors on strategy and dealmaking.",
+      "source": "Labiotech",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Labiotech"
+      ],
+      "merged": [],
+      "score": 3
     },
     {
       "title": "HHS cracks down on clinics' 340B eligibility",
@@ -979,95 +994,9 @@
       ],
       "merged": [],
       "score": 3
-    },
-    {
-      "title": "The Worst Biopharma CEO of 2026 lost her job, and for good reason",
-      "link": "https://www.statnews.com/2026/12/17/the-worst-biopharma-ceo-of-2026-plus-runners-up/?utm_campaign=rss",
-      "pubDate": "2026-12-17T09:30:00.000Z",
-      "summary": "The Worst Biopharma CEO of 2026? There's a clear winner, STAT's Adam Feuerstein writes, and some clear runners-up, too.",
-      "source": "STAT News (Biotech)",
-      "bucket": "people",
-      "bucketLabel": "People & policy",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 3
-    },
-    {
-      "title": "Pneumococcal Gene Discoveries Reveal New Ways to Increase Antibiotic Sensitivity and Effectiveness",
-      "link": "https://www.genengnews.com/topics/infectious-diseases/pneumococcal-gene-discoveries-reveal-new-ways-to-increase-antibiotic-sensitivity-and-effectiveness/",
-      "pubDate": "2026-12-16T20:47:03.000Z",
-      "summary": "Using CRISPRi-seq technology, researchers studied how different variants of pneumococcus respond to antibiotics, revealing shared weak spots that could guide the development of treatments to make these bacteria more sensitive to existing drugs.",
-      "source": "GEN",
-      "bucket": "science",
-      "bucketLabel": "Science & tools",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "GEN"
-      ],
-      "merged": [],
-      "score": 3
-    },
-    {
-      "title": "Elevance introduces new health plan that ditches deductibles and copays",
-      "link": "https://endpoints.news/elevance-introduces-new-health-plan-that-ditches-deductibles-and-copays/",
-      "pubDate": "2026-12-16T20:32:31.000Z",
-      "summary": "Elevance Health is pushing deeper into alternative health plans with a new offering that does away with the trappings of traditional employer coverage, including deductibles and copays.",
-      "source": "Endpoints News",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 3
     }
   ],
   "deals": [
-    {
-      "raw": "$10B",
-      "usdM": 10000,
-      "title": "AstraZeneca, with $10B Rhythm buy, doubles down on rare disease",
-      "link": "https://www.biopharmadive.com/news/astrazeneca-rhythm-acquisition-rare-disease-drugs-deal/877343/",
-      "source": "BioPharma Dive",
-      "companies": [
-        "AstraZeneca",
-        "Rhythm"
-      ],
-      "bucketLabel": "Deals & M&A"
-    },
-    {
-      "raw": "$1.9B",
-      "usdM": 1900,
-      "title": "Perceptive Advisors builds $1.9B credit fund to help bring drugs to market",
-      "link": "https://endpoints.news/perceptive-advisors-builds-1-9b-credit-fund-to-help-bring-drugs-to-market/",
-      "source": "Endpoints News",
-      "companies": [],
-      "bucketLabel": "Funding & IPOs"
-    },
-    {
-      "raw": "$1.4B",
-      "usdM": 1400,
-      "title": "GSK signs $1.4B deal for COPD, asthma biotech Clement in 4th acquisition of 2026",
-      "link": "https://endpoints.news/gsk-signs-1-4b-deal-for-copd-asthma-biotech-clement-in-4th-acquisition-of-2026/",
-      "source": "Endpoints News",
-      "companies": [
-        "GSK"
-      ],
-      "bucketLabel": "Deals & M&A"
-    },
     {
       "raw": "$285M",
       "usdM": 285,
@@ -1081,43 +1010,24 @@
   "companies": [
     {
       "name": "GSK",
-      "mentions": 4,
+      "mentions": 3,
       "buckets": [
         "Deals & M&A",
         "Everything else"
       ],
-      "title": "GSK signs $1.4B deal for COPD, asthma biotech Clement in 4th acquisition of 2026",
-      "link": "https://endpoints.news/gsk-signs-1-4b-deal-for-copd-asthma-biotech-clement-in-4th-acquisition-of-2026/"
+      "title": "GSK gains COPD drug in buyout of stealthy startup",
+      "link": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/"
     },
     {
       "name": "Merck",
-      "mentions": 4,
+      "mentions": 3,
       "buckets": [
         "Trial data",
-        "Deals & M&A",
+        "Cuts & setbacks",
         "Science & tools"
       ],
       "title": "mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
       "link": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss"
-    },
-    {
-      "name": "AstraZeneca",
-      "mentions": 2,
-      "buckets": [
-        "Deals & M&A",
-        "Everything else"
-      ],
-      "title": "AstraZeneca, with $10B Rhythm buy, doubles down on rare disease",
-      "link": "https://www.biopharmadive.com/news/astrazeneca-rhythm-acquisition-rare-disease-drugs-deal/877343/"
-    },
-    {
-      "name": "Eli Lilly",
-      "mentions": 2,
-      "buckets": [
-        "Deals & M&A"
-      ],
-      "title": "Lilly devoted billions to M&A this year. The hard part is yet to come",
-      "link": "https://endpoints.news/lilly-devoted-billions-to-ma-this-year-the-hard-part-is-yet-to-come/"
     },
     {
       "name": "Moderna",
@@ -1130,16 +1040,6 @@
       "link": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss"
     },
     {
-      "name": "Novartis",
-      "mentions": 2,
-      "buckets": [
-        "Regulatory",
-        "People & policy"
-      ],
-      "title": "Novartis drug cleared for severe autoimmune disease",
-      "link": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss"
-    },
-    {
       "name": "Alkermes",
       "mentions": 1,
       "buckets": [
@@ -1149,6 +1049,24 @@
       "link": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/"
     },
     {
+      "name": "Alnylam",
+      "mentions": 1,
+      "buckets": [
+        "People & policy"
+      ],
+      "title": "Sobi taps Alnylam vet to succeed Guido Oelkers; Eisai CEO’s son is next in line",
+      "link": "https://endpoints.news/sobi-taps-alnylam-vet-to-succeed-guido-oelkers-eisai-ceos-son-is-next-in-line/"
+    },
+    {
+      "name": "AstraZeneca",
+      "mentions": 1,
+      "buckets": [
+        "Everything else"
+      ],
+      "title": "ASH highlights: AstraZeneca aims to help CAR-T reach its potential, and Novo sickle cell drug shows promise",
+      "link": "https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/?utm_campaign=rss"
+    },
+    {
       "name": "Beam",
       "mentions": 1,
       "buckets": [
@@ -1156,6 +1074,15 @@
       ],
       "title": "Zealand halts an obesity trial; Tenaya stops gene therapies; antimicrobial deals",
       "link": "https://endpoints.news/zealand-halts-an-obesity-trial-tenaya-stops-gene-therapies-antimicrobial-deals/"
+    },
+    {
+      "name": "BioNTech",
+      "mentions": 1,
+      "buckets": [
+        "People & policy"
+      ],
+      "title": "Sobi taps Alnylam vet to succeed Guido Oelkers; Eisai CEO’s son is next in line",
+      "link": "https://endpoints.news/sobi-taps-alnylam-vet-to-succeed-guido-oelkers-eisai-ceos-son-is-next-in-line/"
     },
     {
       "name": "Boehringer Ingelheim",
@@ -1176,28 +1103,28 @@
       "link": "https://endpoints.news/zealand-halts-an-obesity-trial-tenaya-stops-gene-therapies-antimicrobial-deals/"
     },
     {
-      "name": "Genmab",
+      "name": "Eisai",
       "mentions": 1,
       "buckets": [
-        "Trial data"
+        "People & policy"
       ],
-      "title": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
-      "link": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/"
+      "title": "Sobi taps Alnylam vet to succeed Guido Oelkers; Eisai CEO’s son is next in line",
+      "link": "https://endpoints.news/sobi-taps-alnylam-vet-to-succeed-guido-oelkers-eisai-ceos-son-is-next-in-line/"
     },
     {
-      "name": "Insmed",
+      "name": "Eli Lilly",
       "mentions": 1,
       "buckets": [
         "Deals & M&A"
       ],
-      "title": "Top biotech deals in November 2026",
-      "link": "https://www.labiotech.eu/trends-news/biotech-deals-november-2026/"
+      "title": "Zealand halts an obesity trial; Tenaya stops gene therapies; antimicrobial deals",
+      "link": "https://endpoints.news/zealand-halts-an-obesity-trial-tenaya-stops-gene-therapies-antimicrobial-deals/"
     }
   ],
   "phases": [
     {
       "phase": "Phase 3",
-      "count": 2
+      "count": 1
     }
   ],
   "history": [
@@ -1386,13 +1313,14 @@
       "date": "2026-12-18",
       "stories": 59,
       "buckets": {
-        "other": 18,
+        "other": 21,
         "readout": 12,
-        "deal": 11,
-        "people": 6,
-        "regulatory": 5,
+        "regulatory": 7,
+        "deal": 7,
+        "people": 5,
         "science": 5,
-        "funding": 2
+        "funding": 1,
+        "setback": 1
       }
     }
   ]
