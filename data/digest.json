@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T22:57:58.429Z",
-  "date": "2026-12-17",
+  "generatedAt": "2026-12-18T11:20:58.597Z",
+  "date": "2026-12-18",
   "counts": {
     "headlines": 62,
     "stories": 59,
@@ -9,20 +9,20 @@
   },
   "window": {
     "from": "2026-12-04T09:00:00.000Z",
-    "to": "2026-12-17T22:48:45.000Z"
+    "to": "2026-12-18T11:00:02.000Z"
   },
   "buckets": [
     {
       "id": "other",
       "label": "Everything else",
-      "count": 19,
-      "share": 32
+      "count": 18,
+      "share": 31
     },
     {
       "id": "readout",
       "label": "Trial data",
-      "count": 11,
-      "share": 19
+      "count": 12,
+      "share": 20
     },
     {
       "id": "deal",
@@ -37,16 +37,16 @@
       "share": 10
     },
     {
-      "id": "science",
-      "label": "Science & tools",
-      "count": 6,
-      "share": 10
-    },
-    {
       "id": "regulatory",
       "label": "Regulatory",
-      "count": 4,
-      "share": 7
+      "count": 5,
+      "share": 8
+    },
+    {
+      "id": "science",
+      "label": "Science & tools",
+      "count": 5,
+      "share": 8
     },
     {
       "id": "funding",
@@ -124,30 +124,6 @@
       "score": 8
     },
     {
-      "title": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing",
-      "link": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
-      "pubDate": "2026-12-14T20:05:00.000Z",
-      "summary": "New study results surpassed Wall Street expectations as well as benchmarks associated with AbbVie’s blockbuster biologic Skyrizi, lifting Oruka’s market value past $7 billion.",
-      "source": "BioPharma Dive",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": {
-        "raw": "$7 billion",
-        "currency": "$",
-        "usdM": 7000
-      },
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "AbbVie"
-      ],
-      "outlets": [
-        "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 7
-    },
-    {
       "title": "GSK signs $1.4B deal for COPD, asthma biotech Clement in 4th acquisition of 2026",
       "link": "https://endpoints.news/gsk-signs-1-4b-deal-for-copd-asthma-biotech-clement-in-4th-acquisition-of-2026/",
       "pubDate": "2026-12-16T21:05:16.000Z",
@@ -195,6 +171,30 @@
       ],
       "outlets": [
         "BioPharma Dive"
+      ],
+      "merged": [],
+      "score": 6
+    },
+    {
+      "title": "Lilly devoted billions to M&A this year. The hard part is yet to come",
+      "link": "https://endpoints.news/lilly-devoted-billions-to-ma-this-year-the-hard-part-is-yet-to-come/",
+      "pubDate": "2026-12-16T20:00:17.000Z",
+      "summary": "Eli Lilly’s buying spree is easy to quantify in terms of spending: The company has promised up to $34 billion this year on acquisitions, pushing it far ahead of most of its rivals.",
+      "source": "Endpoints News",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$34 billion",
+        "currency": "$",
+        "usdM": 34000
+      },
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Eli Lilly"
+      ],
+      "outlets": [
+        "Endpoints News"
       ],
       "merged": [],
       "score": 6
@@ -267,30 +267,6 @@
         }
       ],
       "score": 8
-    },
-    {
-      "title": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing",
-      "link": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
-      "pubDate": "2026-12-14T20:05:00.000Z",
-      "summary": "New study results surpassed Wall Street expectations as well as benchmarks associated with AbbVie’s blockbuster biologic Skyrizi, lifting Oruka’s market value past $7 billion.",
-      "source": "BioPharma Dive",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": {
-        "raw": "$7 billion",
-        "currency": "$",
-        "usdM": 7000
-      },
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "AbbVie"
-      ],
-      "outlets": [
-        "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 7
     },
     {
       "title": "GSK signs $1.4B deal for COPD, asthma biotech Clement in 4th acquisition of 2026",
@@ -423,10 +399,66 @@
       "score": 6
     },
     {
-      "title": "Novo wins approval for CagriSema, first in new class of weight-loss drugs",
+      "title": "Enveda CEO on Anthropic partnership, using AI in IND filing",
+      "link": "https://endpoints.news/enveda-ceo-on-anthropic-partnership-using-ai-in-ind-filing/",
+      "pubDate": "2026-12-18T11:00:02.000Z",
+      "summary": "A biotech is doing something rare in the secretive world of drug development: admitting it used artificial intelligence to help write a key part of the FDA regulatory submission required to launch a clinical trial. ...",
+      "source": "Endpoints News",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
+      "link": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
+      "pubDate": "2026-12-18T11:00:00.000Z",
+      "summary": "Genmab’s revenue is mostly based on royalties. Now, three \"landmark\" studies have triggered a potential blockbuster turnaround.",
+      "source": "BioPharma Dive",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Genmab"
+      ],
+      "outlets": [
+        "BioPharma Dive"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Long-Read RNA Sequencing Platforms Compared in New Benchmark",
+      "link": "https://www.genengnews.com/topics/omics/long-read-rna-sequencing-platforms-compared-in-new-benchmark/",
+      "pubDate": "2026-12-18T02:08:56.000Z",
+      "summary": "A new open dataset from ONJCRI and WEHI benchmarks long-read RNA sequencing platforms across eight lung cancer cell lines, showing strong gene-level agreement but less consistent transcript- and isoform-level results.",
+      "source": "GEN",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Novo wins approval for CagriSema, first in new class of weight loss drugs",
       "link": "https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/",
       "pubDate": "2026-12-17T22:48:45.000Z",
-      "summary": "The FDA approved Novo's new weight-loss drug CagriSema, which adds a new mechanism of action to its existing blockbuster semaglutide. The drug will be sold as Glemway, Novo said in a press release Thursday.",
+      "summary": "The FDA approved Novo's new weight loss drug CagriSema, which adds a new mechanism of action to its existing blockbuster semaglutide. The drug will be sold as Glemway, Novo said in a press release Thursday ...",
       "source": "Endpoints News",
       "bucket": "regulatory",
       "bucketLabel": "Regulatory",
@@ -1001,42 +1033,6 @@
       ],
       "merged": [],
       "score": 3
-    },
-    {
-      "title": "The Senate’s healthcare deadline",
-      "link": "https://endpoints.news/the-senates-healthcare-deadline/",
-      "pubDate": "2026-12-16T19:05:44.000Z",
-      "summary": "Everyone in the DC health world is waiting to see whether the Senate will pass a healthcare package before skipping town at the end of the week. The House of Representatives on Monday…",
-      "source": "Endpoints News",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 3
-    },
-    {
-      "title": "Earthworm Drugs Hinge on Better Bioprocessing",
-      "link": "https://www.genengnews.com/topics/bioprocessing/earthworm-drugs-hinge-on-better-bioprocessing/",
-      "pubDate": "2026-12-16T17:00:59.000Z",
-      "summary": "A new systematic review of 41 studies finds earthworm-derived compounds show antimicrobial, anti-inflammatory, and clot-busting promise, but none have been tested in humans, and inconsistent extraction and purification methods are still holding the field back.",
-      "source": "GEN",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "GEN"
-      ],
-      "merged": [],
-      "score": 3
     }
   ],
   "deals": [
@@ -1144,15 +1140,6 @@
       "link": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss"
     },
     {
-      "name": "AbbVie",
-      "mentions": 1,
-      "buckets": [
-        "Trial data"
-      ],
-      "title": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing",
-      "link": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/"
-    },
-    {
       "name": "Alkermes",
       "mentions": 1,
       "buckets": [
@@ -1189,6 +1176,15 @@
       "link": "https://endpoints.news/zealand-halts-an-obesity-trial-tenaya-stops-gene-therapies-antimicrobial-deals/"
     },
     {
+      "name": "Genmab",
+      "mentions": 1,
+      "buckets": [
+        "Trial data"
+      ],
+      "title": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
+      "link": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/"
+    },
+    {
       "name": "Insmed",
       "mentions": 1,
       "buckets": [
@@ -1205,20 +1201,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-12-04",
-      "stories": 68,
-      "buckets": {
-        "other": 20,
-        "regulatory": 13,
-        "readout": 13,
-        "funding": 7,
-        "people": 6,
-        "deal": 4,
-        "science": 3,
-        "setback": 2
-      }
-    },
     {
       "date": "2026-12-05",
       "stories": 69,
@@ -1397,6 +1379,19 @@
         "people": 6,
         "science": 6,
         "regulatory": 4,
+        "funding": 2
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "stories": 59,
+      "buckets": {
+        "other": 18,
+        "readout": 12,
+        "deal": 11,
+        "people": 6,
+        "regulatory": 5,
+        "science": 5,
         "funding": 2
       }
     }

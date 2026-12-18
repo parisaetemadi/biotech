@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:57:57.544Z",
+  "generatedAt": "2026-12-18T11:20:58.088Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -10,10 +10,16 @@
       "name": "Endpoints News",
       "items": [
         {
-          "title": "Novo wins approval for CagriSema, first in new class of weight-loss drugs",
+          "title": "Enveda CEO on Anthropic partnership, using AI in IND filing",
+          "link": "https://endpoints.news/enveda-ceo-on-anthropic-partnership-using-ai-in-ind-filing/",
+          "pubDate": "2026-12-18T11:00:02.000Z",
+          "description": "A biotech is doing something rare in the secretive world of drug development: admitting it used artificial intelligence to help write a key part of the FDA regulatory submission required to launch a clinical trial. ..."
+        },
+        {
+          "title": "Novo wins approval for CagriSema, first in new class of weight loss drugs",
           "link": "https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/",
           "pubDate": "2026-12-17T22:48:45.000Z",
-          "description": "The FDA approved Novo's new weight-loss drug CagriSema, which adds a new mechanism of action to its existing blockbuster semaglutide. The drug will be sold as Glemway, Novo said in a press release Thursday. The ..."
+          "description": "The FDA approved Novo's new weight loss drug CagriSema, which adds a new mechanism of action to its existing blockbuster semaglutide. The drug will be sold as Glemway, Novo said in a press release Thursday ..."
         },
         {
           "title": "HHS cracks down on clinics' 340B eligibility",
@@ -92,12 +98,6 @@
           "link": "https://endpoints.news/lilly-devoted-billions-to-ma-this-year-the-hard-part-is-yet-to-come/",
           "pubDate": "2026-12-16T20:00:17.000Z",
           "description": "Eli Lilly’s buying spree is easy to quantify in terms of spending: The company has promised up to $34 billion this year on acquisitions, pushing it far ahead of most of its rivals. Harder to ..."
-        },
-        {
-          "title": "The Senate’s healthcare deadline",
-          "link": "https://endpoints.news/the-senates-healthcare-deadline/",
-          "pubDate": "2026-12-16T19:05:44.000Z",
-          "description": "Everyone in the DC health world is waiting to see whether the Senate will pass a healthcare package before skipping town at the end of the week. The House of Representatives on Monday passed"
         }
       ]
     },
@@ -200,6 +200,12 @@
       "name": "BioPharma Dive",
       "items": [
         {
+          "title": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
+          "link": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
+          "pubDate": "2026-12-18T11:00:00.000Z",
+          "description": "Genmab&rsquo;s revenue is mostly based on royalties. Now, three &ldquo;landmark&rdquo; studies have triggered a potential blockbuster turnaround."
+        },
+        {
           "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
           "link": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
           "pubDate": "2026-12-17T17:13:00.000Z",
@@ -252,18 +258,18 @@
           "link": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/",
           "pubDate": "2026-12-15T16:57:00.000Z",
           "description": "While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug&rsquo;s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease."
-        },
-        {
-          "title": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing",
-          "link": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
-          "pubDate": "2026-12-14T20:05:00.000Z",
-          "description": "New study results surpassed Wall Street expectations as well as benchmarks associated with AbbVie&rsquo;s blockbuster biologic Skyrizi, lifting Oruka&rsquo;s market value past $7 billion."
         }
       ]
     },
     "gen": {
       "name": "GEN",
       "items": [
+        {
+          "title": "Long-Read RNA Sequencing Platforms Compared in New Benchmark",
+          "link": "https://www.genengnews.com/topics/omics/long-read-rna-sequencing-platforms-compared-in-new-benchmark/",
+          "pubDate": "2026-12-18T02:08:56.000Z",
+          "description": "A new open dataset from ONJCRI and WEHI benchmarks long-read RNA sequencing platforms across eight lung cancer cell lines, showing strong gene-level agreement but less consistent transcript- and isoform-level results. The post Long-Read RNA Sequencing Platforms Compared in New Benchmark appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
         {
           "title": "Q&A: As M&A Activity Grows, How Can Biopharmas Make Sure They’re Making the Right Deal?",
           "link": "https://www.genengnews.com/topics/translational-medicine/qa-as-ma-activity-grows-how-can-biopharmas-make-sure-theyre-making-the-right-deal/",
@@ -317,12 +323,6 @@
           "link": "https://www.genengnews.com/topics/bioprocessing/three-strategies-that-improve-downstream-productivity/",
           "pubDate": "2026-12-16T17:00:49.000Z",
           "description": "Changing mindsets and metrics—as well as technology—can yield sizeable gains in downstream processing productivity for new classes of therapeutics as biomanufacturers scale up production. The post Three Strategies That Improve Downstream Productivity appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "T Cell Receptor Therapy Developer Balances Scalability with Manufacturability",
-          "link": "https://www.genengnews.com/topics/bioprocessing/t-cell-receptor-therapy-developer-balances-scalability-with-manufacturability/",
-          "pubDate": "2026-12-16T17:00:17.000Z",
-          "description": "A developer of T cell receptor–based therapies has invested in in-house manufacturing facilities and is moving away from lentivirus-based gene editing to aid its early-phase production before producing product at scale. The post T Cell Receptor Therapy Developer Balances Scalability with Manufacturability appeared first on GEN - Genetic Engineering and Biotechnology News."
         }
       ]
     },
