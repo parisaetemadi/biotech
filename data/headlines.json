@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:47:18.455Z",
+  "generatedAt": "2026-12-19T17:15:50.938Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -9,6 +9,12 @@
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more",
+          "link": "https://endpoints.news/anthropic-launches-claude-conjectures-biopharmas-winners-and-losers-and-more/",
+          "pubDate": "2026-12-19T11:00:38.000Z",
+          "description": "Welcome to the new Weekly You may notice our newsletter has a new look, but we’ll still deliver the biggest headlines of the week straight to your inbox every Saturday morning. I’m writing this newsletter ..."
+        },
         {
           "title": "Praxis stopped a trial early for efficacy. The FDA says the call was ripe for bias",
           "link": "https://endpoints.news/praxis-stopped-a-trial-early-for-efficacy-the-fda-says-the-call-was-ripe-for-bias/",
@@ -92,12 +98,6 @@
           "link": "https://endpoints.news/ash26-engineered-viruses-from-umoja-and-legend-fight-cancer-from-the-inside/",
           "pubDate": "2026-12-17T15:50:57.000Z",
           "description": "Umoja Biopharma and Legend Biotech have revealed promising clinical results from in vivo CAR-T, the burgeoning field in which engineered viruses reprogram a patient’s immune cells to fight cancer inside their body. Four of six ..."
-        },
-        {
-          "title": "Health Tech’s 2026 superlatives",
-          "link": "https://endpoints.news/health-techs-2026-superlatives/",
-          "pubDate": "2026-12-17T15:42:42.000Z",
-          "description": "Last year, as an alternative to classic year-end predictions, I decided to assign superlatives to all the news that went down in health tech. Here are this year’s picks from the team: Most hyped: The ..."
         }
       ]
     },
